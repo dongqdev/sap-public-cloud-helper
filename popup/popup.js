@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const alias = tenant.alias || `COMPANY`;
       const env = tenant.env || 'DEV';
       const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
-      const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap/ui#Shell-home`;
+      const apiUrl = `https://my${numStr}.s4hana.cloud.sap`;
 
       item.innerHTML = `
         <div class="tenant-info">
@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         </div>
         <div class="tenant-item-actions">
           <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="S/4HANA Launchpad 이동">이동</button>
-          <button class="btn btn-secondary btn-sm btn-api-copy" data-url="${apiUrl}" title="-api 주소 복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>복사</button>
+          <button class="btn btn-secondary btn-sm btn-api-copy" data-url="${apiUrl}" title="도메인 주소 복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>복사</button>
           <button class="btn btn-outline btn-sm btn-del" data-index="${index}" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="삭제"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
       `;
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       btn.addEventListener('click', (e) => {
         const apiUrl = e.currentTarget.dataset.url;
         navigator.clipboard.writeText(apiUrl).then(() => {
-          showStatus('-api 주소가 클립보드에 복사되었습니다!');
+          showStatus('도메인 주소가 클립보드에 복사되었습니다!');
         });
       });
     });
