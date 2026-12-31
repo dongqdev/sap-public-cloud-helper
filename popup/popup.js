@@ -385,8 +385,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       const heading = document.createElement('summary');
       heading.textContent = `${group || t('ungrouped')} (${items.length})`;
       section.open = !!query || !collapsed.has(group);
-      section.addEventListener('toggle', () => {
-        if (query || !section.isConnected || section.open === !collapsed.has(group)) return;
+      heading.addEventListener('click', (event) => {
+        if (query) return;
+        event.preventDefault();
+        section.open = !section.open;
         if (section.open) collapsed.delete(group);
         else collapsed.add(group);
         chrome.storage.local.set({ collapsedGroups: [...collapsed] });
