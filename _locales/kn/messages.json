@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ಹಿಡುವಳಿದಾರರ ID ಪುನರಾವರ್ತನೆಯಾಗಿದೆ ಅಥವಾ ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ."
+  },
+  "library": {
+    "message": "ಅಪ್ಲಿಕೇಶನ್ ಲೈಬ್ರರಿ"
+  },
+  "libraryTitle": {
+    "message": "Fiori ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಹುಡುಕಿ"
+  },
+  "libraryQuery": {
+    "message": "ಅಪ್ಲಿಕೇಶನ್ ಹೆಸರು ಅಥವಾ ಅಪ್ಲಿಕೇಶನ್ ID ಮೂಲಕ ಹುಡುಕಿ"
+  },
+  "libraryLoading": {
+    "message": "SAP ಅಪ್ಲಿಕೇಶನ್ ಲೈಬ್ರರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+  },
+  "libraryError": {
+    "message": "SAP ಅಪ್ಲಿಕೇಶನ್ ಲೈಬ್ರರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+  },
+  "libraryRetry": {
+    "message": "ಮರುಪ್ರಯತ್ನಿಸಿ"
+  },
+  "libraryCached": {
+    "message": "ಸಂಗ್ರಹಿಸಲಾದ ಡೇಟಾವನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ."
+  },
+  "libraryAdded": {
+    "message": "ಸೇರಿಸಲಾಗಿದೆ"
+  },
+  "libraryResults": {
+    "message": "ಫಲಿತಾಂಶಗಳು"
+  },
+  "libraryRoutes": {
+    "message": "ಲಾಂಚ್ ಆಯ್ಕೆಗಳು"
+  },
+  "libraryChoose": {
+    "message": "ಲಾಂಚ್ ಆಯ್ಕೆಯನ್ನು ಆರಿಸಿ"
+  },
+  "libraryHint": {
+    "message": "ನಿಮ್ಮ ಫಿಯೊರಿ URL ನಲ್ಲಿ # ನಂತರದ ಭಾಗವನ್ನು ಹೊಂದಿಸಿ."
+  },
+  "librarySave": {
+    "message": "ಫೋಲ್ಡರ್‌ಗೆ ಸೇರಿಸಿ"
+  },
+  "libraryMore": {
+    "message": "ಹೆಚ್ಚು ತೋರಿಸು"
+  },
+  "libraryAccess": {
+    "message": "ಲಭ್ಯತೆಯು ನಿಮ್ಮ ಬಾಡಿಗೆದಾರ ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ."
+  },
+  "libraryMissing": {
+    "message": "ಉಡಾವಣೆ ಆಯ್ಕೆ ಇಲ್ಲ"
   }
 }

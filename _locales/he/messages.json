@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "זיהוי דייר חוזר על עצמו או כבר רשום."
+  },
+  "library": {
+    "message": "ספריית אפליקציות"
+  },
+  "libraryTitle": {
+    "message": "מצא אפליקציות של פיורי"
+  },
+  "libraryQuery": {
+    "message": "חפש לפי שם אפליקציה או מזהה אפליקציה"
+  },
+  "libraryLoading": {
+    "message": "טוען את ספריית אפליקציית SAP..."
+  },
+  "libraryError": {
+    "message": "לא ניתן לטעון את ספריית אפליקציית SAP."
+  },
+  "libraryRetry": {
+    "message": "נסה שוב"
+  },
+  "libraryCached": {
+    "message": "מציג נתונים במטמון."
+  },
+  "libraryAdded": {
+    "message": "נוסף"
+  },
+  "libraryResults": {
+    "message": "תוצאות"
+  },
+  "libraryRoutes": {
+    "message": "אפשרויות הפעלה"
+  },
+  "libraryChoose": {
+    "message": "בחר אפשרות הפעלה"
+  },
+  "libraryHint": {
+    "message": "התאם את החלק שאחרי # ב-URL שלך ב-Fiori."
+  },
+  "librarySave": {
+    "message": "הוסף לתיקיה"
+  },
+  "libraryMore": {
+    "message": "הצג עוד"
+  },
+  "libraryAccess": {
+    "message": "הזמינות תלויה בדייר ובהרשאות שלך."
+  },
+  "libraryMissing": {
+    "message": "אין אפשרות הפעלה"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Identyfikator dzierżawy jest powtarzany lub jest już zarejestrowany."
+  },
+  "library": {
+    "message": "Biblioteka aplikacji"
+  },
+  "libraryTitle": {
+    "message": "Znajdź aplikacje Fiori"
+  },
+  "libraryQuery": {
+    "message": "Wyszukaj według nazwy aplikacji lub identyfikatora aplikacji"
+  },
+  "libraryLoading": {
+    "message": "Ładowanie biblioteki aplikacji SAP…"
+  },
+  "libraryError": {
+    "message": "Nie można załadować biblioteki aplikacji SAP."
+  },
+  "libraryRetry": {
+    "message": "Spróbuj ponownie"
+  },
+  "libraryCached": {
+    "message": "Wyświetlanie danych z pamięci podręcznej."
+  },
+  "libraryAdded": {
+    "message": "Dodano"
+  },
+  "libraryResults": {
+    "message": "Wyniki"
+  },
+  "libraryRoutes": {
+    "message": "Opcje uruchamiania"
+  },
+  "libraryChoose": {
+    "message": "Wybierz opcję uruchomienia"
+  },
+  "libraryHint": {
+    "message": "Dopasuj część po # w adresie URL Fiori."
+  },
+  "librarySave": {
+    "message": "Dodaj do folderu"
+  },
+  "libraryMore": {
+    "message": "Pokaż więcej"
+  },
+  "libraryAccess": {
+    "message": "Dostępność zależy od dzierżawcy i uprawnień."
+  },
+  "libraryMissing": {
+    "message": "Brak opcji uruchomienia"
   }
 }

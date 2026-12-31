@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Vuokralaisen tunnus toistuu tai on jo rekisteröity."
+  },
+  "library": {
+    "message": "Sovelluskirjasto"
+  },
+  "libraryTitle": {
+    "message": "Etsi Fiori-sovelluksia"
+  },
+  "libraryQuery": {
+    "message": "Hae sovelluksen nimellä tai sovellustunnuksella"
+  },
+  "libraryLoading": {
+    "message": "Ladataan SAP-sovelluskirjastoa…"
+  },
+  "libraryError": {
+    "message": "SAP-sovelluskirjastoa ei voitu ladata."
+  },
+  "libraryRetry": {
+    "message": "Yritä uudelleen"
+  },
+  "libraryCached": {
+    "message": "Näytetään välimuistissa olevat tiedot."
+  },
+  "libraryAdded": {
+    "message": "Lisätty"
+  },
+  "libraryResults": {
+    "message": "Tulokset"
+  },
+  "libraryRoutes": {
+    "message": "Käynnistysvaihtoehdot"
+  },
+  "libraryChoose": {
+    "message": "Valitse käynnistysvaihtoehto"
+  },
+  "libraryHint": {
+    "message": "Yhdistä Fiorin URL-osoitteen # jälkeen oleva osa."
+  },
+  "librarySave": {
+    "message": "Lisää kansioon"
+  },
+  "libraryMore": {
+    "message": "Näytä lisää"
+  },
+  "libraryAccess": {
+    "message": "Saatavuus riippuu vuokralaisesta ja luvista."
+  },
+  "libraryMissing": {
+    "message": "Ei käynnistysvaihtoehtoa"
   }
 }

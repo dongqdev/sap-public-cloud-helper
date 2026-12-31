@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID penyewa diulang atau sudah terdaftar."
+  },
+  "library": {
+    "message": "Perpustakaan aplikasi"
+  },
+  "libraryTitle": {
+    "message": "Temukan aplikasi Fiori"
+  },
+  "libraryQuery": {
+    "message": "Cari berdasarkan nama aplikasi atau ID Aplikasi"
+  },
+  "libraryLoading": {
+    "message": "Memuat perpustakaan aplikasi SAP…"
+  },
+  "libraryError": {
+    "message": "Tidak dapat memuat perpustakaan aplikasi SAP."
+  },
+  "libraryRetry": {
+    "message": "Coba lagi"
+  },
+  "libraryCached": {
+    "message": "Menampilkan data cache."
+  },
+  "libraryAdded": {
+    "message": "Ditambahkan"
+  },
+  "libraryResults": {
+    "message": "Hasil"
+  },
+  "libraryRoutes": {
+    "message": "Opsi peluncuran"
+  },
+  "libraryChoose": {
+    "message": "Pilih opsi peluncuran"
+  },
+  "libraryHint": {
+    "message": "Cocokkan bagian setelah # di URL Fiori Anda."
+  },
+  "librarySave": {
+    "message": "Tambahkan ke folder"
+  },
+  "libraryMore": {
+    "message": "Tampilkan lebih banyak"
+  },
+  "libraryAccess": {
+    "message": "Ketersediaan bergantung pada penyewa dan izin Anda."
+  },
+  "libraryMissing": {
+    "message": "Tidak ada opsi peluncuran"
   }
 }

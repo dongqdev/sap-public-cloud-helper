@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "একটি ভাড়াটে আইডি পুনরাবৃত্তি বা ইতিমধ্যে নিবন্ধিত হয়."
+  },
+  "library": {
+    "message": "অ্যাপ লাইব্রেরি"
+  },
+  "libraryTitle": {
+    "message": "Fiori অ্যাপস খুঁজুন"
+  },
+  "libraryQuery": {
+    "message": "অ্যাপের নাম বা অ্যাপ আইডি দ্বারা অনুসন্ধান করুন"
+  },
+  "libraryLoading": {
+    "message": "SAP অ্যাপ লাইব্রেরি লোড হচ্ছে..."
+  },
+  "libraryError": {
+    "message": "SAP অ্যাপ লাইব্রেরি লোড করা যায়নি।"
+  },
+  "libraryRetry": {
+    "message": "আবার চেষ্টা করুন"
+  },
+  "libraryCached": {
+    "message": "ক্যাশে করা ডেটা দেখানো হচ্ছে।"
+  },
+  "libraryAdded": {
+    "message": "যোগ করা হয়েছে"
+  },
+  "libraryResults": {
+    "message": "ফলাফল"
+  },
+  "libraryRoutes": {
+    "message": "অপশন চালু করুন"
+  },
+  "libraryChoose": {
+    "message": "একটি লঞ্চ বিকল্প নির্বাচন করুন"
+  },
+  "libraryHint": {
+    "message": "আপনার Fiori URL-এ # এর পরের অংশের সাথে মিল করুন।"
+  },
+  "librarySave": {
+    "message": "ফোল্ডারে যোগ করুন"
+  },
+  "libraryMore": {
+    "message": "আরও দেখান"
+  },
+  "libraryAccess": {
+    "message": "প্রাপ্যতা আপনার ভাড়াটে এবং অনুমতি উপর নির্ভর করে."
+  },
+  "libraryMissing": {
+    "message": "কোন লঞ্চ বিকল্প নেই"
   }
 }

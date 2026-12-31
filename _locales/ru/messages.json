@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Идентификатор арендатора повторяется или уже зарегистрирован."
+  },
+  "library": {
+    "message": "Библиотека приложений"
+  },
+  "libraryTitle": {
+    "message": "Найдите приложения Fiori"
+  },
+  "libraryQuery": {
+    "message": "Поиск по названию приложения или идентификатору приложения"
+  },
+  "libraryLoading": {
+    "message": "Загрузка библиотеки приложений SAP…"
+  },
+  "libraryError": {
+    "message": "Не удалось загрузить библиотеку приложений SAP."
+  },
+  "libraryRetry": {
+    "message": "Повторить попытку"
+  },
+  "libraryCached": {
+    "message": "Показаны кэшированные данные."
+  },
+  "libraryAdded": {
+    "message": "Добавлено"
+  },
+  "libraryResults": {
+    "message": "Результаты"
+  },
+  "libraryRoutes": {
+    "message": "Параметры запуска"
+  },
+  "libraryChoose": {
+    "message": "Выберите вариант запуска"
+  },
+  "libraryHint": {
+    "message": "Сопоставьте часть после # в URL-адресе Fiori."
+  },
+  "librarySave": {
+    "message": "Добавить в папку"
+  },
+  "libraryMore": {
+    "message": "Показать больше"
+  },
+  "libraryAccess": {
+    "message": "Доступность зависит от вашего арендатора и разрешений."
+  },
+  "libraryMissing": {
+    "message": "Нет возможности запуска"
   }
 }

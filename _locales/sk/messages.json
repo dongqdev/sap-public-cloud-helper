@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID nájomcu sa opakuje alebo je už zaregistrované."
+  },
+  "library": {
+    "message": "Knižnica aplikácií"
+  },
+  "libraryTitle": {
+    "message": "Nájdite aplikácie Fiori"
+  },
+  "libraryQuery": {
+    "message": "Vyhľadávajte podľa názvu aplikácie alebo ID aplikácie"
+  },
+  "libraryLoading": {
+    "message": "Načítava sa knižnica aplikácií SAP..."
+  },
+  "libraryError": {
+    "message": "Nepodarilo sa načítať knižnicu aplikácií SAP."
+  },
+  "libraryRetry": {
+    "message": "Skúste to znova"
+  },
+  "libraryCached": {
+    "message": "Zobrazujú sa údaje vo vyrovnávacej pamäti."
+  },
+  "libraryAdded": {
+    "message": "Pridané"
+  },
+  "libraryResults": {
+    "message": "Výsledky"
+  },
+  "libraryRoutes": {
+    "message": "Možnosti spustenia"
+  },
+  "libraryChoose": {
+    "message": "Vyberte možnosť spustenia"
+  },
+  "libraryHint": {
+    "message": "Porovnajte časť za # vo vašej adrese URL Fiori."
+  },
+  "librarySave": {
+    "message": "Pridať do priečinka"
+  },
+  "libraryMore": {
+    "message": "Ukáž viac"
+  },
+  "libraryAccess": {
+    "message": "Dostupnosť závisí od vášho nájomníka a povolení."
+  },
+  "libraryMissing": {
+    "message": "Žiadna možnosť spustenia"
   }
 }

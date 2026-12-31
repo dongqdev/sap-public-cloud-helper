@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Nuomininko ID kartojasi arba jau užregistruotas."
+  },
+  "library": {
+    "message": "Programėlių biblioteka"
+  },
+  "libraryTitle": {
+    "message": "Raskite „Fiori“ programas"
+  },
+  "libraryQuery": {
+    "message": "Ieškokite pagal programos pavadinimą arba programos ID"
+  },
+  "libraryLoading": {
+    "message": "Įkeliama SAP programų biblioteka…"
+  },
+  "libraryError": {
+    "message": "Nepavyko įkelti SAP programų bibliotekos."
+  },
+  "libraryRetry": {
+    "message": "Bandykite dar kartą"
+  },
+  "libraryCached": {
+    "message": "Rodomi talpyklos duomenys."
+  },
+  "libraryAdded": {
+    "message": "Pridėta"
+  },
+  "libraryResults": {
+    "message": "Rezultatai"
+  },
+  "libraryRoutes": {
+    "message": "Paleidimo parinktys"
+  },
+  "libraryChoose": {
+    "message": "Pasirinkite paleidimo parinktį"
+  },
+  "libraryHint": {
+    "message": "Suderinkite dalį po # savo Fiori URL."
+  },
+  "librarySave": {
+    "message": "Pridėti į aplanką"
+  },
+  "libraryMore": {
+    "message": "Rodyti daugiau"
+  },
+  "libraryAccess": {
+    "message": "Prieinamumas priklauso nuo jūsų nuomininko ir leidimų."
+  },
+  "libraryMissing": {
+    "message": "Nėra paleidimo parinkties"
   }
 }

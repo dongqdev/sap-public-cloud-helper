@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ИД станара се понавља или је већ регистрован."
+  },
+  "library": {
+    "message": "Библиотека апликација"
+  },
+  "libraryTitle": {
+    "message": "Пронађите Фиори апликације"
+  },
+  "libraryQuery": {
+    "message": "Претражујте по имену апликације или ИД-у апликације"
+  },
+  "libraryLoading": {
+    "message": "Учитавање библиотеке САП апликација…"
+  },
+  "libraryError": {
+    "message": "Није могуће учитати библиотеку САП апликација."
+  },
+  "libraryRetry": {
+    "message": "Покушајте поново"
+  },
+  "libraryCached": {
+    "message": "Приказују се кеширани подаци."
+  },
+  "libraryAdded": {
+    "message": "Додато"
+  },
+  "libraryResults": {
+    "message": "Резултати"
+  },
+  "libraryRoutes": {
+    "message": "Опције покретања"
+  },
+  "libraryChoose": {
+    "message": "Изаберите опцију покретања"
+  },
+  "libraryHint": {
+    "message": "Упарите део после # у вашој Фиори УРЛ адреси."
+  },
+  "librarySave": {
+    "message": "Додај у фасциклу"
+  },
+  "libraryMore": {
+    "message": "Покажи више"
+  },
+  "libraryAccess": {
+    "message": "Доступност зависи од вашег станара и дозвола."
+  },
+  "libraryMissing": {
+    "message": "Нема опције покретања"
   }
 }

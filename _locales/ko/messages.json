@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "중복되거나 이미 등록된 테넌트 번호가 있습니다."
+  },
+  "library": {
+    "message": "앱 라이브러리"
+  },
+  "libraryTitle": {
+    "message": "Fiori 앱 찾기"
+  },
+  "libraryQuery": {
+    "message": "앱 이름 또는 App ID 검색"
+  },
+  "libraryLoading": {
+    "message": "SAP 앱 목록을 불러오는 중…"
+  },
+  "libraryError": {
+    "message": "SAP 앱 목록을 불러오지 못했습니다."
+  },
+  "libraryRetry": {
+    "message": "다시 시도"
+  },
+  "libraryCached": {
+    "message": "저장된 목록을 표시합니다."
+  },
+  "libraryAdded": {
+    "message": "추가됨"
+  },
+  "libraryResults": {
+    "message": "검색 결과"
+  },
+  "libraryRoutes": {
+    "message": "실행 경로"
+  },
+  "libraryChoose": {
+    "message": "실행 경로 선택"
+  },
+  "libraryHint": {
+    "message": "Fiori 주소의 # 뒤와 일치하는 경로를 선택하세요."
+  },
+  "librarySave": {
+    "message": "폴더에 추가"
+  },
+  "libraryMore": {
+    "message": "더 보기"
+  },
+  "libraryAccess": {
+    "message": "실행 여부는 테넌트와 권한에 따라 달라집니다."
+  },
+  "libraryMissing": {
+    "message": "실행 경로 없음"
   }
 }

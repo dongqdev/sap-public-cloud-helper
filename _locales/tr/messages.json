@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Kiracı kimliği tekrarlanıyor veya zaten kayıtlı."
+  },
+  "library": {
+    "message": "Uygulama kitaplığı"
+  },
+  "libraryTitle": {
+    "message": "Fiori uygulamalarını bulun"
+  },
+  "libraryQuery": {
+    "message": "Uygulama adına veya Uygulama Kimliğine göre arayın"
+  },
+  "libraryLoading": {
+    "message": "SAP uygulama kitaplığı yükleniyor…"
+  },
+  "libraryError": {
+    "message": "SAP uygulama kitaplığı yüklenemedi."
+  },
+  "libraryRetry": {
+    "message": "Yeniden dene"
+  },
+  "libraryCached": {
+    "message": "Önbelleğe alınmış veriler gösteriliyor."
+  },
+  "libraryAdded": {
+    "message": "Eklendi"
+  },
+  "libraryResults": {
+    "message": "Sonuçlar"
+  },
+  "libraryRoutes": {
+    "message": "Başlatma seçenekleri"
+  },
+  "libraryChoose": {
+    "message": "Bir başlatma seçeneği seçin"
+  },
+  "libraryHint": {
+    "message": "Fiori URL'nizde #'den sonraki kısmı eşleştirin."
+  },
+  "librarySave": {
+    "message": "Klasöre ekle"
+  },
+  "libraryMore": {
+    "message": "Daha fazlasını göster"
+  },
+  "libraryAccess": {
+    "message": "Kullanılabilirlik kiracınıza ve izinlerinize bağlıdır."
+  },
+  "libraryMissing": {
+    "message": "Başlatma seçeneği yok"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID stanara se ponavlja ili je već registriran."
+  },
+  "library": {
+    "message": "Biblioteka aplikacija"
+  },
+  "libraryTitle": {
+    "message": "Pronađite Fiori aplikacije"
+  },
+  "libraryQuery": {
+    "message": "Pretražujte prema nazivu aplikacije ili ID-u aplikacije"
+  },
+  "libraryLoading": {
+    "message": "Učitavanje biblioteke SAP aplikacije…"
+  },
+  "libraryError": {
+    "message": "Nije moguće učitati biblioteku SAP aplikacije."
+  },
+  "libraryRetry": {
+    "message": "Pokušaj ponovo"
+  },
+  "libraryCached": {
+    "message": "Prikaz podataka u predmemoriji."
+  },
+  "libraryAdded": {
+    "message": "Dodano"
+  },
+  "libraryResults": {
+    "message": "Rezultati"
+  },
+  "libraryRoutes": {
+    "message": "Mogućnosti pokretanja"
+  },
+  "libraryChoose": {
+    "message": "Odaberite opciju pokretanja"
+  },
+  "libraryHint": {
+    "message": "Podudarajte dio iza # u svom Fiori URL-u."
+  },
+  "librarySave": {
+    "message": "Dodaj u mapu"
+  },
+  "libraryMore": {
+    "message": "Prikaži više"
+  },
+  "libraryAccess": {
+    "message": "Dostupnost ovisi o vašem najmoprimcu i dopuštenjima."
+  },
+  "libraryMissing": {
+    "message": "Nema mogućnosti pokretanja"
   }
 }

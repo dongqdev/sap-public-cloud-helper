@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Et lejer-id er gentaget eller allerede registreret."
+  },
+  "library": {
+    "message": "App bibliotek"
+  },
+  "libraryTitle": {
+    "message": "Find Fiori-apps"
+  },
+  "libraryQuery": {
+    "message": "Søg efter appnavn eller app-id"
+  },
+  "libraryLoading": {
+    "message": "Indlæser SAP-appbiblioteket..."
+  },
+  "libraryError": {
+    "message": "SAP-appbiblioteket kunne ikke indlæses."
+  },
+  "libraryRetry": {
+    "message": "Prøv igen"
+  },
+  "libraryCached": {
+    "message": "Viser cachelagrede data."
+  },
+  "libraryAdded": {
+    "message": "Tilføjet"
+  },
+  "libraryResults": {
+    "message": "Resultater"
+  },
+  "libraryRoutes": {
+    "message": "Startmuligheder"
+  },
+  "libraryChoose": {
+    "message": "Vælg en startmulighed"
+  },
+  "libraryHint": {
+    "message": "Match delen efter # i din Fiori-URL."
+  },
+  "librarySave": {
+    "message": "Tilføj til mappe"
+  },
+  "libraryMore": {
+    "message": "Vis mere"
+  },
+  "libraryAccess": {
+    "message": "Tilgængelighed afhænger af din lejer og tilladelser."
+  },
+  "libraryMissing": {
+    "message": "Ingen startmulighed"
   }
 }

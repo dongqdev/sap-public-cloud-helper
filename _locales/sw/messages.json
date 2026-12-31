@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Kitambulisho cha mpangaji kinarudiwa au tayari kimesajiliwa."
+  },
+  "library": {
+    "message": "Maktaba ya programu"
+  },
+  "libraryTitle": {
+    "message": "Pata programu za Fiori"
+  },
+  "libraryQuery": {
+    "message": "Tafuta kwa jina la programu au Kitambulisho cha Programu"
+  },
+  "libraryLoading": {
+    "message": "Inapakia maktaba ya programu ya SAP..."
+  },
+  "libraryError": {
+    "message": "Haikuweza kupakia maktaba ya programu ya SAP."
+  },
+  "libraryRetry": {
+    "message": "Jaribu tena"
+  },
+  "libraryCached": {
+    "message": "Inaonyesha data iliyohifadhiwa."
+  },
+  "libraryAdded": {
+    "message": "Imeongezwa"
+  },
+  "libraryResults": {
+    "message": "Matokeo"
+  },
+  "libraryRoutes": {
+    "message": "Chaguzi za uzinduzi"
+  },
+  "libraryChoose": {
+    "message": "Chagua chaguo la uzinduzi"
+  },
+  "libraryHint": {
+    "message": "Linganisha sehemu baada ya # katika URL yako ya Fiori."
+  },
+  "librarySave": {
+    "message": "Ongeza kwenye folda"
+  },
+  "libraryMore": {
+    "message": "Onyesha zaidi"
+  },
+  "libraryAccess": {
+    "message": "Upatikanaji unategemea mpangaji wako na ruhusa."
+  },
+  "libraryMissing": {
+    "message": "Hakuna chaguo la uzinduzi"
   }
 }

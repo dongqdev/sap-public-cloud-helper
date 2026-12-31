@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "የተከራይ መታወቂያ ተደግሟል ወይም አስቀድሞ ተመዝግቧል።"
+  },
+  "library": {
+    "message": "የመተግበሪያ ቤተ-መጽሐፍት"
+  },
+  "libraryTitle": {
+    "message": "የFiori መተግበሪያዎችን ያግኙ"
+  },
+  "libraryQuery": {
+    "message": "በመተግበሪያ ስም ወይም በመተግበሪያ መታወቂያ ይፈልጉ"
+  },
+  "libraryLoading": {
+    "message": "የSAP መተግበሪያ ቤተ-መጽሐፍትን በመጫን ላይ…"
+  },
+  "libraryError": {
+    "message": "የSAP መተግበሪያ ቤተ-መጽሐፍትን መጫን አልተቻለም።"
+  },
+  "libraryRetry": {
+    "message": "እንደገና ይሞክሩ"
+  },
+  "libraryCached": {
+    "message": "የተሸጎጠ ውሂብ በማሳየት ላይ።"
+  },
+  "libraryAdded": {
+    "message": "ታክሏል።"
+  },
+  "libraryResults": {
+    "message": "ውጤቶች"
+  },
+  "libraryRoutes": {
+    "message": "አማራጮችን አስጀምር"
+  },
+  "libraryChoose": {
+    "message": "የማስጀመሪያ አማራጭን ይምረጡ"
+  },
+  "libraryHint": {
+    "message": "በእርስዎ Fiori URL ውስጥ ያለውን ክፍል ከ# በኋላ አዛምድ።"
+  },
+  "librarySave": {
+    "message": "ወደ አቃፊ አክል"
+  },
+  "libraryMore": {
+    "message": "ተጨማሪ አሳይ"
+  },
+  "libraryAccess": {
+    "message": "ተገኝነት በእርስዎ ተከራይ እና ፈቃዶች ላይ የተመሰረተ ነው።"
+  },
+  "libraryMissing": {
+    "message": "ምንም የማስጀመሪያ አማራጭ የለም።"
   }
 }

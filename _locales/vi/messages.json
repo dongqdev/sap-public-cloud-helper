@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID đối tượng thuê được lặp lại hoặc đã được đăng ký."
+  },
+  "library": {
+    "message": "Thư viện ứng dụng"
+  },
+  "libraryTitle": {
+    "message": "Tìm ứng dụng Fiori"
+  },
+  "libraryQuery": {
+    "message": "Tìm kiếm theo tên ứng dụng hoặc ID ứng dụng"
+  },
+  "libraryLoading": {
+    "message": "Đang tải thư viện ứng dụng SAP…"
+  },
+  "libraryError": {
+    "message": "Không thể tải thư viện ứng dụng SAP."
+  },
+  "libraryRetry": {
+    "message": "Thử lại"
+  },
+  "libraryCached": {
+    "message": "Hiển thị dữ liệu được lưu trong bộ nhớ đệm."
+  },
+  "libraryAdded": {
+    "message": "Đã thêm"
+  },
+  "libraryResults": {
+    "message": "Kết quả"
+  },
+  "libraryRoutes": {
+    "message": "Tùy chọn khởi chạy"
+  },
+  "libraryChoose": {
+    "message": "Chọn một tùy chọn khởi chạy"
+  },
+  "libraryHint": {
+    "message": "Khớp phần sau # trong URL Fiori của bạn."
+  },
+  "librarySave": {
+    "message": "Thêm vào thư mục"
+  },
+  "libraryMore": {
+    "message": "Hiển thị thêm"
+  },
+  "libraryAccess": {
+    "message": "Tính khả dụng tùy thuộc vào người thuê và quyền của bạn."
+  },
+  "libraryMissing": {
+    "message": "Không có tùy chọn khởi chạy"
   }
 }

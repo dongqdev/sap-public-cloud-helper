@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ഒരു വാടകക്കാരൻ ഐഡി ആവർത്തിക്കുന്നു അല്ലെങ്കിൽ ഇതിനകം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്."
+  },
+  "library": {
+    "message": "ആപ്പ് ലൈബ്രറി"
+  },
+  "libraryTitle": {
+    "message": "ഫിയോറി ആപ്പുകൾ കണ്ടെത്തുക"
+  },
+  "libraryQuery": {
+    "message": "ആപ്പ് പേരോ ആപ്പ് ഐഡിയോ ഉപയോഗിച്ച് തിരയുക"
+  },
+  "libraryLoading": {
+    "message": "SAP ആപ്പ് ലൈബ്രറി ലോഡുചെയ്യുന്നു..."
+  },
+  "libraryError": {
+    "message": "SAP ആപ്പ് ലൈബ്രറി ലോഡ് ചെയ്യാനായില്ല."
+  },
+  "libraryRetry": {
+    "message": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "libraryCached": {
+    "message": "കാഷെ ചെയ്ത ഡാറ്റ കാണിക്കുന്നു."
+  },
+  "libraryAdded": {
+    "message": "ചേർത്തു"
+  },
+  "libraryResults": {
+    "message": "ഫലങ്ങൾ"
+  },
+  "libraryRoutes": {
+    "message": "ലോഞ്ച് ഓപ്ഷനുകൾ"
+  },
+  "libraryChoose": {
+    "message": "ഒരു ലോഞ്ച് ഓപ്ഷൻ തിരഞ്ഞെടുക്കുക"
+  },
+  "libraryHint": {
+    "message": "നിങ്ങളുടെ ഫിയോറി URL-ൽ #-ന് ശേഷമുള്ള ഭാഗം പൊരുത്തപ്പെടുത്തുക."
+  },
+  "librarySave": {
+    "message": "ഫോൾഡറിലേക്ക് ചേർക്കുക"
+  },
+  "libraryMore": {
+    "message": "കൂടുതൽ കാണിക്കുക"
+  },
+  "libraryAccess": {
+    "message": "ലഭ്യത നിങ്ങളുടെ വാടകക്കാരനെയും അനുമതികളെയും ആശ്രയിച്ചിരിക്കുന്നു."
+  },
+  "libraryMissing": {
+    "message": "ലോഞ്ച് ഓപ്ഷൻ ഇല്ല"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID на наемател се повтаря или вече е регистриран."
+  },
+  "library": {
+    "message": "Библиотека с приложения"
+  },
+  "libraryTitle": {
+    "message": "Намерете приложения на Fiori"
+  },
+  "libraryQuery": {
+    "message": "Търсене по име на приложение или ИД на приложение"
+  },
+  "libraryLoading": {
+    "message": "Зарежда се библиотеката с приложения на SAP..."
+  },
+  "libraryError": {
+    "message": "Библиотеката на приложението SAP не можа да се зареди."
+  },
+  "libraryRetry": {
+    "message": "Опитайте отново"
+  },
+  "libraryCached": {
+    "message": "Показани са кеширани данни."
+  },
+  "libraryAdded": {
+    "message": "Добавено"
+  },
+  "libraryResults": {
+    "message": "Резултати"
+  },
+  "libraryRoutes": {
+    "message": "Опции за стартиране"
+  },
+  "libraryChoose": {
+    "message": "Изберете опция за стартиране"
+  },
+  "libraryHint": {
+    "message": "Съпоставете частта след # във вашия URL адрес на Fiori."
+  },
+  "librarySave": {
+    "message": "Добавяне към папка"
+  },
+  "libraryMore": {
+    "message": "Покажи повече"
+  },
+  "libraryAccess": {
+    "message": "Наличността зависи от вашия наемател и разрешения."
+  },
+  "libraryMissing": {
+    "message": "Няма опция за стартиране"
   }
 }

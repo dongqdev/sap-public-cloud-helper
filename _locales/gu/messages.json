@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ભાડૂત ID પુનરાવર્તિત અથવા પહેલેથી નોંધાયેલ છે."
+  },
+  "library": {
+    "message": "એપ્લિકેશન લાઇબ્રેરી"
+  },
+  "libraryTitle": {
+    "message": "Fiori એપ શોધો"
+  },
+  "libraryQuery": {
+    "message": "એપ્લિકેશન નામ અથવા એપ્લિકેશન ID દ્વારા શોધો"
+  },
+  "libraryLoading": {
+    "message": "SAP એપ્લિકેશન લાઇબ્રેરી લોડ કરી રહ્યું છે..."
+  },
+  "libraryError": {
+    "message": "SAP એપ્લિકેશન લાઇબ્રેરી લોડ કરી શકાઈ નથી."
+  },
+  "libraryRetry": {
+    "message": "ફરી પ્રયાસ કરો"
+  },
+  "libraryCached": {
+    "message": "કેશ્ડ ડેટા બતાવી રહ્યું છે."
+  },
+  "libraryAdded": {
+    "message": "ઉમેર્યું"
+  },
+  "libraryResults": {
+    "message": "પરિણામો"
+  },
+  "libraryRoutes": {
+    "message": "લોન્ચ વિકલ્પો"
+  },
+  "libraryChoose": {
+    "message": "લોન્ચ વિકલ્પ પસંદ કરો"
+  },
+  "libraryHint": {
+    "message": "તમારા ફિઓરી URL માં # પછીના ભાગને મેચ કરો."
+  },
+  "librarySave": {
+    "message": "ફોલ્ડરમાં ઉમેરો"
+  },
+  "libraryMore": {
+    "message": "વધુ બતાવો"
+  },
+  "libraryAccess": {
+    "message": "ઉપલબ્ધતા તમારા ભાડૂત અને પરવાનગીઓ પર આધારિત છે."
+  },
+  "libraryMissing": {
+    "message": "કોઈ લોન્ચ વિકલ્પ નથી"
   }
 }

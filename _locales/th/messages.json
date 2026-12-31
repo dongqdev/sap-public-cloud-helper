@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "รหัสผู้เช่าซ้ำหรือลงทะเบียนแล้ว"
+  },
+  "library": {
+    "message": "ห้องสมุดแอพ"
+  },
+  "libraryTitle": {
+    "message": "ค้นหาแอป Fiori"
+  },
+  "libraryQuery": {
+    "message": "ค้นหาตามชื่อแอปหรือรหัสแอป"
+  },
+  "libraryLoading": {
+    "message": "กำลังโหลดไลบรารีแอป SAP..."
+  },
+  "libraryError": {
+    "message": "ไม่สามารถโหลดไลบรารีแอป SAP"
+  },
+  "libraryRetry": {
+    "message": "ลองอีกครั้ง"
+  },
+  "libraryCached": {
+    "message": "กำลังแสดงข้อมูลที่แคชไว้"
+  },
+  "libraryAdded": {
+    "message": "เพิ่มแล้ว"
+  },
+  "libraryResults": {
+    "message": "ผลลัพธ์"
+  },
+  "libraryRoutes": {
+    "message": "เปิดตัวตัวเลือก"
+  },
+  "libraryChoose": {
+    "message": "เลือกตัวเลือกการเปิดตัว"
+  },
+  "libraryHint": {
+    "message": "จับคู่ส่วนที่อยู่หลัง # ใน Fiori URL ของคุณ"
+  },
+  "librarySave": {
+    "message": "เพิ่มลงในโฟลเดอร์"
+  },
+  "libraryMore": {
+    "message": "แสดงเพิ่มเติม"
+  },
+  "libraryAccess": {
+    "message": "ความพร้อมใช้งานขึ้นอยู่กับผู้เช่าและการอนุญาตของคุณ"
+  },
+  "libraryMissing": {
+    "message": "ไม่มีตัวเลือกการเปิดตัว"
   }
 }

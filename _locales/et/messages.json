@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Üürniku ID on korduv või juba registreeritud."
+  },
+  "library": {
+    "message": "Rakenduste kogu"
+  },
+  "libraryTitle": {
+    "message": "Otsige üles Fiori rakendused"
+  },
+  "libraryQuery": {
+    "message": "Otsige rakenduse nime või rakenduse ID järgi"
+  },
+  "libraryLoading": {
+    "message": "SAP-i rakenduse teegi laadimine…"
+  },
+  "libraryError": {
+    "message": "SAP-i rakenduse teeki ei saanud laadida."
+  },
+  "libraryRetry": {
+    "message": "Proovi uuesti"
+  },
+  "libraryCached": {
+    "message": "Näidatakse vahemällu salvestatud andmeid."
+  },
+  "libraryAdded": {
+    "message": "Lisatud"
+  },
+  "libraryResults": {
+    "message": "Tulemused"
+  },
+  "libraryRoutes": {
+    "message": "Käivitusvalikud"
+  },
+  "libraryChoose": {
+    "message": "Valige käivitusvalik"
+  },
+  "libraryHint": {
+    "message": "Sobitage Fiori URL-is number pärast #."
+  },
+  "librarySave": {
+    "message": "Lisa kausta"
+  },
+  "libraryMore": {
+    "message": "Näita rohkem"
+  },
+  "libraryAccess": {
+    "message": "Saadavus sõltub teie üürnikust ja lubadest."
+  },
+  "libraryMissing": {
+    "message": "Käivitamisvõimalus puudub"
   }
 }

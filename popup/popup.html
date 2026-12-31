@@ -172,6 +172,11 @@
         <div class="card mt-12">
           <div class="card-header">
             <span class="card-title" data-i18n="shortcuts">Fiori 앱 바로가기 목록</span>
+            <button
+              id="btnLibrary"
+              class="btn btn-primary btn-sm hidden"
+              data-i18n="library"
+            ></button>
             <button id="btnManageShortcuts" class="btn btn-outline btn-sm">
               <svg
                 viewBox="0 0 24 24"
@@ -460,6 +465,45 @@
 
     <script src="../shared/shortcuts.js"></script>
     <script src="../shared/appShortcutDefaults.js"></script>
+    <dialog id="libraryDialog" aria-labelledby="libraryHeading">
+      <div class="card-header">
+        <button class="btn btn-outline btn-sm" id="libraryBack" data-i18n="back"></button>
+        <h2 id="libraryHeading" data-i18n="libraryTitle"></h2>
+        <button class="btn btn-outline btn-sm" id="libraryClose" data-i18n-title="close">✕</button>
+      </div>
+      <p class="card-desc">
+        SAP Fiori Apps Reference Library · Public Cloud <span id="libraryRelease"></span>
+      </p>
+      <p id="libraryNotice" class="card-desc" role="status"></p>
+      <button id="libraryRetry" class="btn btn-primary" data-i18n="libraryRetry"></button>
+      <div id="librarySearch">
+        <input type="search" id="libraryQuery" data-i18n-placeholder="libraryQuery" />
+        <p class="card-desc mt-12" id="libraryCount" role="status"></p>
+        <div id="libraryResults"></div>
+        <button class="btn btn-outline btn-full" id="libraryMore" data-i18n="libraryMore"></button>
+      </div>
+      <form id="libraryForm">
+        <div class="card">
+          <h3 id="libraryAppName"></h3>
+          <span id="libraryAppId" class="library-id"></span>
+          <label for="libraryIntent" data-i18n="libraryRoutes"></label>
+          <select id="libraryIntent" required></select>
+          <code id="libraryHash" dir="ltr"></code>
+          <p id="libraryHint" class="card-desc mt-8" data-i18n="libraryHint"></p>
+          <label for="libraryFolder" data-i18n="group"></label>
+          <select id="libraryFolder"></select>
+        </div>
+        <button
+          type="submit"
+          id="librarySave"
+          class="btn btn-full btn-primary"
+          data-i18n="librarySave"
+        ></button>
+        <p class="card-desc mt-8" data-i18n="libraryAccess"></p>
+      </form>
+    </dialog>
+    <script src="catalog.js"></script>
+    <script src="library.js"></script>
     <script src="popup.js"></script>
   </body>
 </html>

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "En leietaker-ID er gjentatt eller allerede registrert."
+  },
+  "library": {
+    "message": "App-bibliotek"
+  },
+  "libraryTitle": {
+    "message": "Finn Fiori-apper"
+  },
+  "libraryQuery": {
+    "message": "Søk etter appnavn eller app-ID"
+  },
+  "libraryLoading": {
+    "message": "Laster inn SAP-appbiblioteket …"
+  },
+  "libraryError": {
+    "message": "Kunne ikke laste inn SAP-appbiblioteket."
+  },
+  "libraryRetry": {
+    "message": "Prøv på nytt"
+  },
+  "libraryCached": {
+    "message": "Viser bufrede data."
+  },
+  "libraryAdded": {
+    "message": "Lagt til"
+  },
+  "libraryResults": {
+    "message": "Resultater"
+  },
+  "libraryRoutes": {
+    "message": "Startalternativer"
+  },
+  "libraryChoose": {
+    "message": "Velg et startalternativ"
+  },
+  "libraryHint": {
+    "message": "Match delen etter # i Fiori-URL-en din."
+  },
+  "librarySave": {
+    "message": "Legg til i mappe"
+  },
+  "libraryMore": {
+    "message": "Vis mer"
+  },
+  "libraryAccess": {
+    "message": "Tilgjengelighet avhenger av leietaker og tillatelser."
+  },
+  "libraryMissing": {
+    "message": "Ingen startalternativ"
   }
 }

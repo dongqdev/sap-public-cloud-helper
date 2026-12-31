@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "भाडेकरू आयडी पुनरावृत्ती किंवा आधीच नोंदणीकृत आहे."
+  },
+  "library": {
+    "message": "ॲप लायब्ररी"
+  },
+  "libraryTitle": {
+    "message": "Fiori ॲप्स शोधा"
+  },
+  "libraryQuery": {
+    "message": "ॲप नाव किंवा ॲप आयडी द्वारे शोधा"
+  },
+  "libraryLoading": {
+    "message": "SAP ॲप लायब्ररी लोड करत आहे..."
+  },
+  "libraryError": {
+    "message": "SAP ॲप लायब्ररी लोड करू शकलो नाही."
+  },
+  "libraryRetry": {
+    "message": "पुन्हा प्रयत्न करा"
+  },
+  "libraryCached": {
+    "message": "कॅशे केलेला डेटा दाखवत आहे."
+  },
+  "libraryAdded": {
+    "message": "जोडले"
+  },
+  "libraryResults": {
+    "message": "परिणाम"
+  },
+  "libraryRoutes": {
+    "message": "लाँच पर्याय"
+  },
+  "libraryChoose": {
+    "message": "लॉन्च पर्याय निवडा"
+  },
+  "libraryHint": {
+    "message": "तुमच्या Fiori URL मध्ये # नंतरचा भाग जुळवा."
+  },
+  "librarySave": {
+    "message": "फोल्डरमध्ये जोडा"
+  },
+  "libraryMore": {
+    "message": "अधिक दाखवा"
+  },
+  "libraryAccess": {
+    "message": "उपलब्धता तुमच्या भाडेकरू आणि परवानग्यांवर अवलंबून असते."
+  },
+  "libraryMissing": {
+    "message": "प्रक्षेपण पर्याय नाही"
   }
 }
