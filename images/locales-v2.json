@@ -1,0 +1,1115 @@
+{
+  "am": {
+    "title": "የFiori መተግበሪያዎችዎ በChrome",
+    "privacy": "ግላዊነት",
+    "language": "ቋንቋ",
+    "description": "SAP S/4HANA የክላውድ ተከራዮችን፣ የFiori አቋራጮችን እና አውቶሜሽን ያስተዳድሩ",
+    "labels": [
+      "መነሻ",
+      "አቋራጮች",
+      "ተከራዮች",
+      "አውቶማቲክ",
+      "መሳሪያዎች"
+    ],
+    "tips": [
+      "የአሁኑ መተግበሪያ · በሌላ አካባቢ ክፈት · የቅርብ ጊዜ መተግበሪያዎች",
+      "የአሁኑን መተግበሪያ አስቀምጥ · Fiori መተግበሪያ ቡድኖች · አቋራጮችን አጣራ",
+      "ኩባንያዎች · ተከራዮች · DEV / CUST / TEST / PROD",
+      "በአሁኑ የFiori ትር ውስጥ የሚና ወይም የካታሎግ ቅጥያ የስራ ፍሰትን ያሂዱ።",
+      "የንግድ ካታሎጎች · አሳሽ ይመልከቱ · CDS View"
+    ],
+    "auto": "የአሳሽ ቋንቋ"
+  },
+  "ar": {
+    "title": "تطبيقات Fiori في متصفح Chrome",
+    "privacy": "الخصوصية",
+    "language": "اللغة",
+    "description": "إدارة مستأجري SAP S/4HANA Cloud واختصارات Fiori والأتمتة",
+    "labels": [
+      "الرئيسية",
+      "الاختصارات",
+      "المستأجرين",
+      "الأتمتة",
+      "أدوات"
+    ],
+    "tips": [
+      "التطبيق الحالي · فتح في بيئة أخرى · التطبيقات الأخيرة",
+      "حفظ التطبيق الحالي · مجموعات تطبيقات فيوري · تصفية الاختصارات",
+      "الشركات · المستأجرين · DEV / CUST / TEST / PROD",
+      "قم بتشغيل سير عمل ملحق الدور أو الكتالوج في علامة التبويب Fiori الحالية.",
+      "كتالوجات الأعمال · عرض المتصفح · CDS View"
+    ],
+    "auto": "لغة المتصفح"
+  },
+  "bg": {
+    "title": "Вашите приложения Fiori в Chrome",
+    "privacy": "Поверителност",
+    "language": "език",
+    "description": "Управлявайте SAP S/4HANA Cloud наематели, Fiori преки пътища и автоматизация",
+    "labels": [
+      "Начало",
+      "Преки пътища",
+      "Наематели",
+      "Автоматизация",
+      "Инструменти"
+    ],
+    "tips": [
+      "Текущо приложение · Отворете в друга среда · Скорошни приложения",
+      "Запазване на текущото приложение · Групи приложения Fiori · Преки пътища за филтриране",
+      "Фирми · Наематели · DEV / CUST / TEST / PROD",
+      "Стартирайте работен процес за роля или разширение на каталог в текущия раздел Fiori.",
+      "Бизнес каталози · Преглед на браузъра · CDS View"
+    ],
+    "auto": "Език на браузъра"
+  },
+  "bn": {
+    "title": "Chrome-এ আপনার Fiori অ্যাপ",
+    "privacy": "গোপনীয়তা",
+    "language": "ভাষা",
+    "description": "SAP S/4HANA ক্লাউড ভাড়াটে, Fiori শর্টকাট এবং অটোমেশন পরিচালনা করুন",
+    "labels": [
+      "হোম",
+      "শর্টকাট",
+      "ভাড়াটে",
+      "অটোমেশন",
+      "টুলস"
+    ],
+    "tips": [
+      "বর্তমান অ্যাপ · অন্য পরিবেশে খুলুন · সাম্প্রতিক অ্যাপ",
+      "বর্তমান অ্যাপ সংরক্ষণ করুন · ফিওরি অ্যাপ গ্রুপ · শর্টকাট ফিল্টার করুন",
+      "কোম্পানিগুলো · ভাড়াটে · DEV / CUST / TEST / PROD",
+      "বর্তমান Fiori ট্যাবে একটি ভূমিকা বা ক্যাটালগ এক্সটেনশন ওয়ার্কফ্লো চালান।",
+      "ব্যবসার ক্যাটালগ · ব্রাউজার দেখুন · CDS View"
+    ],
+    "auto": "ব্রাউজার ভাষা"
+  },
+  "ca": {
+    "title": "Les teves aplicacions Fiori a Chrome",
+    "privacy": "Privadesa",
+    "language": "Llengua",
+    "description": "Gestioneu els inquilins de SAP S/4HANA Cloud, les dreceres de Fiori i l'automatització",
+    "labels": [
+      "Inici",
+      "Dreceres",
+      "Llogaters",
+      "Automatització",
+      "Eines"
+    ],
+    "tips": [
+      "Aplicació actual · Obrir en un altre entorn · Aplicacions recents",
+      "Desa l'aplicació actual · Grups d'aplicacions Fiori · Filtra les dreceres",
+      "Empreses · Llogaters · DEV / CUST / TEST / PROD",
+      "Executeu un flux de treball d'extensió de rol o catàleg a la pestanya Fiori actual.",
+      "Catàlegs empresarials · Visualitza el navegador · CDS View"
+    ],
+    "auto": "Idioma del navegador"
+  },
+  "cs": {
+    "title": "Vaše aplikace Fiori v Chromu",
+    "privacy": "Soukromí",
+    "language": "Jazyk",
+    "description": "Správa cloudových tenantů SAP S/4HANA, zástupců Fiori a automatizace",
+    "labels": [
+      "Domů",
+      "Zkratky",
+      "Nájemníci",
+      "automatizace",
+      "Nástroje"
+    ],
+    "tips": [
+      "Aktuální aplikace · Otevřít v jiném prostředí · Nedávné aplikace",
+      "Uložit aktuální aplikaci · skupiny aplikací Fiori · Filtrování zkratek",
+      "Společnosti · Nájemníci · DEV / CUST / TEST / PROD",
+      "Spusťte pracovní postup rozšíření role nebo katalogu na aktuální kartě Fiori.",
+      "Obchodní katalogy · Zobrazit prohlížeč · CDS View"
+    ],
+    "auto": "Jazyk prohlížeče"
+  },
+  "da": {
+    "title": "Dine Fiori-apps i Chrome",
+    "privacy": "Privatliv",
+    "language": "Sprog",
+    "description": "Administrer SAP S/4HANA Cloud-lejere, Fiori-genveje og automatisering",
+    "labels": [
+      "Hjem",
+      "Genveje",
+      "Lejere",
+      "Automatisering",
+      "Værktøjer"
+    ],
+    "tips": [
+      "Nuværende app · Åben i et andet miljø · Seneste apps",
+      "Gem den aktuelle app · Fiori-appgrupper · Filtergenveje",
+      "Virksomheder · Lejere · DEV / CUST / TEST / PROD",
+      "Kør en rolle- eller katalogudvidelsesarbejdsgang i den aktuelle Fiori-fane.",
+      "Virksomhedskataloger · Se browser · CDS View"
+    ],
+    "auto": "Browsersprog"
+  },
+  "de": {
+    "title": "Ihre Fiori-Apps in Chrome",
+    "privacy": "Datenschutz",
+    "language": "Sprache",
+    "description": "Verwalten Sie SAP S/4HANA Cloud-Mandanten, Fiori-Verknüpfungen und Automatisierung",
+    "labels": [
+      "Start",
+      "Verknüpfungen",
+      "Mandanten",
+      "Automatisierung",
+      "Werkzeuge"
+    ],
+    "tips": [
+      "Aktuelle App · In einer anderen Umgebung öffnen · Zuletzt verwendete Apps",
+      "Aktuelle App speichern · Fiori-App-Gruppen · Verknüpfungen filtern",
+      "Unternehmen · Mandanten · DEV / CUST / TEST / PROD",
+      "Führen Sie einen Rollen- oder Katalogerweiterungsworkflow auf der aktuellen Fiori-Registerkarte aus.",
+      "Geschäftskataloge · Browser anzeigen · CDS View"
+    ],
+    "auto": "Browsersprache"
+  },
+  "el": {
+    "title": "Οι εφαρμογές Fiori στο Chrome",
+    "privacy": "Απόρρητο",
+    "language": "Γλώσσα",
+    "description": "Διαχειριστείτε SAP S/4HANA Cloud μισθωτές, συντομεύσεις Fiori και αυτοματισμούς",
+    "labels": [
+      "Αρχική",
+      "Συντομεύσεις",
+      "Ενοικιαστές",
+      "Αυτοματοποίηση",
+      "Εργαλεία"
+    ],
+    "tips": [
+      "Τρέχουσα εφαρμογή · Ανοιχτό σε άλλο περιβάλλον · Πρόσφατες εφαρμογές",
+      "Αποθηκεύστε την τρέχουσα εφαρμογή · Ομάδες εφαρμογών Fiori · Συντομεύσεις φίλτρου",
+      "Εταιρείες · Ενοικιαστές · DEV / CUST / TEST / PROD",
+      "Εκτελέστε μια ροή εργασίας επέκτασης ρόλου ή καταλόγου στην τρέχουσα καρτέλα Fiori.",
+      "Κατάλογοι επιχειρήσεων · Προβολή προγράμματος περιήγησης · CDS View"
+    ],
+    "auto": "Γλώσσα προγράμματος περιήγησης"
+  },
+  "en": {
+    "title": "Open Fiori apps in the right environment",
+    "privacy": "Privacy policy",
+    "language": "Language",
+    "description": "Manage SAP S/4HANA Cloud tenants, Fiori shortcuts and automation",
+    "labels": [
+      "Home",
+      "Shortcuts",
+      "Tenants",
+      "Automation",
+      "Tools"
+    ],
+    "tips": [
+      "Check the active tenant, open the same app in another environment or return to a recent shortcut.",
+      "Save apps in folders and search your shortcuts by name or launch path.",
+      "Choose a company and environment. Colored D, C, T and P icons distinguish your browser tabs.",
+      "Run a role or catalog extension workflow in the current Fiori tab.",
+      "Find business catalogs by app ID or open CDS view details in View Browser."
+    ],
+    "auto": "Browser language"
+  },
+  "en_AU": {
+    "title": "Open Fiori apps in the right environment",
+    "privacy": "Privacy policy",
+    "language": "Language",
+    "description": "Manage SAP S/4HANA Cloud tenants, Fiori shortcuts and automation",
+    "labels": [
+      "Home",
+      "Shortcuts",
+      "Tenants",
+      "Automation",
+      "Tools"
+    ],
+    "tips": [
+      "Check the active tenant, open the same app in another environment or return to a recent shortcut.",
+      "Save apps in folders and search your shortcuts by name or launch path.",
+      "Choose a company and environment. Colored D, C, T and P icons distinguish your browser tabs.",
+      "Run a role or catalog extension workflow in the current Fiori tab.",
+      "Find business catalogs by app ID or open CDS view details in View Browser."
+    ],
+    "auto": "Browser language"
+  },
+  "en_GB": {
+    "title": "Open Fiori apps in the right environment",
+    "privacy": "Privacy policy",
+    "language": "Language",
+    "description": "Manage SAP S/4HANA Cloud tenants, Fiori shortcuts and automation",
+    "labels": [
+      "Home",
+      "Shortcuts",
+      "Tenants",
+      "Automation",
+      "Tools"
+    ],
+    "tips": [
+      "Check the active tenant, open the same app in another environment or return to a recent shortcut.",
+      "Save apps in folders and search your shortcuts by name or launch path.",
+      "Choose a company and environment. Colored D, C, T and P icons distinguish your browser tabs.",
+      "Run a role or catalog extension workflow in the current Fiori tab.",
+      "Find business catalogs by app ID or open CDS view details in View Browser."
+    ],
+    "auto": "Browser language"
+  },
+  "es": {
+    "title": "Tus aplicaciones Fiori en Chrome",
+    "privacy": "Privacidad",
+    "language": "Idioma",
+    "description": "Administre los inquilinos de SAP S/4HANA Cloud, los atajos de Fiori y la automatización",
+    "labels": [
+      "Inicio",
+      "Atajos",
+      "inquilinos",
+      "Automatización",
+      "Herramientas"
+    ],
+    "tips": [
+      "Aplicación actual · Abrir en otro entorno · Aplicaciones recientes",
+      "Guardar aplicación actual · Grupos de aplicaciones de Fiori · Filtrar atajos",
+      "Empresas · inquilinos · DEV / CUST / TEST / PROD",
+      "Ejecute un flujo de trabajo de extensión de catálogo o función en la pestaña Fiori actual.",
+      "Catálogos empresariales · Ver navegador · CDS View"
+    ],
+    "auto": "Idioma del navegador"
+  },
+  "es_419": {
+    "title": "Tus aplicaciones Fiori en Chrome",
+    "privacy": "Privacidad",
+    "language": "Idioma",
+    "description": "Administre los inquilinos de SAP S/4HANA Cloud, los atajos de Fiori y la automatización",
+    "labels": [
+      "Inicio",
+      "Atajos",
+      "inquilinos",
+      "Automatización",
+      "Herramientas"
+    ],
+    "tips": [
+      "Aplicación actual · Abrir en otro entorno · Aplicaciones recientes",
+      "Guardar aplicación actual · Grupos de aplicaciones de Fiori · Filtrar atajos",
+      "Empresas · inquilinos · DEV / CUST / TEST / PROD",
+      "Ejecute un flujo de trabajo de extensión de catálogo o función en la pestaña Fiori actual.",
+      "Catálogos empresariales · Ver navegador · CDS View"
+    ],
+    "auto": "Idioma del navegador"
+  },
+  "et": {
+    "title": "Sinu Fiori rakendused Chrome’is",
+    "privacy": "Privaatsus",
+    "language": "Keel",
+    "description": "Hallake SAP S/4HANA pilve rentnikke, Fiori otseteid ja automatiseerimist",
+    "labels": [
+      "Avaleht",
+      "Otseteed",
+      "Üürnikud",
+      "Automatiseerimine",
+      "Tööriistad"
+    ],
+    "tips": [
+      "Praegune rakendus · Avage teises keskkonnas · Hiljutised rakendused",
+      "Salvesta praegune rakendus · Fiori rakenduste rühmad · Filtreeri otseteid",
+      "Ettevõtted · Üürnikud · DEV / CUST / TEST / PROD",
+      "Käivitage praegusel Fiori vahekaardil rolli või kataloogilaienduse töövoog.",
+      "Ärikataloogid · Vaata brauserit · CDS View"
+    ],
+    "auto": "Brauseri keel"
+  },
+  "fa": {
+    "title": "برنامه‌های Fiori در Chrome",
+    "privacy": "حریم خصوصی",
+    "language": "زبان",
+    "description": "مستاجران ابری SAP S/4HANA، میانبرهای Fiori و اتوماسیون را مدیریت کنید",
+    "labels": [
+      "خانه",
+      "میانبرها",
+      "مستاجرین",
+      "اتوماسیون",
+      "ابزار"
+    ],
+    "tips": [
+      "برنامه فعلی · در محیط دیگری باز کنید · برنامه‌های اخیر",
+      "ذخیره برنامه فعلی · گروه های برنامه Fiori · میانبرهای فیلتر",
+      "شرکت ها · مستاجرین · DEV / CUST / TEST / PROD",
+      "یک گردش کار افزونه نقش یا کاتالوگ را در تب Fiori فعلی اجرا کنید.",
+      "کاتالوگ های تجاری · مشاهده مرورگر · CDS View"
+    ],
+    "auto": "زبان مرورگر"
+  },
+  "fi": {
+    "title": "Fiori-sovelluksesi Chromessa",
+    "privacy": "Tietosuoja",
+    "language": "Kieli",
+    "description": "Hallitse SAP S/4HANA Cloud -vuokralaisia, Fiori-pikakuvakkeita ja automaatiota",
+    "labels": [
+      "Koti",
+      "Pikanäppäimet",
+      "Vuokralaiset",
+      "Automaatio",
+      "Työkalut"
+    ],
+    "tips": [
+      "Nykyinen sovellus · Avaa toisessa ympäristössä · Viimeisimmät sovellukset",
+      "Tallenna nykyinen sovellus · Fiori-sovellusryhmät · Suodata pikakuvakkeet",
+      "Yritykset · Vuokralaiset · DEV / CUST / TEST / PROD",
+      "Suorita rooli- tai luettelolaajennuksen työnkulku nykyisellä Fiori-välilehdellä.",
+      "Yritysluettelot · Näytä selain · CDS View"
+    ],
+    "auto": "Selaimen kieli"
+  },
+  "fil": {
+    "title": "Mga Fiori app mo sa Chrome",
+    "privacy": "Privacy",
+    "language": "Wika",
+    "description": "Pamahalaan ang SAP S/4HANA Cloud tenant, Fiori shortcut at automation",
+    "labels": [
+      "Home",
+      "Mga shortcut",
+      "Mga nangungupahan",
+      "Automation",
+      "Mga gamit"
+    ],
+    "tips": [
+      "Kasalukuyang app · Buksan sa ibang kapaligiran · Mga kamakailang app",
+      "I-save ang kasalukuyang app · Mga pangkat ng app ng Fiori · I-filter ang mga shortcut",
+      "Mga kumpanya · Mga nangungupahan · DEV / CUST / TEST / PROD",
+      "Magpatakbo ng isang tungkulin o daloy ng trabaho ng extension ng catalog sa kasalukuyang tab na Fiori.",
+      "Mga katalogo ng negosyo · Tingnan ang Browser · CDS View"
+    ],
+    "auto": "Wika ng browser"
+  },
+  "fr": {
+    "title": "Vos applications Fiori dans Chrome",
+    "privacy": "Confidentialité",
+    "language": "Langue",
+    "description": "Gérer les locataires SAP S/4HANA Cloud, les raccourcis Fiori et l'automatisation",
+    "labels": [
+      "Accueil",
+      "Raccourcis",
+      "Locataires",
+      "Automatisation",
+      "Outils"
+    ],
+    "tips": [
+      "Application actuelle · Ouvrir dans un autre environnement · Applications récentes",
+      "Enregistrer l'application actuelle · Groupes d'applications Fiori · Filtrer les raccourcis",
+      "Entreprises · Locataires · DEV / CUST / TEST / PROD",
+      "Exécutez un workflow d’extension de rôle ou de catalogue dans l’onglet Fiori actuel.",
+      "Catalogues professionnels · Afficher le navigateur · CDS View"
+    ],
+    "auto": "Langue du navigateur"
+  },
+  "gu": {
+    "title": "Chromeમાં તમારી Fiori ઍપ",
+    "privacy": "ગોપનીયતા",
+    "language": "ભાષા",
+    "description": "SAP S/4HANA ક્લાઉડ ભાડૂતો, ફિઓરી શૉર્ટકટ્સ અને ઑટોમેશનનું સંચાલન કરો",
+    "labels": [
+      "હોમ",
+      "શૉર્ટકટ્સ",
+      "ભાડૂતો",
+      "ઓટોમેશન",
+      "સાધનો"
+    ],
+    "tips": [
+      "વર્તમાન એપ્લિકેશન · બીજા વાતાવરણમાં ખોલો · તાજેતરની ઍપ",
+      "વર્તમાન એપ્લિકેશન સાચવો · ફિઓરી એપ્લિકેશન જૂથો · ફિલ્ટર શોર્ટકટ્સ",
+      "કંપનીઓ · ભાડૂતો · DEV / CUST / TEST / PROD",
+      "વર્તમાન ફિઓરી ટેબમાં રોલ અથવા કેટલોગ એક્સ્ટેંશન વર્કફ્લો ચલાવો.",
+      "બિઝનેસ કેટલોગ · બ્રાઉઝર જુઓ · CDS View"
+    ],
+    "auto": "બ્રાઉઝર ભાષા"
+  },
+  "he": {
+    "title": "יישומי Fiori ב-Chrome",
+    "privacy": "פרטיות",
+    "language": "שפה",
+    "description": "נהל את דיירי הענן של SAP S/4HANA, קיצורי דרך של Fiori ואוטומציה",
+    "labels": [
+      "בית",
+      "קיצורי דרך",
+      "דיירים",
+      "אוטומציה",
+      "כלים"
+    ],
+    "tips": [
+      "אפליקציה נוכחית · פתוח בסביבה אחרת · יישומים אחרונים",
+      "שמור את האפליקציה הנוכחית · קבוצות אפליקציות של פיורי · קיצורי דרך לסנן",
+      "חברות · דיירים · DEV / CUST / TEST / PROD",
+      "הפעל זרימת עבודה של הרחבת תפקיד או קטלוג בלשונית Fiori הנוכחית.",
+      "קטלוגים לעסקים · צפה בדפדפן · CDS View"
+    ],
+    "auto": "שפת הדפדפן"
+  },
+  "hi": {
+    "title": "Chrome में आपके Fiori ऐप्लिकेशन",
+    "privacy": "निजता",
+    "language": "भाषा",
+    "description": "SAP S/4HANA क्लाउड टेनेंट, फियोरी शॉर्टकट और ऑटोमेशन प्रबंधित करें",
+    "labels": [
+      "होम",
+      "शॉर्टकट",
+      "किरायेदार",
+      "स्वचालन",
+      "उपकरण"
+    ],
+    "tips": [
+      "वर्तमान ऐप · दूसरे परिवेश में खोलें · हाल के ऐप्लिकेशन",
+      "वर्तमान ऐप सहेजें · फियोरी ऐप समूह · शॉर्टकट फ़िल्टर करें",
+      "कंपनियाँ · किरायेदार · DEV / CUST / TEST / PROD",
+      "वर्तमान फ़िओरी टैब में एक भूमिका या कैटलॉग एक्सटेंशन वर्कफ़्लो चलाएँ।",
+      "व्यवसाय कैटलॉग · ब्राउज़र देखें · CDS View"
+    ],
+    "auto": "ब्राउज़र भाषा"
+  },
+  "hr": {
+    "title": "Vaše Fiori aplikacije u Chromeu",
+    "privacy": "Privatnost",
+    "language": "Jezik",
+    "description": "Upravljajte SAP S/4HANA Cloud stanarima, Fiori prečacima i automatizacijom",
+    "labels": [
+      "Početna",
+      "Prečaci",
+      "Stanari",
+      "Automatizacija",
+      "Alati"
+    ],
+    "tips": [
+      "Trenutna aplikacija · Otvoreno u drugom okruženju · Nedavne aplikacije",
+      "Spremi trenutnu aplikaciju · Grupe aplikacija Fiori · Prečaci za filtriranje",
+      "Tvrtke · Stanari · DEV / CUST / TEST / PROD",
+      "Pokrenite tijek rada proširenja uloge ili kataloga u trenutnoj kartici Fiori.",
+      "Poslovni katalozi · Pregledaj preglednik · CDS View"
+    ],
+    "auto": "Jezik preglednika"
+  },
+  "hu": {
+    "title": "Fiori-alkalmazások a Chrome-ban",
+    "privacy": "Adatvédelem",
+    "language": "Nyelv",
+    "description": "Az SAP S/4HANA Cloud bérlők, a Fiori parancsikonok és az automatizálás kezelése",
+    "labels": [
+      "Főoldal",
+      "Parancsikonok",
+      "Bérlők",
+      "Automatizálás",
+      "Eszközök"
+    ],
+    "tips": [
+      "Jelenlegi alkalmazás · Nyissa meg egy másik környezetben · Legutóbbi alkalmazások",
+      "Az aktuális alkalmazás mentése · Fiori alkalmazáscsoportok · Parancsikonok szűrése",
+      "Vállalatok · Bérlők · DEV / CUST / TEST / PROD",
+      "Futtasson egy szerepkört vagy katalógusbővítmény munkafolyamatot az aktuális Fiori lapon.",
+      "Üzleti katalógusok · Böngésző megtekintése · CDS View"
+    ],
+    "auto": "Böngésző nyelve"
+  },
+  "id": {
+    "title": "Aplikasi Fiori Anda di Chrome",
+    "privacy": "Privasi",
+    "language": "Bahasa",
+    "description": "Kelola penyewa Cloud SAP S/4HANA, pintasan Fiori, dan otomatisasi",
+    "labels": [
+      "Beranda",
+      "Jalan pintas",
+      "Tenants",
+      "Otomatisasi",
+      "Alat"
+    ],
+    "tips": [
+      "Aplikasi saat ini · Buka di lingkungan lain · Aplikasi terbaru",
+      "Simpan aplikasi saat ini · Grup aplikasi Fiori · Filter pintasan",
+      "Perusahaan · Tenants · DEV / CUST / TEST / PROD",
+      "Jalankan alur kerja ekstensi peran atau katalog di tab Fiori saat ini.",
+      "Katalog bisnis · Lihat Peramban · CDS View"
+    ],
+    "auto": "Bahasa peramban"
+  },
+  "it": {
+    "title": "Le tue app Fiori in Chrome",
+    "privacy": "Privacy",
+    "language": "Lingua",
+    "description": "Gestisci i tenant SAP S/4HANA Cloud, i collegamenti Fiori e l'automazione",
+    "labels": [
+      "Home",
+      "Scorciatoie",
+      "Inquilini",
+      "Automazione",
+      "Strumenti"
+    ],
+    "tips": [
+      "Applicazione attuale · Apri in un altro ambiente · App recenti",
+      "Salva l'app corrente · Gruppi dell'app Fiori · Filtra scorciatoie",
+      "Aziende · Inquilini · DEV / CUST / TEST / PROD",
+      "Esegui un flusso di lavoro di estensione del ruolo o del catalogo nella scheda Fiori corrente.",
+      "Cataloghi aziendali · Visualizza browser · CDS View"
+    ],
+    "auto": "Lingua del browser"
+  },
+  "ja": {
+    "title": "使いたい環境で Fiori アプリを開く",
+    "privacy": "プライバシーポリシー",
+    "language": "言語",
+    "description": "SAP S/4HANA Cloudのテナント管理、Fioriのショートカットと自動化",
+    "labels": [
+      "ホーム",
+      "ショートカット",
+      "テナント",
+      "自動化",
+      "ツール"
+    ],
+    "tips": [
+      "現在のアプリ · 別の環境で開く · 最近使ったアプリ",
+      "現在のアプリを保存 · Fiori アプリグループ · ショートカットを検索",
+      "会社一覧 · テナント · DEV / CUST / TEST / PROD",
+      "現在の Fiori タブでロール管理またはカタログ拡張を実行します。",
+      "ビジネスカタログ · ビューブラウザ · CDS View"
+    ],
+    "auto": "ブラウザの言語"
+  },
+  "kn": {
+    "title": "Chrome ನಲ್ಲಿ ನಿಮ್ಮ Fiori ಅಪ್ಲಿಕೇಶನ್‌ಗಳು",
+    "privacy": "ಗೌಪ್ಯತೆ",
+    "language": "ಭಾಷೆ",
+    "description": "SAP S/4HANA ಕ್ಲೌಡ್ ಬಾಡಿಗೆದಾರರು, ಫಿಯೊರಿ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು ಮತ್ತು ಆಟೊಮೇಷನ್ ಅನ್ನು ನಿರ್ವಹಿಸಿ",
+    "labels": [
+      "ಮುಖಪುಟ",
+      "ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು",
+      "ಬಾಡಿಗೆದಾರರು",
+      "ಆಟೋಮೇಷನ್",
+      "ಪರಿಕರಗಳು"
+    ],
+    "tips": [
+      "ಪ್ರಸ್ತುತ ಅಪ್ಲಿಕೇಶನ್ · ಇನ್ನೊಂದು ಪರಿಸರದಲ್ಲಿ ತೆರೆಯಿರಿ · ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು",
+      "ಪ್ರಸ್ತುತ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಉಳಿಸಿ · ಫಿಯೊರಿ ಅಪ್ಲಿಕೇಶನ್ ಗುಂಪುಗಳು · ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ",
+      "ಕಂಪನಿಗಳು · ಬಾಡಿಗೆದಾರರು · DEV / CUST / TEST / PROD",
+      "ಪ್ರಸ್ತುತ ಫಿಯೊರಿ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪಾತ್ರ ಅಥವಾ ಕ್ಯಾಟಲಾಗ್ ವಿಸ್ತರಣೆ ವರ್ಕ್‌ಫ್ಲೋ ಅನ್ನು ರನ್ ಮಾಡಿ.",
+      "ವ್ಯಾಪಾರ ಕ್ಯಾಟಲಾಗ್‌ಗಳು · ಬ್ರೌಸರ್ ವೀಕ್ಷಿಸಿ · CDS View"
+    ],
+    "auto": "ಬ್ರೌಸರ್ ಭಾಷೆ"
+  },
+  "ko": {
+    "title": "필요한 Fiori 앱을\n원하는 환경에서 바로.",
+    "privacy": "개인정보처리방침",
+    "language": "언어",
+    "description": "회사와 테넌트를 선택하고 자주 쓰는 앱을 열어보세요. Chrome 툴바에서 개발부터 운영까지 전환할 수 있습니다.",
+    "labels": [
+      "홈",
+      "앱 바로가기",
+      "테넌트 이동",
+      "Fiori 자동화",
+      "도구"
+    ],
+    "tips": [
+      "현재 회사와 환경을 확인하고, 같은 앱을 다른 환경에서 열거나 최근 사용한 앱으로 돌아가세요.",
+      "자주 쓰는 앱을 업무별 폴더에 모으고, 바로가기 검색으로 빠르게 찾으세요.",
+      "회사별로 등록한 환경을 선택하세요. 탭 아이콘의 D, C, T, P로 환경을 구분할 수 있습니다.",
+      "회사와 환경을 확인한 뒤 비즈니스 역할 유지보수나 사용자 정의 카탈로그 확장을 실행하세요.",
+      "앱 ID로 비즈니스 카탈로그를 찾거나, CDS 뷰를 검색해 뷰 브라우저에서 여세요."
+    ],
+    "auto": "브라우저 언어"
+  },
+  "lt": {
+    "title": "Jūsų „Fiori“ programos naršyklėje „Chrome“",
+    "privacy": "Privatumas",
+    "language": "Kalba",
+    "description": "Tvarkykite SAP S/4HANA Cloud nuomininkus, Fiori sparčiuosius klavišus ir automatizavimą",
+    "labels": [
+      "Pradžia",
+      "Shortcuts",
+      "Tenants",
+      "Automatika",
+      "Įrankiai"
+    ],
+    "tips": [
+      "Dabartinė programa · Atidaryti kitoje aplinkoje · Naujausios naudotos programos",
+      "Išsaugoti esamą programą · „Fiori“ programų grupės · Filtruoti sparčiuosius klavišus",
+      "Įmonės · Tenants · DEV / CUST / TEST / PROD",
+      "Paleiskite vaidmens arba katalogo plėtinio darbo eigą dabartiniame Fiori skirtuke.",
+      "Verslo katalogai · Peržiūrėti naršyklę · CDS View"
+    ],
+    "auto": "Naršyklės kalba"
+  },
+  "lv": {
+    "title": "Jūsu Fiori lietotnes pārlūkā Chrome",
+    "privacy": "Konfidencialitāte",
+    "language": "Valoda",
+    "description": "Pārvaldiet SAP S/4HANA mākoņa nomniekus, Fiori saīsnes un automatizāciju",
+    "labels": [
+      "Sākums",
+      "Īsceļi",
+      "Īrnieki",
+      "Automatizācija",
+      "Rīki"
+    ],
+    "tips": [
+      "Pašreizējā lietotne · Atvērt citā vidē · Nesen lietotās lietotnes",
+      "Saglabājiet pašreizējo lietotni · Fiori lietotņu grupas · Filtru saīsnes",
+      "Uzņēmumi · Īrnieki · DEV / CUST / TEST / PROD",
+      "Palaidiet lomu vai kataloga paplašinājuma darbplūsmu pašreizējā Fiori cilnē.",
+      "Biznesa katalogi · Skatīt pārlūkprogrammu · CDS View"
+    ],
+    "auto": "Pārlūka valoda"
+  },
+  "ml": {
+    "title": "Chrome-ൽ നിങ്ങളുടെ Fiori ആപ്പുകൾ",
+    "privacy": "സ്വകാര്യത",
+    "language": "ഭാഷ",
+    "description": "SAP S/4HANA ക്ലൗഡ് കുടിയാന്മാർ, ഫിയോറി കുറുക്കുവഴികൾ, ഓട്ടോമേഷൻ എന്നിവ കൈകാര്യം ചെയ്യുക",
+    "labels": [
+      "ഹോം",
+      "കുറുക്കുവഴികൾ",
+      "വാടകക്കാർ",
+      "ഓട്ടോമേഷൻ",
+      "ഉപകരണങ്ങൾ"
+    ],
+    "tips": [
+      "നിലവിലെ ആപ്പ് · മറ്റൊരു പരിതസ്ഥിതിയിൽ തുറക്കുക · അടുത്തിടെ ഉപയോഗിച്ച ആപ്പുകൾ",
+      "നിലവിലെ ആപ്പ് സംരക്ഷിക്കുക · ഫിയോറി ആപ്പ് ഗ്രൂപ്പുകൾ · കുറുക്കുവഴികൾ ഫിൽട്ടർ ചെയ്യുക",
+      "കമ്പനികൾ · വാടകക്കാർ · DEV / CUST / TEST / PROD",
+      "നിലവിലെ ഫിയോറി ടാബിൽ ഒരു റോൾ അല്ലെങ്കിൽ കാറ്റലോഗ് എക്സ്റ്റൻഷൻ വർക്ക്ഫ്ലോ പ്രവർത്തിപ്പിക്കുക.",
+      "ബിസിനസ് കാറ്റലോഗുകൾ · ബ്രൗസർ കാണുക · CDS View"
+    ],
+    "auto": "ബ്രൗസർ ഭാഷ"
+  },
+  "mr": {
+    "title": "Chrome मध्ये तुमचे Fiori अ‍ॅप्स",
+    "privacy": "गोपनीयता",
+    "language": "भाषा",
+    "description": "SAP S/4HANA क्लाउड भाडेकरू, Fiori शॉर्टकट आणि ऑटोमेशन व्यवस्थापित करा",
+    "labels": [
+      "होम",
+      "शॉर्टकट",
+      "भाडेकरू",
+      "ऑटोमेशन",
+      "साधने"
+    ],
+    "tips": [
+      "वर्तमान ॲप · दुसर्या वातावरणात उघडा · अलीकडील अ‍ॅप्स",
+      "वर्तमान ॲप जतन करा · Fiori ॲप गट · शॉर्टकट फिल्टर करा",
+      "कंपन्या · भाडेकरू · DEV / CUST / TEST / PROD",
+      "वर्तमान Fiori टॅबमध्ये भूमिका किंवा कॅटलॉग विस्तार कार्यप्रवाह चालवा.",
+      "व्यवसाय कॅटलॉग · ब्राउझर पहा · CDS View"
+    ],
+    "auto": "ब्राउझर भाषा"
+  },
+  "ms": {
+    "title": "Apl Fiori anda dalam Chrome",
+    "privacy": "Privasi",
+    "language": "Bahasa",
+    "description": "Urus penyewa Awan SAP S/4HANA, pintasan Fiori dan automasi",
+    "labels": [
+      "Utama",
+      "Jalan pintas",
+      "Penyewa",
+      "Automasi",
+      "Alatan"
+    ],
+    "tips": [
+      "Apl semasa · Buka dalam persekitaran lain · Aplikasi terkini",
+      "Simpan apl semasa · Kumpulan aplikasi Fiori · Pintasan penapis",
+      "Syarikat · Penyewa · DEV / CUST / TEST / PROD",
+      "Jalankan aliran kerja sambungan peranan atau katalog dalam tab Fiori semasa.",
+      "Katalog perniagaan · Lihat Pelayar · CDS View"
+    ],
+    "auto": "Bahasa pelayar"
+  },
+  "nl": {
+    "title": "Je Fiori-apps in Chrome",
+    "privacy": "Privacy",
+    "language": "Taal",
+    "description": "Beheer SAP S/4HANA Cloud-tenants, Fiori-snelkoppelingen en automatisering",
+    "labels": [
+      "Start",
+      "Snelkoppelingen",
+      "Huurders",
+      "Automatisering",
+      "Gereedschap"
+    ],
+    "tips": [
+      "Huidige app · Openen in een andere omgeving · Recente apps",
+      "Bewaar huidige app · Fiori app-groepen · Snelkoppelingen filteren",
+      "Bedrijven · Huurders · DEV / CUST / TEST / PROD",
+      "Voer een workflow voor rol- of catalogusextensies uit op het huidige Fiori-tabblad.",
+      "Zakelijke catalogi · Browser bekijken · CDS View"
+    ],
+    "auto": "Browsertaal"
+  },
+  "no": {
+    "title": "Fiori-appene dine i Chrome",
+    "privacy": "Personvern",
+    "language": "Språk",
+    "description": "Administrer SAP S/4HANA Cloud-leietakere, Fiori-snarveier og automatisering",
+    "labels": [
+      "Hjem",
+      "Snarveier",
+      "Leietakere",
+      "Automatisering",
+      "Verktøy"
+    ],
+    "tips": [
+      "Gjeldende app · Åpne i et annet miljø · Nylige apper",
+      "Lagre gjeldende app · Fiori-appgrupper · Filtersnarveier",
+      "Bedrifter · Leietakere · DEV / CUST / TEST / PROD",
+      "Kjør en arbeidsflyt for en rolle eller katalogutvidelse i den gjeldende Fiori-fanen.",
+      "Bedriftskataloger · Vis nettleser · CDS View"
+    ],
+    "auto": "Nettleserspråk"
+  },
+  "pl": {
+    "title": "Twoje aplikacje Fiori w Chrome",
+    "privacy": "Prywatność",
+    "language": "Język",
+    "description": "Zarządzaj najemcami chmury SAP S/4HANA, skrótami Fiori i automatyzacją",
+    "labels": [
+      "Start",
+      "Skróty",
+      "Najemcy",
+      "Automatyzacja",
+      "Narzędzia"
+    ],
+    "tips": [
+      "Aktualna aplikacja · Otwórz w innym środowisku · Ostatnie aplikacje",
+      "Zapisz bieżącą aplikację · Grupy aplikacji Fiori · Filtruj skróty",
+      "Firmy · Najemcy · DEV / CUST / TEST / PROD",
+      "Uruchom przepływ pracy dotyczący rozszerzenia roli lub katalogu na bieżącej karcie Fiori.",
+      "Katalogi biznesowe · Wyświetl przeglądarkę · CDS View"
+    ],
+    "auto": "Język przeglądarki"
+  },
+  "pt_BR": {
+    "title": "Seus aplicativos Fiori no Chrome",
+    "privacy": "Privacidade",
+    "language": "Idioma",
+    "description": "Gerencie locatários do SAP S/4HANA Cloud, atalhos Fiori e automação",
+    "labels": [
+      "Início",
+      "Atalhos",
+      "Inquilinos",
+      "Automação",
+      "Ferramentas"
+    ],
+    "tips": [
+      "Aplicativo atual · Abrir em outro ambiente · Apps recentes",
+      "Salvar aplicativo atual · Grupos de aplicativos Fiori · Filtrar atalhos",
+      "Empresas · Inquilinos · DEV / CUST / TEST / PROD",
+      "Execute um fluxo de trabalho de função ou extensão de catálogo na guia Fiori atual.",
+      "Catálogos de negócios · Ver navegador · CDS View"
+    ],
+    "auto": "Idioma do navegador"
+  },
+  "pt_PT": {
+    "title": "As suas aplicações Fiori no Chrome",
+    "privacy": "Privacidade",
+    "language": "Idioma",
+    "description": "Gerir locatários do SAP S/4HANA Cloud, atalhos Fiori e automatização",
+    "labels": [
+      "Início",
+      "Atalhos",
+      "Inquilinos",
+      "Automação",
+      "Ferramentas"
+    ],
+    "tips": [
+      "Aplicativo atual · Abrir noutro ambiente · Aplicações recentes",
+      "Guardar aplicação atual · Grupos de aplicações Fiori · Filtrar atalhos",
+      "Empresas · Inquilinos · DEV / CUST / TEST / PROD",
+      "Execute um fluxo de trabalho de função ou extensão de catálogo no separador Fiori atual.",
+      "Catálogos de negócios · Ver navegador · CDS View"
+    ],
+    "auto": "Idioma do navegador"
+  },
+  "ro": {
+    "title": "Aplicațiile Fiori în Chrome",
+    "privacy": "Confidențialitate",
+    "language": "Limba",
+    "description": "Gestionați chiriașii SAP S/4HANA Cloud, comenzile rapide Fiori și automatizarea",
+    "labels": [
+      "Acasă",
+      "Comenzi rapide",
+      "Chiriașii",
+      "Automatizare",
+      "Instrumente"
+    ],
+    "tips": [
+      "Aplicația curentă · Deschideți în alt mediu · Aplicații recente",
+      "Salvați aplicația curentă · Grupuri de aplicații Fiori · Comenzile rapide de filtrare",
+      "Companii · Chiriașii · DEV / CUST / TEST / PROD",
+      "Rulați un flux de lucru cu extensii de rol sau catalog în fila actuală Fiori.",
+      "Cataloage de afaceri · Vizualizare browser · CDS View"
+    ],
+    "auto": "Limba browserului"
+  },
+  "ru": {
+    "title": "Ваши приложения Fiori в Chrome",
+    "privacy": "Конфиденциальность",
+    "language": "Язык",
+    "description": "Управление арендаторами SAP S/4HANA Cloud, ярлыками Fiori и автоматизацией",
+    "labels": [
+      "Главная",
+      "Ярлыки",
+      "Арендаторы",
+      "Автоматизация",
+      "Инструменты"
+    ],
+    "tips": [
+      "Текущее приложение · Открыть в другой среде · Недавние приложения",
+      "Сохранить текущее приложение · Группы приложений Fiori · Фильтровать ярлыки",
+      "Компании · Арендаторы · DEV / CUST / TEST / PROD",
+      "Запустите рабочий процесс расширения роли или каталога на текущей вкладке Fiori.",
+      "Бизнес-каталоги · Просмотр браузера · CDS View"
+    ],
+    "auto": "Язык браузера"
+  },
+  "sk": {
+    "title": "Vaše aplikácie Fiori v Chrome",
+    "privacy": "Súkromie",
+    "language": "Jazyk",
+    "description": "Spravujte SAP S/4HANA Cloud nájomníkov, skratky Fiori a automatizáciu",
+    "labels": [
+      "Domov",
+      "Skratky",
+      "Nájomníci",
+      "automatizácia",
+      "Nástroje"
+    ],
+    "tips": [
+      "Aktuálna aplikácia · Otvoriť v inom prostredí · Nedávne aplikácie",
+      "Uložiť aktuálnu aplikáciu · skupiny aplikácií Fiori · Filtrovať skratky",
+      "Spoločnosti · Nájomníci · DEV / CUST / TEST / PROD",
+      "Spustite pracovný postup rozšírenia roly alebo katalógu na aktuálnej karte Fiori.",
+      "Obchodné katalógy · Zobraziť prehliadač · CDS View"
+    ],
+    "auto": "Jazyk prehliadača"
+  },
+  "sl": {
+    "title": "Vaše aplikacije Fiori v Chromu",
+    "privacy": "Zasebnost",
+    "language": "Jezik",
+    "description": "Upravljajte najemnike oblaka SAP S/4HANA, bližnjice Fiori in avtomatizacijo",
+    "labels": [
+      "Domov",
+      "Bližnjice",
+      "Najemniki",
+      "Avtomatizacija",
+      "Orodja"
+    ],
+    "tips": [
+      "Trenutna aplikacija · Odprite v drugem okolju · Nedavne aplikacije",
+      "Shrani trenutno aplikacijo · Skupine aplikacij Fiori · Filtriraj bližnjice",
+      "Podjetja · Najemniki · DEV / CUST / TEST / PROD",
+      "Zaženite delovni tok vloge ali razširitve kataloga na trenutnem zavihku Fiori.",
+      "Poslovni katalogi · Ogled brskalnika · CDS View"
+    ],
+    "auto": "Jezik brskalnika"
+  },
+  "sr": {
+    "title": "Ваше Fiori апликације у Chrome-у",
+    "privacy": "Приватност",
+    "language": "Језик",
+    "description": "Управљајте САП С/4ХАНА Цлоуд станарима, Фиори пречицама и аутоматизацијом",
+    "labels": [
+      "Почетна",
+      "Пречице",
+      "Станари",
+      "Аутоматизација",
+      "Алати"
+    ],
+    "tips": [
+      "Тренутна апликација · Отворите у другом окружењу · Недавне апликације",
+      "Сачувајте тренутну апликацију · Групе Fiori апликација · Пречице филтера",
+      "Компаније · Станари · DEV / CUST / TEST / PROD",
+      "Покрените ток рада за проширење улоге или каталога на тренутној картици Фиори.",
+      "Пословни каталози · Виев Бровсер · CDS View"
+    ],
+    "auto": "Језик претраживача"
+  },
+  "sv": {
+    "title": "Dina Fiori-appar i Chrome",
+    "privacy": "Integritet",
+    "language": "Språk",
+    "description": "Hantera SAP S/4HANA Cloud-hyresgäster, Fiori-genvägar och automatisering",
+    "labels": [
+      "Hem",
+      "Genvägar",
+      "Hyresgäster",
+      "Automation",
+      "Verktyg"
+    ],
+    "tips": [
+      "Aktuell app · Öppna i en annan miljö · Senaste appar",
+      "Spara aktuell app · Fiori-appgrupper · Filtrera genvägar",
+      "Företag · Hyresgäster · DEV / CUST / TEST / PROD",
+      "Kör ett arbetsflöde för roll- eller katalogtillägg på den aktuella Fiori-fliken.",
+      "Företagskataloger · Visa webbläsare · CDS View"
+    ],
+    "auto": "Webbläsarens språk"
+  },
+  "sw": {
+    "title": "Programu zako za Fiori katika Chrome",
+    "privacy": "Faragha",
+    "language": "Lugha",
+    "description": "Dhibiti wapangaji wa Wingu wa SAP S/4HANA, njia za mkato za Fiori na otomatiki",
+    "labels": [
+      "Mwanzo",
+      "Njia za mkato",
+      "Wapangaji",
+      "Otomatiki",
+      "Zana"
+    ],
+    "tips": [
+      "Programu ya sasa · Fungua katika mazingira mengine · Programu za hivi karibuni",
+      "Hifadhi programu ya sasa · Vikundi vya programu za Fiori · Vichujio vya njia za mkato",
+      "Makampuni · Wapangaji · DEV / CUST / TEST / PROD",
+      "Tekeleza utendakazi wa jukumu au katalogi katika kichupo cha sasa cha Fiori.",
+      "Katalogi za biashara · Tazama Kivinjari · CDS View"
+    ],
+    "auto": "Lugha ya kivinjari"
+  },
+  "ta": {
+    "title": "Chrome இல் உங்கள் Fiori ஆப்ஸ்",
+    "privacy": "தனியுரிமை",
+    "language": "மொழி",
+    "description": "SAP S/4HANA கிளவுட் குடியிருப்பாளர்கள், ஃபியோரி ஷார்ட்கட்கள் மற்றும் ஆட்டோமேஷன் ஆகியவற்றை நிர்வகிக்கவும்",
+    "labels": [
+      "முகப்பு",
+      "குறுக்குவழிகள்",
+      "குத்தகைதாரர்கள்",
+      "ஆட்டோமேஷன்",
+      "கருவிகள்"
+    ],
+    "tips": [
+      "தற்போதைய பயன்பாடு · மற்றொரு சூழலில் திறக்கவும் · சமீபத்திய ஆப்ஸ்",
+      "தற்போதைய பயன்பாட்டைச் சேமிக்கவும் · ஃபியோரி பயன்பாட்டுக் குழுக்கள் · குறுக்குவழிகளை வடிகட்டவும்",
+      "நிறுவனங்கள் · குத்தகைதாரர்கள் · DEV / CUST / TEST / PROD",
+      "தற்போதைய ஃபியோரி தாவலில் பங்கு அல்லது அட்டவணை நீட்டிப்பு பணிப்பாய்வுகளை இயக்கவும்.",
+      "வணிக பட்டியல்கள் · உலாவியைப் பார்க்கவும் · CDS View"
+    ],
+    "auto": "உலாவி மொழி"
+  },
+  "te": {
+    "title": "Chromeలో మీ Fiori యాప్‌లు",
+    "privacy": "గోప్యత",
+    "language": "భాష",
+    "description": "SAP S/4HANA క్లౌడ్ అద్దెదారులు, ఫియోరి షార్ట్‌కట్‌లు మరియు ఆటోమేషన్‌ను నిర్వహించండి",
+    "labels": [
+      "హోమ్",
+      "సత్వరమార్గాలు",
+      "అద్దెదారులు",
+      "ఆటోమేషన్",
+      "ఉపకరణాలు"
+    ],
+    "tips": [
+      "ప్రస్తుత యాప్ · మరొక వాతావరణంలో తెరవండి · ఇటీవల ఉపయోగించిన యాప్‌లు",
+      "ప్రస్తుత యాప్‌ను సేవ్ చేయండి · ఫియోరీ యాప్ గ్రూపులు · సత్వరమార్గాలను ఫిల్టర్ చేయండి",
+      "కంపెనీలు · అద్దెదారులు · DEV / CUST / TEST / PROD",
+      "ప్రస్తుత ఫియోరీ ట్యాబ్‌లో రోల్ లేదా కేటలాగ్ ఎక్స్‌టెన్షన్ వర్క్‌ఫ్లోను అమలు చేయండి.",
+      "వ్యాపార కేటలాగ్‌లు · బ్రౌజర్‌ని వీక్షించండి · CDS View"
+    ],
+    "auto": "బ్రౌజర్ భాష"
+  },
+  "th": {
+    "title": "แอป Fiori ของคุณใน Chrome",
+    "privacy": "ความเป็นส่วนตัว",
+    "language": "ภาษา",
+    "description": "จัดการผู้เช่า SAP S/4HANA Cloud, ทางลัด Fiori และระบบอัตโนมัติ",
+    "labels": [
+      "หน้าแรก",
+      "ทางลัด",
+      "ผู้เช่า",
+      "ระบบอัตโนมัติ",
+      "เครื่องมือ"
+    ],
+    "tips": [
+      "แอพปัจจุบัน · เปิดในสภาพแวดล้อมอื่น · แอปล่าสุด",
+      "บันทึกแอปปัจจุบัน · กลุ่มแอป Fiori · ทางลัดตัวกรอง",
+      "บริษัท · ผู้เช่า · DEV / CUST / TEST / PROD",
+      "เรียกใช้เวิร์กโฟลว์บทบาทหรือส่วนขยายแคตตาล็อกในแท็บ Fiori ปัจจุบัน",
+      "แคตตาล็อกธุรกิจ · ดูเบราว์เซอร์ · CDS View"
+    ],
+    "auto": "ภาษาของเบราว์เซอร์"
+  },
+  "tr": {
+    "title": "Fiori uygulamalarınız Chrome’da",
+    "privacy": "Gizlilik",
+    "language": "Dil",
+    "description": "SAP S/4HANA Cloud kiracılarını, Fiori kısayollarını ve otomasyonu yönetin",
+    "labels": [
+      "Ana sayfa",
+      "Kısayollar",
+      "Kiracılar",
+      "Otomasyon",
+      "Araçlar"
+    ],
+    "tips": [
+      "Mevcut uygulama · Başka bir ortamda aç · Son kullanılan uygulamalar",
+      "Mevcut uygulamayı kaydet · Fiori uygulama grupları · Kısayolları filtrele",
+      "Şirketler · Kiracılar · DEV / CUST / TEST / PROD",
+      "Geçerli Fiori sekmesinde bir rol veya katalog uzantısı iş akışını çalıştırın.",
+      "İş katalogları · Tarayıcıyı Görüntüle · CDS View"
+    ],
+    "auto": "Tarayıcı dili"
+  },
+  "vi": {
+    "title": "Các ứng dụng Fiori của bạn trong Chrome",
+    "privacy": "Quyền riêng tư",
+    "language": "Ngôn ngữ",
+    "description": "Quản lý đối tượng thuê trên nền tảng đám mây SAP S/4HANA, phím tắt Fiori và tự động hóa",
+    "labels": [
+      "Trang chủ",
+      "Phím tắt",
+      "Người thuê nhà",
+      "Tự động hóa",
+      "Công cụ"
+    ],
+    "tips": [
+      "Ứng dụng hiện tại · Mở trong môi trường khác · Ứng dụng gần đây",
+      "Lưu ứng dụng hiện tại · Nhóm ứng dụng Fiori · Lọc phím tắt",
+      "Công ty · Người thuê nhà · DEV / CUST / TEST / PROD",
+      "Chạy quy trình làm việc về vai trò hoặc tiện ích mở rộng danh mục trong tab Fiori hiện tại.",
+      "Danh mục doanh nghiệp · Xem trình duyệt · CDS View"
+    ],
+    "auto": "Ngôn ngữ trình duyệt"
+  },
+  "zh_CN": {
+    "title": "在所需环境中打开 Fiori 应用",
+    "privacy": "隐私政策",
+    "language": "语言",
+    "description": "管理 SAP S/4HANA Cloud 租户、Fiori 快捷方式和自动化",
+    "labels": [
+      "首页",
+      "快捷方式",
+      "租户",
+      "自动化",
+      "工具"
+    ],
+    "tips": [
+      "当前应用程序 · 在另一个环境中打开 · 最近使用的应用",
+      "保存当前应用 · Fiori 应用分组 · 筛选快捷方式",
+      "公司列表 · 租户 · DEV / CUST / TEST / PROD",
+      "在当前 Fiori 标签页中执行角色维护或目录扩展。",
+      "企业目录 · 视图浏览器 · CDS View"
+    ],
+    "auto": "浏览器语言"
+  },
+  "zh_TW": {
+    "title": "在指定環境中開啟 Fiori 應用程式",
+    "privacy": "隱私權政策",
+    "language": "語言",
+    "description": "管理 SAP S/4HANA Cloud 租戶、Fiori 捷徑和自動化",
+    "labels": [
+      "首頁",
+      "快速方式",
+      "租戶",
+      "自動化",
+      "工具"
+    ],
+    "tips": [
+      "目前應用程式 · 在另一個環境中開啟 · 最近使用的應用程式",
+      "保存当前应用程序 · Fiori 應用程式群組 · Filter shortcuts",
+      "公司清單 · 租戶 · DEV / CUST / TEST / PROD",
+      "在目前 Fiori 標籤中執行角色或目錄擴充工作流程。",
+      "企業目錄 · 查看瀏覽器 · CDS View"
+    ],
+    "auto": "瀏覽器語言"
+  }
+}
