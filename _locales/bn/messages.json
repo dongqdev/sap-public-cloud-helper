@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "খুলুন"
+  },
+  "homeTab": {
+    "message": "হোম"
+  },
+  "recentApps": {
+    "message": "সাম্প্রতিক অ্যাপ"
   }
 }

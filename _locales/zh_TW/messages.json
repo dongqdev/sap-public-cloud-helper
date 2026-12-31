@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "開啟"
+  },
+  "homeTab": {
+    "message": "首頁"
+  },
+  "recentApps": {
+    "message": "最近使用的應用程式"
   }
 }

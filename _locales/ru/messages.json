@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Открыть"
+  },
+  "homeTab": {
+    "message": "Главная"
+  },
+  "recentApps": {
+    "message": "Недавние приложения"
   }
 }

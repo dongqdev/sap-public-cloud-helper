@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "เปิด"
+  },
+  "homeTab": {
+    "message": "หน้าแรก"
+  },
+  "recentApps": {
+    "message": "แอปล่าสุด"
   }
 }

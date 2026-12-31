@@ -54,13 +54,47 @@
       chrome.storage.local.set({ overlayColors: colors }).catch(() => {});
     }
   }
+  // Reuse the packaged HAKU geometry for page and toolbar icons.
+  const logoSource = fetch(chrome.runtime.getURL('icons/haku.svg')).then((r) => r.text());
+  let lastLogo;
+  async function syncLogo() {
+    const image = document.querySelector('.app-logo, .logo');
+    if (!image) return;
+    const style = getComputedStyle(root);
+    const bg = style.getPropertyValue('--btn-primary-bg').trim();
+    const ink = style.getPropertyValue('--btn-primary-ink').trim();
+    const key = bg + ink;
+    if (!bg || !ink || key === lastLogo) return;
+    lastLogo = key;
+    const source = await logoSource;
+    if (lastLogo !== key) return;
+    const svg = source.replace('#00A99D', bg).replaceAll('#FFFFFF', ink);
+    image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    await image.decode();
+    if (key !== lastLogo) return;
+    const imageData = {};
+    for (const size of [16, 24, 32, 48, 128]) {
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(image, 0, 0, size, size);
+      imageData[size] = ctx.getImageData(0, 0, size, size);
+    }
+    await chrome.action.setIcon({ imageData });
+  }
+
   function apply() {
     const dark = mode === 'system' ? system.matches : mode === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
     root.classList.toggle('dark', dark);
     if (palette === 'jade') delete root.dataset.palette;
     else root.dataset.palette = palette;
-    if (document.readyState !== 'loading') syncOverlay();
+    if (document.readyState !== 'loading') {
+      syncOverlay();
+      syncLogo().catch(() => {
+        lastLogo = null;
+      });
+    }
   }
 
   apply();

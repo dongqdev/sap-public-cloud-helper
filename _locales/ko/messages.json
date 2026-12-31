@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "열기"
+  },
+  "homeTab": {
+    "message": "홈"
+  },
+  "recentApps": {
+    "message": "최근 사용한 앱"
   }
 }

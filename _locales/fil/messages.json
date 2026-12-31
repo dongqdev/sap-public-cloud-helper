@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Buksan"
+  },
+  "homeTab": {
+    "message": "Home"
+  },
+  "recentApps": {
+    "message": "Mga kamakailang app"
   }
 }

@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Aç"
+  },
+  "homeTab": {
+    "message": "Ana sayfa"
+  },
+  "recentApps": {
+    "message": "Son kullanılan uygulamalar"
   }
 }

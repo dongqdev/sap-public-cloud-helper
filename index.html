@@ -185,23 +185,25 @@
         버전 기준입니다.
       </aside>
       <nav aria-label="화면 미리보기">
-        <button aria-pressed="true" data-id="apps">앱 바로가기</button>
+        <button aria-pressed="true" data-id="home">홈</button>
+        <button aria-pressed="false" data-id="apps">앱 바로가기</button>
         <button aria-pressed="false" data-id="tenants">테넌트 이동</button>
         <button aria-pressed="false" data-id="automation">Fiori 자동화</button>
         <button aria-pressed="false" data-id="tools">도구</button>
       </nav>
       <p id="hint" aria-live="polite">
-        자주 쓰는 앱을 업무별 폴더에 모으고, 바로가기 검색으로 빠르게 찾으세요.
+        현재 회사와 환경을 확인하고, 같은 앱을 다른 환경에서 열거나 최근 사용한 앱으로 돌아가세요.
       </p>
     </section>
-    <figure><img id="screen" src="images/haku-jade-apps.png" alt="앱 바로가기 화면" /></figure>
+    <figure><img id="screen" src="images/haku-jade-home.png" alt="홈 화면" /></figure>
   </main>
   <footer>
     HAKU Extension · 독립 개발 Chrome 확장 프로그램<a href="privacy.html">개인정보처리방침</a>
   </footer>
   <script>
     const descriptions = {
-      apps: document.querySelector('#hint').textContent,
+      home: document.querySelector('#hint').textContent,
+      apps: '자주 쓰는 앱을 업무별 폴더에 모으고, 바로가기 검색으로 빠르게 찾으세요.',
       tenants: '회사별로 등록한 DEV, CUST, TEST, PROD 중 이동할 환경을 선택하세요.',
       automation: 'Fiori 화면에서 반복하는 작업을 자동화하세요.',
       tools: 'CDS 뷰를 검색하고 뷰 브라우저에서 확인하세요.',

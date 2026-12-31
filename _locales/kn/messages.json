@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "ತೆರೆಯಿರಿ"
+  },
+  "homeTab": {
+    "message": "ಮುಖಪುಟ"
+  },
+  "recentApps": {
+    "message": "ಇತ್ತೀಚಿನ ಆ್ಯಪ್‌ಗಳು"
   }
 }

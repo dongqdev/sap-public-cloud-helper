@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Megnyitás"
+  },
+  "homeTab": {
+    "message": "Főoldal"
+  },
+  "recentApps": {
+    "message": "Legutóbbi alkalmazások"
   }
 }

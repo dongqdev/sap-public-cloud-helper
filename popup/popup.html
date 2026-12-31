@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="popup.css" />
     <link rel="stylesheet" href="tools.css" />
     <link rel="stylesheet" href="workspace.css" />
+    <link rel="stylesheet" href="../shared/glass.css" />
   </head>
 
   <body>
@@ -64,8 +65,22 @@
 
     <!-- Main Content Area -->
     <main class="content-container">
-      <!-- Tab 1: 앱 바로가기 -->
-      <section id="tabAppShortcuts" class="tab-content active">
+      <!-- Home -->
+      <section id="tabHome" class="tab-content active">
+        <div class="home-panel">
+          <div id="homeTenant"></div>
+          <div id="homeApp"></div>
+        </div>
+        <section id="homeSwitch" hidden>
+          <h2 data-i18n="switchApp"></h2>
+          <div id="homeTargets"></div>
+        </section>
+        <section>
+          <h2 id="homeListTitle"></h2>
+          <div id="homeList"></div>
+        </section>
+      </section>
+      <section id="tabAppShortcuts" class="tab-content">
         <div class="launch-context">
           <div class="destination">
             <svg
@@ -496,7 +511,7 @@
     </main>
     <!-- Navigation Tabs -->
     <nav class="nav-tabs">
-      <button class="nav-tab active" data-tab="tabAppShortcuts">
+      <button class="nav-tab" data-tab="tabAppShortcuts">
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -523,6 +538,26 @@
           <path d="M4 21V3h10v18M14 9h6v12M2 21h20M8 7h2m-2 4h2m-2 4h2" />
         </svg>
         <span data-i18n="tenants">테넌트 이동</span>
+      </button>
+      <button
+        class="nav-tab home-tab active"
+        data-liquid-ignore
+        data-tab="tabHome"
+        data-i18n-title="homeTab"
+      >
+        <i class="home-lens" aria-hidden="true"></i>
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10" />
+        </svg>
+        <span data-i18n="homeTab"></span>
       </button>
       <button class="nav-tab" data-tab="tabAutomation">
         <svg
@@ -601,5 +636,6 @@
     <script src="library.js"></script>
     <script src="tools.js"></script>
     <script src="popup.js"></script>
+    <script src="glass.js"></script>
   </body>
 </html>

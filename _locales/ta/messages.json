@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "திற"
+  },
+  "homeTab": {
+    "message": "முகப்பு"
+  },
+  "recentApps": {
+    "message": "சமீபத்திய ஆப்ஸ்"
   }
 }

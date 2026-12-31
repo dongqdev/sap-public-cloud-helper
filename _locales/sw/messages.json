@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Fungua"
+  },
+  "homeTab": {
+    "message": "Mwanzo"
+  },
+  "recentApps": {
+    "message": "Programu za hivi karibuni"
   }
 }

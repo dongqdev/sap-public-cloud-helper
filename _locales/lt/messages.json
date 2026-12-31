@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Atidaryti"
+  },
+  "homeTab": {
+    "message": "Pradžia"
+  },
+  "recentApps": {
+    "message": "Naujausios naudotos programos"
   }
 }

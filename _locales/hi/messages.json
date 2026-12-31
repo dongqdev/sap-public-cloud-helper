@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "खोलें"
+  },
+  "homeTab": {
+    "message": "होम"
+  },
+  "recentApps": {
+    "message": "हाल के ऐप्लिकेशन"
   }
 }

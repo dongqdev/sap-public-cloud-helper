@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Άνοιγμα"
+  },
+  "homeTab": {
+    "message": "Αρχική"
+  },
+  "recentApps": {
+    "message": "Πρόσφατες εφαρμογές"
   }
 }

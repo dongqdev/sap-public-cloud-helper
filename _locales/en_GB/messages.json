@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Open"
+  },
+  "homeTab": {
+    "message": "Home"
+  },
+  "recentApps": {
+    "message": "Recent apps"
   }
 }
