@@ -116,12 +116,18 @@
           <div class="card-header">
             <span class="card-title" data-i18n="target">대상 테넌트 선택</span>
           </div>
-          <div class="form-row">
-            <select id="selectTargetTenant" class="flex-1" style="width: 100%">
-              <option value="CURRENT" data-i18n="current">
-                현재 활성화된 Fiori 탭 (주소 변경)
-              </option>
-            </select>
+          <div class="tenant-picker">
+            <button
+              type="button"
+              id="selectTargetTenant"
+              value="CURRENT"
+              aria-controls="tenantMenu"
+              aria-expanded="false"
+              data-i18n="current"
+            >
+              현재 활성화된 Fiori 탭 (주소 변경)
+            </button>
+            <div id="tenantMenu" hidden></div>
           </div>
         </div>
 

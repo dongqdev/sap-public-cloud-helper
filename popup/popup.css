@@ -765,3 +765,127 @@ select:focus {
   margin-inline-start: 10px;
   padding-inline-start: 8px;
 }
+
+/* Company disclosure menu for the Fiori shortcut destination. */
+.tenant-picker {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.tenant-picker button,
+#tenantMenu summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 12px;
+  background: var(--bg-elevated);
+  border: 0;
+  color: var(--text-main);
+  font: inherit;
+  font-size: 12px;
+  text-align: start;
+  cursor: pointer;
+}
+
+#selectTargetTenant {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+#selectTargetTenant[aria-expanded='true'] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+#tenantMenu {
+  position: absolute;
+  inset-inline: 0;
+  top: calc(100% + 5px);
+  z-index: 50;
+  max-height: 328px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: 0 6px 18px #15294426;
+}
+
+#tenantMenu summary {
+  background: var(--bg-sunken);
+  min-height: 35px;
+  border-block: 1px solid var(--border);
+  list-style: none;
+}
+
+.tenant-picker .picker-name {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 700;
+}
+
+.tenant-picker .env-tag {
+  flex: 0 0 45px;
+  text-align: center;
+}
+
+.picker-count {
+  margin-inline-start: auto;
+  color: var(--text-muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+#selectTargetTenant::after,
+#tenantMenu summary::before {
+  content: '';
+  flex: 0 0 6px;
+  height: 6px;
+  border-top: 2px solid var(--text-muted);
+  border-right: 2px solid var(--text-muted);
+  transform: rotate(45deg);
+  margin-inline: 3px;
+}
+
+#selectTargetTenant::after {
+  margin-inline-start: auto;
+  transform: rotate(135deg);
+}
+
+#selectTargetTenant[aria-expanded='true']::after {
+  transform: rotate(-45deg);
+}
+
+#tenantMenu details[open] > summary::before {
+  transform: rotate(135deg);
+}
+
+#tenantMenu details .picker-option {
+  padding-inline-start: 32px;
+}
+
+#tenantMenu :is(button, summary):hover,
+#tenantMenu button[aria-pressed='true'] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+#tenantMenu button[aria-pressed='true'] {
+  font-weight: 700;
+}
+
+#tenantMenu button[aria-pressed='true']::after {
+  content: '✓';
+  margin-inline-start: auto;
+  font-size: 16px;
+}
+
+.tenant-picker :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}

@@ -94,13 +94,18 @@ document.addEventListener('DOMContentLoaded', async () => {
     document.querySelector('.content-container').scrollTop = 0;
   }
 
-  async function renderTenantList() {
+  function groupTenants(tenants) {
     const companies = new Map();
-    for (const tenant of await getTenants()) {
+    for (const tenant of tenants) {
       const name = tenantCompany(tenant);
       if (!companies.has(name)) companies.set(name, []);
       companies.get(name).push(tenant);
     }
+    return companies;
+  }
+
+  async function renderTenantList() {
+    const companies = groupTenants(await getTenants());
     for (const name of expandedCompanies) if (!companies.has(name)) expandedCompanies.delete(name);
     setCompanyView(false);
     tenantListContainer.replaceChildren();
@@ -424,16 +429,96 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.close();
   }
 
+  const tenantMenu = document.getElementById('tenantMenu');
+  const picker = selectTargetTenant.closest('.tenant-picker');
+
+  function setPickerOpen(open) {
+    tenantMenu.hidden = !open;
+    selectTargetTenant.setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    const selected = tenantMenu.querySelector('[aria-pressed="true"]');
+    const company = selected?.closest('details');
+    if (company) company.open = true;
+    tenantMenu.scrollTop = 0;
+    if (
+      selected &&
+      selected.getBoundingClientRect().bottom > tenantMenu.getBoundingClientRect().bottom
+    ) {
+      tenantMenu.scrollTop =
+        selected.getBoundingClientRect().bottom - tenantMenu.getBoundingClientRect().bottom + 4;
+    }
+  }
+
+  selectTargetTenant.addEventListener('click', () => setPickerOpen(tenantMenu.hidden));
+  for (const event of ['pointerdown', 'focusin']) {
+    document.addEventListener(event, (e) => {
+      if (!tenantMenu.hidden && !picker.contains(e.target)) setPickerOpen(false);
+    });
+  }
+  picker.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || tenantMenu.hidden) return;
+    event.preventDefault();
+    setPickerOpen(false);
+    selectTargetTenant.focus();
+  });
+
+  function pickerLabel(className, text) {
+    const span = document.createElement('span');
+    span.className = className;
+    span.textContent = text;
+    return span;
+  }
+
+  function selectTenant(option) {
+    selectTargetTenant.value = option.value;
+    const name = option.closest('details')?.querySelector('.picker-name');
+    selectTargetTenant.replaceChildren();
+    if (name) selectTargetTenant.append(name.cloneNode(true));
+    for (const node of option.childNodes) selectTargetTenant.append(node.cloneNode(true));
+    for (const item of tenantMenu.querySelectorAll('.picker-option')) {
+      item.setAttribute('aria-pressed', String(item === option));
+    }
+  }
+
+  function pickerOption(tenant) {
+    const option = document.createElement('button');
+    option.type = 'button';
+    option.className = 'picker-option';
+    option.value = tenant ? String(tenant.num) : 'CURRENT';
+    if (tenant) {
+      const env = tenant.env || 'DEV';
+      option.append(pickerLabel('env-tag ' + env, env), 'my' + tenant.num);
+    } else {
+      option.textContent = t('current');
+    }
+    option.addEventListener('click', () => {
+      selectTenant(option);
+      setPickerOpen(false);
+      selectTargetTenant.focus();
+    });
+    return option;
+  }
+
   async function renderAppShortcutsTab() {
-    const previous = selectTargetTenant.value;
     const tenants = await getTenants();
     [apps, groups] = await Promise.all([getAppShortcuts(), getAppGroups()]);
-    selectTargetTenant.replaceChildren(new Option(t('current'), 'CURRENT'));
-    for (const tenant of tenants) {
-      const label = `[${tenant.env}] ${tenant.alias} (my${tenant.num})`;
-      selectTargetTenant.add(new Option(label, tenant.num));
+    const current = pickerOption(null);
+    tenantMenu.replaceChildren(current);
+    let selected = current;
+    for (const [company, entries] of groupTenants(tenants)) {
+      const details = document.createElement('details');
+      const summary = document.createElement('summary');
+      const count = entries.length + (document.documentElement.lang.startsWith('ko') ? '개' : '');
+      summary.append(pickerLabel('picker-name', company), pickerLabel('picker-count', count));
+      details.append(summary);
+      for (const tenant of entries) {
+        const option = pickerOption(tenant);
+        if (option.value === selectTargetTenant.value) selected = option;
+        details.append(option);
+      }
+      tenantMenu.append(details);
     }
-    selectTargetTenant.value = tenants.some((item) => item.num === previous) ? previous : 'CURRENT';
+    selectTenant(selected);
     renderTiles();
   }
 
