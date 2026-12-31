@@ -1,6 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "SAP PUBLIC CLOUD HELPER",
+  "name": "HAKU Extension for SAP S/4HANA Cloud",
+  "short_name": "HAKU",
   "version": "1.0.4",
   "default_locale": "en",
   "description": "__MSG_description__",
@@ -20,7 +21,7 @@
       "48": "icons/helper-48.png",
       "128": "icons/helper-128.png"
     },
-    "default_title": "SAP PUBLIC CLOUD HELPER"
+    "default_title": "HAKU Extension"
   },
   "permissions": [
     "storage",

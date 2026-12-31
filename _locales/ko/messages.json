@@ -132,7 +132,7 @@
     "message": "현재 Fiori 탭에서 자동화 시작"
   },
   "optionsTitle": {
-    "message": "SAP PUBLIC CLOUD HELPER 설정"
+    "message": "HAKU Extension 설정"
   },
   "optionsDesc": {
     "message": "테넌트 및 앱 바로가기 관리"

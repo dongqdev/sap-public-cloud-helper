@@ -1,7 +1,7 @@
-// content/content.js - SAP PUBLIC CLOUD HELPER Content Script (Isolated World)
+// content/content.js - HAKU Extension Content Script (Isolated World)
 
 (() => {
-  console.log('[SAP PUBLIC CLOUD HELPER] Content Script Loaded.');
+  console.log('[HAKU Extension] Content Script Loaded.');
 
   // Match the same launchpad origin as the tenant picker. A numeric ID alone
   // must not expose a registered alias on API hosts or other SAP subdomains.

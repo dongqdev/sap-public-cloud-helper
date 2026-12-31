@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="HAKU">
+  <rect width="420" height="420" rx="92" fill="#00A99D"/>
+  <g transform="translate(74.7,94.5) scale(0.76)" fill="#FFFFFF">
+    <path d="M145 28 L90 28 A62 62 0 0 0 90 152 L266 152 A62 62 0 0 1 266 276 L211 276"
+          fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linejoin="round" stroke-linecap="butt"/>
+    <rect x="210" y="0"   width="55" height="110" rx="6"/>
+    <rect x="90"  y="194" width="55" height="110" rx="6"/>
+  </g>
+</svg>

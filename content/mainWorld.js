@@ -1,7 +1,7 @@
-// content/mainWorld.js - SAP PUBLIC CLOUD HELPER Main World Script (SAP UI5 Control API & CSP bypass)
+// content/mainWorld.js - HAKU Extension Main World Script (SAP UI5 Control API & CSP bypass)
 
 (() => {
-  console.log('[SAP PUBLIC CLOUD HELPER] Main World Script Injected & Executed.');
+  console.log('[HAKU Extension] Main World Script Injected & Executed.');
 
   function message(key, ...args) {
     const template = labels[key] || key;
@@ -308,7 +308,7 @@
         }
       } catch (err) {
         this.log(message('step16', err.message), 'error');
-        console.error('[SAP PUBLIC CLOUD HELPER Automation Error]', err);
+        console.error('[HAKU Extension Automation Error]', err);
       }
     }
 
@@ -874,7 +874,7 @@
 
       // 자동화 시작 전 SAP UI5 체크
       if (typeof sap === 'undefined' || !sap.ui || !sap.ui.getCore) {
-        console.error('[SAP PUBLIC CLOUD HELPER] SAP UI5 Core unavailable in Main World');
+        console.error('[HAKU Extension] SAP UI5 Core unavailable in Main World');
         window.dispatchEvent(
           new CustomEvent('sap-automation-event', {
             detail: {
@@ -889,7 +889,7 @@
         engine.start();
       }
     } catch (e) {
-      console.error('[SAP PUBLIC CLOUD HELPER] Config parse error in Main World:', e);
+      console.error('[HAKU Extension] Config parse error in Main World:', e);
     }
   }
 
@@ -927,7 +927,7 @@
             name: user.getFullName() || user.getId() || '',
             id: user.getId() || '',
           };
-          console.log('[SAP PUBLIC CLOUD HELPER] Fetched user info:', userInfo);
+          console.log('[HAKU Extension] Fetched user info:', userInfo);
         }
       } catch (e) {
         // 아직 로딩 중일 수 있으므로 실패 시 null 유지
@@ -986,7 +986,7 @@
           document.querySelector('[id*="userActionsMenuHeaderButton"]');
 
         if (!profileDom) {
-          console.log('[SAP PUBLIC CLOUD HELPER] 프로필 버튼 DOM을 찾을 수 없습니다.');
+          console.log('[HAKU Extension] 프로필 버튼 DOM을 찾을 수 없습니다.');
           return;
         }
 

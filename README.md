@@ -1,10 +1,14 @@
-# SAP PUBLIC CLOUD HELPER (Smart Automation Pilot Public Cloud Helper)
+# HAKU Extension for SAP S/4HANA Cloud
 
-> **Smart Automation Pilot Public Cloud Helper** is an unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension automation, and session cookie cleanup, all from one popup.
+> **HAKU Extension** is an unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension automation, and session cookie cleanup, all from one popup.
 
 This project is not affiliated with or endorsed by SAP SE.
 
 ---
+
+[Chrome Web Store](https://chromewebstore.google.com/detail/ibamkelimcpdpdmkmhdbiplnfijgjhph) · [Product page](https://blog.dongqdev.com/sap-public-cloud-helper/) · [HAKU family](https://saph-web.dongqdev.com/product/extension)
+
+The store listing may still use the previous name, SAP Public Cloud Helper. Screenshots below show the source version.
 
 ## Design system
 
@@ -51,15 +55,9 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 
 ## Screenshots
 
-|             Tenant registration and navigation              |             Fiori UI5 automation              |        Fiori app shortcut tiles         |
-| :---------------------------------------------------------: | :-------------------------------------------: | :-------------------------------------: |
-| ![Tenant registration and navigation](images/image%201.png) | ![Fiori UI5 automation](images/image%202.png) | ![Shortcut tiles](images/image%203.png) |
-
-**Account info at a glance** (sample screen, real account details are redacted)
-
-![Account info at a glance](images/image%206.png)
-
----
+| Apps                                | Tenants                             | Automation                                |
+| ----------------------------------- | ----------------------------------- | ----------------------------------------- |
+| ![Fiori apps](images/haku-apps.png) | ![Tenants](images/haku-tenants.png) | ![Automation](images/haku-automation.png) |
 
 ## Installation
 

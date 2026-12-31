@@ -1,9 +1,9 @@
 importScripts('../shared/i18n.js', '../shared/shortcuts.js');
-// Background Service Worker for SAP PUBLIC CLOUD HELPER
+// Background Service Worker for HAKU Extension
 
 async function registerMenus() {
   await loadLanguage();
-  console.log('[SAP PUBLIC CLOUD HELPER] Extension installed successfully.');
+  console.log('[HAKU Extension] Extension installed successfully.');
 
   if (chrome.contextMenus) {
     // Context Menu 생성 (마우스 우클릭 메뉴)
@@ -96,7 +96,7 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
             chrome.tabs.create({ url: finalUrl });
           } else {
             console.warn(
-              '[SAP PUBLIC CLOUD HELPER] 등록된 테넌트가 없어 새 탭으로 Fiori 앱 검색을 수행할 수 없습니다.',
+              '[HAKU Extension] 등록된 테넌트가 없어 새 탭으로 Fiori 앱 검색을 수행할 수 없습니다.',
             );
           }
         });
@@ -108,7 +108,7 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
         const tenantUrl = `https://my${tenantNum}.s4hana.cloud.sap/ui#Shell-home`;
         chrome.tabs.create({ url: tenantUrl });
       } else {
-        console.warn('[SAP PUBLIC CLOUD HELPER] 6자리 숫자가 아닙니다:', selectedText);
+        console.warn('[HAKU Extension] 6자리 숫자가 아닙니다:', selectedText);
       }
     }
   });
