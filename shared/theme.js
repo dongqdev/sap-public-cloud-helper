@@ -2,7 +2,7 @@
 (function () {
   const modeKey = 'sap-helper-theme';
   const paletteKey = 'sap-helper-palette';
-  const palettes = ['sap', 'jade', 'pink', 'github', 'claude', 'nord', 'dracula', 'hc'];
+  const palettes = ['jade', 'sap', 'pink', 'github', 'claude', 'nord', 'dracula', 'hc'];
   const root = document.documentElement;
   const system = matchMedia('(prefers-color-scheme: dark)');
   const ICONS = {
