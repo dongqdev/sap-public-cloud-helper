@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Register this tenant to switch environments."
+  },
+  "activeTenant": {
+    "message": "Active"
+  },
+  "openView": {
+    "message": "Open"
   }
 }

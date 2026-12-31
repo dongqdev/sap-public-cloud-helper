@@ -92,17 +92,6 @@
   display: block;
   margin: 8px 0;
 }
-#tabTools details {
-  margin-top: 8px;
-}
-#tabTools summary {
-  color: var(--color-primary);
-  cursor: pointer;
-}
-#tabTools details p {
-  font-size: 12px;
-  margin: 6px 0;
-}
 #appIds .tool-line button:first-child {
   flex: 1;
   text-align: start;
@@ -113,48 +102,33 @@
 #toolResults .tool-heading code {
   min-width: 0;
 }
-#tabTools .tool-state {
-  color: var(--color-primary);
-}
 
+#toolTenants .active-tenant {
+  background: var(--status-good-bg);
+  color: var(--status-good);
+  padding: 4px 9px;
+  border-radius: 99px;
+  font-size: 12px;
+  font-weight: 650;
+}
+#toolTenants .active-tenant::before {
+  content: '●';
+  font-size: 9px;
+  margin-inline-end: 5px;
+}
 #toolResults .tool-block.cds-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: start;
-  gap: 5px;
-  padding: 6px 0;
-  border: none;
-  border-bottom: var(--stroke) solid var(--line);
-  border-radius: 0;
-  margin: 0;
+  padding: 7px 0;
 }
-#toolResults .cds-row details,
-.cds-row .tool-heading {
-  margin: 0;
-  min-width: 0;
-}
-.cds-row .tool-heading {
-  gap: 4px;
-}
-#toolResults .cds-row summary {
-  display: flex;
+#toolResults .cds-row .tool-heading {
   align-items: center;
-  gap: 5px;
-  min-height: 28px;
-  color: var(--ink-secondary);
-}
-.cds-row summary::before {
-  content: '▸';
-}
-.cds-row details[open] summary::before {
-  transform: rotate(90deg);
+  gap: 6px;
+  margin: 0;
 }
 #toolResults .cds-row code {
-  color: var(--text-main);
   flex: 1;
+  color: var(--text-main);
 }
 #toolResults .cds-row small {
-  color: var(--ink-secondary);
   font-size: 11px;
 }
 .cds-row .btn,
@@ -164,14 +138,8 @@
   white-space: nowrap;
   text-overflow: ellipsis;
 }
-.cds-row details[open] code {
-  white-space: normal;
-}
 .cds-row .btn {
-  max-width: 124px;
-  padding: 4px 6px;
-  font-size: 11px;
-}
-.cds-row .btn:first-child {
-  max-width: 58px;
+  max-width: 74px;
+  padding: 4px 7px;
+  font-size: 12px;
 }

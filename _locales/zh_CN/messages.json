@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "注册该租户以切换环境。"
+  },
+  "activeTenant": {
+    "message": "当前"
+  },
+  "openView": {
+    "message": "打开"
   }
 }

@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Rekisteröi tämä vuokralainen vaihtaaksesi ympäristöä."
+  },
+  "activeTenant": {
+    "message": "Aktiivinen"
+  },
+  "openView": {
+    "message": "Avaa"
   }
 }

@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registreer deze tenant om van omgeving te wisselen."
+  },
+  "activeTenant": {
+    "message": "Actief"
+  },
+  "openView": {
+    "message": "Openen"
   }
 }

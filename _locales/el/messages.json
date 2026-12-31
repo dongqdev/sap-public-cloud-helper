@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Καταχωρίστε αυτόν τον μισθωτή για εναλλαγή περιβάλλοντος."
+  },
+  "activeTenant": {
+    "message": "Ενεργό"
+  },
+  "openView": {
+    "message": "Άνοιγμα"
   }
 }

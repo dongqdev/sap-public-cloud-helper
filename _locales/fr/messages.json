@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Enregistrez ce locataire pour changer d’environnement."
+  },
+  "activeTenant": {
+    "message": "Actif"
+  },
+  "openView": {
+    "message": "Ouvrir"
   }
 }

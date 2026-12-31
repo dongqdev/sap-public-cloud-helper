@@ -109,7 +109,6 @@
 #sap-helper-environment {
   font: inherit;
   color: inherit;
-  margin-inline-end: 0.35em;
   white-space: nowrap;
   pointer-events: none;
 }

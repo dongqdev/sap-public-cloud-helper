@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "പരിസ്ഥിതി മാറാൻ ഈ വാടകക്കാരനെ രജിസ്റ്റർ ചെയ്യുക."
+  },
+  "activeTenant": {
+    "message": "സജീവം"
+  },
+  "openView": {
+    "message": "തുറക്കുക"
   }
 }

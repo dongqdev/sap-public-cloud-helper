@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "ಪರಿಸರವನ್ನು ಬದಲಾಯಿಸಲು ಈ ಹಿಡುವಳಿದಾರನನ್ನು ನೋಂದಾಯಿಸಿ."
+  },
+  "activeTenant": {
+    "message": "ಸಕ್ರಿಯ"
+  },
+  "openView": {
+    "message": "ತೆರೆಯಿರಿ"
   }
 }

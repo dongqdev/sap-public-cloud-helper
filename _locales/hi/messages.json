@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "परिवेश बदलने के लिए इस किरायेदार को पंजीकृत करें।"
+  },
+  "activeTenant": {
+    "message": "सक्रिय"
+  },
+  "openView": {
+    "message": "खोलें"
   }
 }

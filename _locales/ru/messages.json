@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Зарегистрируйте этого клиента, чтобы переключить среду."
+  },
+  "activeTenant": {
+    "message": "Активен"
+  },
+  "openView": {
+    "message": "Открыть"
   }
 }

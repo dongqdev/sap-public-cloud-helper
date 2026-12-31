@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "רשום דייר זה כדי להחליף סביבות."
+  },
+  "activeTenant": {
+    "message": "פעיל"
+  },
+  "openView": {
+    "message": "פתיחה"
   }
 }

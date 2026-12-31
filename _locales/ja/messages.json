@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "環境を切り替えるにはこのテナントを登録してください。"
+  },
+  "activeTenant": {
+    "message": "使用中"
+  },
+  "openView": {
+    "message": "開く"
   }
 }

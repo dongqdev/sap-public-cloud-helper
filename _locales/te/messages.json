@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "పరిసరాలను మార్చడానికి ఈ అద్దెదారుని నమోదు చేయండి."
+  },
+  "activeTenant": {
+    "message": "సక్రియం"
+  },
+  "openView": {
+    "message": "తెరువు"
   }
 }

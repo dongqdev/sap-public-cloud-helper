@@ -194,3 +194,44 @@ input::placeholder {
       border-color 0.12s ease;
   }
 }
+
+/* Shared light direction and contact shadows for controls and inset fields. */
+:root {
+  --rim: rgb(255 255 255 / 0.68);
+  --shade: color-mix(in srgb, var(--text-main) 16%, transparent);
+  --bevel: linear-gradient(to bottom, rgb(255 255 255 / 0.14), transparent 52%, rgb(0 0 0 / 0.06));
+  --raised:
+    inset 0 1px var(--rim), inset 0 -1px var(--shade), 0 1px 1px var(--shade),
+    0 3px 6px -3px var(--shade);
+  --recessed: inset 0 2px 4px -2px var(--shade), 0 1px var(--rim);
+}
+:root[data-theme='dark'] {
+  --rim: rgb(255 255 255 / 0.13);
+  --shade: rgb(0 0 0 / 0.52);
+}
+:root:not([data-palette='hc'])
+  :is(
+    .btn,
+    .sample,
+    .nav-tab.active,
+    .tool-switch [aria-pressed='true'],
+    #btnSearchApp,
+    .app-glyph
+  ) {
+  background-image: var(--bevel);
+  box-shadow: var(--raised);
+}
+:root:not([data-palette='hc'])
+  :is(.launch-search, .tool-switch, select, input[type='text'], input[type='search']):not(
+    :focus-visible,
+    #filterShortcuts
+  ) {
+  box-shadow: var(--recessed);
+}
+:root:not([data-palette='hc'])
+  :is(.btn, .nav-tab, .tool-switch button, #btnSearchApp, .preview-list button):active:not(
+    :disabled
+  ) {
+  transform: translateY(1px);
+  box-shadow: var(--recessed);
+}

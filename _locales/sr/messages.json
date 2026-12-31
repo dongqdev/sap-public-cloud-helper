@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Региструјте овог закупца за промену окружења."
+  },
+  "activeTenant": {
+    "message": "Активно"
+  },
+  "openView": {
+    "message": "Отвори"
   }
 }

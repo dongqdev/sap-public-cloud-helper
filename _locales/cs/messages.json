@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Zaregistrujte tohoto tenanta pro přepínání prostředí."
+  },
+  "activeTenant": {
+    "message": "Aktivní"
+  },
+  "openView": {
+    "message": "Otevřít"
   }
 }

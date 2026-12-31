@@ -58,6 +58,27 @@ document.addEventListener('DOMContentLoaded', async () => {
     return saveData({ sap_tenants: tenants });
   }
 
+  const companyForm = document.getElementById('companyForm');
+  const openCompany = document.getElementById('openCompanyForm');
+  const cancelCompany = document.getElementById('companyBack');
+  function showCompanyForm(show) {
+    companyForm.hidden = !show;
+    openCompany.setAttribute('aria-expanded', String(show));
+    openCompany.disabled = show;
+    btnClearAll.disabled = show;
+    if (show) document.getElementById('tenantAlias').focus();
+    else openCompany.focus();
+  }
+  openCompany.onclick = () => {
+    companyForm.reset();
+    showCompanyForm(true);
+  };
+  cancelCompany.onclick = () => showCompanyForm(false);
+  bindTenantRegistration(companyForm, cancelCompany, getTenants, async () => {
+    showCompanyForm(false);
+    await renderTenantTable();
+  });
+
   async function renderTenantTable() {
     const list = await getTenants();
     tenantTableBody.innerHTML = '';

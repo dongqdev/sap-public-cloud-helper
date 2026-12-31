@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Înregistrați acest chiriaș pentru a schimba mediile."
+  },
+  "activeTenant": {
+    "message": "Activ"
+  },
+  "openView": {
+    "message": "Deschide"
   }
 }

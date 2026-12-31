@@ -510,3 +510,22 @@ body {
   outline-offset: -2px;
   background: var(--color-accent);
 }
+
+:root:not([data-palette='hc']) .app-header {
+  background-image: var(--bevel);
+  box-shadow: inset 0 -1px var(--line);
+}
+:root:not([data-palette='hc']) .nav-tabs {
+  background-color: var(--frame);
+  box-shadow: 0 -4px 12px -6px var(--shade);
+}
+:root:not([data-palette='hc']) .app-glyph {
+  border-radius: 10px;
+  box-shadow:
+    var(--raised),
+    inset 0 -3px 5px color-mix(in srgb, currentColor 12%, transparent);
+}
+:root:not([data-palette='hc']) .app-link:active .app-glyph {
+  transform: translateY(1px);
+  box-shadow: var(--recessed);
+}

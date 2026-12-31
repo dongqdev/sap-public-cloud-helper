@@ -489,3 +489,53 @@ h2 {
     flex-basis: 100%;
   }
 }
+
+:root:not([data-palette='hc']) .settings-sidebar {
+  box-shadow: 3px 0 14px -7px var(--shade);
+}
+:root:not([data-palette='hc']) .settings-sidebar a[aria-current] {
+  background-image: var(--bevel);
+  box-shadow: var(--raised);
+}
+:root:not([data-palette='hc']) .preview-list .sample {
+  box-shadow: var(--raised);
+}
+
+#companyForm {
+  padding: 16px;
+  margin-block: 14px;
+  background: var(--frame);
+  border-radius: var(--radius-md);
+  border: var(--stroke) solid var(--line);
+}
+.tenant-fields {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(4, 1fr);
+  gap: 12px;
+}
+.tenant-fields label {
+  display: grid;
+  justify-items: start;
+  align-content: end;
+  gap: 6px;
+  min-width: 0;
+}
+.tenant-fields input {
+  width: 100%;
+  min-width: 0;
+}
+#companyForm .form-row {
+  margin-top: 12px;
+}
+#companyForm small {
+  color: var(--ink-secondary);
+  margin-inline-end: auto;
+}
+@media (max-width: 1024px) {
+  .tenant-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tenant-fields label:first-child {
+    grid-column: 1 / -1;
+  }
+}

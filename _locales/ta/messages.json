@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "சூழலை மாற்ற இந்தக் குத்தகைதாரரைப் பதிவு செய்யவும்."
+  },
+  "activeTenant": {
+    "message": "செயலில்"
+  },
+  "openView": {
+    "message": "திற"
   }
 }

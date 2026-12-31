@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registrirajte ovog stanara za promjenu okruženja."
+  },
+  "activeTenant": {
+    "message": "Aktivno"
+  },
+  "openView": {
+    "message": "Otvori"
   }
 }

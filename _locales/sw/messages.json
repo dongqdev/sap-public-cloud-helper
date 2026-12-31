@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Sajili mpangaji huyu ili kubadilisha mazingira."
+  },
+  "activeTenant": {
+    "message": "Inatumika"
+  },
+  "openView": {
+    "message": "Fungua"
   }
 }

@@ -144,11 +144,51 @@
             <h2>
               <span data-i18n="saved">등록된 SAP 테넌트 목록</span>
             </h2>
-            <button id="btnClearAll" class="btn btn-danger btn-sm" data-i18n="clear">
-              전체 삭제
-            </button>
+            <div class="btn-group">
+              <button id="btnClearAll" class="btn btn-danger btn-sm" data-i18n="clear"></button>
+              <button
+                id="openCompanyForm"
+                class="btn btn-primary"
+                data-i18n="registerCompany"
+                aria-controls="companyForm"
+                aria-expanded="false"
+              ></button>
+            </div>
           </div>
-
+          <form id="companyForm" hidden>
+            <div class="tenant-fields">
+              <label>
+                <span data-i18n="companyName"></span>
+                <input type="text" id="tenantAlias" required pattern=".*\S.*" maxlength="100" />
+              </label>
+              <label>
+                <span class="env-tag DEV">DEV</span>
+                <input type="text" id="tenantDEV" data-env="DEV" placeholder="my400000" />
+              </label>
+              <label>
+                <span class="env-tag CUST">CUST</span>
+                <input type="text" id="tenantCUST" data-env="CUST" placeholder="my400000" />
+              </label>
+              <label>
+                <span class="env-tag TEST">TEST</span>
+                <input type="text" id="tenantTEST" data-env="TEST" placeholder="my400000" />
+              </label>
+              <label>
+                <span class="env-tag PROD">PROD</span>
+                <input type="text" id="tenantPROD" data-env="PROD" placeholder="my400000" />
+              </label>
+            </div>
+            <div class="form-row">
+              <small data-i18n="numberHint"></small>
+              <button type="button" class="btn" id="companyBack" data-i18n="cancel"></button>
+              <button
+                type="submit"
+                id="btnAddTenant"
+                class="btn btn-primary"
+                data-i18n="save"
+              ></button>
+            </div>
+          </form>
           <div class="table-wrap">
             <table class="data-table">
               <thead>

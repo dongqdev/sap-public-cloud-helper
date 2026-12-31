@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Zarejestruj tego dzierżawcę, aby zmienić środowisko."
+  },
+  "activeTenant": {
+    "message": "Aktywny"
+  },
+  "openView": {
+    "message": "Otwórz"
   }
 }

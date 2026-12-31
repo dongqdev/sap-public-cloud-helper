@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "قم بتسجيل هذا المستأجر لتبديل البيئات."
+  },
+  "activeTenant": {
+    "message": "نشط"
+  },
+  "openView": {
+    "message": "فتح"
   }
 }

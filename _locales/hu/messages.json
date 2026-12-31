@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Regisztrálja ezt a bérlőt a környezetváltáshoz."
+  },
+  "activeTenant": {
+    "message": "Aktív"
+  },
+  "openView": {
+    "message": "Megnyitás"
   }
 }
