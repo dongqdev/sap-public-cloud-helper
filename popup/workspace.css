@@ -357,7 +357,7 @@ body {
 .tenant-item {
   padding: 11px 0;
 }
-.tenant-item .btn:not(.btn-jump) {
+.tenant-item .btn-del {
   background: transparent;
   border-color: transparent;
   padding-inline: 5px;
@@ -532,17 +532,7 @@ body {
 }
 :root:not([data-palette='hc']) .nav-tabs {
   background-color: var(--frame);
-  box-shadow: 0 -4px 12px -6px var(--shade);
-}
-:root:not([data-palette='hc']) .app-glyph {
-  border-radius: 10px;
-  box-shadow:
-    var(--raised),
-    inset 0 -3px 5px color-mix(in srgb, currentColor 12%, transparent);
-}
-:root:not([data-palette='hc']) .app-link:active .app-glyph {
-  transform: translateY(1px);
-  box-shadow: var(--recessed);
+  border-top: var(--stroke) solid var(--line);
 }
 
 .shortcut-list summary:focus-visible {

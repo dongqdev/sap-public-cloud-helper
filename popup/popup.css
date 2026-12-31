@@ -282,7 +282,7 @@ select {
   border-top: var(--stroke) solid var(--line);
 }
 .tenant-item-actions {
-  gap: 4px;
+  gap: 8px;
   flex-wrap: wrap;
   justify-content: flex-end;
 }

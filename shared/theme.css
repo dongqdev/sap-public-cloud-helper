@@ -197,32 +197,28 @@ input::placeholder {
   }
 }
 
-:root:not([data-palette='hc'])
-  :is(
-    .btn-primary,
-    .btn-accent,
-    .sample,
-    .nav-tab.active,
-    .tool-switch [aria-pressed='true'],
-    #btnSearchApp,
-    .app-glyph
-  ) {
-  background-image: var(--bevel);
-  box-shadow: var(--raised);
+.btn-copy-icon {
+  width: var(--control-sm);
+  padding: 0;
+  background: var(--color-accent);
+  color: var(--color-accent-foreground);
+  border-color: var(--color-input);
 }
-:root:not([data-palette='hc'])
-  :is(.launch-search, .tool-switch, select, input[type='text'], input[type='search']):not(
-    :focus-visible,
-    #filterShortcuts
-  ) {
-  box-shadow: var(--recessed);
+.btn-copy-icon svg {
+  width: 17px;
+  height: 17px;
 }
-:root:not([data-palette='hc'])
-  :is(.btn, .nav-tab, .tool-switch button, #btnSearchApp, .preview-list button):active:not(
-    :disabled
-  ) {
-  transform: translateY(1px);
-  box-shadow: var(--recessed);
+.btn-copy-icon:enabled:hover,
+.btn-copy-icon:enabled:active {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
+  border-color: var(--btn-primary-bg);
+}
+@media (pointer: coarse) {
+  .btn-copy-icon {
+    width: var(--control-lg);
+    min-height: var(--control-lg);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
