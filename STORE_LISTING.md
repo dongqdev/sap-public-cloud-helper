@@ -39,7 +39,7 @@ SAP S/4HANA Cloud Public Edition용입니다. SAP 화면을 열거나 작업을 
 
 테넌트와 바로가기는 Chrome 동기화 저장소에 보관합니다. 최근 실행한 바로가기 식별자는 최대 3개까지 기기에 저장합니다. 앱과 카탈로그, CDS 정보 조회에는 SAP와 GitHub에서 제공하는 공개 자료를 사용합니다.
 
-기존 SAP Public Cloud Helper가 HAKU Extension으로 변경되었습니다. SAP SE와 제휴하지 않은 독립 확장 프로그램입니다.
+SAP SE와 제휴하지 않은 독립 확장 프로그램입니다.
 
 https://blog.dongqdev.com/sap-public-cloud-helper/
 https://blog.dongqdev.com/sap-public-cloud-helper/privacy.html

@@ -8,8 +8,6 @@ This project is not affiliated with or endorsed by SAP SE.
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/ibamkelimcpdpdmkmhdbiplnfijgjhph) · [Product page](https://blog.dongqdev.com/sap-public-cloud-helper/) · [HAKU family](https://saph-web.dongqdev.com/product/extension)
 
-The store listing may still use the previous name, SAP Public Cloud Helper. Screenshots below show the source version.
-
 ## Design system
 
 For UI changes, follow the [component guide](docs/design-system.md). Open [the local preview](docs/design-system.html) in a browser after cloning the repository. It uses the same CSS as the extension.
