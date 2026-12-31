@@ -255,9 +255,14 @@ document.addEventListener('DOMContentLoaded', async () => {
   btnResetAppShortcuts.addEventListener('click', async () => {
     if (!confirm(t('resetConfirm'))) return;
     const previous = new Map((await getAppShortcuts()).map((app) => [app.hash, app.group]));
+    const groups = await getAppGroups();
     const defaults = defaultShortcuts().map((app) => ({
       ...app,
-      group: previous.get(app.hash) || '',
+      group: previous.has(app.hash)
+        ? previous.get(app.hash) || ''
+        : groups.includes(app.group)
+          ? app.group
+          : '',
     }));
     if (!(await saveData({ sap_app_shortcuts: defaults }))) return;
     endEdit();
