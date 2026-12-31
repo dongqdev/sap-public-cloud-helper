@@ -311,12 +311,6 @@
   "home": {
     "message": "Otwórz dom Fiori"
   },
-  "contextSearch": {
-    "message": "Wyszukaj Fiori, aby wybrać"
-  },
-  "contextTenant": {
-    "message": "Otwórz wybrany identyfikator dzierżawy"
-  },
   "filter": {
     "message": "Filtruj skróty"
   },

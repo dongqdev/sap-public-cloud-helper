@@ -311,12 +311,6 @@
   "home": {
     "message": "Odpri Fiori home"
   },
-  "contextSearch": {
-    "message": "Išči Fiori za izbiro"
-  },
-  "contextTenant": {
-    "message": "Odpri izbrani ID najemnika"
-  },
   "filter": {
     "message": "Filtriraj bližnjice"
   },

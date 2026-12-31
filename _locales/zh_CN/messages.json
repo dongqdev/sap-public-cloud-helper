@@ -311,12 +311,6 @@
   "home": {
     "message": "打开 Fiori 首页"
   },
-  "contextSearch": {
-    "message": "在 Fiori 中搜索所选文本"
-  },
-  "contextTenant": {
-    "message": "打开所选租户 ID"
-  },
   "filter": {
     "message": "筛选快捷方式"
   },

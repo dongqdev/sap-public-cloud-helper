@@ -311,12 +311,6 @@
   "home": {
     "message": "เปิดบ้านฟิโอริ"
   },
-  "contextSearch": {
-    "message": "ค้นหา Fiori เพื่อเลือก"
-  },
-  "contextTenant": {
-    "message": "เปิดรหัสผู้เช่าที่เลือก"
-  },
   "filter": {
     "message": "ทางลัดตัวกรอง"
   },

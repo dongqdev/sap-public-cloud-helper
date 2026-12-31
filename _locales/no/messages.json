@@ -311,12 +311,6 @@
   "home": {
     "message": "Åpne Fiori-hjemmet"
   },
-  "contextSearch": {
-    "message": "Søk i Fiori for utvalg"
-  },
-  "contextTenant": {
-    "message": "Åpne valgt leietaker-ID"
-  },
   "filter": {
     "message": "Filtersnarveier"
   },

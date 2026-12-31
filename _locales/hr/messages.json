@@ -311,12 +311,6 @@
   "home": {
     "message": "Otvorite Fiori dom"
   },
-  "contextSearch": {
-    "message": "Pretražite Fiori za odabir"
-  },
-  "contextTenant": {
-    "message": "Otvori odabrani ID stanara"
-  },
   "filter": {
     "message": "Prečaci za filtriranje"
   },

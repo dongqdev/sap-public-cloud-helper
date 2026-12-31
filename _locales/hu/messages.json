@@ -311,12 +311,6 @@
   "home": {
     "message": "Nyissa meg a Fiori otthont"
   },
-  "contextSearch": {
-    "message": "Keressen a Fioriban a kiválasztáshoz"
-  },
-  "contextTenant": {
-    "message": "Nyissa meg a kiválasztott bérlői azonosítót"
-  },
   "filter": {
     "message": "Parancsikonok szűrése"
   },

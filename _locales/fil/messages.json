@@ -311,12 +311,6 @@
   "home": {
     "message": "Buksan ang bahay ni Fiori"
   },
-  "contextSearch": {
-    "message": "Hanapin ang Fiori para sa pagpili"
-  },
-  "contextTenant": {
-    "message": "Buksan ang napiling tenant ID"
-  },
   "filter": {
     "message": "I-filter ang mga shortcut"
   },

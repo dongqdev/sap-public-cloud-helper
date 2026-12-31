@@ -311,12 +311,6 @@
   "home": {
     "message": "Avage Fiori kodu"
   },
-  "contextSearch": {
-    "message": "Otsige valikut Fiorist"
-  },
-  "contextTenant": {
-    "message": "Avage valitud üürniku ID"
-  },
   "filter": {
     "message": "Filtreeri otseteid"
   },

@@ -311,12 +311,6 @@
   "home": {
     "message": "Fiori evini aç"
   },
-  "contextSearch": {
-    "message": "Seçim için Fiori'yi arayın"
-  },
-  "contextTenant": {
-    "message": "Seçilen kiracı kimliğini aç"
-  },
   "filter": {
     "message": "Kısayolları filtrele"
   },

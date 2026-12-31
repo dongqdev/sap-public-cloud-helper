@@ -311,12 +311,6 @@
   "home": {
     "message": "Ανοίξτε το σπίτι του Fiori"
   },
-  "contextSearch": {
-    "message": "Αναζητήστε το Fiori για επιλογή"
-  },
-  "contextTenant": {
-    "message": "Άνοιγμα επιλεγμένου αναγνωριστικού μισθωτή"
-  },
   "filter": {
     "message": "Συντομεύσεις φίλτρου"
   },

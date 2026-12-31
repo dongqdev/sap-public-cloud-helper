@@ -311,12 +311,6 @@
   "home": {
     "message": "افتح منزل فيوري"
   },
-  "contextSearch": {
-    "message": "بحث فيوري للاختيار"
-  },
-  "contextTenant": {
-    "message": "افتح معرف المستأجر المحدد"
-  },
   "filter": {
     "message": "تصفية الاختصارات"
   },

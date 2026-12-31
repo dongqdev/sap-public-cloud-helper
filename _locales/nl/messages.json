@@ -311,12 +311,6 @@
   "home": {
     "message": "Open Fiori-huis"
   },
-  "contextSearch": {
-    "message": "Zoek in Fiori naar selectie"
-  },
-  "contextTenant": {
-    "message": "Open de geselecteerde tenant-ID"
-  },
   "filter": {
     "message": "Snelkoppelingen filteren"
   },

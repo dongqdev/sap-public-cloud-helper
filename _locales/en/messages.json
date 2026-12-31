@@ -311,12 +311,6 @@
   "home": {
     "message": "Open Fiori home"
   },
-  "contextSearch": {
-    "message": "Search Fiori for selection"
-  },
-  "contextTenant": {
-    "message": "Open selected tenant ID"
-  },
   "filter": {
     "message": "Filter shortcuts"
   },

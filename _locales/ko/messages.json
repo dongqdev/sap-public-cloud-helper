@@ -311,12 +311,6 @@
   "home": {
     "message": "SAP Fiori 홈 화면으로 이동"
   },
-  "contextSearch": {
-    "message": "선택한 텍스트로 Fiori 앱 검색"
-  },
-  "contextTenant": {
-    "message": "선택한 6자리 숫자로 테넌트 이동"
-  },
   "filter": {
     "message": "바로가기 검색"
   },

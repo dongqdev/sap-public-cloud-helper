@@ -311,12 +311,6 @@
   "home": {
     "message": "Öffnen Sie das Fiori-Haus"
   },
-  "contextSearch": {
-    "message": "Durchsuchen Sie Fiori nach Auswahl"
-  },
-  "contextTenant": {
-    "message": "Ausgewählte Mandanten-ID öffnen"
-  },
   "filter": {
     "message": "Verknüpfungen filtern"
   },

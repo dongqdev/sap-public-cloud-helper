@@ -311,12 +311,6 @@
   "home": {
     "message": "Obre casa Fiori"
   },
-  "contextSearch": {
-    "message": "Cerqueu Fiori per seleccionar-lo"
-  },
-  "contextTenant": {
-    "message": "Obre l'identificador de l'inquilí seleccionat"
-  },
   "filter": {
     "message": "Filtra les dreceres"
   },
