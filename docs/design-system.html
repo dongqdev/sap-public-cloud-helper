@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-theme="light">
+<html lang="ko" data-palette="sap" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -72,8 +72,8 @@
         <div class="row">
           <label
             >색상<select id="palette">
-              <option value="">Jade</option>
               <option value="sap">Blue</option>
+              <option value="">Jade</option>
               <option value="pink">Pink</option>
               <option value="github">GitHub</option>
               <option value="claude">Claude</option>
@@ -110,8 +110,34 @@
         <label>CDS View<input class="grow" type="search" value="I_PLANT" /></label>
         <div class="row" style="margin-top: var(--space-4)">
           <code class="grow">I_PLANT</code><small>Cloud Released</small
-          ><button class="btn btn-outline btn-sm">복사</button
-          ><button class="btn btn-quiet btn-sm">열기</button>
+          ><button class="btn btn-copy-icon btn-sm" title="복사" aria-label="복사">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="9" y="9" width="11" height="11" rx="2" />
+              <path d="M5 15V5a2 2 0 0 1 2-2h10" />
+            </svg></button
+          ><button class="btn btn-primary btn-sm" title="열기" aria-label="열기">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"
+              />
+            </svg>
+          </button>
         </div>
       </section>
       <section class="glass-preview">

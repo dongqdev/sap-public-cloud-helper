@@ -22,6 +22,7 @@ body {
 .content-container {
   padding: 0;
   scrollbar-gutter: auto;
+  scrollbar-width: none;
 }
 .tab-content:not(#tabAppShortcuts) {
   padding: var(--space-4) var(--space-4) var(--space-6);
@@ -376,12 +377,23 @@ body {
 #btnStartAutomation {
   min-height: 40px;
 }
+#tabAutomation.tab-content,
+#tabTools.tab-content {
+  padding: 10px 14px 4px;
+}
+#tabAutomation .card-header,
+#tabAutomation .card-desc {
+  margin-bottom: 6px;
+}
+#tabAutomation input[type='text'] {
+  min-height: 34px;
+}
 #tabAutomation .radio-group {
   grid-template-columns: 1fr 1fr;
   gap: 8px;
 }
 #tabAutomation .radio-group label {
-  padding: 9px;
+  padding: 6px;
   line-height: 1.4;
   border-radius: 8px;
   border: var(--stroke) solid var(--line-strong);
@@ -393,46 +405,73 @@ body {
   color: var(--color-primary);
 }
 #tabAutomation .form-group {
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 #tabAutomation .form-group > label {
   margin-bottom: 5px;
 }
 #tabAutomation .radio-label {
-  padding: 6px 0;
+  padding: 4px 0;
 }
 #tabAutomation .auto-section {
-  padding: 10px 0;
+  padding: 4px 0;
 }
 #tabAutomation .auto-actions {
   margin-top: 6px;
 }
 #tabTools .tool-switch {
-  background: var(--frame);
-  border: 0;
-  padding: 4px;
-  border-radius: 9px;
-  margin-bottom: 15px;
+  margin-bottom: 8px;
 }
-#activeTool .tool-block,
-#toolResults .tool-block {
-  border: 0;
-  border-bottom: var(--stroke) solid var(--line);
-  border-radius: 0;
+#appTools:not([hidden]) {
+  display: grid;
+  gap: 8px;
+}
+#activeTool .tool-block {
+  min-width: 0;
   margin: 0;
-  padding: 12px 0;
-}
-#activeTool .tool-block:first-child {
-  padding-top: 0;
+  padding: 8px 12px;
 }
 #activeTool .tool-heading,
 #switchBlock > strong {
-  font-size: 15px;
-  letter-spacing: -0.02em;
+  font-size: 14px;
+  margin-bottom: 4px;
 }
 #activeTool .tool-line {
   border: 0;
-  min-height: 32px;
+  min-height: 23px;
+  padding: 1px 0;
+}
+#toolTenants {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 12px;
+}
+#toolTenants .tool-line {
+  gap: 4px;
+}
+#toolTenants .tool-line:nth-child(even) {
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 8px;
+}
+#toolTenants .btn {
+  padding: 3px 6px;
+}
+#toolTenants .tool-line span:nth-child(2) {
+  font: 12px var(--font-mono);
+  direction: ltr;
+}
+#activeTool #shareTarget {
+  min-height: 30px;
+  padding-block: 3px;
+}
+#activeTool #shareUrl {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 4px 0 0;
+}
+#appTools .tool-note {
+  margin: 2px 0 0;
 }
 #appIds .tool-line .btn {
   color: var(--color-primary);

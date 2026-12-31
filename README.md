@@ -63,7 +63,7 @@ The center Home button uses [liquidGL 3.0.0](https://github.com/naughtyduk/liqui
 
 | Home                               | Apps                                     | Tenants                                  | Automation                                     |
 | ---------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------------- |
-| ![Home](images/haku-jade-home.png) | ![Fiori apps](images/haku-jade-apps.png) | ![Tenants](images/haku-jade-tenants.png) | ![Automation](images/haku-jade-automation.png) |
+| ![Home](images/haku-blue-home.png) | ![Fiori apps](images/haku-blue-apps.png) | ![Tenants](images/haku-blue-tenants.png) | ![Automation](images/haku-blue-automation.png) |
 
 ## Installation
 
@@ -105,7 +105,7 @@ The popup fetches public release and app data without cookies. It searches local
 
 ### Workspace and tools
 
-Choose a palette and appearance under Settings. Jade is the default palette. The interface follows the device brightness until you choose light or dark. The popup and settings share preferences on the same browser profile. Start typing to filter shortcuts. Use the Fiori search button or Enter to run the search on the selected tenant.
+Choose a palette and appearance under Settings. Blue is the default palette. The interface follows the device brightness until you choose light or dark. The popup and settings share preferences on the same browser profile. Start typing to filter shortcuts. Use the Fiori search button or Enter to run the search on the selected tenant.
 
 On a registered launchpad, the company name appears inline after the SAP system and client ID. In Tools, open the same app in a different registered environment or copy its link. Only the launch intent is retained. Record paths and query parameters are dropped, so apps requiring parameters may need further input. Check the target tenant number before sharing.
 
