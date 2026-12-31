@@ -57,7 +57,7 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 
 | Apps                                | Tenants                             | Automation                                |
 | ----------------------------------- | ----------------------------------- | ----------------------------------------- |
-| ![Fiori apps](images/haku-apps.png) | ![Tenants](images/haku-tenants.png) | ![Automation](images/haku-automation.png) |
+| ![Fiori apps](images/haku-jade-apps.png) | ![Tenants](images/haku-jade-tenants.png) | ![Automation](images/haku-jade-automation.png) |
 
 ## Installation
 

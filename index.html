@@ -14,8 +14,8 @@
     }
     body {
       margin: 0;
-      background: #f6faf9;
-      color: #102f33;
+      background: #f1f7f6;
+      color: #1c2b2a;
       font:
         16px/1.65 'Noto Sans KR',
         system-ui,
@@ -74,7 +74,7 @@
         0 0 0 1px #1436371a;
     }
     small {
-      color: #00695e;
+      color: #007068;
       font-weight: 700;
       letter-spacing: 0.05em;
     }
@@ -89,7 +89,7 @@
       margin: 14px 0 28px;
     }
     .cta {
-      background: #006d63;
+      background: #00756d;
       color: white;
       padding: 13px 21px;
       border-radius: 10px;
@@ -112,16 +112,16 @@
     }
     button[aria-pressed='true'],
     button:hover {
-      color: #006d63;
+      color: #00756d;
       border-color: currentColor;
       font-weight: bold;
     }
     section nav:last-of-type,
     footer {
-      border-bottom: 1px solid #cddedb;
+      border-bottom: 1px solid #c3d6d4;
     }
     footer {
-      border-top: 1px solid #cddedb;
+      border-top: 1px solid #c3d6d4;
       border-bottom: 0;
     }
     #hint {
@@ -194,7 +194,7 @@
         자주 쓰는 앱을 업무별 폴더에 모으고, 바로가기 검색으로 빠르게 찾으세요.
       </p>
     </section>
-    <figure><img id="screen" src="images/haku-apps.png" alt="앱 바로가기 화면" /></figure>
+    <figure><img id="screen" src="images/haku-jade-apps.png" alt="앱 바로가기 화면" /></figure>
   </main>
   <footer>
     HAKU Extension · 독립 개발 Chrome 확장 프로그램<a href="privacy.html">개인정보처리방침</a>
@@ -212,7 +212,7 @@
         (b.onclick = () => {
           document.querySelector('[aria-pressed=true]').setAttribute('aria-pressed', 'false');
           b.setAttribute('aria-pressed', 'true');
-          preview.src = 'images/haku-' + b.dataset.id + '.png';
+          preview.src = 'images/haku-jade-' + b.dataset.id + '.png';
           preview.alt = b.textContent + ' 화면';
           document.querySelector('#hint').textContent = descriptions[b.dataset.id];
         }),
