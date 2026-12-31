@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "തുറക്കുക"
+  },
+  "homeTab": {
+    "message": "ഹോം"
+  },
+  "recentApps": {
+    "message": "അടുത്തിടെ ഉപയോഗിച്ച ആപ്പുകൾ"
   }
 }

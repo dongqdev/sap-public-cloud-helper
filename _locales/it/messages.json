@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Apri"
+  },
+  "homeTab": {
+    "message": "Home"
+  },
+  "recentApps": {
+    "message": "App recenti"
   }
 }

@@ -388,10 +388,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   const { collapsedGroups = [] } = await chrome.storage.local.get('collapsedGroups');
   const collapsed = new Set(collapsedGroups);
 
-  function openApp(hash) {
-    const target = selectTargetTenant.value;
+  const { recentApps = [] } = await chrome.storage.local.get('recentApps');
+  function rememberApp(hash) {
+    if (hash !== appIntent(hash) || !apps.some((app) => app.hash === hash)) return;
+    const next = [hash, ...recentApps.filter((value) => value !== hash)].slice(0, 3);
+    return chrome.storage.local.set({ recentApps: next }).catch(() => {});
+  }
+
+  async function openApp(hash, target = selectTargetTenant.value) {
+    if (target === 'CURRENT' && !activeOrigin) return alert(t('selectTenant'));
+    await rememberApp(hash);
     if (target === 'CURRENT') {
-      if (!activeOrigin) return alert(t('selectTenant'));
       chrome.tabs.update(activeTabObj.id, { url: activeOrigin + '/ui' + hash });
     } else {
       chrome.tabs.create({ url: `https://my${target}.s4hana.cloud.sap/ui${hash}` });
@@ -497,6 +504,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       tenantMenu.append(details);
     }
     selectTenant(selected);
+    renderHome(tenants);
     renderTiles();
   }
 
@@ -551,6 +559,89 @@ document.addEventListener('DOMContentLoaded', async () => {
     };
   }
 
+  function renderHome(tenants) {
+    const el = (id) => document.getElementById(id);
+    const current = tenants.find((r) => activeOrigin === `https://my${r.num}.s4hana.cloud.sap`);
+    const go = (tab) => document.querySelector(`[data-tab="${tab}"]`).click();
+    const label = (text, cls) => {
+      const node = document.createElement('span');
+      node.className = cls;
+      node.textContent = text;
+      return node;
+    };
+    const button = (text, handler, cls = 'btn btn-secondary') => {
+      const node = document.createElement('button');
+      node.className = cls;
+      node.textContent = text;
+      node.onclick = handler;
+      return node;
+    };
+    const badge = (r) => label(r.env || 'DEV', 'env-tag ' + (r.env || 'DEV'));
+    const identity = el('homeTenant');
+    const appLine = el('homeApp');
+    identity.replaceChildren();
+    appLine.replaceChildren();
+    if (current) {
+      identity.append(
+        label(tenantCompany(current), 'home-company'),
+        badge(current),
+        label('my' + current.num, 'home-number'),
+      );
+    } else {
+      identity.append(
+        label(activeOrigin ? new URL(activeOrigin).hostname : t('selectTenant'), 'home-message'),
+        button(t('tenants'), () => go('tabTenants'), 'btn btn-primary btn-sm'),
+      );
+    }
+    const active = apps.find((app) => app.hash === intent);
+    if (activeOrigin) {
+      appLine.append(
+        label(intent ? active?.name || intent.slice(1) : 'SAP Fiori', 'home-name'),
+        button(
+          'Fiori ' + t('homeTab') + ' ↗',
+          () => chrome.tabs.create({ url: activeOrigin + '/ui#Shell-home' }),
+          'btn btn-quiet btn-sm',
+        ),
+      );
+      appLine.lastChild.title = t('home');
+      appLine.lastChild.setAttribute('aria-label', t('home'));
+    }
+    const targets = el('homeTargets');
+    targets.replaceChildren();
+    if (current && tenantCompany(current) !== 'COMPANY') {
+      for (const tenant of tenants) {
+        if (tenant === current || tenantCompany(tenant) !== tenantCompany(current)) continue;
+        const link = button('', () => openApp(intent || '#Shell-home', tenant.num), 'home-target');
+        link.append(badge(tenant), label('my' + tenant.num, 'home-number'));
+        targets.append(link);
+      }
+    }
+    el('homeSwitch').hidden = !targets.childElementCount;
+    el('homeSwitch').querySelector('h2').textContent = t(intent ? 'switchApp' : 'tenants');
+    const recent = recentApps.map((hash) => apps.find((a) => a.hash === hash)).filter(Boolean);
+    el('homeListTitle').textContent = t(recent.length ? 'recentApps' : 'apps');
+    const list = el('homeList');
+    list.replaceChildren();
+    for (const app of recent.length ? recent : apps.slice(0, 3)) {
+      const row = button(
+        '',
+        () => {
+          if (activeOrigin) return openApp(app.hash, 'CURRENT');
+          go('tabAppShortcuts');
+          filter.value = app.name;
+          renderTiles();
+          selectTargetTenant.focus();
+          setPickerOpen(true);
+        },
+        'home-recent',
+      );
+      row.append(appGlyph(app), label(app.name, 'home-name'));
+      list.append(row);
+    }
+    if (!list.childElementCount)
+      list.append(button(t('manageApps'), () => btnManageShortcuts.click()));
+  }
+
   function renderTiles() {
     appShortcutList.replaceChildren();
     const query = filter.value.trim().toLowerCase();
@@ -590,17 +681,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (query && !hasMatches) appShortcutList.prepend(t('noResults'));
   }
 
-  function createTile(app) {
-    const tile = document.createElement('div');
-    tile.className = 'shortcut-tile';
-    const open = document.createElement('button');
-    open.className = 'app-link';
-    const name = document.createElement('span');
-    name.className = 'shortcut-tile-name';
-    name.textContent = app.name;
-    const hash = document.createElement('span');
-    hash.className = 'shortcut-tile-hash';
-    hash.textContent = app.hash;
+  function appGlyph(app) {
     const glyph = document.createElement('span');
     glyph.className = 'app-glyph';
     glyph.setAttribute('aria-hidden', 'true');
@@ -629,6 +710,21 @@ document.addEventListener('DOMContentLoaded', async () => {
     path.setAttribute('d', paths[symbol] || 'M3 4h18v16H3zM3 9h18M7 6.5h.1m3 0h.1');
     icon.append(path);
     glyph.append(icon);
+    return glyph;
+  }
+
+  function createTile(app) {
+    const tile = document.createElement('div');
+    tile.className = 'shortcut-tile';
+    const open = document.createElement('button');
+    open.className = 'app-link';
+    const name = document.createElement('span');
+    name.className = 'shortcut-tile-name';
+    name.textContent = app.name;
+    const hash = document.createElement('span');
+    hash.className = 'shortcut-tile-hash';
+    hash.textContent = app.hash;
+    const glyph = appGlyph(app);
     open.append(glyph, name, hash);
     open.title = app.name + '\n' + app.hash;
     open.addEventListener('click', () => openApp(app.hash));

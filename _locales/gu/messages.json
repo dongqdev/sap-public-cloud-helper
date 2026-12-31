@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "ખોલો"
+  },
+  "homeTab": {
+    "message": "હોમ"
+  },
+  "recentApps": {
+    "message": "તાજેતરની ઍપ"
   }
 }

@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "開く"
+  },
+  "homeTab": {
+    "message": "ホーム"
+  },
+  "recentApps": {
+    "message": "最近使ったアプリ"
   }
 }

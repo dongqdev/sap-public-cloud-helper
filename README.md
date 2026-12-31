@@ -16,6 +16,8 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 
 ## Key Features
 
+- **Home**: check the active tenant and open the same Fiori intent in another registered environment of the same company. The three most recently launched saved intents stay in local Chrome storage. Until then Home shows your first shortcuts.
+
 - **Dynamic bookmarks**: save the current Fiori app from the popup, then open the same intent on any saved tenant. Record paths and parameters are omitted when capturing a tab.
 - **Fiori app groups**: Start with IAM, ABAP / CDS, Software Collection and Communication. Create folders in Settings and assign shortcuts to them. Expand or collapse each folder in the popup. Searches include collapsed apps. Deleting a folder moves its apps to Ungrouped.
 - **Shortcut search**: find apps by name or hash and edit them in Settings.
@@ -53,11 +55,15 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 
 ---
 
+## Navigation and appearance
+
+The center Home button uses [liquidGL 3.0.0](https://github.com/naughtyduk/liquidGL/tree/88f681ab7035fd55b04f63edff1841e32c4199e9) by NaughtyDuk ([license](popup/vendor/liquidGL.LICENSE)). Only the bottom navigation is sampled. The renderer is packaged with the extension. High contrast, reduced motion and reduced transparency use the standard button. The theme also colors the HAKU mark in the popup, settings and toolbar.
+
 ## Screenshots
 
-| Apps                                | Tenants                             | Automation                                |
-| ----------------------------------- | ----------------------------------- | ----------------------------------------- |
-| ![Fiori apps](images/haku-jade-apps.png) | ![Tenants](images/haku-jade-tenants.png) | ![Automation](images/haku-jade-automation.png) |
+| Home                               | Apps                                     | Tenants                                  | Automation                                     |
+| ---------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------------- |
+| ![Home](images/haku-jade-home.png) | ![Fiori apps](images/haku-jade-apps.png) | ![Tenants](images/haku-jade-tenants.png) | ![Automation](images/haku-jade-automation.png) |
 
 ## Installation
 

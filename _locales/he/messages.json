@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "פתיחה"
+  },
+  "homeTab": {
+    "message": "בית"
+  },
+  "recentApps": {
+    "message": "יישומים אחרונים"
   }
 }

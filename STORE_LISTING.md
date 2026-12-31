@@ -30,7 +30,7 @@ SAP S/4HANA Cloud Public Edition을 위한 비공식 Chrome 확장 프로그램�
 
 Fiori에서 비즈니스 역할 설정과 사용자 정의 카탈로그 확장 게시를 자동화하고 API 주소를 복사할 수 있습니다.
 
-테넌트와 바로가기는 Chrome 동기화 저장소에 보관됩니다. 언어와 테마 설정은 현재 기기에 저장됩니다.
+테넌트와 바로가기는 Chrome 동기화 저장소에 보관됩니다. 언어와 테마 설정, 최근 실행한 바로가기의 앱 식별자 최대 3개는 현재 기기에만 저장됩니다.
 
 https://github.com/dongqdev/sap-public-cloud-helper
 https://blog.dongqdev.com/sap-public-cloud-helper/privacy.html

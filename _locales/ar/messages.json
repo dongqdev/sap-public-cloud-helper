@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "فتح"
+  },
+  "homeTab": {
+    "message": "الرئيسية"
+  },
+  "recentApps": {
+    "message": "التطبيقات الأخيرة"
   }
 }

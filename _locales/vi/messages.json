@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Mở"
+  },
+  "homeTab": {
+    "message": "Trang chủ"
+  },
+  "recentApps": {
+    "message": "Ứng dụng gần đây"
   }
 }

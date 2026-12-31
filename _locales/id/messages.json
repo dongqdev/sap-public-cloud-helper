@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Buka"
+  },
+  "homeTab": {
+    "message": "Beranda"
+  },
+  "recentApps": {
+    "message": "Aplikasi terbaru"
   }
 }

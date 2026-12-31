@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "उघडा"
+  },
+  "homeTab": {
+    "message": "होम"
+  },
+  "recentApps": {
+    "message": "अलीकडील अ‍ॅप्स"
   }
 }

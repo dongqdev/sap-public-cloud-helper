@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "Otvoriť"
+  },
+  "homeTab": {
+    "message": "Domov"
+  },
+  "recentApps": {
+    "message": "Nedávne aplikácie"
   }
 }

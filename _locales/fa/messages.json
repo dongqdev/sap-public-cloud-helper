@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "باز کردن"
+  },
+  "homeTab": {
+    "message": "خانه"
+  },
+  "recentApps": {
+    "message": "برنامه‌های اخیر"
   }
 }

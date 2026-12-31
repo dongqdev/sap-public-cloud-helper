@@ -926,5 +926,11 @@
   },
   "openView": {
     "message": "ክፈት"
+  },
+  "homeTab": {
+    "message": "መነሻ"
+  },
+  "recentApps": {
+    "message": "የቅርብ ጊዜ መተግበሪያዎች"
   }
 }
