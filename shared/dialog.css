@@ -1,0 +1,49 @@
+dialog.haku-dialog {
+  width: min(344px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  padding: 20px;
+  margin: auto;
+  border: var(--stroke) solid var(--line);
+  border-radius: 16px;
+  color: var(--text-main);
+  background: var(--surface);
+  box-shadow: 0 14px 40px #00193430;
+  font: inherit;
+}
+.haku-dialog::backdrop {
+  background: #071b334d;
+  backdrop-filter: blur(3px);
+}
+.haku-dialog strong {
+  color: var(--color-primary);
+  font-size: 14px;
+}
+.haku-dialog p {
+  margin: 12px 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.haku-dialog input {
+  width: 100%;
+  min-height: 36px;
+}
+.haku-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.haku-actions button {
+  min-width: 72px;
+  min-height: 34px;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.haku-actions button:not(.btn-primary) {
+  background: var(--surface-3);
+  color: var(--text-main);
+  border: var(--stroke) solid var(--line-strong);
+}

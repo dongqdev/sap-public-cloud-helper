@@ -153,7 +153,7 @@ function setupAppLibrary(onSaved) {
       const [list, groups] = await Promise.all([getAppShortcuts(), getAppGroups()]);
       if (group && !groups.includes(group)) return load();
       if (list.some((app) => app.hash === hash)) {
-        alert(t('duplicate'));
+        hakuNotice(t('duplicate'));
         return load();
       }
       const app = { name: selected.name, hash, group };

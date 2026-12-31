@@ -199,7 +199,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const num = e.currentTarget.dataset.num || '';
         const env = e.currentTarget.dataset.env || 'DEV';
 
-        if (confirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
+        if (await hakuConfirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
           const list = await getTenants();
           const idx = list.findIndex(
             (item) =>
@@ -329,13 +329,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
       if (!tabs || !tabs[0]) {
-        alert(t('noTab'));
+        hakuNotice(t('noTab'));
         return;
       }
 
       const activeTab = tabs[0];
       if (!fioriOrigin(activeTab.url)) {
-        alert(t('launchFirst'));
+        hakuNotice(t('launchFirst'));
         return;
       }
 
@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   async function openApp(hash, target = selectTargetTenant.value) {
-    if (target === 'CURRENT' && !activeOrigin) return alert(t('selectTenant'));
+    if (target === 'CURRENT' && !activeOrigin) return hakuNotice(t('selectTenant'));
     await rememberApp(hash);
     if (target === 'CURRENT') {
       chrome.tabs.update(activeTabObj.id, { url: activeOrigin + '/ui' + hash });
@@ -509,11 +509,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   document.getElementById('createFolder').onclick = async () => {
-    const name = prompt(t('groupName'))?.trim();
+    const name = (await hakuPrompt(t('groupName')))?.trim();
     if (!name) return;
-    if (name.length > 60) return alert(t('groupName') + ' (≤ 60)');
+    if (name.length > 60) return hakuNotice(t('groupName') + ' (≤ 60)');
     const current = await getAppGroups();
-    if (current.includes(name) || name === t('ungrouped')) return alert(t('duplicateGroup'));
+    if (current.includes(name) || name === t('ungrouped')) return hakuNotice(t('duplicateGroup'));
     if (!(await saveData({ sap_app_groups: [...current, name] }))) return;
     filter.value = '';
     await renderAppShortcutsTab();
@@ -745,7 +745,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     remove.innerHTML =
       '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8m0-8-8 8"/></svg>';
     remove.onclick = async () => {
-      if (!confirm(t('removeConfirm', app.name))) return;
+      if (!(await hakuConfirm(t('removeConfirm', app.name)))) return;
       const current = await getAppShortcuts();
       const next = current.filter((item) => item.hash !== app.hash);
       if (await saveData({ sap_app_shortcuts: next })) await renderAppShortcutsTab();
@@ -768,7 +768,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   capture.addEventListener('click', async () => {
     const list = await getAppShortcuts();
     if (list.some((app) => app.hash === intent)) return showStatus(t('duplicate'));
-    const name = prompt(t('appName'), activeTabObj.title || intent.slice(1))?.trim();
+    const name = (await hakuPrompt(t('appName'), activeTabObj.title || intent.slice(1)))?.trim();
     if (!name) return;
     list.push({ name, hash: intent });
     if (!(await saveData({ sap_app_shortcuts: list }))) return;
@@ -790,7 +790,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   async function performAppSearch() {
     const query = appSearchQueryInput.value.trim();
     if (!query) {
-      alert(t('enterSearch'));
+      hakuNotice(t('enterSearch'));
       appSearchQueryInput.focus();
       return;
     }
@@ -824,8 +824,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   if (btnDeleteCookies) {
-    btnDeleteCookies.addEventListener('click', () => {
-      if (confirm(t('clearCookies'))) {
+    btnDeleteCookies.addEventListener('click', async () => {
+      if (await hakuConfirm(t('clearCookies'))) {
         chrome.cookies.getAll({}, (cookies) => {
           const targetCookies = cookies.filter(
             (cookie) =>
