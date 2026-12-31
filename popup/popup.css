@@ -452,7 +452,6 @@ select {
   background: var(--frame);
 }
 
-
 #tenantMenu button[aria-pressed='true'] {
   background: var(--accent-soft);
   color: var(--accent-strong);
