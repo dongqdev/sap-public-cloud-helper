@@ -1117,6 +1117,13 @@
         keywords.push(tenantMatch[0].toUpperCase());
       }
 
+      // 회사명은 content.js가 별도 노드로 관리하므로 시스템 원문에 복사하지 않는다.
+      function systemText(element) {
+        const label = element.querySelector('#sap-helper-environment');
+        const text = element.innerText;
+        return label ? text.replace(label.innerText, '') : text;
+      }
+
       // 시스템 정보 획득 시도 (표준 셀렉터 -> Deep Search 순)
       let infoBar = document.querySelector(
         '.sapUshellSystemInfoBar, .sapUshellSysInfoBar, [id*="SystemInfoBar"], [id*="SysInfoBar"], [class*="SystemInfoBar"], [class*="SysInfoBar"]',
@@ -1129,7 +1136,7 @@
       if (infoBar) {
         // textBdi가 있으면 전체 innerText 대신 textBdi의 원래 값만 참고 (subTextBdi 혼입 방지)
         const textBdi = infoBar.querySelector('[id*="-text-bdi"]');
-        const rawText = textBdi ? textBdi.innerText : infoBar.innerText;
+        const rawText = systemText(textBdi || infoBar);
 
         if (rawText) {
           if (rawText.includes(user.email)) {
@@ -1166,13 +1173,13 @@
         const subTextBdi = infoBar.querySelector('[id*="-subText-bdi"]');
 
         if (textBdi && subTextBdi) {
-          if (textBdi.innerText !== sysInfo) {
+          if (systemText(textBdi) !== sysInfo) {
             textBdi.innerText = sysInfo;
           }
 
           // 기존 subTextBdi 값에서 클라이언트 정보(H3G/100 등)를 보존하고 그 뒤에 유저 정보를 추가
           let clientInfo = '';
-          const rawSubText = subTextBdi.innerText.trim();
+          const rawSubText = systemText(subTextBdi).trim();
           if (rawSubText.includes(user.email)) {
             clientInfo = rawSubText.split(' - ')[0];
           } else {
@@ -1180,7 +1187,7 @@
           }
 
           const subTextContent = `${clientInfo} - ${user.name} - ${user.email}`;
-          if (subTextBdi.innerText !== subTextContent) {
+          if (systemText(subTextBdi) !== subTextContent) {
             subTextBdi.innerText = subTextContent;
           }
 
@@ -1195,7 +1202,7 @@
             fallbackText.id = 'sap-helper-fallback-text';
             infoBar.appendChild(fallbackText);
           }
-          if (fallbackText.innerText !== fullText) {
+          if (systemText(fallbackText) !== fullText) {
             fallbackText.innerText = fullText;
           }
           ensureInfoTrigger(infoBar);
