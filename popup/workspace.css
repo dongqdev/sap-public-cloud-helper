@@ -485,6 +485,8 @@ body {
   align-items: flex-start;
 }
 #libraryDialog {
+  position: fixed;
+  z-index: 55;
   top: var(--header-height);
   height: calc(100% - var(--header-height));
   background: var(--surface);
