@@ -83,6 +83,9 @@ body {
   pointer-events: none;
 }
 .launch-context {
+  /* Keep the glass layer and its tenant menu above shortcut controls. */
+  position: relative;
+  z-index: 1;
   background: var(--frame);
   padding: var(--space-2) var(--space-4) var(--space-3);
   border-bottom: var(--stroke) solid var(--line);

@@ -151,7 +151,7 @@
   :root:not([data-palette='hc']) :is(#companyForm, #tabAutomation > .card) {
     padding: 14px;
   }
-  :root:not([data-palette='hc']) :is(#tenantMenu, #libraryDialog) {
+  :root:not([data-palette='hc']) #libraryDialog {
     background: color-mix(in srgb, var(--surface) 94%, transparent);
   }
   :root:not([data-palette='hc']) .nav-tab.active:not(.home-tab) {
