@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const companyTitle = document.getElementById('companyTitle');
   const openCompanyForm = document.getElementById('openCompanyForm');
   const tenantInputs = [...companyForm.querySelectorAll('input[data-env]')];
-  const expandedCompanies = new Set();
+  let expandedCompany = '';
   const tenantAliasInput = document.getElementById('tenantAlias');
   const btnAddTenant = document.getElementById('btnAddTenant');
   const tenantListContainer = document.getElementById('tenantList');
@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   async function renderTenantList() {
     const companies = groupTenants(await getTenants());
-    for (const name of expandedCompanies) if (!companies.has(name)) expandedCompanies.delete(name);
+    if (!companies.has(expandedCompany)) expandedCompany = '';
     setCompanyView(false);
     tenantListContainer.replaceChildren();
     tenantCountBadge.textContent = companies.size;
@@ -135,14 +135,17 @@ document.addEventListener('DOMContentLoaded', async () => {
       panel.className = 'company-tenants';
       panel.id = 'company-tenants-' + tenantListContainer.childElementCount;
       row.setAttribute('aria-controls', panel.id);
-      function setExpanded(open) {
-        panel.hidden = !open;
-        row.setAttribute('aria-expanded', String(open));
-        if (open) expandedCompanies.add(name);
-        else expandedCompanies.delete(name);
-      }
-      setExpanded(expandedCompanies.has(name));
-      row.onclick = () => setExpanded(panel.hidden);
+      panel.hidden = expandedCompany !== name;
+      row.setAttribute('aria-expanded', String(!panel.hidden));
+      row.onclick = () => {
+        expandedCompany = panel.hidden ? name : '';
+        for (const button of tenantListContainer.querySelectorAll('.company-row')) {
+          const open = button === row && expandedCompany === name;
+          button.setAttribute('aria-expanded', String(open));
+          document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+        }
+        row.scrollIntoView({ block: 'nearest' });
+      };
       tenantListContainer.append(row, panel);
       entries.forEach((tenant) => {
         const item = document.createElement('div');
@@ -254,7 +257,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       }
       if (!(await saveTenants([...list, ...pending]))) return;
-      expandedCompanies.add(alias);
+      expandedCompany = alias;
       await renderTenantList();
       const row = [...tenantListContainer.querySelectorAll('.company-row')].find(
         (button) => button.firstElementChild.textContent === alias,
@@ -469,12 +472,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     return span;
   }
 
+  let activeTenantOption;
   function selectTenant(option) {
     selectTargetTenant.value = option.value;
-    const name = option.closest('details')?.querySelector('.picker-name');
+    // Keep CURRENT navigation in the active tab while showing its registered identity.
+    const display = option.value === 'CURRENT' ? activeTenantOption || option : option;
+    const name = display.closest('details')?.querySelector('.picker-name');
     selectTargetTenant.replaceChildren();
     if (name) selectTargetTenant.append(name.cloneNode(true));
-    for (const node of option.childNodes) selectTargetTenant.append(node.cloneNode(true));
+    for (const node of display.childNodes) selectTargetTenant.append(node.cloneNode(true));
     for (const item of tenantMenu.querySelectorAll('.picker-option')) {
       item.setAttribute('aria-pressed', String(item === option));
     }
@@ -505,14 +511,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     const current = pickerOption(null);
     tenantMenu.replaceChildren(current);
     let selected = current;
+    activeTenantOption = null;
     for (const [company, entries] of groupTenants(tenants)) {
       const details = document.createElement('details');
+      details.name = 'target-tenant-company';
       const summary = document.createElement('summary');
       const count = entries.length + (document.documentElement.lang.startsWith('ko') ? '개' : '');
       summary.append(pickerLabel('picker-name', company), pickerLabel('picker-count', count));
       details.append(summary);
       for (const tenant of entries) {
         const option = pickerOption(tenant);
+        if (activeOrigin === 'https://my' + option.value + '.s4hana.cloud.sap') {
+          activeTenantOption = option;
+        }
         if (option.value === selectTargetTenant.value) selected = option;
         details.append(option);
       }
