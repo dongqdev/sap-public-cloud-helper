@@ -8,6 +8,52 @@
   function watchTenantEnvironment() {
     const match = location.origin.match(/^https:\/\/my(\d{6})\.s4hana\.cloud\.sap$/);
     if (!match || window !== window.top) return;
+    const icon = document.createElement('link');
+    const colors = new Map([
+      ['DEV', '#087941'],
+      ['CUST', '#1262ce'],
+      ['TEST', '#b35800'],
+      ['PROD', '#cf2536'],
+    ]);
+    // Keep the site's icons intact. UI5 may replace them after navigation.
+    const iconObserver = new MutationObserver(() => {
+      const icons = document.head.querySelectorAll('link[rel~="icon" i]');
+      if (icons[icons.length - 1] !== icon) document.head.append(icon);
+    });
+
+    function updateIcon(env) {
+      iconObserver.disconnect();
+      const restoring = icon.isConnected && !colors.has(env);
+      icon.remove();
+      // Chromium can retain the previous favicon after removing a link alone.
+      if (restoring && document.head) {
+        const original = document.head.querySelectorAll('link[rel~="icon" i]');
+        if (original.length) document.head.append(original[original.length - 1]);
+      }
+      if (!colors.has(env) || !document.head) return;
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = 32;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      ctx.fillStyle = colors.get(env);
+      ctx.roundRect(0, 0, 32, 32, 9);
+      ctx.fill();
+      ctx.fillStyle = 'white';
+      ctx.font = 'bold 24px Arial, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(env[0], 16, 25);
+      icon.rel = 'icon';
+      icon.type = 'image/png';
+      icon.href = canvas.toDataURL();
+      document.head.append(icon);
+      iconObserver.observe(document.head, {
+        childList: true,
+        attributes: true,
+        attributeFilter: ['rel', 'href'],
+        subtree: true,
+      });
+    }
+
     const label = document.createElement('bdi');
     label.id = 'sap-helper-environment';
     let timer;
@@ -68,6 +114,7 @@
       const tenant = Array.isArray(tenants)
         ? tenants.find((entry) => String(entry?.num) === match[1])
         : null;
+      updateIcon(tenant?.env);
       const alias = tenant?.alias?.trim();
       clearInterval(timer);
       observer.disconnect();
