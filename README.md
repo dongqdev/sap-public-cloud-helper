@@ -1,6 +1,6 @@
 # SAP PUBLIC CLOUD HELPER (Smart Automation Pilot Public Cloud Helper)
 
-> **Smart Automation Pilot Public Cloud Helper** is an unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension publishing macros, and session cookie cleanup, all from one popup.
+> **Smart Automation Pilot Public Cloud Helper** is an unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension automation, and session cookie cleanup, all from one popup.
 
 This project is not affiliated with or endorsed by SAP SE.
 
@@ -24,7 +24,7 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 - **One-click Launchpad jump**: open any registered tenant's Fiori Launchpad home directly.
 - **`-api` endpoint copy**: copy the dedicated `-api` address (`https://my400000-api.s4hana.cloud.sap/...`) used for OData and proxy binding to the clipboard in one click.
 
-### 2. Fiori UI5 automation macros
+### 2. Fiori UI5 automation
 
 - **Custom Catalog Extension automation**:
   - Enter a deployed application name (e.g. `ZUMRCO0030`) and it's expanded to the IAM App ID format (`YY1_ZUMRCO0030_UI5R`), then opens the matching maintenance page directly.
@@ -51,7 +51,7 @@ For UI changes, follow the [component guide](docs/design-system.md). Open [the l
 
 ## Screenshots
 
-|             Tenant registration and navigation              |          Fiori UI5 automation macro           |        Fiori app shortcut tiles         |
+|             Tenant registration and navigation              |             Fiori UI5 automation              |        Fiori app shortcut tiles         |
 | :---------------------------------------------------------: | :-------------------------------------------: | :-------------------------------------: |
 | ![Tenant registration and navigation](images/image%201.png) | ![Fiori UI5 automation](images/image%202.png) | ![Shortcut tiles](images/image%203.png) |
 

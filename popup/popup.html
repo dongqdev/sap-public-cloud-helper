@@ -16,7 +16,10 @@
     <header class="app-header">
       <div class="logo-area">
         <img src="../icons/helper-wide.png" alt="" class="app-logo" />
-        <h1 class="app-title">SAP Public Cloud Helper</h1>
+        <div class="brand-copy" dir="ltr">
+          <h1 class="app-title">SAP Public Cloud Helper</h1>
+          <span class="brand-description">Smart Automation Pilot</span>
+        </div>
       </div>
       <div class="header-actions">
         <button id="themeToggleBtn" class="icon-btn theme-toggle" type="button"></button>
@@ -250,15 +253,14 @@
         </form>
       </section>
 
-      <!-- Tab 3: Fiori 자동화 매크로 (fiori-automation-tool 이관) -->
+      <!-- Tab 3: Fiori 자동화 (fiori-automation-tool 이관) -->
       <section id="tabAutomation" class="tab-content">
         <div class="card">
           <div class="card-header">
-            <span class="card-title" data-i18n="macro">Fiori IAM / Catalog / Role 매크로</span>
+            <span class="card-title" data-i18n="macro">Fiori 자동화</span>
           </div>
           <p class="card-desc" data-i18n="macroHint">
-            현재 활성화된 S/4HANA Cloud Fiori 탭에서 IAM App 생성, Catalog 연동, Role 활성화를 자동
-            수행합니다.
+            현재 Fiori 탭에서 비즈니스 역할을 활성화하거나 카탈로그 확장을 게시합니다.
           </p>
 
           <div class="form-group">

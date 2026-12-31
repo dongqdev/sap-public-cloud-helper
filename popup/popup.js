@@ -33,12 +33,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // 1. Navigation Tabs Switcher
   navTabs.forEach((tab) => {
+    tab.setAttribute('aria-pressed', String(tab.classList.contains('active')));
     tab.addEventListener('click', () => {
-      navTabs.forEach((t) => t.classList.remove('active'));
+      navTabs.forEach((item) => {
+        item.classList.toggle('active', item === tab);
+        item.setAttribute('aria-pressed', String(item === tab));
+      });
       tabContents.forEach((c) => c.classList.remove('active'));
 
       document.querySelector('.content-container').scrollTop = 0;
-      tab.classList.add('active');
       const targetContent = document.getElementById(tab.dataset.tab);
       if (targetContent) targetContent.classList.add('active');
     });

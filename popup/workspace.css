@@ -1,10 +1,11 @@
 /* Action window: persistent brand and bottom navigation, one scroll area. */
 body {
+  --header-height: 60px;
   background: var(--surface);
 }
 .app-header {
-  height: 52px;
-  padding: 0 14px 0 17px;
+  height: var(--header-height);
+  padding: 0 var(--space-3) 0 var(--space-4);
   background: var(--frame);
 }
 .app-title {
@@ -16,33 +17,41 @@ body {
   height: auto;
 }
 .logo-area {
-  gap: 9px;
+  gap: var(--space-2);
 }
 .content-container {
   padding: 0;
   scrollbar-gutter: auto;
 }
 .tab-content:not(#tabAppShortcuts) {
-  padding: 16px 17px 20px;
+  padding: var(--space-4) var(--space-4) var(--space-6);
 }
 .nav-tabs {
   border: 0;
   border-top: var(--stroke) solid var(--line-strong);
-  padding: 5px 8px 6px;
-  gap: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 6px var(--space-2);
+  gap: var(--space-1);
 }
 .nav-tab {
   display: flex;
   flex-direction: column;
-  flex: 1 1 auto;
-  min-width: 60px;
+  min-width: 0;
   gap: 4px;
   padding: 5px 2px;
   border: 0;
   border-radius: 8px;
   font: 550 12px/1.25 var(--font-ui);
   letter-spacing: -0.015em;
-  min-height: 51px;
+  min-height: 52px;
+}
+.nav-tab span {
+  max-width: 100%;
+  text-wrap: balance;
+}
+.nav-tab:not(.active):hover {
+  color: var(--color-primary);
 }
 .nav-tab svg {
   width: 19px;
@@ -50,8 +59,12 @@ body {
 }
 .nav-tab.active {
   font-weight: 700;
-  color: var(--color-primary);
-  background: var(--color-accent);
+  color: var(--btn-primary-ink);
+  background: var(--btn-primary-bg);
+}
+.nav-tab.active:focus-visible {
+  outline-color: var(--btn-primary-ink);
+  outline-offset: -4px;
 }
 .app-footer:not([hidden]) {
   position: absolute;
@@ -70,7 +83,7 @@ body {
 }
 .launch-context {
   background: var(--frame);
-  padding: 0 16px 15px;
+  padding: var(--space-2) var(--space-4) var(--space-3);
   border-bottom: var(--stroke) solid var(--line);
 }
 .destination,
@@ -83,8 +96,8 @@ body {
   align-items: center;
 }
 .destination {
-  gap: 9px;
-  padding: 1px 0 11px;
+  gap: var(--space-2);
+  padding: 0 0 var(--space-2);
 }
 .destination > svg,
 .launch-search > svg,
@@ -102,8 +115,8 @@ body {
 #selectTargetTenant {
   background: transparent;
   padding: 2px 0;
-  min-height: 30px;
-  font-size: 13px;
+  min-height: 32px;
+  font-size: var(--type-body);
   border: none;
   gap: 10px;
 }
@@ -158,7 +171,7 @@ body {
   height: 14px;
 }
 .launch-heading {
-  padding: 15px 16px 8px;
+  padding: var(--space-3) var(--space-4) var(--space-1);
   gap: 3px;
   flex-wrap: wrap;
 }
@@ -438,8 +451,8 @@ body {
   align-items: flex-start;
 }
 #libraryDialog {
-  top: 52px;
-  height: calc(100% - 52px);
+  top: var(--header-height);
+  height: calc(100% - var(--header-height));
   background: var(--surface);
   border: none;
   padding: 16px;

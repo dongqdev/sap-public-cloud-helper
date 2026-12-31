@@ -312,7 +312,7 @@
       }
     }
 
-    // --- 사용자 정의 카탈로그 확장 (Custom Catalog Extension) 매크로 ---
+    // --- 사용자 정의 카탈로그 확장 (Custom Catalog Extension) 자동화 ---
     async processCatalogExtension() {
       const rawId = this.config.iam_id || '';
       if (!rawId) {
@@ -516,7 +516,7 @@
       }
     }
 
-    // --- 비즈니스 역할 유지보수 (Maintain Business Roles) 매크로 ---
+    // --- 비즈니스 역할 유지보수 (Maintain Business Roles) 자동화 ---
     async processBusinessRole() {
       const roleId = this.config.role_id;
       const roleTitle = this.config.role_desc || roleId;

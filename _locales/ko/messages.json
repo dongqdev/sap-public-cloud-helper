@@ -78,10 +78,10 @@
     "message": "등록된 SAP 테넌트 목록 (오름차순)"
   },
   "macro": {
-    "message": "Fiori IAM / Catalog / Role 매크로"
+    "message": "Fiori 자동화"
   },
   "macroHint": {
-    "message": "현재 활성화된 S/4HANA Cloud Fiori 탭에서 IAM App 생성, Catalog 연동, Role 활성화를 자동 수행합니다."
+    "message": "현재 Fiori 탭에서 비즈니스 역할을 활성화하거나 카탈로그 확장을 게시합니다."
   },
   "mode": {
     "message": "자동화 모드 선택"

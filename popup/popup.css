@@ -108,9 +108,6 @@ body {
   border-bottom-color: var(--color-primary);
   color: var(--color-primary);
 }
-.nav-tab:hover {
-  background: var(--button-secondary-hover);
-}
 .nav-tab:focus-visible {
   outline-offset: -2px;
 }
