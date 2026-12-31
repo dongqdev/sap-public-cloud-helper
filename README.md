@@ -6,6 +6,10 @@ This project is not affiliated with or endorsed by SAP SE.
 
 ---
 
+## Design system
+
+For UI changes, follow the [component guide](docs/design-system.md). Open [the local preview](docs/design-system.html) in a browser after cloning the repository. It uses the same CSS as the extension.
+
 ## Key Features
 
 - **Dynamic bookmarks**: save the current Fiori app from the popup, then open the same intent on any saved tenant. Record paths and parameters are omitted when capturing a tab.

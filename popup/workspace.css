@@ -64,7 +64,7 @@ body {
   padding: 9px 15px;
   max-width: 90%;
   width: max-content;
-  font-size: 12px;
+  font-size: var(--type-caption);
   border-radius: 8px;
   pointer-events: none;
 }
@@ -145,7 +145,7 @@ body {
   padding: 7px 9px;
   color: var(--btn-primary-ink);
   background: var(--btn-primary-bg);
-  font-size: 12px;
+  font-size: var(--type-caption);
   font-weight: 600;
   max-width: 48%;
 }
@@ -164,7 +164,7 @@ body {
 }
 .launch-heading h2 {
   margin-inline-end: auto;
-  font: 700 17px/1.35 var(--font-title);
+  font: 700 var(--type-section)/1.35 var(--font-title);
   letter-spacing: -0.035em;
 }
 .launch-heading button {
@@ -192,7 +192,7 @@ body {
   color: var(--ink-secondary);
 }
 .shortcut-list {
-  padding: 0 16px 12px;
+  padding: 0 var(--space-4) var(--space-3);
 }
 .shortcut-list details {
   border-bottom: var(--stroke) solid var(--line);
@@ -211,7 +211,7 @@ body {
 }
 .shortcut-list summary span {
   color: var(--ink-secondary);
-  font-size: 12px;
+  font-size: var(--type-caption);
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
@@ -241,7 +241,7 @@ body {
 .app-link {
   padding: 5px 3px;
   padding-inline-end: 30px;
-  min-height: 44px;
+  min-height: var(--control-lg);
   width: 100%;
   gap: 7px;
   border: 0;
@@ -350,7 +350,7 @@ body {
   padding-inline: 5px;
 }
 .tenant-url-preview {
-  font-size: 12px;
+  font-size: var(--type-caption);
 }
 #companyForm,
 #tabAutomation .card {
@@ -429,7 +429,7 @@ body {
   border: 0;
   min-height: 32px;
 }
-#activeTool .tool-line .btn {
+#appIds .tool-line .btn {
   color: var(--color-primary);
   background: var(--frame);
   border-color: transparent;
@@ -515,8 +515,7 @@ body {
 }
 
 :root:not([data-palette='hc']) .app-header {
-  background-image: var(--bevel);
-  box-shadow: inset 0 -1px var(--line);
+  border-bottom: var(--stroke) solid var(--line);
 }
 :root:not([data-palette='hc']) .nav-tabs {
   background-color: var(--frame);

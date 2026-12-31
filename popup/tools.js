@@ -68,8 +68,8 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
     if (cls) n.className = cls;
     return n;
   };
-  function action(text, handler) {
-    const btn = make('button', text, 'btn btn-outline btn-sm');
+  function action(text, handler, variant = 'btn-outline') {
+    const btn = make('button', text, 'btn btn-sm ' + variant);
     btn.onclick = handler;
     return btn;
   }
@@ -103,10 +103,14 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         code.title = name;
         const state = status === 'released' ? 'Cloud Released' : status;
         head.insertBefore(make('small', state, 'tool-state'), code.nextSibling);
-        const browser = action(t('openView'), () => {
-          const key = encodeURIComponent(name).replaceAll("'", '%27%27');
-          openApp("#CDSView-browse&/viewDetails/CDSVIEWS('" + key + "')");
-        });
+        const browser = action(
+          t('openView'),
+          () => {
+            const key = encodeURIComponent(name).replaceAll("'", '%27%27');
+            openApp("#CDSView-browse&/viewDetails/CDSVIEWS('" + key + "')");
+          },
+          'btn-quiet',
+        );
         browser.title = t('app5') + ' · ' + name;
         browser.setAttribute('aria-label', browser.title);
         head.append(browser);
@@ -231,8 +235,8 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         row.append(make('span', env, 'env-tag ' + env), make('span', label));
         row.append(
           current === tenant
-            ? make('span', t('activeTenant'), 'active-tenant')
-            : action(t('jump'), () => chrome.tabs.create({ url })),
+            ? make('span', t('activeTenant'), 'status-active')
+            : action(t('jump'), () => chrome.tabs.create({ url }), 'btn-quiet'),
         );
         list.append(row);
         share.add(new Option(env + ' · ' + label, url, false, tenant === current));

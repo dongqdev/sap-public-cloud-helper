@@ -1,4 +1,5 @@
 @import url('haku-desktop-colors.css');
+@import url('tokens.css');
 
 @font-face {
   font-family: 'Noto Sans KR';
@@ -8,46 +9,12 @@
   unicode-range: U+0000-024F, U+1100-11FF, U+3130-318F, U+AC00-D7AF, U+20A9;
 }
 
-/* Shared extension controls map to the public Haku palette roles. */
-:root {
-  --bg: var(--frame);
-  --bg-elevated: var(--surface);
-  --bg-sunken: var(--surface-3);
-  --border: var(--line);
-  --border-strong: var(--line-strong);
-  --text-main: var(--color-foreground);
-  --text-muted: var(--ink-secondary);
-  --accent: var(--color-primary);
-  --accent-strong: var(--color-primary);
-  --accent-soft: var(--color-accent);
-  --danger: var(--status-bad);
-  --danger-strong: var(--color-destructive);
-  --success: var(--status-good);
-  --warning: var(--status-warn);
-  --env-dev: var(--status-good);
-  --env-cust: var(--data);
-  --env-test: var(--status-warn);
-  --env-prod: var(--status-bad);
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --font-ui: 'Noto Sans KR', system-ui, sans-serif;
-  --font-title: var(--font-ui);
-  --font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace;
-  --stroke: 1px;
-  accent-color: var(--btn-primary-bg);
-  scrollbar-width: thin;
-  scrollbar-color: var(--line-strong) transparent;
-}
-:root[data-palette='hc'] {
-  --stroke: 2px;
-}
-
 * {
   box-sizing: border-box;
 }
 body {
   margin: 0;
-  font: 13px/1.45 var(--font-ui);
+  font: var(--type-body)/1.45 var(--font-ui);
   background: var(--frame);
   color: var(--color-foreground);
   overflow-wrap: anywhere;
@@ -68,7 +35,7 @@ button:disabled {
   cursor: not-allowed;
 }
 :focus-visible {
-  outline: 2px solid var(--color-primary);
+  outline: var(--focus-ring);
   outline-offset: 1px;
 }
 :where(input[type='text'], input[type='search'], select) {
@@ -76,7 +43,7 @@ button:disabled {
   background: var(--field-background);
   border: var(--stroke) solid var(--field-border);
   border-radius: var(--radius-sm);
-  min-height: 34px;
+  min-height: var(--control-md);
   padding: 6px 10px;
 }
 input::placeholder {
@@ -97,8 +64,8 @@ input::placeholder {
   gap: 6px;
   font-weight: 600;
   line-height: 1.35;
-  min-height: 34px;
-  padding: 6px 12px;
+  min-height: var(--control-md);
+  padding: 6px var(--space-3);
   overflow-wrap: anywhere;
 }
 .btn[hidden] {
@@ -125,8 +92,8 @@ input::placeholder {
 }
 .btn-sm {
   padding: 4px 9px;
-  min-height: 28px;
-  font-size: 12px;
+  min-height: var(--control-sm);
+  font-size: var(--type-caption);
 }
 .btn:disabled {
   opacity: 0.55;
@@ -148,6 +115,31 @@ input::placeholder {
 }
 :is(.btn-secondary, .btn-outline):hover:not(:disabled) {
   background: var(--button-secondary-hover);
+}
+.btn-quiet {
+  background: var(--frame);
+  color: var(--color-primary);
+}
+.btn-quiet:enabled:hover {
+  background: var(--color-accent);
+}
+.status-active {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  background: var(--status-good-bg);
+  color: var(--status-good);
+  padding: var(--space-1) var(--space-2);
+  border-radius: 99px;
+  font-size: var(--type-caption);
+  font-weight: 650;
+}
+.status-active::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
 }
 .btn-danger {
   color: var(--status-bad);
@@ -195,23 +187,10 @@ input::placeholder {
   }
 }
 
-/* Shared light direction and contact shadows for controls and inset fields. */
-:root {
-  --rim: rgb(255 255 255 / 0.68);
-  --shade: color-mix(in srgb, var(--text-main) 13%, transparent);
-  --bevel: linear-gradient(to bottom, rgb(255 255 255 / 0.08), transparent 52%, rgb(0 0 0 / 0.06));
-  --raised:
-    inset 0 1px var(--rim), inset 0 -1px var(--shade), 0 1px 1px var(--shade),
-    0 3px 6px -3px var(--shade);
-  --recessed: inset 0 2px 4px -2px var(--shade), 0 1px var(--rim);
-}
-:root[data-theme='dark'] {
-  --rim: rgb(255 255 255 / 0.13);
-  --shade: rgb(0 0 0 / 0.52);
-}
 :root:not([data-palette='hc'])
   :is(
-    .btn:not(.btn-danger),
+    .btn-primary,
+    .btn-accent,
     .sample,
     .nav-tab.active,
     .tool-switch [aria-pressed='true'],
