@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "ข้อผิดพลาด: ไม่ได้โหลดเฟรมเวิร์ก SAP UI5 ในหน้าต่างหลัก โปรดลองบนหน้าจอ Fiori"
+  },
+  "groups": {
+    "message": "กลุ่มแอป Fiori"
+  },
+  "groupName": {
+    "message": "ชื่อโฟลเดอร์"
+  },
+  "addGroup": {
+    "message": "สร้างโฟลเดอร์"
+  },
+  "ungrouped": {
+    "message": "ไม่ได้จัดกลุ่ม"
+  },
+  "deleteGroupConfirm": {
+    "message": "ลบ “$arg1$” หรือไม่ แอพจะย้ายไปยังรายการที่ไม่ได้จัดกลุ่ม",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "มีโฟลเดอร์ชื่อนี้อยู่แล้ว"
+  },
+  "group": {
+    "message": "โฟลเดอร์"
   }
 }

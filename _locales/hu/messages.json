@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Hiba: Az SAP UI5 keretrendszer nincs betöltve a főablakban. Kérjük, próbálja ki a Fiori képernyőn."
+  },
+  "groups": {
+    "message": "Fiori alkalmazáscsoportok"
+  },
+  "groupName": {
+    "message": "Mappa neve"
+  },
+  "addGroup": {
+    "message": "Mappa létrehozása"
+  },
+  "ungrouped": {
+    "message": "Csoportosítás nélkül"
+  },
+  "deleteGroupConfirm": {
+    "message": "Törli az „$arg1$” alkalmazást? Alkalmazásai átkerülnek a nem csoportosított listára.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Már létezik ilyen nevű mappa."
+  },
+  "group": {
+    "message": "Mappa"
   }
 }

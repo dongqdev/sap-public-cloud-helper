@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Fout: SAP UI5-framework is niet geladen in het hoofdvenster. Probeer het alstublieft op het Fiori-scherm."
+  },
+  "groups": {
+    "message": "Fiori app-groepen"
+  },
+  "groupName": {
+    "message": "Mapnaam"
+  },
+  "addGroup": {
+    "message": "Map maken"
+  },
+  "ungrouped": {
+    "message": "Niet-gegroepeerd"
+  },
+  "deleteGroupConfirm": {
+    "message": "“$arg1$” verwijderen? De apps worden naar de niet-gegroepeerde lijst verplaatst.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Er bestaat al een map met deze naam."
+  },
+  "group": {
+    "message": "Map"
   }
 }

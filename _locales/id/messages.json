@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Kesalahan: Kerangka kerja SAP UI5 tidak dimuat di jendela utama. Silakan mencobanya di layar Fiori."
+  },
+  "groups": {
+    "message": "Grup aplikasi Fiori"
+  },
+  "groupName": {
+    "message": "Nama folder"
+  },
+  "addGroup": {
+    "message": "Buat folder"
+  },
+  "ungrouped": {
+    "message": "Tidak dikelompokkan"
+  },
+  "deleteGroupConfirm": {
+    "message": "Hapus “$arg1$”? Aplikasinya akan dipindahkan ke daftar yang tidak dikelompokkan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Folder dengan nama ini sudah ada."
+  },
+  "group": {
+    "message": "Map"
   }
 }

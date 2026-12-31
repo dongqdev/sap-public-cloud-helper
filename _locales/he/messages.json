@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "שגיאה: מסגרת SAP UI5 אינה נטענת בחלון הראשי. אנא נסה זאת במסך פיורי."
+  },
+  "groups": {
+    "message": "קבוצות אפליקציות של פיורי"
+  },
+  "groupName": {
+    "message": "שם התיקיה"
+  },
+  "addGroup": {
+    "message": "צור תיקיה"
+  },
+  "ungrouped": {
+    "message": "לא מקובצים"
+  },
+  "deleteGroupConfirm": {
+    "message": "למחוק את \"$arg1$\"? האפליקציות שלה יעברו לרשימה הלא מקובצת.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "כבר קיימת תיקייה בשם זה."
+  },
+  "group": {
+    "message": "תיקיה"
   }
 }

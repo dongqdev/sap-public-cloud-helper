@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Virhe: SAP UI5 -kehystä ei ole ladattu pääikkunaan. Kokeile sitä Fiorin näytöllä."
+  },
+  "groups": {
+    "message": "Fiori-sovellusryhmät"
+  },
+  "groupName": {
+    "message": "Kansion nimi"
+  },
+  "addGroup": {
+    "message": "Luo kansio"
+  },
+  "ungrouped": {
+    "message": "Ryhmittelemätön"
+  },
+  "deleteGroupConfirm": {
+    "message": "Poistetaanko \"$arg1$\"? Sen sovellukset siirtyvät ryhmittämättömään luetteloon.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Tämänniminen kansio on jo olemassa."
+  },
+  "group": {
+    "message": "Kansio"
   }
 }

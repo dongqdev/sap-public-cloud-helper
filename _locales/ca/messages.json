@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Error: el framework SAP UI5 no es carrega a la finestra principal. Si us plau, proveu-ho a la pantalla de Fiori."
+  },
+  "groups": {
+    "message": "Grups d'aplicacions Fiori"
+  },
+  "groupName": {
+    "message": "Nom de la carpeta"
+  },
+  "addGroup": {
+    "message": "Crea una carpeta"
+  },
+  "ungrouped": {
+    "message": "Desagrupat"
+  },
+  "deleteGroupConfirm": {
+    "message": "Vols suprimir \"$arg1$\"? Les seves aplicacions es mouran a la llista desagrupada.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Ja existeix una carpeta amb aquest nom."
+  },
+  "group": {
+    "message": "Carpeta"
   }
 }

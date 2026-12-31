@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "त्रुटि: SAP UI5 फ्रेमवर्क मुख्य विंडो में लोड नहीं हुआ है। कृपया इसे फियोरी स्क्रीन पर आज़माएँ।"
+  },
+  "groups": {
+    "message": "फियोरी ऐप समूह"
+  },
+  "groupName": {
+    "message": "फ़ोल्डर का नाम"
+  },
+  "addGroup": {
+    "message": "फ़ोल्डर बनाएँ"
+  },
+  "ungrouped": {
+    "message": "असमूहीकृत"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" हटाएं? इसके ऐप्स अनग्रुप्ड सूची में चले जाएंगे।",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "इस नाम का एक फ़ोल्डर पहले से मौजूद है."
+  },
+  "group": {
+    "message": "फ़ोल्डर"
   }
 }

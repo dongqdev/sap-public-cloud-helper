@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Грешка: рамката SAP UI5 не е заредена в главния прозорец. Моля, опитайте го на екрана на Fiori."
+  },
+  "groups": {
+    "message": "Групи приложения Fiori"
+  },
+  "groupName": {
+    "message": "Име на папка"
+  },
+  "addGroup": {
+    "message": "Създаване на папка"
+  },
+  "ungrouped": {
+    "message": "Негрупиран"
+  },
+  "deleteGroupConfirm": {
+    "message": "Изтриване на „$arg1$“? Неговите приложения ще се преместят в негрупирания списък.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Папка с това име вече съществува."
+  },
+  "group": {
+    "message": "Папка"
   }
 }

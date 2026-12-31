@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Error: SAP UI5 framework ay hindi na-load sa pangunahing window. Pakisubukan ito sa screen ng Fiori."
+  },
+  "groups": {
+    "message": "Mga pangkat ng app ng Fiori"
+  },
+  "groupName": {
+    "message": "Pangalan ng folder"
+  },
+  "addGroup": {
+    "message": "Lumikha ng folder"
+  },
+  "ungrouped": {
+    "message": "Hindi nakapangkat"
+  },
+  "deleteGroupConfirm": {
+    "message": "Tanggalin ang \"$arg1$\"? Ang mga app nito ay lilipat sa hindi nakagrupong listahan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Mayroon nang folder na may ganitong pangalan."
+  },
+  "group": {
+    "message": "Folder"
   }
 }

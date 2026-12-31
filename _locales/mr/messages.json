@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "त्रुटी: SAP UI5 फ्रेमवर्क मुख्य विंडोमध्ये लोड केलेले नाही. कृपया फिओरी स्क्रीनवर वापरून पहा."
+  },
+  "groups": {
+    "message": "Fiori ॲप गट"
+  },
+  "groupName": {
+    "message": "फोल्डरचे नाव"
+  },
+  "addGroup": {
+    "message": "फोल्डर तयार करा"
+  },
+  "ungrouped": {
+    "message": "गटबद्ध न केलेले"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" हटवायचे? त्याचे ॲप्स गटबद्ध न केलेल्या सूचीमध्ये हलतील.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "या नावाचे फोल्डर आधीपासून अस्तित्वात आहे."
+  },
+  "group": {
+    "message": "फोल्डर"
   }
 }

@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "エラー：SAP UI5フレームワークがメインウィンドウからロードされていません。 Fiori画面でお試しください。"
+  },
+  "groups": {
+    "message": "Fiori アプリグループ"
+  },
+  "groupName": {
+    "message": "フォルダー名"
+  },
+  "addGroup": {
+    "message": "フォルダーを作成"
+  },
+  "ungrouped": {
+    "message": "未分類"
+  },
+  "deleteGroupConfirm": {
+    "message": "「$arg1$」を削除しますか？アプリは未分類に移動します。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "同名のフォルダーが既にあります。"
+  },
+  "group": {
+    "message": "フォルダー"
   }
 }

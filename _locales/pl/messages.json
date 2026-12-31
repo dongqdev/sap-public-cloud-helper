@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Błąd: Struktura SAP UI5 nie jest załadowana w oknie głównym. Spróbuj tego na ekranie Fiori."
+  },
+  "groups": {
+    "message": "Grupy aplikacji Fiori"
+  },
+  "groupName": {
+    "message": "Nazwa folderu"
+  },
+  "addGroup": {
+    "message": "Utwórz folder"
+  },
+  "ungrouped": {
+    "message": "Rozgrupowane"
+  },
+  "deleteGroupConfirm": {
+    "message": "Usunąć „$arg1$”? Jego aplikacje zostaną przeniesione na niezgrupowaną listę.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Folder o tej nazwie już istnieje."
+  },
+  "group": {
+    "message": "Falcówka"
   }
 }

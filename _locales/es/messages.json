@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Error: el marco SAP UI5 no está cargado en la ventana principal. Pruébelo en la pantalla de Fiori."
+  },
+  "groups": {
+    "message": "Grupos de aplicaciones de Fiori"
+  },
+  "groupName": {
+    "message": "Nombre de la carpeta"
+  },
+  "addGroup": {
+    "message": "Crear carpeta"
+  },
+  "ungrouped": {
+    "message": "Desagrupados"
+  },
+  "deleteGroupConfirm": {
+    "message": "¿Eliminar “$arg1$”? Sus aplicaciones se moverán a la lista desagrupada.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Ya existe una carpeta con este nombre."
+  },
+  "group": {
+    "message": "Carpeta"
   }
 }

@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Feil: SAP UI5-rammeverket er ikke lastet inn i hovedvinduet. Prøv det på Fiori-skjermen."
+  },
+  "groups": {
+    "message": "Fiori-appgrupper"
+  },
+  "groupName": {
+    "message": "Mappenavn"
+  },
+  "addGroup": {
+    "message": "Opprett mappe"
+  },
+  "ungrouped": {
+    "message": "Ugruppert"
+  },
+  "deleteGroupConfirm": {
+    "message": "Vil du slette \"$arg1$\"? Appene deres flyttes til den ugrupperte listen.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "En mappe med dette navnet finnes allerede."
+  },
+  "group": {
+    "message": "Mappe"
   }
 }

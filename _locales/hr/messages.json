@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Pogreška: okvir SAP UI5 nije učitan u glavnom prozoru. Pokušajte na zaslonu Fiori."
+  },
+  "groups": {
+    "message": "Grupe aplikacija Fiori"
+  },
+  "groupName": {
+    "message": "Naziv mape"
+  },
+  "addGroup": {
+    "message": "Stvori mapu"
+  },
+  "ungrouped": {
+    "message": "Negrupirano"
+  },
+  "deleteGroupConfirm": {
+    "message": "Izbrisati “$arg1$”? Njegove će se aplikacije premjestiti na negrupirani popis.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Mapa s ovim nazivom već postoji."
+  },
+  "group": {
+    "message": "Mapa"
   }
 }

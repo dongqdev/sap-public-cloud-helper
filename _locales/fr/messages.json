@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Erreur : le framework SAP UI5 n'est pas chargé dans la fenêtre principale. Veuillez l'essayer sur l'écran Fiori."
+  },
+  "groups": {
+    "message": "Groupes d'applications Fiori"
+  },
+  "groupName": {
+    "message": "Nom du dossier"
+  },
+  "addGroup": {
+    "message": "Créer un dossier"
+  },
+  "ungrouped": {
+    "message": "Non groupé"
+  },
+  "deleteGroupConfirm": {
+    "message": "Supprimer « $arg1$ » ? Ses applications seront déplacées vers la liste non groupée.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Un dossier portant ce nom existe déjà."
+  },
+  "group": {
+    "message": "Dossier"
   }
 }

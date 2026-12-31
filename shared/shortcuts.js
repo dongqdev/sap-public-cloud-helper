@@ -25,6 +25,11 @@ function appIntent(value) {
   return /^#[\w.]+-[\w.-]+$/.test(intent) && !/^#Shell-/i.test(intent) ? intent : '';
 }
 
+async function getAppGroups() {
+  const { sap_app_groups } = await chrome.storage.sync.get('sap_app_groups');
+  return sap_app_groups || [];
+}
+
 async function getAppShortcuts() {
   const { sap_app_shortcuts } = await chrome.storage.sync.get('sap_app_shortcuts');
   const defaults = defaultShortcuts();

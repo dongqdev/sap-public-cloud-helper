@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Napaka: ogrodje SAP UI5 ni naloženo v glavnem oknu. Poskusite na zaslonu Fiori."
+  },
+  "groups": {
+    "message": "Skupine aplikacij Fiori"
+  },
+  "groupName": {
+    "message": "Ime mape"
+  },
+  "addGroup": {
+    "message": "Ustvari mapo"
+  },
+  "ungrouped": {
+    "message": "Nezdruženo"
+  },
+  "deleteGroupConfirm": {
+    "message": "Izbrisati »$arg1$«? Njegove aplikacije se bodo premaknile na nezdružen seznam.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Mapa s tem imenom že obstaja."
+  },
+  "group": {
+    "message": "Mapa"
   }
 }

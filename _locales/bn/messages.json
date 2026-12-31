@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "ত্রুটি: SAP UI5 ফ্রেমওয়ার্ক প্রধান উইন্ডোতে লোড হয় না। Fiori পর্দায় এটি চেষ্টা করুন."
+  },
+  "groups": {
+    "message": "ফিওরি অ্যাপ গ্রুপ"
+  },
+  "groupName": {
+    "message": "ফোল্ডারের নাম"
+  },
+  "addGroup": {
+    "message": "ফোল্ডার তৈরি করুন"
+  },
+  "ungrouped": {
+    "message": "গোষ্ঠীভুক্ত নয়"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" মুছবেন? এর অ্যাপগুলো গ্রুপবিহীন তালিকায় চলে যাবে।",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "এই নামের একটি ফোল্ডার ইতিমধ্যেই বিদ্যমান৷"
+  },
+  "group": {
+    "message": "ফোল্ডার"
   }
 }

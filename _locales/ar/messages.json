@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "خطأ: لم يتم تحميل إطار عمل SAP UI5 في النافذة الرئيسية. يرجى تجربته على شاشة Fiori."
+  },
+  "groups": {
+    "message": "مجموعات تطبيقات فيوري"
+  },
+  "groupName": {
+    "message": "اسم المجلد"
+  },
+  "addGroup": {
+    "message": "إنشاء مجلد"
+  },
+  "ungrouped": {
+    "message": "غير مجمعة"
+  },
+  "deleteGroupConfirm": {
+    "message": "هل تريد حذف \"$arg1$\"؟ ستنتقل تطبيقاته إلى القائمة غير المجمعة.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "يوجد مجلد بهذا الاسم بالفعل."
+  },
+  "group": {
+    "message": "مجلد"
   }
 }

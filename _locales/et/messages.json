@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Viga: SAP UI5 raamistikku ei laadita peaaknas. Proovige seda Fiori ekraanil."
+  },
+  "groups": {
+    "message": "Fiori rakenduste rühmad"
+  },
+  "groupName": {
+    "message": "Kausta nimi"
+  },
+  "addGroup": {
+    "message": "Loo kaust"
+  },
+  "ungrouped": {
+    "message": "Grupeerimata"
+  },
+  "deleteGroupConfirm": {
+    "message": "Kas kustutada \"$arg1$\"? Selle rakendused liiguvad rühmitamata loendisse.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Selle nimega kaust on juba olemas."
+  },
+  "group": {
+    "message": "Kaust"
   }
 }

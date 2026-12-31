@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "오류: SAP UI5 프레임워크가 메인 윈도우에서 로드되지 않았습니다. Fiori 화면에서 시도해 주세요."
+  },
+  "groups": {
+    "message": "Fiori 앱 그룹"
+  },
+  "groupName": {
+    "message": "폴더 이름"
+  },
+  "addGroup": {
+    "message": "폴더 만들기"
+  },
+  "ungrouped": {
+    "message": "미분류"
+  },
+  "deleteGroupConfirm": {
+    "message": "‘$arg1$’ 폴더를 삭제할까요? 폴더 안의 앱은 미분류로 이동합니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "같은 이름의 폴더가 이미 있습니다."
+  },
+  "group": {
+    "message": "폴더"
   }
 }

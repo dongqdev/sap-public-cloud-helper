@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Chyba: Rámec SAP UI5 není načten v hlavním okně. Zkuste to na obrazovce Fiori."
+  },
+  "groups": {
+    "message": "skupiny aplikací Fiori"
+  },
+  "groupName": {
+    "message": "Název složky"
+  },
+  "addGroup": {
+    "message": "Vytvořit složku"
+  },
+  "ungrouped": {
+    "message": "Neseskupeno"
+  },
+  "deleteGroupConfirm": {
+    "message": "Smazat „$arg1$“? Jeho aplikace se přesunou do neseskupeného seznamu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Složka s tímto názvem již existuje."
+  },
+  "group": {
+    "message": "Složka"
   }
 }

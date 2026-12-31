@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "錯誤：SAP UI5 框架未載入到主視窗。請在 Fiori 螢幕上嘗試。"
+  },
+  "groups": {
+    "message": "Fiori 應用程式群組"
+  },
+  "groupName": {
+    "message": "資料夾名稱"
+  },
+  "addGroup": {
+    "message": "新增資料夾"
+  },
+  "ungrouped": {
+    "message": "未分類"
+  },
+  "deleteGroupConfirm": {
+    "message": "刪除「$arg1$」嗎？其中的應用程式會移至未分類。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "已有同名資料夾。"
+  },
+  "group": {
+    "message": "資料夾"
   }
 }

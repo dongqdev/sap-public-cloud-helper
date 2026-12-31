@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Lỗi: Khung SAP UI5 không được tải trong cửa sổ chính. Hãy thử trên màn hình Fiori."
+  },
+  "groups": {
+    "message": "Nhóm ứng dụng Fiori"
+  },
+  "groupName": {
+    "message": "Tên thư mục"
+  },
+  "addGroup": {
+    "message": "Tạo thư mục"
+  },
+  "ungrouped": {
+    "message": "Đã tách nhóm"
+  },
+  "deleteGroupConfirm": {
+    "message": "Xóa “$arg1$”? Các ứng dụng của nó sẽ chuyển sang danh sách chưa được nhóm.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Một thư mục có tên này đã tồn tại."
+  },
+  "group": {
+    "message": "Thư mục"
   }
 }

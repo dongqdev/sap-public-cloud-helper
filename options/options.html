@@ -181,6 +181,22 @@
         </table>
       </section>
 
+      <section class="card">
+        <h2 data-i18n="groups">Fiori 앱 그룹</h2>
+        <form id="groupForm" class="form-row group-form">
+          <input
+            id="groupNameInput"
+            type="text"
+            maxlength="60"
+            required
+            data-i18n-placeholder="groupName"
+            placeholder="폴더 이름"
+          />
+          <button id="btnAddGroup" class="btn btn-primary" data-i18n="addGroup">폴더 추가</button>
+        </form>
+        <ul id="appGroupList"></ul>
+      </section>
+
       <!-- Fiori App Shortcuts Section -->
       <section class="card">
         <div class="table-header">
@@ -219,6 +235,7 @@
             placeholder="#BusinessUserRole-maintainNew"
             style="flex: 1.5; padding: 8px; border: 1px solid var(--border); border-radius: 6px"
           />
+          <select id="appGroupInput" data-i18n-title="group" title="폴더"></select>
           <button id="btnAddAppShortcut" class="btn btn-primary" data-i18n="add">추가하기</button>
           <button id="cancelEdit" class="btn btn-secondary" hidden data-i18n="cancel">취소</button>
         </div>
@@ -228,6 +245,7 @@
             <tr>
               <th data-i18n="appName">앱 명칭</th>
               <th data-i18n="hash"># 라우팅 해시 주소</th>
+              <th data-i18n="group">폴더</th>
               <th data-i18n="actions">작업</th>
             </tr>
           </thead>

@@ -15,6 +15,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // App Shortcut Elements
   const appShortcutTableBody = document.getElementById('appShortcutTableBody');
+  const appGroupInput = document.getElementById('appGroupInput');
+  const groupNameInput = document.getElementById('groupNameInput');
+  const appGroupList = document.getElementById('appGroupList');
   const appNameInput = document.getElementById('appNameInput');
   const appHashInput = document.getElementById('appHashInput');
   const btnAddAppShortcut = document.getElementById('btnAddAppShortcut');
@@ -106,6 +109,51 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
+  function fillGroupSelect(select, groups, selected) {
+    select.replaceChildren(new Option(t('ungrouped'), ''));
+    for (const group of groups) select.add(new Option(group, group));
+    select.value = groups.includes(selected) ? selected : '';
+  }
+
+  document.getElementById('groupForm').addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const name = groupNameInput.value.trim();
+    if (!name) return alert(t('groupName'));
+    const groups = await getAppGroups();
+    if (groups.includes(name)) return alert(t('duplicateGroup'));
+    if (!(await saveData({ sap_app_groups: [...groups, name] }))) return;
+    groupNameInput.value = '';
+    await renderAppShortcutTable();
+  });
+
+  async function deleteGroup(group) {
+    if (!confirm(t('deleteGroupConfirm', group))) return;
+    const [groups, apps] = await Promise.all([getAppGroups(), getAppShortcuts()]);
+    for (const app of apps) {
+      if (app.group === group) app.group = '';
+    }
+    const changes = {
+      sap_app_groups: groups.filter((name) => name !== group),
+      sap_app_shortcuts: apps,
+    };
+    if (await saveData(changes)) await renderAppShortcutTable();
+  }
+
+  function renderGroups(groups) {
+    appGroupList.replaceChildren();
+    for (const group of groups) {
+      const li = document.createElement('li');
+      const remove = document.createElement('button');
+      remove.className = 'btn btn-danger btn-sm btn-delete-group';
+      remove.textContent = t('remove');
+      remove.setAttribute('aria-label', t('remove') + ' ' + group);
+      remove.onclick = () => deleteGroup(group);
+      li.append(group, remove);
+      appGroupList.append(li);
+    }
+    fillGroupSelect(appGroupInput, groups, appGroupInput.value);
+  }
+
   // Edit and share shortcuts without changing tenant settings.
   let editing = null;
   const cancelEdit = document.getElementById('cancelEdit');
@@ -114,18 +162,44 @@ document.addEventListener('DOMContentLoaded', async () => {
     editing = null;
     appNameInput.value = '';
     appHashInput.value = '';
+    appGroupInput.value = '';
     cancelEdit.hidden = true;
     btnAddAppShortcut.textContent = t('add');
   }
   cancelEdit.addEventListener('click', endEdit);
 
   async function renderAppShortcutTable() {
+    const [groups, list] = await Promise.all([getAppGroups(), getAppShortcuts()]);
+    renderGroups(groups);
     appShortcutTableBody.replaceChildren();
-    const list = await getAppShortcuts();
     for (const item of list) {
       const tr = document.createElement('tr');
       tr.insertCell().textContent = item.name;
       tr.insertCell().textContent = item.hash;
+      const select = document.createElement('select');
+      select.className = 'app-group-select';
+      select.setAttribute('aria-label', t('group') + ' · ' + item.name);
+      fillGroupSelect(select, groups, item.group);
+      select.onchange = async () => {
+        const group = select.value;
+        select.disabled = true;
+        await navigator.locks.request('sap-app-assignment', async () => {
+          const current = await getAppShortcuts();
+          const app = current.find((entry) => entry.hash === item.hash);
+          if (!app || (group && !(await getAppGroups()).includes(group))) {
+            await renderAppShortcutTable();
+            return;
+          }
+          app.group = group;
+          if (await saveData({ sap_app_shortcuts: current })) {
+            item.group = group;
+            if (editing === item.hash) appGroupInput.value = group;
+          }
+          select.value = item.group || '';
+        });
+        select.disabled = false;
+      };
+      tr.insertCell().append(select);
       const actions = tr.insertCell();
       const edit = document.createElement('button');
       edit.className = 'btn btn-secondary btn-sm';
@@ -134,6 +208,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         editing = item.hash;
         appNameInput.value = item.name;
         appHashInput.value = item.hash;
+        appGroupInput.value = item.group || '';
         cancelEdit.hidden = false;
         btnAddAppShortcut.textContent = t('save');
         appNameInput.focus();
@@ -162,7 +237,14 @@ document.addEventListener('DOMContentLoaded', async () => {
     const list = await getAppShortcuts();
     const index = list.findIndex((app) => app.hash === editing);
     if (list.some((app, i) => app.hash === hash && i !== index)) return alert(t('duplicate'));
-    const item = { name, hash };
+    const item = { name, hash, group: appGroupInput.value };
+    if (item.group && !(await getAppGroups()).includes(item.group)) {
+      await renderAppShortcutTable();
+      return;
+    }
+    if (list[index]?.defaultName && list[index].name === name && hash === editing) {
+      item.defaultName = true;
+    }
     if (index < 0) list.push(item);
     else list[index] = item;
     if (!(await saveData({ sap_app_shortcuts: list }))) return;
@@ -172,7 +254,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   btnResetAppShortcuts.addEventListener('click', async () => {
     if (!confirm(t('resetConfirm'))) return;
-    if (!(await saveData({ sap_app_shortcuts: defaultShortcuts() }))) return;
+    const previous = new Map((await getAppShortcuts()).map((app) => [app.hash, app.group]));
+    const defaults = defaultShortcuts().map((app) => ({
+      ...app,
+      group: previous.get(app.hash) || '',
+    }));
+    if (!(await saveData({ sap_app_shortcuts: defaults }))) return;
     endEdit();
     renderAppShortcutTable();
   });
@@ -180,7 +267,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   async function exportData(scope) {
     const data = {};
     if (scope !== 'apps') data.sap_tenants = await getTenants();
-    if (scope !== 'tenants') data.sap_app_shortcuts = await getAppShortcuts();
+    if (scope !== 'tenants') {
+      data.sap_app_groups = await getAppGroups();
+      data.sap_app_shortcuts = (await getAppShortcuts()).map((app) => ({
+        ...app,
+        group: app.group || '',
+      }));
+    }
     const link = document.createElement('a');
     link.href =
       'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(data, null, 2));
@@ -196,10 +289,24 @@ document.addEventListener('DOMContentLoaded', async () => {
     const input = Array.isArray(raw) ? { sap_tenants: raw } : raw;
     const tenants = input.sap_tenants ?? [];
     const apps = input.sap_app_shortcuts ?? [];
-    if (!Array.isArray(tenants) || !Array.isArray(apps) || !(tenants.length + apps.length)) {
+    const groups = input.sap_app_groups === undefined ? [] : input.sap_app_groups;
+    if (
+      !Array.isArray(tenants) ||
+      !Array.isArray(apps) ||
+      !Array.isArray(groups) ||
+      !(tenants.length + apps.length + groups.length)
+    ) {
       throw new Error('Empty or malformed backup');
     }
+    const groupNames = new Set();
+    for (const name of groups) {
+      if (typeof name !== 'string' || !name.trim() || name.length > groupNameInput.maxLength) {
+        throw new Error('Group');
+      }
+      groupNames.add(name.trim());
+    }
     return {
+      groups: groupNames,
       tenants: tenants.map((item) => {
         const num = String(item.num).replace(/^my/i, '');
         const env = item.env === 'PRD' ? 'PROD' : item.env || 'DEV';
@@ -214,10 +321,16 @@ document.addEventListener('DOMContentLoaded', async () => {
       apps: apps.map((item) => {
         const hash = appIntent(item.hash);
         if (!hash) throw new Error('Intent');
+        if (item.group !== undefined && item.group !== '') {
+          if (typeof item.group !== 'string' || !groupNames.has(item.group)) {
+            throw new Error('Unknown group');
+          }
+        }
         return {
           hash,
           name: item.name?.trim() || hash.slice(1),
           defaultName: item.defaultName === true,
+          group: item.group,
         };
       }),
     };
@@ -233,7 +346,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     } catch {
       return alert(t('invalidFile'));
     }
-    const { tenants, apps } = parsed;
+    const { tenants, apps, groups } = parsed;
     if (!confirm(t('confirmImport', String(tenants.length), String(apps.length)))) return;
     const changes = {};
     if (tenants.length) {
@@ -241,9 +354,16 @@ document.addEventListener('DOMContentLoaded', async () => {
       for (const tenant of tenants) merged.set(tenant.num, tenant);
       changes.sap_tenants = [...merged.values()];
     }
+    if (groups.size) {
+      changes.sap_app_groups = [...new Set([...(await getAppGroups()), ...groups])];
+    }
     if (apps.length) {
       const merged = new Map((await getAppShortcuts()).map((item) => [item.hash, item]));
-      for (const app of apps) merged.set(app.hash, app);
+      for (const app of apps) {
+        // Backups created before folders existed omit group entirely.
+        app.group ??= merged.get(app.hash)?.group || '';
+        merged.set(app.hash, app);
+      }
       changes.sap_app_shortcuts = [...merged.values()];
     }
     if (!(await saveData(changes))) return;
