@@ -181,8 +181,7 @@
         ><a href="https://github.com/dongqdev/sap-public-cloud-helper">GitHub ↗</a>
       </nav>
       <aside>
-        스토어에는 SAP Public Cloud Helper로 표시될 수 있습니다.<br />아래 기능과 화면은 GitHub 최신
-        버전 기준입니다.
+        스토어에는 SAP Public Cloud Helper로 표시될 수 있습니다.<br />아래는 예시 데이터를 사용한 1.1.0 화면입니다.
       </aside>
       <nav aria-label="화면 미리보기">
         <button aria-pressed="true" data-id="home">홈</button>
@@ -204,9 +203,9 @@
     const descriptions = {
       home: document.querySelector('#hint').textContent,
       apps: '자주 쓰는 앱을 업무별 폴더에 모으고, 바로가기 검색으로 빠르게 찾으세요.',
-      tenants: '회사별로 등록한 DEV, CUST, TEST, PROD 중 이동할 환경을 선택하세요.',
-      automation: 'Fiori 화면에서 반복하는 작업을 자동화하세요.',
-      tools: 'CDS 뷰를 검색하고 뷰 브라우저에서 확인하세요.',
+      tenants: '회사별로 등록한 환경을 선택하세요. 탭 아이콘의 D, C, T, P로 환경을 구분할 수 있습니다.',
+      automation: '회사와 환경을 확인한 뒤 비즈니스 역할 유지보수나 사용자 정의 카탈로그 확장을 실행하세요.',
+      tools: '앱 ID로 비즈니스 카탈로그를 찾거나, CDS 뷰를 검색해 뷰 브라우저에서 여세요.',
     };
     const preview = document.querySelector('#screen');
     document.querySelectorAll('button').forEach(
