@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Un ID de chiriaș este repetat sau deja înregistrat."
+  },
+  "library": {
+    "message": "Biblioteca de aplicații"
+  },
+  "libraryTitle": {
+    "message": "Găsiți aplicații Fiori"
+  },
+  "libraryQuery": {
+    "message": "Căutați după numele aplicației sau ID-ul aplicației"
+  },
+  "libraryLoading": {
+    "message": "Se încarcă biblioteca de aplicații SAP..."
+  },
+  "libraryError": {
+    "message": "Nu s-a putut încărca biblioteca de aplicații SAP."
+  },
+  "libraryRetry": {
+    "message": "Reîncercați"
+  },
+  "libraryCached": {
+    "message": "Se afișează datele din cache."
+  },
+  "libraryAdded": {
+    "message": "Adăugat"
+  },
+  "libraryResults": {
+    "message": "Rezultate"
+  },
+  "libraryRoutes": {
+    "message": "Opțiuni de lansare"
+  },
+  "libraryChoose": {
+    "message": "Selectați o opțiune de lansare"
+  },
+  "libraryHint": {
+    "message": "Potriviți partea de după # în adresa URL Fiori."
+  },
+  "librarySave": {
+    "message": "Adăugați în dosar"
+  },
+  "libraryMore": {
+    "message": "Arată mai multe"
+  },
+  "libraryAccess": {
+    "message": "Disponibilitatea depinde de chiriaș și de permisiuni."
+  },
+  "libraryMissing": {
+    "message": "Nicio opțiune de lansare"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "テナントIDが重複しているか、すでに登録されています。"
+  },
+  "library": {
+    "message": "アプリ一覧"
+  },
+  "libraryTitle": {
+    "message": "Fiori アプリを検索"
+  },
+  "libraryQuery": {
+    "message": "アプリ名またはアプリ ID で検索"
+  },
+  "libraryLoading": {
+    "message": "SAP アプリ一覧を取得中…"
+  },
+  "libraryError": {
+    "message": "SAP アプリ一覧を取得できませんでした。"
+  },
+  "libraryRetry": {
+    "message": "再試行"
+  },
+  "libraryCached": {
+    "message": "保存済みの一覧を表示しています。"
+  },
+  "libraryAdded": {
+    "message": "追加済み"
+  },
+  "libraryResults": {
+    "message": "検索結果"
+  },
+  "libraryRoutes": {
+    "message": "起動先"
+  },
+  "libraryChoose": {
+    "message": "起動先を選択"
+  },
+  "libraryHint": {
+    "message": "Fiori URL の # 以降と一致する項目を選択してください。"
+  },
+  "librarySave": {
+    "message": "フォルダーに追加"
+  },
+  "libraryMore": {
+    "message": "さらに表示"
+  },
+  "libraryAccess": {
+    "message": "利用可否はテナントと権限によって異なります。"
+  },
+  "libraryMissing": {
+    "message": "起動先なし"
   }
 }

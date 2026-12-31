@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Un ID tenant è ripetuto o già registrato."
+  },
+  "library": {
+    "message": "Libreria di app"
+  },
+  "libraryTitle": {
+    "message": "Trova le app Fiori"
+  },
+  "libraryQuery": {
+    "message": "Cerca per nome app o ID app"
+  },
+  "libraryLoading": {
+    "message": "Caricamento della libreria dell'app SAP…"
+  },
+  "libraryError": {
+    "message": "Impossibile caricare la libreria dell'app SAP."
+  },
+  "libraryRetry": {
+    "message": "Riprova"
+  },
+  "libraryCached": {
+    "message": "Visualizzazione dei dati memorizzati nella cache."
+  },
+  "libraryAdded": {
+    "message": "Aggiunto"
+  },
+  "libraryResults": {
+    "message": "Risultati"
+  },
+  "libraryRoutes": {
+    "message": "Opzioni di avvio"
+  },
+  "libraryChoose": {
+    "message": "Seleziona un'opzione di lancio"
+  },
+  "libraryHint": {
+    "message": "Abbina la parte dopo # nel tuo URL Fiori."
+  },
+  "librarySave": {
+    "message": "Aggiungi alla cartella"
+  },
+  "libraryMore": {
+    "message": "Mostra di più"
+  },
+  "libraryAccess": {
+    "message": "La disponibilità dipende dal tenant e dalle autorizzazioni."
+  },
+  "libraryMissing": {
+    "message": "Nessuna opzione di lancio"
   }
 }

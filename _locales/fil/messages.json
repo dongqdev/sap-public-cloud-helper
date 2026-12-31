@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Ang isang tenant ID ay paulit-ulit o nakarehistro na."
+  },
+  "library": {
+    "message": "App library"
+  },
+  "libraryTitle": {
+    "message": "Maghanap ng mga Fiori app"
+  },
+  "libraryQuery": {
+    "message": "Maghanap ayon sa pangalan ng app o App ID"
+  },
+  "libraryLoading": {
+    "message": "Nilo-load ang library ng SAP app…"
+  },
+  "libraryError": {
+    "message": "Hindi ma-load ang library ng SAP app."
+  },
+  "libraryRetry": {
+    "message": "Subukan muli"
+  },
+  "libraryCached": {
+    "message": "Ipinapakita ang naka-cache na data."
+  },
+  "libraryAdded": {
+    "message": "Idinagdag"
+  },
+  "libraryResults": {
+    "message": "Mga resulta"
+  },
+  "libraryRoutes": {
+    "message": "Mga pagpipilian sa paglunsad"
+  },
+  "libraryChoose": {
+    "message": "Pumili ng opsyon sa paglunsad"
+  },
+  "libraryHint": {
+    "message": "Itugma ang bahagi pagkatapos ng # sa iyong Fiori URL."
+  },
+  "librarySave": {
+    "message": "Idagdag sa folder"
+  },
+  "libraryMore": {
+    "message": "Magpakita ng higit pa"
+  },
+  "libraryAccess": {
+    "message": "Ang kakayahang magamit ay depende sa iyong nangungupahan at mga pahintulot."
+  },
+  "libraryMissing": {
+    "message": "Walang opsyon sa paglunsad"
   }
 }

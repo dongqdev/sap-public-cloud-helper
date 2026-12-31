@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "معرف المستأجر متكرر أو مسجل بالفعل."
+  },
+  "library": {
+    "message": "مكتبة التطبيقات"
+  },
+  "libraryTitle": {
+    "message": "ابحث عن تطبيقات Fiori"
+  },
+  "libraryQuery": {
+    "message": "البحث حسب اسم التطبيق أو معرف التطبيق"
+  },
+  "libraryLoading": {
+    "message": "جارٍ تحميل مكتبة تطبيقات SAP..."
+  },
+  "libraryError": {
+    "message": "تعذر تحميل مكتبة تطبيقات SAP."
+  },
+  "libraryRetry": {
+    "message": "أعد المحاولة"
+  },
+  "libraryCached": {
+    "message": "عرض البيانات المخزنة مؤقتا."
+  },
+  "libraryAdded": {
+    "message": "تمت الإضافة"
+  },
+  "libraryResults": {
+    "message": "النتائج"
+  },
+  "libraryRoutes": {
+    "message": "خيارات الإطلاق"
+  },
+  "libraryChoose": {
+    "message": "حدد خيار الإطلاق"
+  },
+  "libraryHint": {
+    "message": "قم بمطابقة الجزء بعد # في عنوان URL الخاص بـ Fiori."
+  },
+  "librarySave": {
+    "message": "إضافة إلى المجلد"
+  },
+  "libraryMore": {
+    "message": "عرض المزيد"
+  },
+  "libraryAccess": {
+    "message": "يعتمد التوفر على المستأجر والأذونات الخاصة بك."
+  },
+  "libraryMissing": {
+    "message": "لا يوجد خيار الإطلاق"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "A tenant ID is repeated or already registered."
+  },
+  "library": {
+    "message": "App library"
+  },
+  "libraryTitle": {
+    "message": "Find Fiori apps"
+  },
+  "libraryQuery": {
+    "message": "Search by app name or App ID"
+  },
+  "libraryLoading": {
+    "message": "Loading the SAP app library…"
+  },
+  "libraryError": {
+    "message": "Could not load the SAP app library."
+  },
+  "libraryRetry": {
+    "message": "Retry"
+  },
+  "libraryCached": {
+    "message": "Showing cached data."
+  },
+  "libraryAdded": {
+    "message": "Added"
+  },
+  "libraryResults": {
+    "message": "Results"
+  },
+  "libraryRoutes": {
+    "message": "Launch options"
+  },
+  "libraryChoose": {
+    "message": "Select a launch option"
+  },
+  "libraryHint": {
+    "message": "Match the part after # in your Fiori URL."
+  },
+  "librarySave": {
+    "message": "Add to folder"
+  },
+  "libraryMore": {
+    "message": "Show more"
+  },
+  "libraryAccess": {
+    "message": "Availability depends on your tenant and permissions."
+  },
+  "libraryMissing": {
+    "message": "No launch option"
   }
 }

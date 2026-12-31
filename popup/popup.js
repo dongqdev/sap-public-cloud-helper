@@ -588,6 +588,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     return tile;
   }
 
+  if (!/^ko(?:-|$)/i.test(document.documentElement.lang)) {
+    setupAppLibrary(async () => {
+      filter.value = '';
+      await renderAppShortcutsTab();
+    });
+  }
   filter.addEventListener('input', renderTiles);
   const capture = document.getElementById('captureApp');
   const intent = activeOrigin && appIntent(activeTabObj.url);

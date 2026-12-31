@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Η ταυτότητα μισθωτή επαναλαμβάνεται ή έχει ήδη καταχωρηθεί."
+  },
+  "library": {
+    "message": "Βιβλιοθήκη εφαρμογών"
+  },
+  "libraryTitle": {
+    "message": "Βρείτε εφαρμογές Fiori"
+  },
+  "libraryQuery": {
+    "message": "Αναζήτηση κατά όνομα εφαρμογής ή αναγνωριστικό εφαρμογής"
+  },
+  "libraryLoading": {
+    "message": "Φόρτωση της βιβλιοθήκης εφαρμογών SAP…"
+  },
+  "libraryError": {
+    "message": "Δεν ήταν δυνατή η φόρτωση της βιβλιοθήκης εφαρμογών SAP."
+  },
+  "libraryRetry": {
+    "message": "Επανάληψη"
+  },
+  "libraryCached": {
+    "message": "Εμφάνιση αποθηκευμένων δεδομένων."
+  },
+  "libraryAdded": {
+    "message": "Προστέθηκε"
+  },
+  "libraryResults": {
+    "message": "Αποτελέσματα"
+  },
+  "libraryRoutes": {
+    "message": "Επιλογές εκκίνησης"
+  },
+  "libraryChoose": {
+    "message": "Επιλέξτε μια επιλογή εκκίνησης"
+  },
+  "libraryHint": {
+    "message": "Αντιστοιχίστε το τμήμα μετά το # στη διεύθυνση URL του Fiori."
+  },
+  "librarySave": {
+    "message": "Προσθήκη στο φάκελο"
+  },
+  "libraryMore": {
+    "message": "Εμφάνιση περισσότερων"
+  },
+  "libraryAccess": {
+    "message": "Η διαθεσιμότητα εξαρτάται από τον ενοικιαστή και τις άδειές σας."
+  },
+  "libraryMissing": {
+    "message": "Δεν υπάρχει επιλογή εκκίνησης"
   }
 }

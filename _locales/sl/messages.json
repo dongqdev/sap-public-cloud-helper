@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID najemnika se ponavlja ali je že registriran."
+  },
+  "library": {
+    "message": "Knjižnica aplikacij"
+  },
+  "libraryTitle": {
+    "message": "Poiščite aplikacije Fiori"
+  },
+  "libraryQuery": {
+    "message": "Iščite po imenu aplikacije ali ID-ju aplikacije"
+  },
+  "libraryLoading": {
+    "message": "Nalaganje knjižnice aplikacij SAP ..."
+  },
+  "libraryError": {
+    "message": "Ni bilo mogoče naložiti knjižnice aplikacij SAP."
+  },
+  "libraryRetry": {
+    "message": "Poskusite znova"
+  },
+  "libraryCached": {
+    "message": "Prikaz predpomnjenih podatkov."
+  },
+  "libraryAdded": {
+    "message": "Dodano"
+  },
+  "libraryResults": {
+    "message": "Rezultati"
+  },
+  "libraryRoutes": {
+    "message": "Možnosti zagona"
+  },
+  "libraryChoose": {
+    "message": "Izberite možnost zagona"
+  },
+  "libraryHint": {
+    "message": "Ujemite del za # v URL-ju Fiori."
+  },
+  "librarySave": {
+    "message": "Dodaj v mapo"
+  },
+  "libraryMore": {
+    "message": "Pokaži več"
+  },
+  "libraryAccess": {
+    "message": "Razpoložljivost je odvisna od vašega najemnika in dovoljenj."
+  },
+  "libraryMissing": {
+    "message": "Ni možnosti zagona"
   }
 }

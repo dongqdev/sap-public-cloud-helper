@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Ett hyresgäst-ID upprepas eller redan registrerat."
+  },
+  "library": {
+    "message": "Appbibliotek"
+  },
+  "libraryTitle": {
+    "message": "Hitta Fiori-appar"
+  },
+  "libraryQuery": {
+    "message": "Sök efter appnamn eller app-ID"
+  },
+  "libraryLoading": {
+    "message": "Laddar SAP-appbiblioteket..."
+  },
+  "libraryError": {
+    "message": "Det gick inte att läsa in SAP-appbiblioteket."
+  },
+  "libraryRetry": {
+    "message": "Försök igen"
+  },
+  "libraryCached": {
+    "message": "Visar cachad data."
+  },
+  "libraryAdded": {
+    "message": "Tillagd"
+  },
+  "libraryResults": {
+    "message": "Resultat"
+  },
+  "libraryRoutes": {
+    "message": "Startalternativ"
+  },
+  "libraryChoose": {
+    "message": "Välj ett startalternativ"
+  },
+  "libraryHint": {
+    "message": "Matcha delen efter # i din Fiori-URL."
+  },
+  "librarySave": {
+    "message": "Lägg till i mapp"
+  },
+  "libraryMore": {
+    "message": "Visa mer"
+  },
+  "libraryAccess": {
+    "message": "Tillgänglighet beror på din hyresgäst och behörigheter."
+  },
+  "libraryMissing": {
+    "message": "Inget startalternativ"
   }
 }

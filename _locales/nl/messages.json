@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Een tenant-ID is herhaald of al geregistreerd."
+  },
+  "library": {
+    "message": "App-bibliotheek"
+  },
+  "libraryTitle": {
+    "message": "Vind Fiori-apps"
+  },
+  "libraryQuery": {
+    "message": "Zoek op app-naam of app-ID"
+  },
+  "libraryLoading": {
+    "message": "De SAP-app-bibliotheek laden…"
+  },
+  "libraryError": {
+    "message": "Kan de SAP-app-bibliotheek niet laden."
+  },
+  "libraryRetry": {
+    "message": "Opnieuw proberen"
+  },
+  "libraryCached": {
+    "message": "Gecachte gegevens weergeven."
+  },
+  "libraryAdded": {
+    "message": "Toegevoegd"
+  },
+  "libraryResults": {
+    "message": "Resultaten"
+  },
+  "libraryRoutes": {
+    "message": "Startopties"
+  },
+  "libraryChoose": {
+    "message": "Selecteer een startoptie"
+  },
+  "libraryHint": {
+    "message": "Zorg ervoor dat het gedeelte na # overeenkomt met uw Fiori-URL."
+  },
+  "librarySave": {
+    "message": "Toevoegen aan map"
+  },
+  "libraryMore": {
+    "message": "Laat meer zien"
+  },
+  "libraryAccess": {
+    "message": "Beschikbaarheid is afhankelijk van uw tenant en machtigingen."
+  },
+  "libraryMissing": {
+    "message": "Geen startoptie"
   }
 }

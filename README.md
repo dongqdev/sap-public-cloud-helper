@@ -88,3 +88,9 @@ This project is licensed under the MIT License.
 ## Release version
 
 Update the extension version in `manifest.json` only when publishing a release. Keep the current version for development changes and merges to main.
+
+### SAP Fiori Apps Reference Library
+
+Open **App library** beside your shortcuts to fetch the latest Public Cloud catalog from SAP. Search by English app name or App ID. Choose a launch intent if prompted, pick a folder and save. The entry is hidden in Korean. No API key or additional extension permission is required.
+
+The popup fetches public release and app data without cookies. It searches locally, caches results on this device and refreshes them on first use after 24 hours. If SAP is unavailable, the last cached list is labeled as such. The catalog depends on SAP's library service and can change. Entries without a supported launch intent cannot be added. Actual access depends on tenant configuration and roles.

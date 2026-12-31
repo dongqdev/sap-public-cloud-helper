@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "租戶編號重複或已註冊。"
+  },
+  "library": {
+    "message": "應用程式庫"
+  },
+  "libraryTitle": {
+    "message": "尋找 Fiori 應用"
+  },
+  "libraryQuery": {
+    "message": "按應用程式名稱或應用程式 ID 搜尋"
+  },
+  "libraryLoading": {
+    "message": "正在載入 SAP 應用程式庫..."
+  },
+  "libraryError": {
+    "message": "無法載入 SAP 應用程式庫。"
+  },
+  "libraryRetry": {
+    "message": "重試"
+  },
+  "libraryCached": {
+    "message": "顯示快取資料。"
+  },
+  "libraryAdded": {
+    "message": "已新增"
+  },
+  "libraryResults": {
+    "message": "結果"
+  },
+  "libraryRoutes": {
+    "message": "啟動選項"
+  },
+  "libraryChoose": {
+    "message": "選擇啟動選項"
+  },
+  "libraryHint": {
+    "message": "符合 Fiori URL 中 # 後面的部分。"
+  },
+  "librarySave": {
+    "message": "新增到資料夾"
+  },
+  "libraryMore": {
+    "message": "顯示更多"
+  },
+  "libraryAccess": {
+    "message": "可用性取決於您的租用戶和權限。"
+  },
+  "libraryMissing": {
+    "message": "沒有啟動選項"
   }
 }

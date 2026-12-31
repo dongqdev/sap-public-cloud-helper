@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "A bérlőazonosító ismétlődik vagy már regisztrált."
+  },
+  "library": {
+    "message": "Alkalmazáskönyvtár"
+  },
+  "libraryTitle": {
+    "message": "Keresse meg a Fiori alkalmazásokat"
+  },
+  "libraryQuery": {
+    "message": "Keresés alkalmazásnév vagy alkalmazásazonosító alapján"
+  },
+  "libraryLoading": {
+    "message": "Az SAP alkalmazáskönyvtár betöltése…"
+  },
+  "libraryError": {
+    "message": "Nem sikerült betölteni az SAP alkalmazáskönyvtárat."
+  },
+  "libraryRetry": {
+    "message": "Próbálja újra"
+  },
+  "libraryCached": {
+    "message": "Gyorsítótárazott adatok megjelenítése."
+  },
+  "libraryAdded": {
+    "message": "Hozzáadva"
+  },
+  "libraryResults": {
+    "message": "Eredmények"
+  },
+  "libraryRoutes": {
+    "message": "Indítási lehetőségek"
+  },
+  "libraryChoose": {
+    "message": "Válasszon egy indítási lehetőséget"
+  },
+  "libraryHint": {
+    "message": "Párosítsa a Fiori URL-ben a # utáni részt."
+  },
+  "librarySave": {
+    "message": "Hozzáadás mappához"
+  },
+  "libraryMore": {
+    "message": "Mutass többet"
+  },
+  "libraryAccess": {
+    "message": "Az elérhetőség a bérlőtől és az engedélyektől függ."
+  },
+  "libraryMissing": {
+    "message": "Nincs indítási lehetőség"
   }
 }

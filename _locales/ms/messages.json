@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "ID penyewa diulang atau sudah didaftarkan."
+  },
+  "library": {
+    "message": "Pustaka apl"
+  },
+  "libraryTitle": {
+    "message": "Cari apl Fiori"
+  },
+  "libraryQuery": {
+    "message": "Cari mengikut nama apl atau ID Apl"
+  },
+  "libraryLoading": {
+    "message": "Memuatkan pustaka apl SAP…"
+  },
+  "libraryError": {
+    "message": "Tidak dapat memuatkan pustaka apl SAP."
+  },
+  "libraryRetry": {
+    "message": "Cuba semula"
+  },
+  "libraryCached": {
+    "message": "Menunjukkan data cache."
+  },
+  "libraryAdded": {
+    "message": "Ditambah"
+  },
+  "libraryResults": {
+    "message": "Keputusan"
+  },
+  "libraryRoutes": {
+    "message": "Pilihan pelancaran"
+  },
+  "libraryChoose": {
+    "message": "Pilih pilihan pelancaran"
+  },
+  "libraryHint": {
+    "message": "Padankan bahagian selepas # dalam URL Fiori anda."
+  },
+  "librarySave": {
+    "message": "Tambahkan pada folder"
+  },
+  "libraryMore": {
+    "message": "Tunjukkan lagi"
+  },
+  "libraryAccess": {
+    "message": "Ketersediaan bergantung pada penyewa dan kebenaran anda."
+  },
+  "libraryMissing": {
+    "message": "Tiada pilihan pelancaran"
   }
 }

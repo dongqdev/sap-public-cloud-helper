@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "شناسه مستاجر تکرار شده یا قبلاً ثبت شده است."
+  },
+  "library": {
+    "message": "کتابخانه اپلیکیشن"
+  },
+  "libraryTitle": {
+    "message": "برنامه های Fiori را پیدا کنید"
+  },
+  "libraryQuery": {
+    "message": "جستجو بر اساس نام برنامه یا شناسه برنامه"
+  },
+  "libraryLoading": {
+    "message": "در حال بارگیری کتابخانه برنامه SAP…"
+  },
+  "libraryError": {
+    "message": "کتابخانه برنامه SAP بارگیری نشد."
+  },
+  "libraryRetry": {
+    "message": "دوباره امتحان کنید"
+  },
+  "libraryCached": {
+    "message": "نمایش داده های حافظه پنهان"
+  },
+  "libraryAdded": {
+    "message": "اضافه شد"
+  },
+  "libraryResults": {
+    "message": "نتایج"
+  },
+  "libraryRoutes": {
+    "message": "گزینه های راه اندازی"
+  },
+  "libraryChoose": {
+    "message": "یک گزینه راه اندازی را انتخاب کنید"
+  },
+  "libraryHint": {
+    "message": "قسمت بعد از # را در URL فیوری خود مطابقت دهید."
+  },
+  "librarySave": {
+    "message": "به پوشه اضافه کنید"
+  },
+  "libraryMore": {
+    "message": "نمایش بیشتر"
+  },
+  "libraryAccess": {
+    "message": "در دسترس بودن بستگی به مستاجر و مجوزهای شما دارد."
+  },
+  "libraryMissing": {
+    "message": "گزینه راه اندازی وجود ندارد"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "అద్దెదారు ID పునరావృతమైంది లేదా ఇప్పటికే నమోదు చేయబడింది."
+  },
+  "library": {
+    "message": "యాప్ లైబ్రరీ"
+  },
+  "libraryTitle": {
+    "message": "Fiori యాప్‌లను కనుగొనండి"
+  },
+  "libraryQuery": {
+    "message": "యాప్ పేరు లేదా యాప్ ID ద్వారా శోధించండి"
+  },
+  "libraryLoading": {
+    "message": "SAP యాప్ లైబ్రరీని లోడ్ చేస్తోంది..."
+  },
+  "libraryError": {
+    "message": "SAP యాప్ లైబ్రరీని లోడ్ చేయడం సాధ్యపడలేదు."
+  },
+  "libraryRetry": {
+    "message": "మళ్లీ ప్రయత్నించండి"
+  },
+  "libraryCached": {
+    "message": "కాష్ చేసిన డేటాను చూపుతోంది."
+  },
+  "libraryAdded": {
+    "message": "చేర్చబడింది"
+  },
+  "libraryResults": {
+    "message": "ఫలితాలు"
+  },
+  "libraryRoutes": {
+    "message": "ప్రారంభ ఎంపికలు"
+  },
+  "libraryChoose": {
+    "message": "ప్రయోగ ఎంపికను ఎంచుకోండి"
+  },
+  "libraryHint": {
+    "message": "మీ ఫియోరి URLలో # తర్వాత భాగాన్ని సరిపోల్చండి."
+  },
+  "librarySave": {
+    "message": "ఫోల్డర్‌కు జోడించండి"
+  },
+  "libraryMore": {
+    "message": "మరింత చూపించు"
+  },
+  "libraryAccess": {
+    "message": "లభ్యత మీ అద్దెదారు మరియు అనుమతులపై ఆధారపడి ఉంటుంది."
+  },
+  "libraryMissing": {
+    "message": "ప్రయోగ ఎంపిక లేదు"
   }
 }

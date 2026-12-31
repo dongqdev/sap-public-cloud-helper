@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Un ID de inquilino está repetido o ya está registrado."
+  },
+  "library": {
+    "message": "biblioteca de aplicaciones"
+  },
+  "libraryTitle": {
+    "message": "Encuentra aplicaciones de Fiori"
+  },
+  "libraryQuery": {
+    "message": "Buscar por nombre de aplicación o ID de aplicación"
+  },
+  "libraryLoading": {
+    "message": "Cargando la biblioteca de aplicaciones SAP..."
+  },
+  "libraryError": {
+    "message": "No se pudo cargar la biblioteca de aplicaciones SAP."
+  },
+  "libraryRetry": {
+    "message": "Reintentar"
+  },
+  "libraryCached": {
+    "message": "Mostrando datos almacenados en caché."
+  },
+  "libraryAdded": {
+    "message": "Añadido"
+  },
+  "libraryResults": {
+    "message": "Resultados"
+  },
+  "libraryRoutes": {
+    "message": "Opciones de lanzamiento"
+  },
+  "libraryChoose": {
+    "message": "Seleccione una opción de inicio"
+  },
+  "libraryHint": {
+    "message": "Haga coincidir la parte después de # en su URL de Fiori."
+  },
+  "librarySave": {
+    "message": "Agregar a la carpeta"
+  },
+  "libraryMore": {
+    "message": "Mostrar más"
+  },
+  "libraryAccess": {
+    "message": "La disponibilidad depende de su inquilino y de sus permisos."
+  },
+  "libraryMissing": {
+    "message": "Sin opción de inicio"
   }
 }

@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Un identificador de llogater es repeteix o ja està registrat."
+  },
+  "library": {
+    "message": "Biblioteca d'aplicacions"
+  },
+  "libraryTitle": {
+    "message": "Cerca aplicacions Fiori"
+  },
+  "libraryQuery": {
+    "message": "Cerca pel nom de l'aplicació o l'identificador de l'aplicació"
+  },
+  "libraryLoading": {
+    "message": "S'està carregant la biblioteca d'aplicacions SAP..."
+  },
+  "libraryError": {
+    "message": "No s'ha pogut carregar la biblioteca d'aplicacions SAP."
+  },
+  "libraryRetry": {
+    "message": "Torna-ho a provar"
+  },
+  "libraryCached": {
+    "message": "Es mostren les dades de la memòria cau."
+  },
+  "libraryAdded": {
+    "message": "Afegit"
+  },
+  "libraryResults": {
+    "message": "Resultats"
+  },
+  "libraryRoutes": {
+    "message": "Opcions de llançament"
+  },
+  "libraryChoose": {
+    "message": "Seleccioneu una opció de llançament"
+  },
+  "libraryHint": {
+    "message": "Fes coincidir la part després de # a l'URL de Fiori."
+  },
+  "librarySave": {
+    "message": "Afegeix a la carpeta"
+  },
+  "libraryMore": {
+    "message": "Mostra'n més"
+  },
+  "libraryAccess": {
+    "message": "La disponibilitat depèn del vostre llogater i dels permisos."
+  },
+  "libraryMissing": {
+    "message": "Sense opció de llançament"
   }
 }

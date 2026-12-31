@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "Īrnieka ID ir atkārtots vai jau reģistrēts."
+  },
+  "library": {
+    "message": "Lietotņu bibliotēka"
+  },
+  "libraryTitle": {
+    "message": "Atrodiet Fiori lietotnes"
+  },
+  "libraryQuery": {
+    "message": "Meklējiet pēc lietotnes nosaukuma vai lietotnes ID"
+  },
+  "libraryLoading": {
+    "message": "Notiek SAP lietotņu bibliotēkas ielāde…"
+  },
+  "libraryError": {
+    "message": "Nevarēja ielādēt SAP lietotņu bibliotēku."
+  },
+  "libraryRetry": {
+    "message": "Mēģiniet vēlreiz"
+  },
+  "libraryCached": {
+    "message": "Tiek rādīti kešatmiņā saglabātie dati."
+  },
+  "libraryAdded": {
+    "message": "Pievienots"
+  },
+  "libraryResults": {
+    "message": "Rezultāti"
+  },
+  "libraryRoutes": {
+    "message": "Palaišanas opcijas"
+  },
+  "libraryChoose": {
+    "message": "Izvēlieties palaišanas opciju"
+  },
+  "libraryHint": {
+    "message": "Saskaņojiet daļu pēc # savā Fiori URL."
+  },
+  "librarySave": {
+    "message": "Pievienot mapei"
+  },
+  "libraryMore": {
+    "message": "Rādīt vairāk"
+  },
+  "libraryAccess": {
+    "message": "Pieejamība ir atkarīga no jūsu īrnieka un atļaujām."
+  },
+  "libraryMissing": {
+    "message": "Nav palaišanas iespējas"
   }
 }

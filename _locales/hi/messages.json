@@ -800,5 +800,53 @@
   },
   "duplicateTenant": {
     "message": "एक किरायेदार आईडी दोहराया गया है या पहले से ही पंजीकृत है।"
+  },
+  "library": {
+    "message": "ऐप लाइब्रेरी"
+  },
+  "libraryTitle": {
+    "message": "फियोरी ऐप्स ढूंढें"
+  },
+  "libraryQuery": {
+    "message": "ऐप नाम या ऐप आईडी के आधार पर खोजें"
+  },
+  "libraryLoading": {
+    "message": "SAP ऐप लाइब्रेरी लोड हो रही है..."
+  },
+  "libraryError": {
+    "message": "SAP ऐप लाइब्रेरी लोड नहीं हो सकी."
+  },
+  "libraryRetry": {
+    "message": "पुनः प्रयास करें"
+  },
+  "libraryCached": {
+    "message": "कैश्ड डेटा दिखाया जा रहा है."
+  },
+  "libraryAdded": {
+    "message": "जोड़ा गया"
+  },
+  "libraryResults": {
+    "message": "परिणाम"
+  },
+  "libraryRoutes": {
+    "message": "विकल्प लॉन्च करें"
+  },
+  "libraryChoose": {
+    "message": "एक लॉन्च विकल्प चुनें"
+  },
+  "libraryHint": {
+    "message": "अपने फियोरी यूआरएल में # के बाद वाले भाग का मिलान करें।"
+  },
+  "librarySave": {
+    "message": "फ़ोल्डर में जोड़ें"
+  },
+  "libraryMore": {
+    "message": "और दिखाएँ"
+  },
+  "libraryAccess": {
+    "message": "उपलब्धता आपके किरायेदार और अनुमतियों पर निर्भर करती है।"
+  },
+  "libraryMissing": {
+    "message": "कोई लॉन्च विकल्प नहीं"
   }
 }
