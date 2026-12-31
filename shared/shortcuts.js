@@ -31,7 +31,9 @@ async function getAppShortcuts() {
   if (!sap_app_shortcuts) return defaults;
   return sap_app_shortcuts.map((app) => {
     const original = defaults.find((item) => item.hash === app.hash);
-    return app.defaultName && original ? { ...app, name: original.name } : app;
+    return (app.defaultName || !app.name?.trim()) && original
+      ? { ...app, name: original.name, defaultName: true }
+      : app;
   });
 }
 

@@ -239,8 +239,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const labels = Object.fromEntries(keys.map((key) => [key, t(key)]));
     for (let i = 1; i <= 69; i++) {
       const key = 'step' + i;
-      labels[key] =
-        messages?.[key].message || chrome.i18n.getMessage(key, ['$arg1$', '$arg2$', '$arg3$']);
+      labels[key] = t(key, '$arg1$', '$arg2$', '$arg3$');
     }
     return labels;
   }
