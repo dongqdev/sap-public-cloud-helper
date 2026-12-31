@@ -291,11 +291,6 @@ select {
 .tenant-num-badge {
   font: 600 12px var(--font-mono);
 }
-.tenant-url-preview {
-  color: var(--ink-secondary);
-  font-size: 12px;
-  margin-top: 3px;
-}
 .empty-state {
   text-align: center;
   padding: 26px 14px;

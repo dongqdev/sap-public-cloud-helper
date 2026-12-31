@@ -162,12 +162,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
-            <span class="tenant-num-badge">(my${numStr})</span>
+            <span class="tenant-num-badge">my${numStr}</span>
           </div>
-          <div class="tenant-url-preview">my${numStr}.s4hana.cloud.sap</div>
         </div>
         <div class="tenant-item-actions">
-          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${t('home')}">${t('jump')}</button>
+          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${escapeHtml(t('home'))}" aria-label="${escapeHtml(t('home'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5" /></svg></button>
           <button class="btn btn-copy-icon btn-sm btn-api-copy" data-url="${apiUrl}" title="${escapeHtml(t('copyApi'))}" aria-label="${escapeHtml(t('copyApi'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg></button>
           <button class="btn btn-delete-icon btn-sm btn-del" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${escapeHtml(t('remove'))}" aria-label="${escapeHtml(t('remove'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
@@ -564,17 +563,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     const hasMatches = [...sections.values()].some((items) => items.length);
     for (const [group, items] of sections) {
-      if (!items.length && (!groups.length || (query && !hasMatches))) continue;
+      if (group && query && !hasMatches) continue;
       const grid = document.createElement('div');
       grid.className = 'shortcut-grid';
       for (const app of items) grid.append(createTile(app));
-      if (!groups.length) {
-        appShortcutList.append(grid);
-        continue;
-      }
       const section = document.createElement('details');
       allowDrop(section, group);
-      if (!items.length && (query || !group)) section.classList.add('drag-only');
+      if (group && query && !items.length) section.classList.add('drag-only');
       const heading = document.createElement('summary');
       heading.textContent = group || t('ungrouped');
       const count = document.createElement('span');
@@ -592,7 +587,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       section.append(heading, grid);
       appShortcutList.append(section);
     }
-    if (!appShortcutList.childElementCount) appShortcutList.textContent = t('noResults');
+    if (query && !hasMatches) appShortcutList.prepend(t('noResults'));
   }
 
   function createTile(app) {
@@ -651,7 +646,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     remove.className = 'shortcut-remove';
     remove.title = t('remove') + ' · ' + app.name;
     remove.setAttribute('aria-label', remove.title);
-    remove.textContent = '×';
+    remove.innerHTML =
+      '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8m0-8-8 8"/></svg>';
     remove.onclick = async () => {
       if (!confirm(t('removeConfirm', app.name))) return;
       const current = await getAppShortcuts();
