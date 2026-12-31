@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Otwórz wybrany identyfikator dzierżawy"
   },
-  "pin": {
-    "message": "Dodaj do ulubionych"
-  },
-  "unpin": {
-    "message": "Usuń z ulubionych"
-  },
   "filter": {
     "message": "Filtruj skróty"
   },

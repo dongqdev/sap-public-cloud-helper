@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "የተመረጠውን የተከራይ መታወቂያ ይክፈቱ"
   },
-  "pin": {
-    "message": "ወደ ተወዳጆች ያክሉ"
-  },
-  "unpin": {
-    "message": "ከተወዳጅ አስወግድ"
-  },
   "filter": {
     "message": "አቋራጮችን አጣራ"
   },

@@ -9,7 +9,7 @@ This project is not affiliated with or endorsed by SAP SE.
 ## Key Features
 
 - **Dynamic bookmarks**: save the current Fiori app from the popup, then open the same intent on any saved tenant. Record paths and parameters are omitted when capturing a tab.
-- **Favorites and filtering**: star tenants and apps, search shortcuts by name or hash, and edit them in Settings.
+- **Shortcut search**: find apps by name or hash and edit them in Settings.
 - **Sharing**: export apps, tenants or both as JSON. Import previews the counts and merges by tenant ID or app hash.
 - **Languages**: choose one of 53 Chrome locales under Settings or follow the browser language. The extension UI language is independent of the SAP system language.
 

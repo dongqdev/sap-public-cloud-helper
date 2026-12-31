@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Otvori odabrani ID stanara"
   },
-  "pin": {
-    "message": "Dodaj u favorite"
-  },
-  "unpin": {
-    "message": "Ukloni iz favorita"
-  },
   "filter": {
     "message": "Prečaci za filtriranje"
   },

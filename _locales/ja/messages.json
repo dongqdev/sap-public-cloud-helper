@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "選択したテナント ID を開く"
   },
-  "pin": {
-    "message": "お気に入りに追加"
-  },
-  "unpin": {
-    "message": "お気に入りから削除"
-  },
   "filter": {
     "message": "ショートカットを検索"
   },

@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Apri l'ID tenant selezionato"
   },
-  "pin": {
-    "message": "Aggiungi ai preferiti"
-  },
-  "unpin": {
-    "message": "Rimuovi dai preferiti"
-  },
   "filter": {
     "message": "Filtra scorciatoie"
   },

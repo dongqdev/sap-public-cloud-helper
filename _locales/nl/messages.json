@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Open de geselecteerde tenant-ID"
   },
-  "pin": {
-    "message": "Toevoegen aan favorieten"
-  },
-  "unpin": {
-    "message": "Verwijderen uit favorieten"
-  },
   "filter": {
     "message": "Snelkoppelingen filteren"
   },

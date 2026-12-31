@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Open selected tenant ID"
   },
-  "pin": {
-    "message": "Add to favorites"
-  },
-  "unpin": {
-    "message": "Remove from favorites"
-  },
   "filter": {
     "message": "Filter shortcuts"
   },

@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Deschideți ID-ul chiriașului selectat"
   },
-  "pin": {
-    "message": "Adăugați la favorite"
-  },
-  "unpin": {
-    "message": "Eliminați din favorite"
-  },
   "filter": {
     "message": "Comenzile rapide de filtrare"
   },

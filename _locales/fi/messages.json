@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Avaa valittu vuokralaisen tunnus"
   },
-  "pin": {
-    "message": "Lisää suosikkeihin"
-  },
-  "unpin": {
-    "message": "Poista suosikeista"
-  },
   "filter": {
     "message": "Suodata pikakuvakkeet"
   },

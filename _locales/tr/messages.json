@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Seçilen kiracı kimliğini aç"
   },
-  "pin": {
-    "message": "Favorilere ekle"
-  },
-  "unpin": {
-    "message": "Favorilerden kaldır"
-  },
   "filter": {
     "message": "Kısayolları filtrele"
   },

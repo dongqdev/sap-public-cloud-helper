@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Ausgewählte Mandanten-ID öffnen"
   },
-  "pin": {
-    "message": "Zu Favoriten hinzufügen"
-  },
-  "unpin": {
-    "message": "Aus Favoriten entfernen"
-  },
   "filter": {
     "message": "Verknüpfungen filtern"
   },

@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Atveriet atlasīto nomnieka ID"
   },
-  "pin": {
-    "message": "Pievienot izlasei"
-  },
-  "unpin": {
-    "message": "Noņemt no izlases"
-  },
   "filter": {
     "message": "Filtru saīsnes"
   },

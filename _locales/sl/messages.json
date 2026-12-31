@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Odpri izbrani ID najemnika"
   },
-  "pin": {
-    "message": "Dodaj med priljubljene"
-  },
-  "unpin": {
-    "message": "Odstrani iz priljubljenih"
-  },
   "filter": {
     "message": "Filtriraj bližnjice"
   },

@@ -46,14 +46,3 @@ async function saveData(data) {
     return false;
   }
 }
-
-function favoriteFirst(items) {
-  return [...items].sort((a, b) => Number(!!b.favorite) - Number(!!a.favorite));
-}
-
-function setStar(button, favorite) {
-  button.textContent = favorite ? '★' : '☆';
-  button.title = t(favorite ? 'unpin' : 'pin');
-  button.setAttribute('aria-label', button.title);
-  button.setAttribute('aria-pressed', String(!!favorite));
-}

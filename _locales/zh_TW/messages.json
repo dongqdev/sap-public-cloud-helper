@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "開啟選定的租戶 ID"
   },
-  "pin": {
-    "message": "加入收藏夾"
-  },
-  "unpin": {
-    "message": "從收藏夾中刪除"
-  },
   "filter": {
     "message": "Filter shortcuts"
   },

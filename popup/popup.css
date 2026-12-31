@@ -643,26 +643,11 @@ select:focus {
 .shortcut-tools .btn {
   max-width: 50%;
 }
-.star,
 .app-link {
   border: 0;
   background: transparent;
   color: var(--text-main);
   cursor: pointer;
-}
-.star {
-  padding: 4px;
-  font-size: 20px;
-  line-height: 1.2;
-}
-.star[aria-pressed='true'] {
-  color: #c48613;
-}
-.star:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
-.app-link {
   flex: 1;
   min-width: 0;
   display: flex;

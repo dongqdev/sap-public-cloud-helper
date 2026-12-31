@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Obre l'identificador de l'inquilí seleccionat"
   },
-  "pin": {
-    "message": "Afegeix als preferits"
-  },
-  "unpin": {
-    "message": "Elimina dels preferits"
-  },
   "filter": {
     "message": "Filtra les dreceres"
   },

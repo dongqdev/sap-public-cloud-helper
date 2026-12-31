@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Abrir ID de inquilino seleccionado"
   },
-  "pin": {
-    "message": "Añadir a favoritos"
-  },
-  "unpin": {
-    "message": "Quitar de favoritos"
-  },
   "filter": {
     "message": "Filtrar atajos"
   },

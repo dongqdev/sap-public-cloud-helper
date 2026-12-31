@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Buksan ang napiling tenant ID"
   },
-  "pin": {
-    "message": "Idagdag sa mga paborito"
-  },
-  "unpin": {
-    "message": "Alisin sa mga paborito"
-  },
   "filter": {
     "message": "I-filter ang mga shortcut"
   },

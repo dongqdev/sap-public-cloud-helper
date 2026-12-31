@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Otevřete vybrané ID tenanta"
   },
-  "pin": {
-    "message": "Přidat k oblíbeným"
-  },
-  "unpin": {
-    "message": "Odebrat z oblíbených"
-  },
   "filter": {
     "message": "Filtrování zkratek"
   },

@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Åbn det valgte lejer-id"
   },
-  "pin": {
-    "message": "Tilføj til favoritter"
-  },
-  "unpin": {
-    "message": "Fjern fra favoritter"
-  },
   "filter": {
     "message": "Filtergenveje"
   },

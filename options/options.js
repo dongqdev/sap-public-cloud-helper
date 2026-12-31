@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           const orderB = envOrder[b.env] || 99;
           return orderA - orderB;
         });
-        resolve(favoriteFirst(list));
+        resolve(list);
       });
     });
   }
@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
       tr.innerHTML = `
         <td><span class="env-tag ${tenant.env || 'DEV'}">${tenant.env || 'DEV'}</span></td>
-        <td><strong>${tenant.favorite ? '★ ' : ''}${escapeHtml(tenant.alias || '')}</strong></td>
+        <td><strong>${escapeHtml(tenant.alias || '')}</strong></td>
         <td><code>my${tenant.num}</code></td>
         <td><a href="${homeUrl}" target="_blank" class="table-link">my${tenant.num}.s4hana.cloud.sap</a></td>
         <td><a href="${apiUrl}" target="_blank" class="table-link table-link-secondary">my${tenant.num}-api.s4hana.cloud.sap</a></td>
@@ -122,9 +122,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   async function renderAppShortcutTable() {
     appShortcutTableBody.replaceChildren();
     const list = await getAppShortcuts();
-    for (const item of favoriteFirst(list)) {
+    for (const item of list) {
       const tr = document.createElement('tr');
-      tr.insertCell().textContent = (item.favorite ? '★ ' : '') + item.name;
+      tr.insertCell().textContent = item.name;
       tr.insertCell().textContent = item.hash;
       const actions = tr.insertCell();
       const edit = document.createElement('button');
@@ -162,7 +162,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const list = await getAppShortcuts();
     const index = list.findIndex((app) => app.hash === editing);
     if (list.some((app, i) => app.hash === hash && i !== index)) return alert(t('duplicate'));
-    const item = { name, hash, favorite: !!list[index]?.favorite };
+    const item = { name, hash };
     if (index < 0) list.push(item);
     else list[index] = item;
     if (!(await saveData({ sap_app_shortcuts: list }))) return;
@@ -209,7 +209,6 @@ document.addEventListener('DOMContentLoaded', async () => {
           num,
           env,
           alias: item.alias?.trim() || 'COMPANY',
-          favorite: item.favorite === true,
         };
       }),
       apps: apps.map((item) => {
@@ -218,7 +217,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         return {
           hash,
           name: item.name?.trim() || hash.slice(1),
-          favorite: item.favorite === true,
           defaultName: item.defaultName === true,
         };
       }),

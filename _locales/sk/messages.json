@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Otvorte vybraté ID nájomníka"
   },
-  "pin": {
-    "message": "Pridať k obľúbeným"
-  },
-  "unpin": {
-    "message": "Odstrániť z obľúbených"
-  },
   "filter": {
     "message": "Filtrovať skratky"
   },
