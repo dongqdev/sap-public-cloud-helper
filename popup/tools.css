@@ -103,8 +103,40 @@
   min-width: 0;
 }
 
+#toolResults .tool-block {
+  padding: 8px 11px;
+  margin-bottom: 7px;
+}
+#toolResults .tool-block:not(.cds-row) .tool-heading {
+  align-items: center;
+  margin-bottom: 2px;
+}
+#toolResults .tool-heading code {
+  flex: 1;
+}
+#toolResults .tool-heading small {
+  flex: none;
+}
 #toolResults .tool-block.cds-row {
-  padding: 7px 0;
+  padding: 5px 9px;
+}
+#toolResults .tool-state {
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--frame);
+  font-weight: 650;
+}
+#toolResults .released {
+  color: var(--status-good);
+  background: var(--status-good-bg);
+}
+#toolResults .unreleased {
+  color: var(--status-bad);
+  background: var(--status-bad-bg);
+}
+#toolResults .deprecated {
+  color: var(--status-warn);
+  background: var(--status-warn-bg);
 }
 #toolResults .cds-row .tool-heading {
   align-items: center;

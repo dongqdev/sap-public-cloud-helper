@@ -82,6 +82,11 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
     }
   }
   const query = () => el(pane === 'catalogTool' ? 'catalogQuery' : 'cdsQuery');
+  const cloudStates = new Map([
+    ['released', ['✓', 'released']],
+    ['notToBeReleased', ['×', 'unreleased']],
+    ['deprecated', ['!', 'deprecated']],
+  ]);
   function appendPage() {
     const catalog = pane === 'catalogTool';
     const page = results.slice(offset, offset + 25);
@@ -96,13 +101,17 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
       );
       card.append(head);
       if (catalog) {
-        card.append(make('div', description), make('small', 'App ID · ' + status));
+        head.insertBefore(make('small', 'App ID · ' + status), head.lastChild);
+        card.append(make('div', description));
       } else {
         card.classList.add('cds-row');
         const code = head.firstChild;
         code.title = name;
-        const state = status === 'released' ? 'Cloud Released' : status;
-        head.insertBefore(make('small', state, 'tool-state'), code.nextSibling);
+        const [symbol, tone] = cloudStates.get(status) || ['?', 'unknown'];
+        const badge = make('small', 'Cloud ' + symbol, 'tool-state ' + tone);
+        badge.title = 'SAP Cloud · ' + (status || '?');
+        badge.setAttribute('aria-label', badge.title);
+        head.insertBefore(badge, code.nextSibling);
         const browser = action(
           t('openView'),
           () => {
@@ -209,6 +218,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
   const share = el('shareTarget');
   const update = () => {
     el('shareUrl').textContent = share.value;
+    el('shareUrl').title = share.value;
   };
   share.onchange = update;
   el('copyShare').onclick = () => copy(share.value);
@@ -232,7 +242,8 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         const url = origin(tenant) + '/ui' + intent;
         const label = tenantCompany(tenant) + ' · my' + tenant.num;
         const row = make('div', '', 'tool-line');
-        row.append(make('span', env, 'env-tag ' + env), make('span', label));
+        row.title = label;
+        row.append(make('span', env, 'env-tag ' + env), make('span', 'my' + tenant.num));
         row.append(
           current === tenant
             ? make('span', t('activeTenant'), 'status-active')
