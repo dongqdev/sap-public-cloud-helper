@@ -190,3 +190,10 @@ input::placeholder {
       border-color 0.12s ease;
   }
 }
+
+:root:lang(ko) {
+  --font-ui:
+    'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', 'NanumBarunGothic',
+    sans-serif;
+  --font-title: var(--font-ui);
+}

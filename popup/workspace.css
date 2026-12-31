@@ -469,3 +469,7 @@ body {
     transition: transform 0.16s ease-out;
   }
 }
+
+:root:lang(ko) .app-link {
+  font-weight: 400;
+}
