@@ -7,9 +7,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   const tabContents = document.querySelectorAll('.tab-content');
 
   // Tenant Form Elements
-  const tenantNumInput = document.getElementById('tenantNum');
+  const companyForm = document.getElementById('companyForm');
+  const companyBack = document.getElementById('companyBack');
+  const companyTitle = document.getElementById('companyTitle');
+  const openCompanyForm = document.getElementById('openCompanyForm');
+  const tenantInputs = [...companyForm.querySelectorAll('input[data-env]')];
+  const expandedCompanies = new Set();
   const tenantAliasInput = document.getElementById('tenantAlias');
-  const tenantEnvSelect = document.getElementById('tenantEnv');
   const btnAddTenant = document.getElementById('btnAddTenant');
   const tenantListContainer = document.getElementById('tenantList');
   const tenantCountBadge = document.getElementById('tenantCount');
@@ -45,7 +49,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const [activeTabObj] = await chrome.tabs.query({ active: true, currentWindow: true });
   const activeOrigin = fioriOrigin(activeTabObj?.url);
   const match = activeOrigin.match(/^https:\/\/my(\d{6})(?:-api)?\./i);
-  if (match) tenantNumInput.value = 'my' + match[1];
+  if (match) document.getElementById('activeTenantId').append(new Option('', 'my' + match[1]));
 
   // 3. SAP Tenants Storage Logic (Using chrome.storage.sync for persistence)
   async function getTenants() {
@@ -76,34 +80,78 @@ document.addEventListener('DOMContentLoaded', async () => {
     return saveData({ sap_tenants: tenants });
   }
 
-  async function renderTenantList() {
-    const tenants = await getTenants();
-    tenantCountBadge.textContent = tenants.length;
-    tenantListContainer.innerHTML = '';
+  function tenantCompany(tenant) {
+    return tenant.alias?.trim() || 'COMPANY';
+  }
 
-    if (tenants.length === 0) {
-      tenantListContainer.innerHTML = `
-        <div class="empty-state">
-          ${t('empty')}
-        </div>
-      `;
+  function setCompanyView(registering) {
+    companyForm.classList.toggle('hidden', !registering);
+    tenantListContainer.classList.toggle('hidden', registering);
+    tenantCountBadge.classList.toggle('hidden', registering);
+    openCompanyForm.classList.toggle('hidden', registering);
+    companyBack.classList.toggle('hidden', !registering);
+    companyTitle.textContent = registering ? t('register') : t('companies');
+    document.querySelector('.content-container').scrollTop = 0;
+  }
+
+  async function renderTenantList() {
+    const companies = new Map();
+    for (const tenant of await getTenants()) {
+      const name = tenantCompany(tenant);
+      if (!companies.has(name)) companies.set(name, []);
+      companies.get(name).push(tenant);
+    }
+    for (const name of expandedCompanies) if (!companies.has(name)) expandedCompanies.delete(name);
+    setCompanyView(false);
+    tenantListContainer.replaceChildren();
+    tenantCountBadge.textContent = companies.size;
+    if (!companies.size) {
+      const empty = document.createElement('div');
+      empty.className = 'empty-state';
+      empty.textContent = t('empty');
+      tenantListContainer.append(empty);
       return;
     }
 
-    tenants.forEach((tenant, index) => {
-      const item = document.createElement('div');
-      item.className = 'tenant-item';
-      const numStr = tenant.num;
-      const alias = tenant.alias || `COMPANY`;
-      const env = tenant.env || 'DEV';
-      const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
-      const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap`;
+    for (const [name, entries] of companies) {
+      const row = document.createElement('button');
+      row.className = 'company-row';
+      const label = document.createElement('span');
+      label.className = 'tenant-alias';
+      label.textContent = name;
+      row.append(label);
+      for (const env of new Set(entries.map((entry) => entry.env || 'DEV'))) {
+        const tag = document.createElement('span');
+        tag.className = 'env-tag ' + env;
+        tag.textContent = env;
+        row.append(tag);
+      }
+      const panel = document.createElement('div');
+      panel.className = 'company-tenants';
+      panel.id = 'company-tenants-' + tenantListContainer.childElementCount;
+      row.setAttribute('aria-controls', panel.id);
+      function setExpanded(open) {
+        panel.hidden = !open;
+        row.setAttribute('aria-expanded', String(open));
+        if (open) expandedCompanies.add(name);
+        else expandedCompanies.delete(name);
+      }
+      setExpanded(expandedCompanies.has(name));
+      row.onclick = () => setExpanded(panel.hidden);
+      tenantListContainer.append(row, panel);
+      entries.forEach((tenant) => {
+        const item = document.createElement('div');
+        item.className = 'tenant-item';
+        const numStr = tenant.num;
+        const alias = tenant.alias || `COMPANY`;
+        const env = tenant.env || 'DEV';
+        const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
+        const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap`;
 
-      item.innerHTML = `
+        item.innerHTML = `
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
-            <span class="tenant-alias">${escapeHtml(alias)}</span>
             <span class="tenant-num-badge">(my${numStr})</span>
           </div>
           <div class="tenant-url-preview">my${numStr}.s4hana.cloud.sap</div>
@@ -111,11 +159,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="tenant-item-actions">
           <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${t('home')}">${t('jump')}</button>
           <button class="btn btn-secondary btn-sm btn-api-copy" data-url="${apiUrl}" title="${t('copyApi')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>${t('copy')}</button>
-          <button class="btn btn-outline btn-sm btn-del" data-index="${index}" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${t('remove')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
+          <button class="btn btn-outline btn-sm btn-del" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${t('remove')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
       `;
-      tenantListContainer.appendChild(item);
-    });
+        panel.appendChild(item);
+      });
+    }
 
     // Event Delegation for tenant list buttons
     tenantListContainer.querySelectorAll('.btn-jump').forEach((btn) => {
@@ -135,13 +184,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     tenantListContainer.querySelectorAll('.btn-del').forEach((btn) => {
       btn.addEventListener('click', async (e) => {
-        const idx = parseInt(e.currentTarget.dataset.index, 10);
         const alias = e.currentTarget.dataset.alias || '';
         const num = e.currentTarget.dataset.num || '';
         const env = e.currentTarget.dataset.env || 'DEV';
 
         if (confirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
           const list = await getTenants();
+          const idx = list.findIndex(
+            (item) =>
+              String(item.num) === num &&
+              (item.alias || 'COMPANY') === alias &&
+              (item.env || 'DEV') === env,
+          );
+          if (idx < 0) return renderTenantList();
           list.splice(idx, 1);
           if (!(await saveTenants(list))) return;
           await renderTenantList();
@@ -152,39 +207,59 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  // Add Tenant Action
-  btnAddTenant.addEventListener('click', async () => {
-    const rawNum = tenantNumInput.value.trim();
-    const cleanNum = rawNum.replace(/^my/i, '');
+  companyBack.onclick = () => setCompanyView(false);
 
-    if (!/^\d{6}$/.test(cleanNum)) {
+  openCompanyForm.onclick = () => {
+    companyForm.reset();
+    setCompanyView(true);
+    tenantAliasInput.focus();
+  };
+
+  companyForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (btnAddTenant.disabled) return;
+    const alias = tenantAliasInput.value.trim();
+    if (!alias) return tenantAliasInput.focus();
+    const pending = [];
+    for (const input of tenantInputs) {
+      const raw = input.value.trim();
+      if (!raw) continue;
+      const num = raw.replace(/^my/i, '');
+      if (!/^\d{6}$/.test(num)) {
+        alert(t('invalid'));
+        return input.focus();
+      }
+      if (pending.some((item) => item.num === num)) {
+        alert(t('duplicateTenant'));
+        return input.focus();
+      }
+      pending.push({ num, alias, env: input.dataset.env });
+    }
+    if (!pending.length) {
       alert(t('invalid'));
-      tenantNumInput.focus();
-      return;
+      return tenantInputs[0].focus();
     }
-
-    const alias = tenantAliasInput.value.trim() || 'COMPANY';
-    const env = tenantEnvSelect.value;
-
-    const list = await getTenants();
-    const existingIdx = list.findIndex((t) => t.num === cleanNum);
-    if (existingIdx >= 0) {
-      list[existingIdx] = { ...list[existingIdx], num: cleanNum, alias, env };
-    } else {
-      list.push({ num: cleanNum, alias, env });
+    btnAddTenant.disabled = companyBack.disabled = true;
+    try {
+      const list = await getTenants();
+      for (const entry of pending) {
+        if (list.some((item) => String(item.num) === entry.num)) {
+          alert(t('duplicateTenant'));
+          return document.getElementById('tenant' + entry.env).focus();
+        }
+      }
+      if (!(await saveTenants([...list, ...pending]))) return;
+      expandedCompanies.add(alias);
+      await renderTenantList();
+      const row = [...tenantListContainer.querySelectorAll('.company-row')].find(
+        (button) => button.firstElementChild.textContent === alias,
+      );
+      row?.scrollIntoView({ block: 'start' });
+      await renderAppShortcutsTab();
+      showStatus(t('savedTenant', alias));
+    } finally {
+      btnAddTenant.disabled = companyBack.disabled = false;
     }
-
-    if (!(await saveTenants(list))) return;
-    tenantNumInput.value = '';
-    tenantAliasInput.value = '';
-    await renderTenantList();
-    await renderAppShortcutsTab();
-    showStatus(t('savedTenant', `${alias} (my${cleanNum})`));
-  });
-
-  // Enter Key Fast Add
-  tenantNumInput.addEventListener('keypress', (e) => {
-    if (e.key === 'Enter') btnAddTenant.click();
   });
 
   // Test Auto-Fill Action

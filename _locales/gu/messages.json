@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "ફોલ્ડર"
+  },
+  "companies": {
+    "message": "કંપનીઓ"
+  },
+  "companyName": {
+    "message": "કંપનીનું નામ"
+  },
+  "registerCompany": {
+    "message": "નોંધણી કરો"
+  },
+  "back": {
+    "message": "પાછળ"
+  },
+  "duplicateTenant": {
+    "message": "ભાડૂત ID પુનરાવર્તિત અથવા પહેલેથી નોંધાયેલ છે."
   }
 }

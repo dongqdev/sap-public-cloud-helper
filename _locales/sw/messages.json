@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Folda"
+  },
+  "companies": {
+    "message": "Makampuni"
+  },
+  "companyName": {
+    "message": "Jina la kampuni"
+  },
+  "registerCompany": {
+    "message": "Sajili"
+  },
+  "back": {
+    "message": "Nyuma"
+  },
+  "duplicateTenant": {
+    "message": "Kitambulisho cha mpangaji kinarudiwa au tayari kimesajiliwa."
   }
 }

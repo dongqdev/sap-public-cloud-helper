@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Thư mục"
+  },
+  "companies": {
+    "message": "Công ty"
+  },
+  "companyName": {
+    "message": "Tên công ty"
+  },
+  "registerCompany": {
+    "message": "Đăng ký"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "duplicateTenant": {
+    "message": "ID đối tượng thuê được lặp lại hoặc đã được đăng ký."
   }
 }

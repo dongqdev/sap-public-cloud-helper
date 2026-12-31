@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "ఫోల్డర్"
+  },
+  "companies": {
+    "message": "కంపెనీలు"
+  },
+  "companyName": {
+    "message": "కంపెనీ పేరు"
+  },
+  "registerCompany": {
+    "message": "నమోదు చేసుకోండి"
+  },
+  "back": {
+    "message": "వెనుకకు"
+  },
+  "duplicateTenant": {
+    "message": "అద్దెదారు ID పునరావృతమైంది లేదా ఇప్పటికే నమోదు చేయబడింది."
   }
 }

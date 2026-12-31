@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mapa"
+  },
+  "companies": {
+    "message": "Tvrtke"
+  },
+  "companyName": {
+    "message": "Naziv tvrtke"
+  },
+  "registerCompany": {
+    "message": "Registrirajte se"
+  },
+  "back": {
+    "message": "natrag"
+  },
+  "duplicateTenant": {
+    "message": "ID stanara se ponavlja ili je već registriran."
   }
 }

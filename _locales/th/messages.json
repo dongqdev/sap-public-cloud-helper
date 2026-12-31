@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "โฟลเดอร์"
+  },
+  "companies": {
+    "message": "บริษัท"
+  },
+  "companyName": {
+    "message": "ชื่อบริษัท"
+  },
+  "registerCompany": {
+    "message": "ลงทะเบียน"
+  },
+  "back": {
+    "message": "กลับ"
+  },
+  "duplicateTenant": {
+    "message": "รหัสผู้เช่าซ้ำหรือลงทะเบียนแล้ว"
   }
 }

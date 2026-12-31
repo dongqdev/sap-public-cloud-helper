@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Aplankas"
+  },
+  "companies": {
+    "message": "Įmonės"
+  },
+  "companyName": {
+    "message": "Įmonės pavadinimas"
+  },
+  "registerCompany": {
+    "message": "Registruotis"
+  },
+  "back": {
+    "message": "Atgal"
+  },
+  "duplicateTenant": {
+    "message": "Nuomininko ID kartojasi arba jau užregistruotas."
   }
 }

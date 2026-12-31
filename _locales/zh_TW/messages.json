@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "資料夾"
+  },
+  "companies": {
+    "message": "公司清單"
+  },
+  "companyName": {
+    "message": "公司名稱"
+  },
+  "registerCompany": {
+    "message": "註冊"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "duplicateTenant": {
+    "message": "租戶編號重複或已註冊。"
   }
 }

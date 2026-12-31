@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Ordner"
+  },
+  "companies": {
+    "message": "Unternehmen"
+  },
+  "companyName": {
+    "message": "Firmenname"
+  },
+  "registerCompany": {
+    "message": "Registrieren"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "duplicateTenant": {
+    "message": "Eine Mieter-ID ist wiederholt oder bereits registriert."
   }
 }

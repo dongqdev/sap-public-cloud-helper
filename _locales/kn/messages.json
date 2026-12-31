@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "ಫೋಲ್ಡರ್"
+  },
+  "companies": {
+    "message": "ಕಂಪನಿಗಳು"
+  },
+  "companyName": {
+    "message": "ಕಂಪನಿ ಹೆಸರು"
+  },
+  "registerCompany": {
+    "message": "ನೋಂದಾಯಿಸಿ"
+  },
+  "back": {
+    "message": "ಹಿಂದೆ"
+  },
+  "duplicateTenant": {
+    "message": "ಹಿಡುವಳಿದಾರರ ID ಪುನರಾವರ್ತನೆಯಾಗಿದೆ ಅಥವಾ ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ."
   }
 }

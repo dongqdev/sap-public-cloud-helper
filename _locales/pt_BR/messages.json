@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Pasta"
+  },
+  "companies": {
+    "message": "Empresas"
+  },
+  "companyName": {
+    "message": "Nome da empresa"
+  },
+  "registerCompany": {
+    "message": "Cadastre-se"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "duplicateTenant": {
+    "message": "Um ID de locatário está repetido ou já registrado."
   }
 }

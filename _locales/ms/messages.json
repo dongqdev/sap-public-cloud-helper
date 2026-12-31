@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "folder"
+  },
+  "companies": {
+    "message": "Syarikat"
+  },
+  "companyName": {
+    "message": "Nama syarikat"
+  },
+  "registerCompany": {
+    "message": "Daftar"
+  },
+  "back": {
+    "message": "belakang"
+  },
+  "duplicateTenant": {
+    "message": "ID penyewa diulang atau sudah didaftarkan."
   }
 }

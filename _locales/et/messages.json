@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Kaust"
+  },
+  "companies": {
+    "message": "Ettevõtted"
+  },
+  "companyName": {
+    "message": "Ettevõtte nimi"
+  },
+  "registerCompany": {
+    "message": "Registreeru"
+  },
+  "back": {
+    "message": "Tagasi"
+  },
+  "duplicateTenant": {
+    "message": "Üürniku ID on korduv või juba registreeritud."
   }
 }

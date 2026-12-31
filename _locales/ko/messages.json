@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "폴더"
+  },
+  "companies": {
+    "message": "회사 목록"
+  },
+  "companyName": {
+    "message": "회사명"
+  },
+  "registerCompany": {
+    "message": "등록하기"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "duplicateTenant": {
+    "message": "중복되거나 이미 등록된 테넌트 번호가 있습니다."
   }
 }

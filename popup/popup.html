@@ -203,86 +203,77 @@
         </div>
       </section>
 
-      <!-- Tab 2: 테넌트 목록 & 6자리 빠른 등록 -->
+      <!-- Tab 2: 회사 목록, 테넌트 상세 및 등록 -->
       <section id="tabTenants" class="tab-content">
-        <!-- 6자리 빠른 추가 카드 -->
-        <div class="card add-tenant-card">
-          <div class="card-header">
-            <span class="card-title">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <line x1="12" y1="5" x2="12" y2="19" />
-                <line x1="5" y1="12" x2="19" y2="12" />
-              </svg>
-              <span data-i18n="register">신규 테넌트 등록</span>
-            </span>
-            <span
-              class="badge sync-badge"
-              data-i18n-title="syncHint"
-              title="chrome.storage.sync에 영구 보존됩니다"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <rect x="5" y="11" width="14" height="9" rx="2" />
-                <path d="M8 11V7a4 4 0 0 1 8 0v4" />
-              </svg>
-              <span data-i18n="sync">Sync 영구보관</span>
-            </span>
+        <div class="tenant-list-header">
+          <button
+            type="button"
+            id="companyBack"
+            class="btn btn-secondary btn-sm hidden"
+            data-i18n="back"
+          >
+            뒤로
+          </button>
+          <h2 id="companyTitle" class="card-title" data-i18n="companies">회사 목록</h2>
+          <span id="tenantCount" class="count-badge">0</span>
+          <button id="openCompanyForm" class="btn btn-primary" data-i18n="registerCompany">
+            등록하기
+          </button>
+        </div>
+        <div id="tenantList" class="tenant-list"></div>
+        <form id="companyForm" class="card hidden">
+          <div class="form-group">
+            <label for="tenantAlias" data-i18n="companyName">회사명</label>
+            <input type="text" id="tenantAlias" required pattern=".*\S.*" maxlength="100" />
           </div>
-          <div class="form-row">
-            <div class="input-group flex-1">
-              <label for="tenantNum" data-i18n="number">테넌트 ID / 번호</label>
+          <div class="company-fields">
+            <div class="input-group">
+              <label for="tenantDEV" data-i18n="dev">DEV</label>
               <input
                 type="text"
-                id="tenantNum"
-                data-i18n-placeholder="numberHint"
-                placeholder="예: my400000 또는 400000"
-                maxlength="50"
+                id="tenantDEV"
+                data-env="DEV"
+                list="activeTenantId"
+                placeholder="my400000"
               />
             </div>
-            <div class="input-group flex-1">
-              <label for="tenantAlias" data-i18n="alias">별칭 / 시스템명</label>
-              <input type="text" id="tenantAlias" placeholder="COMPANY" />
+            <div class="input-group">
+              <label for="tenantCUST" data-i18n="cust">CUST</label>
+              <input
+                type="text"
+                id="tenantCUST"
+                data-env="CUST"
+                list="activeTenantId"
+                placeholder="my400000"
+              />
+            </div>
+            <div class="input-group">
+              <label for="tenantTEST" data-i18n="test">TEST</label>
+              <input
+                type="text"
+                id="tenantTEST"
+                data-env="TEST"
+                list="activeTenantId"
+                placeholder="my400000"
+              />
+            </div>
+            <div class="input-group">
+              <label for="tenantPROD" data-i18n="prod">PROD</label>
+              <input
+                type="text"
+                id="tenantPROD"
+                data-env="PROD"
+                list="activeTenantId"
+                placeholder="my400000"
+              />
             </div>
           </div>
-          <div class="form-row mt-8">
-            <div class="input-group flex-1">
-              <label for="tenantEnv" data-i18n="environment">환경 구분</label>
-              <select id="tenantEnv">
-                <option value="DEV" data-i18n="dev">DEV (개발)</option>
-                <option value="CUST" data-i18n="cust">CUST (커스터마이징)</option>
-                <option value="TEST" data-i18n="test">TEST (검증/QAS)</option>
-                <option value="PROD" data-i18n="prod">PROD (운영)</option>
-              </select>
-            </div>
-            <button id="btnAddTenant" class="btn btn-primary btn-add" data-i18n="addTenant">
-              등록하기
-            </button>
-          </div>
-        </div>
-
-        <!-- 테넌트 목록 -->
-        <div class="tenant-list-header">
-          <span class="list-title" data-i18n="tenantList">등록된 SAP 테넌트 목록 (오름차순)</span>
-          <span id="tenantCount" class="count-badge">0</span>
-        </div>
-        <div id="tenantList" class="tenant-list">
-          <!-- JS로 동적 생성됨 -->
-        </div>
+          <datalist id="activeTenantId"></datalist>
+          <div class="card-desc" data-i18n="numberHint">예: my400000 또는 400000</div>
+          <button type="submit" id="btnAddTenant" class="btn btn-primary btn-full" data-i18n="save">
+            저장
+          </button>
+        </form>
       </section>
 
       <!-- Tab 3: Fiori 자동화 매크로 (fiori-automation-tool 이관) -->

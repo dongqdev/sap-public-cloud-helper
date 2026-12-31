@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mappe"
+  },
+  "companies": {
+    "message": "Bedrifter"
+  },
+  "companyName": {
+    "message": "Firmanavn"
+  },
+  "registerCompany": {
+    "message": "Registrer deg"
+  },
+  "back": {
+    "message": "Tilbake"
+  },
+  "duplicateTenant": {
+    "message": "En leietaker-ID er gjentatt eller allerede registrert."
   }
 }

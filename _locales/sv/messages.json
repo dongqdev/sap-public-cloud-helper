@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mapp"
+  },
+  "companies": {
+    "message": "Företag"
+  },
+  "companyName": {
+    "message": "Företagsnamn"
+  },
+  "registerCompany": {
+    "message": "Registrera dig"
+  },
+  "back": {
+    "message": "Tillbaka"
+  },
+  "duplicateTenant": {
+    "message": "Ett hyresgäst-ID upprepas eller redan registrerat."
   }
 }

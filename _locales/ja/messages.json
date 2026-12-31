@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "フォルダー"
+  },
+  "companies": {
+    "message": "会社一覧"
+  },
+  "companyName": {
+    "message": "会社名"
+  },
+  "registerCompany": {
+    "message": "登録する"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "duplicateTenant": {
+    "message": "テナントIDが重複しているか、すでに登録されています。"
   }
 }

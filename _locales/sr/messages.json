@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Фасцикла"
+  },
+  "companies": {
+    "message": "Компаније"
+  },
+  "companyName": {
+    "message": "Назив компаније"
+  },
+  "registerCompany": {
+    "message": "Региструјте се"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "duplicateTenant": {
+    "message": "ИД станара се понавља или је већ регистрован."
   }
 }

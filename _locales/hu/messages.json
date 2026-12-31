@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mappa"
+  },
+  "companies": {
+    "message": "Vállalatok"
+  },
+  "companyName": {
+    "message": "Cégnév"
+  },
+  "registerCompany": {
+    "message": "Regisztráció"
+  },
+  "back": {
+    "message": "Vissza"
+  },
+  "duplicateTenant": {
+    "message": "A bérlőazonosító ismétlődik vagy már regisztrált."
   }
 }

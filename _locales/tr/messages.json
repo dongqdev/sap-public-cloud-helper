@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Dosya"
+  },
+  "companies": {
+    "message": "Şirketler"
+  },
+  "companyName": {
+    "message": "Şirket adı"
+  },
+  "registerCompany": {
+    "message": "Kayıt ol"
+  },
+  "back": {
+    "message": "Geri"
+  },
+  "duplicateTenant": {
+    "message": "Kiracı kimliği tekrarlanıyor veya zaten kayıtlı."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mapa"
+  },
+  "companies": {
+    "message": "Podjetja"
+  },
+  "companyName": {
+    "message": "Ime podjetja"
+  },
+  "registerCompany": {
+    "message": "Registrirajte se"
+  },
+  "back": {
+    "message": "Nazaj"
+  },
+  "duplicateTenant": {
+    "message": "ID najemnika se ponavlja ali je že registriran."
   }
 }

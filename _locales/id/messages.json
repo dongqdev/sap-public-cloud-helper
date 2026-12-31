@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Map"
+  },
+  "companies": {
+    "message": "Perusahaan"
+  },
+  "companyName": {
+    "message": "Nama perusahaan"
+  },
+  "registerCompany": {
+    "message": "Daftar"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "duplicateTenant": {
+    "message": "ID penyewa diulang atau sudah terdaftar."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "پوشه"
+  },
+  "companies": {
+    "message": "شرکت ها"
+  },
+  "companyName": {
+    "message": "نام شرکت"
+  },
+  "registerCompany": {
+    "message": "ثبت نام کنید"
+  },
+  "back": {
+    "message": "برگشت"
+  },
+  "duplicateTenant": {
+    "message": "شناسه مستاجر تکرار شده یا قبلاً ثبت شده است."
   }
 }
