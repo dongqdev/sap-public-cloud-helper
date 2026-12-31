@@ -132,7 +132,7 @@
     "message": "Run in current Fiori tab"
   },
   "optionsTitle": {
-    "message": "SAP PUBLIC CLOUD HELPER settings"
+    "message": "HAKU Extension settings"
   },
   "optionsDesc": {
     "message": "Manage tenants and app shortcuts"

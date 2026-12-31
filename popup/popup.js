@@ -1,4 +1,4 @@
-// popup.js - SAP PUBLIC CLOUD HELPER Logic
+// popup.js - HAKU Extension Logic
 
 document.addEventListener('DOMContentLoaded', async () => {
   await translatePage();
