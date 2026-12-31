@@ -171,8 +171,19 @@ function setupAppLibrary(onSaved) {
 
   button.classList.remove('hidden');
   button.onclick = () => {
-    dialog.showModal();
+    // Keep the header interactive while isolating the covered workspace.
+    dialog.show();
+    for (const panel of document.querySelectorAll('main, .nav-tabs')) panel.inert = true;
     load();
+  };
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !dialog.open || document.querySelector(':modal')) return;
+    event.preventDefault();
+    dialog.close();
+  });
+  dialog.onclose = () => {
+    for (const panel of document.querySelectorAll('main, .nav-tabs')) panel.inert = false;
+    button.focus();
   };
   byId('Close').onclick = () => dialog.close();
   retry.onclick = load;
