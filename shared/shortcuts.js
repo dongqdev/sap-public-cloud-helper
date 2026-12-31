@@ -25,23 +25,38 @@ function appIntent(value) {
   return /^#[\w.]+-[\w.-]+$/.test(intent) && !/^#Shell-/i.test(intent) ? intent : '';
 }
 
+async function readShortcutSettings() {
+  const {
+    sap_app_groups: groups,
+    sap_app_shortcuts: apps,
+    sap_folder_defaults_v1: initialized,
+  } = await chrome.storage.sync.get([
+    'sap_app_groups',
+    'sap_app_shortcuts',
+    'sap_folder_defaults_v1',
+  ]);
+  // Old backups and resets could store both [] and blank group names.
+  // Once folders have been edited, an empty list is intentional.
+  const legacy = !initialized && !groups?.length && !apps?.some((app) => app.group);
+  return {
+    apps,
+    groups: legacy ? [...defaultAppGroups] : (groups ?? [...defaultAppGroups]),
+    legacy,
+  };
+}
+
 async function getAppGroups() {
-  const { sap_app_groups } = await chrome.storage.sync.get('sap_app_groups');
-  return sap_app_groups ?? [...defaultAppGroups];
+  return (await readShortcutSettings()).groups;
 }
 
 async function getAppShortcuts() {
-  const { sap_app_shortcuts, sap_app_groups = defaultAppGroups } = await chrome.storage.sync.get([
-    'sap_app_shortcuts',
-    'sap_app_groups',
-  ]);
+  const { apps: sap_app_shortcuts, groups, legacy } = await readShortcutSettings();
   const defaults = defaultShortcuts();
   return (sap_app_shortcuts ?? defaults).map((app) => {
     const original = defaults.find((item) => item.hash === app.hash);
     if (!original) return app;
-    // A missing group predates folders. An empty string is an explicit choice.
-    const group = app.group ?? original.group;
-    const result = { ...app, group: sap_app_groups.includes(group) ? group : '' };
+    const group = legacy ? original.group : (app.group ?? original.group);
+    const result = { ...app, group: groups.includes(group) ? group : '' };
     if (app.defaultName || !app.name?.trim()) {
       result.name = original.name;
       result.defaultName = true;
@@ -52,6 +67,12 @@ async function getAppShortcuts() {
 
 async function saveData(data) {
   try {
+    if (data.sap_app_groups && !data.sap_app_shortcuts && (await readShortcutSettings()).legacy) {
+      data = { ...data, sap_app_shortcuts: await getAppShortcuts() };
+    }
+    if (data.sap_app_groups || data.sap_app_shortcuts) {
+      data = { ...data, sap_folder_defaults_v1: true };
+    }
     await chrome.storage.sync.set(data);
     return true;
   } catch {
