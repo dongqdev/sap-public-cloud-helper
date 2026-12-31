@@ -38,9 +38,12 @@ async function readShortcutSettings() {
   // Old backups and resets could store both [] and blank group names.
   // Once folders have been edited, an empty list is intentional.
   const legacy = !initialized && !groups?.length && !apps?.some((app) => app.group);
+  // Older app-only saves left the group names on apps but an empty folder list.
+  // Deleting a folder explicitly clears those references.
+  const orphaned = !groups?.length && apps?.some((app) => defaultAppGroups.includes(app.group));
   return {
     apps,
-    groups: legacy ? [...defaultAppGroups] : (groups ?? [...defaultAppGroups]),
+    groups: legacy || orphaned ? [...defaultAppGroups] : (groups ?? [...defaultAppGroups]),
     legacy,
   };
 }
@@ -69,6 +72,9 @@ async function saveData(data) {
   try {
     if (data.sap_app_groups && !data.sap_app_shortcuts && (await readShortcutSettings()).legacy) {
       data = { ...data, sap_app_shortcuts: await getAppShortcuts() };
+    }
+    if (data.sap_app_shortcuts && !data.sap_app_groups) {
+      data = { ...data, sap_app_groups: await getAppGroups() };
     }
     if (data.sap_app_groups || data.sap_app_shortcuts) {
       data = { ...data, sap_folder_defaults_v1: true };

@@ -109,7 +109,6 @@
 /* Keep environment signals consistent across SAP shell themes. */
 #sap-helper-environment {
   all: initial;
-  --env-ink: #fff;
   --env-dev: #20653a;
   --env-cust: #006b73;
   --env-test: #905200;
@@ -118,25 +117,9 @@
   position: fixed;
   inset: 0 0 auto;
   z-index: 9999998;
-  width: fit-content;
-  max-width: calc(100% - 24px);
-  margin-inline: auto;
-  border-radius: 0 0 5px 5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 10px 1px;
-  color: var(--env-ink);
+  height: 2px;
   background: var(--env-fill);
-  font:
-    600 11px/17px system-ui,
-    sans-serif;
-  font-variant-numeric: tabular-nums;
-  direction: ltr;
-  white-space: nowrap;
   pointer-events: none;
-  user-select: none;
 }
 
 #sap-helper-environment[data-env='CUST'] {
@@ -147,29 +130,6 @@
 }
 #sap-helper-environment[data-env='PROD'] {
   --env-fill: var(--env-prod);
-}
-
-#sap-helper-environment > bdi {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  font: inherit;
-  color: inherit;
-  pointer-events: none;
-}
-
-#sap-helper-environment::before {
-  content: '';
-  position: fixed;
-  inset: 0 0 auto;
-  height: 3px;
-  visibility: visible;
-  background: var(--env-fill);
-  pointer-events: none;
-}
-
-#sap-helper-environment[data-compact] {
-  visibility: hidden;
 }
 
 @media print {

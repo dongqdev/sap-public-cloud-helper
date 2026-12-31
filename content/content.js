@@ -12,18 +12,11 @@
     const number = match[1];
     let strip = document.getElementById(id);
 
-    // The label sits over the shell without changing SAP's layout. Move it out
-    // of the way when the user reaches for a top-row control.
-    function onPointerMove(event) {
-      strip.toggleAttribute('data-compact', event.clientY < 24);
-    }
-
     function render(tenants) {
       const tenant = Array.isArray(tenants)
         ? tenants.find((entry) => String(entry?.num) === number)
         : null;
       if (!tenant || !['DEV', 'CUST', 'TEST', 'PROD'].includes(tenant.env)) {
-        document.removeEventListener('pointermove', onPointerMove, true);
         strip?.remove();
         strip = null;
         return;
@@ -36,11 +29,8 @@
         strip.setAttribute('aria-atomic', 'true');
         document.body.append(strip);
       }
-      const company = document.createElement('bdi');
-      company.textContent = tenant.alias?.trim() || 'COMPANY';
       strip.dataset.env = tenant.env;
-      strip.replaceChildren(tenant.env + ' · ', company, ' / my' + number);
-      document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
+      strip.setAttribute('aria-label', tenant.env + ' / my' + number);
     }
 
     chrome.storage.sync.get('sap_tenants', ({ sap_tenants }) => render(sap_tenants));

@@ -53,7 +53,7 @@ async function publicMetadata(kind) {
   }
 }
 
-function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatus }) {
+function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatus, openApp }) {
   const el = (id) => document.getElementById(id);
   const nav = document.querySelector('[data-tab="tabTools"]');
   const switches = document.querySelectorAll('#tabTools [data-pane]');
@@ -98,14 +98,26 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
       if (catalog) {
         card.append(make('div', description), make('small', 'App ID · ' + status));
       } else {
-        card.append(make('small', status, 'tool-state'));
+        card.classList.add('cds-row');
+        const summary = make('summary', '');
+        summary.title = name + ' · ' + t('technicalDetails');
+        summary.append(head.firstChild, make('small', status, 'tool-state'));
+        const browser = action(t('app5'), () => {
+          const key = encodeURIComponent(name).replaceAll("'", '%27%27');
+          openApp("#CDSView-browse&/viewDetails/CDSVIEWS('" + key + "')");
+        });
+        if (document.documentElement.lang.startsWith('ko')) {
+          browser.textContent = '뷰 브라우저에서 확인';
+        }
+        browser.title = browser.textContent;
+        head.append(browser);
         const details = make('details', '');
         details.append(
-          make('summary', t('technicalDetails')),
+          summary,
           make('p', t('component') + ' · ' + [description, component].filter(Boolean).join(' / ')),
         );
         if (successor) details.append(make('p', t('successor') + ' · ' + successor));
-        card.append(details);
+        card.prepend(details);
       }
       el('toolResults').append(card);
     }

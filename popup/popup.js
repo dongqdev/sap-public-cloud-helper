@@ -629,7 +629,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   filter.addEventListener('input', renderTiles);
   const capture = document.getElementById('captureApp');
   const intent = activeOrigin && appIntent(activeTabObj.url);
-  setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatus });
+  setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatus, openApp });
   capture.disabled = !intent;
   capture.addEventListener('click', async () => {
     const list = await getAppShortcuts();

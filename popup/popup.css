@@ -395,7 +395,7 @@ select {
 }
 
 #tenantMenu summary {
-  background: var(--bg-sunken);
+  background: var(--bg-elevated);
   min-height: 35px;
   border-block: 1px solid var(--border);
   list-style: none;
@@ -448,7 +448,11 @@ select {
   padding-inline-start: 32px;
 }
 
-#tenantMenu :is(button, summary):hover,
+#tenantMenu :is(button, summary):hover {
+  background: var(--frame);
+}
+
+
 #tenantMenu button[aria-pressed='true'] {
   background: var(--accent-soft);
   color: var(--accent-strong);
