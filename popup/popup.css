@@ -26,7 +26,6 @@ body {
 .tenant-item,
 .company-row,
 .tenant-main-line,
-.tenant-item-actions,
 .radio-label,
 .app-link {
   display: flex;
@@ -281,16 +280,9 @@ select {
 .tenant-item + .tenant-item {
   border-top: var(--stroke) solid var(--line);
 }
-.tenant-item-actions {
-  gap: 8px;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-}
 .tenant-info {
   flex: 1;
-}
-.tenant-item-actions {
-  max-width: 53%;
+  min-width: 0;
 }
 .tenant-main-line {
   flex-wrap: wrap;
@@ -303,9 +295,6 @@ select {
   color: var(--ink-secondary);
   font-size: 12px;
   margin-top: 3px;
-}
-.btn-del:hover {
-  color: var(--status-bad);
 }
 .empty-state {
   text-align: center;

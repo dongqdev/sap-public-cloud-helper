@@ -226,3 +226,34 @@ input::placeholder {
     transition: none;
   }
 }
+
+.tenant-item-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--control-lg), 1fr));
+  width: max-content;
+  max-width: max(53%, calc(3 * var(--control-lg) + 2 * var(--space-2)));
+  gap: var(--space-2);
+}
+.tenant-item-actions .btn {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-lg);
+  padding: var(--space-1);
+  white-space: normal;
+}
+.btn-delete-icon {
+  color: var(--status-bad);
+  background: color-mix(in srgb, var(--status-bad) 9%, var(--surface));
+  border-color: color-mix(in srgb, var(--status-bad) 65%, var(--surface));
+}
+.btn-delete-icon svg {
+  width: 17px;
+  height: 17px;
+}
+.btn-delete-icon:enabled:is(:hover, :active) {
+  background: color-mix(in srgb, var(--status-bad) 17%, var(--surface));
+  border-color: currentColor;
+}
+.btn-delete-icon:focus-visible {
+  outline-color: var(--status-bad);
+}
