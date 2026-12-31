@@ -6,7 +6,7 @@
 .tool-heading {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--space-2);
 }
 .tool-switch {
   padding: 3px;
@@ -24,7 +24,7 @@
   background: transparent;
   font-weight: 600;
   color: var(--ink-secondary);
-  font-size: 12px;
+  font-size: var(--type-caption);
   overflow-wrap: anywhere;
 }
 .tool-switch button:hover {
@@ -58,7 +58,7 @@
   flex: none;
 }
 .tool-line {
-  font-size: 12px;
+  font-size: var(--type-caption);
   min-height: 28px;
   padding: 4px 0;
 }
@@ -76,7 +76,7 @@
 #tabTools small,
 .tool-note,
 #toolCount {
-  font-size: 12px;
+  font-size: var(--type-caption);
   color: var(--ink-secondary);
   line-height: 1.5;
 }
@@ -103,19 +103,6 @@
   min-width: 0;
 }
 
-#toolTenants .active-tenant {
-  background: var(--status-good-bg);
-  color: var(--status-good);
-  padding: 4px 9px;
-  border-radius: 99px;
-  font-size: 12px;
-  font-weight: 650;
-}
-#toolTenants .active-tenant::before {
-  content: '●';
-  font-size: 9px;
-  margin-inline-end: 5px;
-}
 #toolResults .tool-block.cds-row {
   padding: 7px 0;
 }
@@ -129,7 +116,7 @@
   color: var(--text-main);
 }
 #toolResults .cds-row small {
-  font-size: 11px;
+  font-size: var(--type-caption);
 }
 .cds-row .btn,
 .cds-row code,
@@ -140,6 +127,6 @@
 }
 .cds-row .btn {
   max-width: 74px;
-  padding: 4px 7px;
-  font-size: 12px;
+  padding: 5px 8px;
+  font-size: var(--type-caption);
 }

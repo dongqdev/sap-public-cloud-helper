@@ -1,0 +1,64 @@
+/* Shared extension controls map to the public Haku palette roles. */
+:root {
+  --bg: var(--frame);
+  --bg-elevated: var(--surface);
+  --bg-sunken: var(--surface-3);
+  --border: var(--line);
+  --border-strong: var(--line-strong);
+  --text-main: var(--color-foreground);
+  --text-muted: var(--ink-secondary);
+  --accent: var(--color-primary);
+  --accent-strong: var(--color-primary);
+  --accent-soft: var(--color-accent);
+  --danger: var(--status-bad);
+  --danger-strong: var(--color-destructive);
+  --success: var(--status-good);
+  --warning: var(--status-warn);
+  --env-dev: var(--status-good);
+  --env-cust: var(--data);
+  --env-test: var(--status-warn);
+  --env-prod: var(--status-bad);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --font-ui: 'Noto Sans KR', system-ui, sans-serif;
+  --font-title: var(--font-ui);
+  --font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace;
+  --stroke: 1px;
+  accent-color: var(--btn-primary-bg);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+:root[data-palette='hc'] {
+  --stroke: 2px;
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --type-caption: 12px;
+  --type-body: 13px;
+  --type-section: 17px;
+  --type-page: 20px;
+  --control-sm: 30px;
+  --control-md: 36px;
+  --control-lg: 44px;
+  --focus-ring: 2px solid var(--color-primary);
+}
+
+/* Shared light direction and contact shadows for controls and inset fields. */
+:root {
+  --rim: rgb(255 255 255 / 0.68);
+  --shade: color-mix(in srgb, var(--text-main) 13%, transparent);
+  --bevel: linear-gradient(to bottom, rgb(255 255 255 / 0.06), transparent 52%, rgb(0 0 0 / 0.04));
+  --raised:
+    inset 0 1px var(--rim), inset 0 -1px var(--shade), 0 1px 1px var(--shade),
+    0 3px 6px -3px var(--shade);
+  --recessed: inset 0 2px 4px -2px var(--shade), 0 1px var(--rim);
+}
+:root[data-theme='dark'] {
+  --rim: rgb(255 255 255 / 0.13);
+  --shade: rgb(0 0 0 / 0.52);
+}

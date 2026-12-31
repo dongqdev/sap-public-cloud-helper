@@ -40,7 +40,7 @@ body {
   padding: 5px 2px;
   border: 0;
   border-radius: 8px;
-  font: 550 11.5px/1.25 var(--font-ui);
+  font: 550 12px/1.25 var(--font-ui);
   letter-spacing: -0.015em;
   min-height: 51px;
 }
@@ -64,7 +64,7 @@ body {
   padding: 9px 15px;
   max-width: 90%;
   width: max-content;
-  font-size: 12px;
+  font-size: var(--type-caption);
   border-radius: 8px;
   pointer-events: none;
 }
@@ -145,7 +145,7 @@ body {
   padding: 7px 9px;
   color: var(--btn-primary-ink);
   background: var(--btn-primary-bg);
-  font-size: 12px;
+  font-size: var(--type-caption);
   font-weight: 600;
   max-width: 48%;
 }
@@ -164,10 +164,12 @@ body {
 }
 .launch-heading h2 {
   margin-inline-end: auto;
-  font: 700 17px/1.35 var(--font-title);
+  font: 700 var(--type-section)/1.35 var(--font-title);
   letter-spacing: -0.035em;
 }
 .launch-heading button {
+  min-width: 32px;
+  min-height: 32px;
   background: transparent;
   border: 0;
   color: var(--color-primary);
@@ -190,7 +192,7 @@ body {
   color: var(--ink-secondary);
 }
 .shortcut-list {
-  padding: 0 16px 12px;
+  padding: 0 var(--space-4) var(--space-3);
 }
 .shortcut-list details {
   border-bottom: var(--stroke) solid var(--line);
@@ -209,7 +211,7 @@ body {
 }
 .shortcut-list summary span {
   color: var(--ink-secondary);
-  font-size: 11px;
+  font-size: var(--type-caption);
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
@@ -238,9 +240,10 @@ body {
 }
 .app-link {
   padding: 5px 3px;
-  min-height: 43px;
+  padding-inline-end: 30px;
+  min-height: var(--control-lg);
   width: 100%;
-  gap: 9px;
+  gap: 7px;
   border: 0;
   background: none;
   text-align: start;
@@ -347,7 +350,7 @@ body {
   padding-inline: 5px;
 }
 .tenant-url-preview {
-  font-size: 11px;
+  font-size: var(--type-caption);
 }
 #companyForm,
 #tabAutomation .card {
@@ -426,7 +429,7 @@ body {
   border: 0;
   min-height: 32px;
 }
-#activeTool .tool-line .btn {
+#appIds .tool-line .btn {
   color: var(--color-primary);
   background: var(--frame);
   border-color: transparent;
@@ -481,15 +484,15 @@ body {
 .shortcut-remove {
   position: absolute;
   inset-inline-end: 0;
-  top: 0;
-  width: 22px;
-  height: 22px;
+  top: calc(50% - 14px);
+  width: 28px;
+  height: 28px;
   padding: 0;
   border: 1px solid var(--line);
   border-radius: 50%;
   background: var(--surface);
   color: var(--ink-secondary);
-  font-size: 17px;
+  font-size: 19px;
   line-height: 1;
   opacity: 0;
   pointer-events: none;
@@ -512,8 +515,7 @@ body {
 }
 
 :root:not([data-palette='hc']) .app-header {
-  background-image: var(--bevel);
-  box-shadow: inset 0 -1px var(--line);
+  border-bottom: var(--stroke) solid var(--line);
 }
 :root:not([data-palette='hc']) .nav-tabs {
   background-color: var(--frame);
@@ -528,4 +530,15 @@ body {
 :root:not([data-palette='hc']) .app-link:active .app-glyph {
   transform: translateY(1px);
   box-shadow: var(--recessed);
+}
+
+.shortcut-list summary:focus-visible {
+  outline-offset: -2px;
+  border-radius: var(--radius-sm);
+}
+@media (hover: none) {
+  .shortcut-remove {
+    opacity: 1;
+    pointer-events: auto;
+  }
 }

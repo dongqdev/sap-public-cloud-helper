@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko" data-palette="sap" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Public Cloud Helper · 디자인 시스템</title>
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <style>
+      main {
+        max-width: 860px;
+        margin: auto;
+        padding: var(--space-6) var(--space-4);
+      }
+      h1 {
+        font-size: var(--type-page);
+        margin: 0;
+      }
+      h2 {
+        font-size: var(--type-section);
+        margin: 0 0 var(--space-3);
+      }
+      header,
+      .row,
+      label {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-2);
+        align-items: center;
+      }
+      header {
+        justify-content: space-between;
+        margin-bottom: var(--space-6);
+      }
+      section {
+        background: var(--surface);
+        padding: var(--space-4);
+        border: var(--stroke) solid var(--line);
+        border-radius: var(--radius-md);
+        margin-bottom: var(--space-3);
+      }
+      p {
+        color: var(--text-muted);
+        margin: var(--space-3) 0 0;
+      }
+      code {
+        font: var(--type-caption) var(--font-mono);
+      }
+      .row + .row {
+        margin-top: var(--space-3);
+        border-top: var(--stroke) solid var(--line);
+        padding-top: var(--space-3);
+      }
+      .grow {
+        flex: 1;
+      }
+      small {
+        color: var(--text-muted);
+        font-size: var(--type-caption);
+      }
+      @media (max-width: 480px) {
+        .grow {
+          flex-basis: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Public Cloud Helper · 디자인 시스템</h1>
+        <div class="row">
+          <label
+            >색상<select id="palette">
+              <option value="sap">Blue</option>
+              <option value="">Jade</option>
+              <option value="pink">Pink</option>
+              <option value="github">GitHub</option>
+              <option value="claude">Claude</option>
+              <option value="nord">Nord</option>
+              <option value="dracula">Dracula</option>
+              <option value="hc">고대비</option>
+            </select></label
+          >
+          <label
+            >모드<select id="mode">
+              <option value="light">라이트</option>
+              <option value="dark">다크</option>
+            </select></label
+          >
+        </div>
+      </header>
+      <section>
+        <h2>테넌트와 상태</h2>
+        <div class="row">
+          <span class="env-tag DEV">DEV</span><span class="env-tag CUST">CUST</span
+          ><span class="env-tag TEST">TEST</span><span class="env-tag PROD">PROD</span>
+        </div>
+        <div class="row">
+          <span class="env-tag CUST">CUST</span><span class="grow">예시 회사 · my410002</span
+          ><span class="status-active">활성</span>
+        </div>
+        <div class="row">
+          <span class="env-tag TEST">TEST</span><span class="grow">예시 회사 · my410003</span
+          ><button class="btn btn-quiet btn-sm">이동</button>
+        </div>
+      </section>
+      <section>
+        <h2>검색과 결과</h2>
+        <label>CDS View<input class="grow" type="search" value="I_PLANT" /></label>
+        <div class="row" style="margin-top: var(--space-4)">
+          <code class="grow">I_PLANT</code><small>Cloud Released</small
+          ><button class="btn btn-outline btn-sm">복사</button
+          ><button class="btn btn-quiet btn-sm">열기</button>
+        </div>
+      </section>
+      <section>
+        <h2>버튼과 키보드 포커스</h2>
+        <div class="row">
+          <button class="btn btn-primary">저장</button
+          ><button class="btn btn-secondary">취소</button
+          ><button class="btn btn-danger">삭제</button
+          ><button class="btn btn-primary" disabled>저장 불가</button>
+        </div>
+        <p>Tab 키로 포커스를 확인하세요. 예시 버튼은 데이터를 변경하지 않습니다.</p>
+      </section>
+    </main>
+    <script src="design-system.js"></script>
+  </body>
+</html>
