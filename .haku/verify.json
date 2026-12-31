@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "unit": {
+      "cmd": [
+        "ct151-build",
+        "node",
+        "-e",
+        "const fs = require('node:fs');\nconst assert = require('node:assert/strict');\nconst { execFileSync } = require('node:child_process');\nconst manifest = require('./manifest.json');\nconst scripts = [manifest.background.service_worker, ...manifest.content_scripts.flatMap(s => s.js)];\nfor (const dir of ['shared', 'popup', 'options', 'content']) {\n  for (const file of fs.readdirSync(dir)) {\n    if (file.endsWith('.js')) scripts.push(dir + '/' + file);\n  }\n}\nfor (const file of new Set(scripts)) execFileSync(process.execPath, ['--check', file]);\nfor (const icon of Object.values(manifest.icons)) assert.ok(fs.existsSync(icon), icon);\nconst locales = fs.readdirSync('_locales');\nconst base = require('./_locales/' + manifest.default_locale + '/messages.json');\nfor (const locale of locales) {\n  const data = require('./_locales/' + locale + '/messages.json');\n  for (const [key, entry] of Object.entries(base)) {\n    assert.ok(data[key]?.message.trim(), locale + '/' + key);\n    assert.deepEqual(Object.keys(data[key].placeholders || {}).sort(), Object.keys(entry.placeholders || {}).sort());\n  }\n}\nconsole.log('Checked locales: ' + locales.length);"
+      ],
+      "countPattern": "Checked locales: (\\d+)",
+      "minTests": 53
+    }
+  }
+}
