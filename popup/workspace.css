@@ -355,10 +355,7 @@ body {
   padding: 2px 12px;
 }
 .tenant-item {
-  padding: 11px 0;
-}
-.tenant-url-preview {
-  font-size: var(--type-caption);
+  padding: 7px 0;
 }
 #companyForm,
 #tabAutomation .card {

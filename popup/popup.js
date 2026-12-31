@@ -162,12 +162,11 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
-            <span class="tenant-num-badge">(my${numStr})</span>
+            <span class="tenant-num-badge">my${numStr}</span>
           </div>
-          <div class="tenant-url-preview">my${numStr}.s4hana.cloud.sap</div>
         </div>
         <div class="tenant-item-actions">
-          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${t('home')}">${t('jump')}</button>
+          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${escapeHtml(t('home'))}" aria-label="${escapeHtml(t('home'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5" /></svg></button>
           <button class="btn btn-copy-icon btn-sm btn-api-copy" data-url="${apiUrl}" title="${escapeHtml(t('copyApi'))}" aria-label="${escapeHtml(t('copyApi'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg></button>
           <button class="btn btn-delete-icon btn-sm btn-del" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${escapeHtml(t('remove'))}" aria-label="${escapeHtml(t('remove'))} · my${numStr}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
