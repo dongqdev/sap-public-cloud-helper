@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nicio opțiune de lansare"
+  },
+  "palette": {
+    "message": "Paleta de culori"
+  },
+  "highContrast": {
+    "message": "Contrast ridicat"
+  },
+  "brightness": {
+    "message": "Aspectul"
+  },
+  "tools": {
+    "message": "Instrumente"
+  },
+  "currentApp": {
+    "message": "Aplicația curentă"
+  },
+  "techLookup": {
+    "message": "Găsiți ID-ul aplicației"
+  },
+  "copyDone": {
+    "message": "Copiat"
+  },
+  "copyFailed": {
+    "message": "Copierea eșuată"
+  },
+  "noActiveApp": {
+    "message": "Deschideți o aplicație Fiori pentru a vedea detaliile tehnice ale acesteia."
+  },
+  "switchApp": {
+    "message": "Deschideți în alt mediu"
+  },
+  "shareApp": {
+    "message": "Partajați aplicația"
+  },
+  "copyLink": {
+    "message": "Copiați linkul"
+  },
+  "catalogLookup": {
+    "message": "Cataloage de afaceri"
+  },
+  "lookupEmpty": {
+    "message": "Fără meciuri"
+  },
+  "metadataLoading": {
+    "message": "Se încarcă datele…"
+  },
+  "metadataError": {
+    "message": "Nu s-au putut încărca datele."
+  },
+  "cdsQuery": {
+    "message": "Denumire tehnică sau componentă"
+  },
+  "component": {
+    "message": "Componentă"
+  },
+  "successor": {
+    "message": "Succesor"
+  },
+  "technicalDetails": {
+    "message": "Detalii tehnice"
+  },
+  "linkHint": {
+    "message": "ID-urile de înregistrare și parametrii de interogare sunt excluse."
+  },
+  "bcHint": {
+    "message": "Calitatea de membru al catalogului nu vă confirmă permisiunile."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadate CDS publice de la SAP pe GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Înregistrați acest chiriaș pentru a schimba mediile."
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Không có tùy chọn khởi chạy"
+  },
+  "palette": {
+    "message": "Bảng màu"
+  },
+  "highContrast": {
+    "message": "Độ tương phản cao"
+  },
+  "brightness": {
+    "message": "Ngoại hình"
+  },
+  "tools": {
+    "message": "Công cụ"
+  },
+  "currentApp": {
+    "message": "Ứng dụng hiện tại"
+  },
+  "techLookup": {
+    "message": "Tìm ID ứng dụng"
+  },
+  "copyDone": {
+    "message": "Đã sao chép"
+  },
+  "copyFailed": {
+    "message": "Sao chép không thành công"
+  },
+  "noActiveApp": {
+    "message": "Mở ứng dụng Fiori để xem chi tiết kỹ thuật của ứng dụng đó."
+  },
+  "switchApp": {
+    "message": "Mở trong môi trường khác"
+  },
+  "shareApp": {
+    "message": "Chia sẻ ứng dụng"
+  },
+  "copyLink": {
+    "message": "Sao chép liên kết"
+  },
+  "catalogLookup": {
+    "message": "Danh mục doanh nghiệp"
+  },
+  "lookupEmpty": {
+    "message": "Không có kết quả phù hợp"
+  },
+  "metadataLoading": {
+    "message": "Đang tải dữ liệu…"
+  },
+  "metadataError": {
+    "message": "Không thể tải dữ liệu."
+  },
+  "cdsQuery": {
+    "message": "Tên kỹ thuật hoặc thành phần"
+  },
+  "component": {
+    "message": "thành phần"
+  },
+  "successor": {
+    "message": "Người kế vị"
+  },
+  "technicalDetails": {
+    "message": "Chi tiết kỹ thuật"
+  },
+  "linkHint": {
+    "message": "ID bản ghi và tham số truy vấn được loại trừ."
+  },
+  "bcHint": {
+    "message": "Tư cách thành viên danh mục không xác nhận quyền của bạn."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Siêu dữ liệu CDS công khai từ SAP trên GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Đăng ký đối tượng thuê này để chuyển đổi môi trường."
   }
 }

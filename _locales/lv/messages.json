@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nav palaišanas iespējas"
+  },
+  "palette": {
+    "message": "Krāsu palete"
+  },
+  "highContrast": {
+    "message": "Augsts kontrasts"
+  },
+  "brightness": {
+    "message": "Izskats"
+  },
+  "tools": {
+    "message": "Rīki"
+  },
+  "currentApp": {
+    "message": "Pašreizējā lietotne"
+  },
+  "techLookup": {
+    "message": "Atrodiet lietotnes ID"
+  },
+  "copyDone": {
+    "message": "Kopēts"
+  },
+  "copyFailed": {
+    "message": "Kopēšana neizdevās"
+  },
+  "noActiveApp": {
+    "message": "Atveriet Fiori lietotni, lai skatītu tās tehnisko informāciju."
+  },
+  "switchApp": {
+    "message": "Atvērt citā vidē"
+  },
+  "shareApp": {
+    "message": "Kopīgojiet lietotni"
+  },
+  "copyLink": {
+    "message": "Kopēt saiti"
+  },
+  "catalogLookup": {
+    "message": "Biznesa katalogi"
+  },
+  "lookupEmpty": {
+    "message": "Nav nevienas spēles"
+  },
+  "metadataLoading": {
+    "message": "Notiek datu ielāde…"
+  },
+  "metadataError": {
+    "message": "Nevarēja ielādēt datus."
+  },
+  "cdsQuery": {
+    "message": "Tehniskais nosaukums vai komponents"
+  },
+  "component": {
+    "message": "Komponents"
+  },
+  "successor": {
+    "message": "Pēctecis"
+  },
+  "technicalDetails": {
+    "message": "Tehniskās detaļas"
+  },
+  "linkHint": {
+    "message": "Ierakstu ID un vaicājuma parametri ir izslēgti."
+  },
+  "bcHint": {
+    "message": "Dalība katalogā neapstiprina jūsu atļaujas."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Publiski CDS metadati no SAP vietnē GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Reģistrējiet šo nomnieku, lai pārslēgtu vidi."
   }
 }

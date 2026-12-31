@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "ไม่มีตัวเลือกการเปิดตัว"
+  },
+  "palette": {
+    "message": "จานสี"
+  },
+  "highContrast": {
+    "message": "คอนทราสต์สูง"
+  },
+  "brightness": {
+    "message": "ลักษณะที่ปรากฏ"
+  },
+  "tools": {
+    "message": "เครื่องมือ"
+  },
+  "currentApp": {
+    "message": "แอพปัจจุบัน"
+  },
+  "techLookup": {
+    "message": "ค้นหารหัสแอป"
+  },
+  "copyDone": {
+    "message": "คัดลอกแล้ว"
+  },
+  "copyFailed": {
+    "message": "การคัดลอกล้มเหลว"
+  },
+  "noActiveApp": {
+    "message": "เปิดแอป Fiori เพื่อดูรายละเอียดทางเทคนิค"
+  },
+  "switchApp": {
+    "message": "เปิดในสภาพแวดล้อมอื่น"
+  },
+  "shareApp": {
+    "message": "แชร์แอป"
+  },
+  "copyLink": {
+    "message": "คัดลอกลิงก์"
+  },
+  "catalogLookup": {
+    "message": "แคตตาล็อกธุรกิจ"
+  },
+  "lookupEmpty": {
+    "message": "ไม่มีการแข่งขัน"
+  },
+  "metadataLoading": {
+    "message": "กำลังโหลดข้อมูล..."
+  },
+  "metadataError": {
+    "message": "ไม่สามารถโหลดข้อมูลได้"
+  },
+  "cdsQuery": {
+    "message": "ชื่อทางเทคนิคหรือส่วนประกอบ"
+  },
+  "component": {
+    "message": "ส่วนประกอบ"
+  },
+  "successor": {
+    "message": "ผู้สืบทอด"
+  },
+  "technicalDetails": {
+    "message": "รายละเอียดทางเทคนิค"
+  },
+  "linkHint": {
+    "message": "ไม่รวมรหัสเรกคอร์ดและพารามิเตอร์การค้นหา"
+  },
+  "bcHint": {
+    "message": "การเป็นสมาชิกแคตตาล็อกไม่ได้ยืนยันสิทธิ์ของคุณ"
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · ข้อมูลเมตา CDS สาธารณะจาก SAP บน GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "ลงทะเบียนผู้เช่ารายนี้เพื่อสลับสภาพแวดล้อม"
   }
 }

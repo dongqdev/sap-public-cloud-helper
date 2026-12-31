@@ -1,0 +1,177 @@
+#tabTools [hidden] {
+  display: none;
+}
+.tool-switch,
+.tool-line,
+.tool-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tool-switch {
+  padding: 3px;
+  border: var(--stroke) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  gap: 3px;
+  margin-bottom: 10px;
+}
+.tool-switch button {
+  border: 0;
+  flex: 1 1 auto;
+  border-radius: var(--radius-sm);
+  padding: 7px 5px;
+  background: transparent;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.tool-switch button:hover {
+  background: var(--color-accent);
+}
+.tool-switch button[aria-pressed='true'] {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
+}
+.tool-block {
+  padding: 12px 14px;
+  background: var(--surface);
+  border: var(--stroke) solid var(--line-strong);
+  border-radius: var(--radius-md);
+  margin-bottom: 9px;
+  overflow-wrap: anywhere;
+}
+.tool-block > strong,
+.tool-heading {
+  font-weight: 650;
+  font-size: 13px;
+  display: flex;
+  margin-bottom: 6px;
+}
+.tool-heading,
+.tool-line {
+  justify-content: space-between;
+}
+.tool-heading .btn,
+.tool-line .btn {
+  flex: none;
+}
+.tool-line {
+  font-size: 12px;
+  min-height: 28px;
+  padding: 4px 0;
+}
+.tool-line + .tool-line {
+  border-top: var(--stroke) solid var(--line);
+}
+#tabTools code {
+  font: 12px/1.5 var(--font-mono);
+  color: var(--data);
+  overflow-wrap: anywhere;
+}
+#toolTenants .tool-line span:nth-child(2) {
+  flex: 1;
+}
+#tabTools small,
+.tool-note,
+#toolCount {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+.tool-note,
+#toolCount {
+  margin: 8px 0;
+}
+#tabTools select,
+#tabTools input {
+  width: 100%;
+}
+#shareUrl {
+  display: block;
+  margin: 8px 0;
+}
+#tabTools details {
+  margin-top: 8px;
+}
+#tabTools summary {
+  color: var(--color-primary);
+  cursor: pointer;
+}
+#tabTools details p {
+  font-size: 12px;
+  margin: 6px 0;
+}
+#appIds .tool-line button:first-child {
+  flex: 1;
+  text-align: start;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  white-space: normal;
+}
+#toolResults .tool-heading code {
+  min-width: 0;
+}
+#tabTools .tool-state {
+  color: var(--color-primary);
+}
+
+#toolResults .tool-block.cds-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 5px;
+  padding: 6px 0;
+  border: none;
+  border-bottom: var(--stroke) solid var(--line);
+  border-radius: 0;
+  margin: 0;
+}
+#toolResults .cds-row details,
+.cds-row .tool-heading {
+  margin: 0;
+  min-width: 0;
+}
+.cds-row .tool-heading {
+  gap: 4px;
+}
+#toolResults .cds-row summary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  color: var(--ink-secondary);
+}
+.cds-row summary::before {
+  content: '▸';
+}
+.cds-row details[open] summary::before {
+  transform: rotate(90deg);
+}
+#toolResults .cds-row code {
+  color: var(--text-main);
+  flex: 1;
+}
+#toolResults .cds-row small {
+  color: var(--ink-secondary);
+  font-size: 11px;
+}
+.cds-row .btn,
+.cds-row code,
+.cds-row small {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.cds-row details[open] code {
+  white-space: normal;
+}
+.cds-row .btn {
+  max-width: 124px;
+  padding: 4px 6px;
+  font-size: 11px;
+}
+.cds-row .btn:first-child {
+  max-width: 58px;
+}

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "ምንም የማስጀመሪያ አማራጭ የለም።"
+  },
+  "palette": {
+    "message": "የቀለም ቤተ-ስዕል"
+  },
+  "highContrast": {
+    "message": "ከፍተኛ ንፅፅር"
+  },
+  "brightness": {
+    "message": "መልክ"
+  },
+  "tools": {
+    "message": "መሳሪያዎች"
+  },
+  "currentApp": {
+    "message": "የአሁኑ መተግበሪያ"
+  },
+  "techLookup": {
+    "message": "የመተግበሪያ መታወቂያ ያግኙ"
+  },
+  "copyDone": {
+    "message": "ተገልብጧል"
+  },
+  "copyFailed": {
+    "message": "መቅዳት አልተሳካም።"
+  },
+  "noActiveApp": {
+    "message": "ቴክኒካዊ ዝርዝሮቹን ለማየት Fiori መተግበሪያን ይክፈቱ።"
+  },
+  "switchApp": {
+    "message": "በሌላ አካባቢ ክፈት"
+  },
+  "shareApp": {
+    "message": "መተግበሪያ አጋራ"
+  },
+  "copyLink": {
+    "message": "አገናኝ ቅዳ"
+  },
+  "catalogLookup": {
+    "message": "የንግድ ካታሎጎች"
+  },
+  "lookupEmpty": {
+    "message": "ምንም ግጥሚያዎች የሉም"
+  },
+  "metadataLoading": {
+    "message": "ውሂብ በመጫን ላይ…"
+  },
+  "metadataError": {
+    "message": "ውሂቡን መጫን አልተቻለም።"
+  },
+  "cdsQuery": {
+    "message": "ቴክኒካዊ ስም ወይም አካል"
+  },
+  "component": {
+    "message": "አካል"
+  },
+  "successor": {
+    "message": "ተተኪ"
+  },
+  "technicalDetails": {
+    "message": "ቴክኒካዊ ዝርዝሮች"
+  },
+  "linkHint": {
+    "message": "የመመዝገቢያ መታወቂያዎች እና የመጠይቅ መለኪያዎች አልተካተቱም።"
+  },
+  "bcHint": {
+    "message": "የካታሎግ አባልነት ፍቃዶችዎን አያረጋግጥም።"
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · የህዝብ ሲዲኤስ ዲበ ውሂብ ከ SAP በ GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "አካባቢዎችን ለመቀየር ይህንን ተከራይ ያስመዝግቡ።"
   }
 }

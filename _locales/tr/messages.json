@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Başlatma seçeneği yok"
+  },
+  "palette": {
+    "message": "Renk paleti"
+  },
+  "highContrast": {
+    "message": "Yüksek kontrast"
+  },
+  "brightness": {
+    "message": "Görünüm"
+  },
+  "tools": {
+    "message": "Araçlar"
+  },
+  "currentApp": {
+    "message": "Mevcut uygulama"
+  },
+  "techLookup": {
+    "message": "Uygulama Kimliğini Bul"
+  },
+  "copyDone": {
+    "message": "Kopyalandı"
+  },
+  "copyFailed": {
+    "message": "Kopyalama başarısız oldu"
+  },
+  "noActiveApp": {
+    "message": "Teknik ayrıntılarını görmek için bir Fiori uygulaması açın."
+  },
+  "switchApp": {
+    "message": "Başka bir ortamda aç"
+  },
+  "shareApp": {
+    "message": "Uygulamayı paylaş"
+  },
+  "copyLink": {
+    "message": "Bağlantıyı kopyala"
+  },
+  "catalogLookup": {
+    "message": "İş katalogları"
+  },
+  "lookupEmpty": {
+    "message": "Eşleşme yok"
+  },
+  "metadataLoading": {
+    "message": "Veriler yükleniyor…"
+  },
+  "metadataError": {
+    "message": "Veriler yüklenemedi."
+  },
+  "cdsQuery": {
+    "message": "Teknik ad veya bileşen"
+  },
+  "component": {
+    "message": "Bileşen"
+  },
+  "successor": {
+    "message": "halef"
+  },
+  "technicalDetails": {
+    "message": "Teknik detaylar"
+  },
+  "linkHint": {
+    "message": "Kayıt kimlikleri ve sorgu parametreleri hariç tutulur."
+  },
+  "bcHint": {
+    "message": "Katalog üyeliği izinlerinizi onaylamaz."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHub'da SAP'den genel CDS meta verileri"
+  },
+  "unregisteredTenant": {
+    "message": "Ortamları değiştirmek için bu kiracıyı kaydedin."
   }
 }

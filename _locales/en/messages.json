@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "No launch option"
+  },
+  "palette": {
+    "message": "Color palette"
+  },
+  "highContrast": {
+    "message": "High contrast"
+  },
+  "brightness": {
+    "message": "Appearance"
+  },
+  "tools": {
+    "message": "Tools"
+  },
+  "currentApp": {
+    "message": "Current app"
+  },
+  "techLookup": {
+    "message": "Find App ID"
+  },
+  "copyDone": {
+    "message": "Copied"
+  },
+  "copyFailed": {
+    "message": "Copy failed"
+  },
+  "noActiveApp": {
+    "message": "Open a Fiori app to see its technical details."
+  },
+  "switchApp": {
+    "message": "Open in another environment"
+  },
+  "shareApp": {
+    "message": "Share app"
+  },
+  "copyLink": {
+    "message": "Copy link"
+  },
+  "catalogLookup": {
+    "message": "Business catalogs"
+  },
+  "lookupEmpty": {
+    "message": "No matches"
+  },
+  "metadataLoading": {
+    "message": "Loading data…"
+  },
+  "metadataError": {
+    "message": "Could not load the data."
+  },
+  "cdsQuery": {
+    "message": "Technical name or component"
+  },
+  "component": {
+    "message": "Component"
+  },
+  "successor": {
+    "message": "Successor"
+  },
+  "technicalDetails": {
+    "message": "Technical details"
+  },
+  "linkHint": {
+    "message": "Record IDs and query parameters are excluded."
+  },
+  "bcHint": {
+    "message": "Catalog membership does not confirm your permissions."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Public CDS metadata from SAP on GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Register this tenant to switch environments."
   }
 }

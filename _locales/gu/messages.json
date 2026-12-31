@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "કોઈ લોન્ચ વિકલ્પ નથી"
+  },
+  "palette": {
+    "message": "કલર પેલેટ"
+  },
+  "highContrast": {
+    "message": "ઉચ્ચ વિપરીત"
+  },
+  "brightness": {
+    "message": "દેખાવ"
+  },
+  "tools": {
+    "message": "સાધનો"
+  },
+  "currentApp": {
+    "message": "વર્તમાન એપ્લિકેશન"
+  },
+  "techLookup": {
+    "message": "એપ્લિકેશન ID શોધો"
+  },
+  "copyDone": {
+    "message": "નકલ કરી"
+  },
+  "copyFailed": {
+    "message": "નકલ નિષ્ફળ"
+  },
+  "noActiveApp": {
+    "message": "તેની તકનીકી વિગતો જોવા માટે Fiori એપ્લિકેશન ખોલો."
+  },
+  "switchApp": {
+    "message": "બીજા વાતાવરણમાં ખોલો"
+  },
+  "shareApp": {
+    "message": "એપ્લિકેશન શેર કરો"
+  },
+  "copyLink": {
+    "message": "લિંક કૉપિ કરો"
+  },
+  "catalogLookup": {
+    "message": "બિઝનેસ કેટલોગ"
+  },
+  "lookupEmpty": {
+    "message": "કોઈ મેળ નથી"
+  },
+  "metadataLoading": {
+    "message": "ડેટા લોડ કરી રહ્યું છે..."
+  },
+  "metadataError": {
+    "message": "ડેટા લોડ કરી શકાયો નથી."
+  },
+  "cdsQuery": {
+    "message": "તકનીકી નામ અથવા ઘટક"
+  },
+  "component": {
+    "message": "ઘટક"
+  },
+  "successor": {
+    "message": "અનુગામી"
+  },
+  "technicalDetails": {
+    "message": "તકનીકી વિગતો"
+  },
+  "linkHint": {
+    "message": "રેકોર્ડ ID અને ક્વેરી પેરામીટર્સ બાકાત રાખવામાં આવ્યા છે."
+  },
+  "bcHint": {
+    "message": "કેટલોગ સભ્યપદ તમારી પરવાનગીઓની પુષ્ટિ કરતું નથી."
+  },
+  "cdsHint": {
+    "message": "SAP ક્લાઉડ ERP · GitHub પર SAP તરફથી જાહેર CDS મેટાડેટા"
+  },
+  "unregisteredTenant": {
+    "message": "વાતાવરણમાં સ્વિચ કરવા માટે આ ભાડૂતની નોંધણી કરો."
   }
 }

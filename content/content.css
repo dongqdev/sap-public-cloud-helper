@@ -6,8 +6,8 @@
   bottom: 24px;
   right: 24px;
   z-index: 9999999;
-  background: #1e293b;
-  color: #ffffff;
+  background: var(--helper-btn-primary-bg, Highlight);
+  color: var(--helper-btn-primary-ink, HighlightText);
   padding: 10px 16px;
   border-radius: 8px;
   font-size: 13px;
@@ -33,53 +33,53 @@
   width: 360px;
 }
 
-.auto-card {
-  background: #ffffff;
-  border: 1px solid #0a6ed1;
+#sap-auto-overlay .auto-card {
+  background: var(--helper-surface, Canvas);
+  border: 1px solid var(--helper-line-strong, ButtonBorder);
   border-radius: 10px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
   overflow: hidden;
   font-family: -apple-system, sans-serif;
 }
 
-.auto-card-header {
-  background: #0a6ed1;
-  color: #ffffff;
+#sap-auto-overlay .auto-card-header {
+  background: var(--helper-btn-primary-bg, Highlight);
+  color: var(--helper-btn-primary-ink, HighlightText);
   padding: 10px 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.auto-card-title {
+#sap-auto-overlay .auto-card-title {
   font-size: 13px;
   font-weight: 700;
 }
 
-.auto-close-btn {
+#sap-auto-overlay .auto-close-btn {
   background: transparent;
   border: none;
-  color: #ffffff;
+  color: var(--helper-btn-primary-ink, HighlightText);
   cursor: pointer;
   display: inline-flex;
   padding: 2px;
   border-radius: 4px;
 }
 
-.auto-close-btn svg {
+#sap-auto-overlay .auto-close-btn svg {
   width: 14px;
   height: 14px;
 }
 
-.auto-close-btn:hover {
+#sap-auto-overlay .auto-close-btn:hover {
   background: rgba(255, 255, 255, 0.2);
 }
 
-.auto-log-area {
+#sap-auto-overlay .auto-log-area {
   padding: 10px;
   max-height: 200px;
   overflow-y: auto;
-  background: #f8fafc;
+  background: var(--helper-surface, Canvas);
   font-family: monospace;
   font-size: 11px;
   display: flex;
@@ -87,21 +87,53 @@
   gap: 4px;
 }
 
-.log-entry {
+#sap-auto-overlay .log-entry {
   padding: 2px 4px;
   border-radius: 3px;
 }
 
-.log-info {
-  color: #334155;
+#sap-auto-overlay .log-info {
+  color: var(--helper-color-foreground, CanvasText);
 }
-.log-success {
-  color: #166534;
-  background: #dcfce7;
+#sap-auto-overlay .log-success {
+  color: var(--helper-status-good, CanvasText);
+  background: var(--helper-color-accent, Canvas);
   font-weight: 700;
 }
-.log-error {
-  color: #991b1b;
-  background: #fee2e2;
+#sap-auto-overlay .log-error {
+  color: var(--helper-status-bad, CanvasText);
+  background: var(--helper-color-accent, Canvas);
   font-weight: 700;
+}
+
+/* Keep environment signals consistent across SAP shell themes. */
+#sap-helper-environment {
+  all: initial;
+  --env-dev: #20653a;
+  --env-cust: #006b73;
+  --env-test: #905200;
+  --env-prod: #a30928;
+  --env-fill: var(--env-dev);
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 9999998;
+  height: 2px;
+  background: var(--env-fill);
+  pointer-events: none;
+}
+
+#sap-helper-environment[data-env='CUST'] {
+  --env-fill: var(--env-cust);
+}
+#sap-helper-environment[data-env='TEST'] {
+  --env-fill: var(--env-test);
+}
+#sap-helper-environment[data-env='PROD'] {
+  --env-fill: var(--env-prod);
+}
+
+@media print {
+  #sap-helper-environment {
+    display: none;
+  }
 }

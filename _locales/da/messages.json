@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Ingen startmulighed"
+  },
+  "palette": {
+    "message": "Farvepalet"
+  },
+  "highContrast": {
+    "message": "Høj kontrast"
+  },
+  "brightness": {
+    "message": "Udseende"
+  },
+  "tools": {
+    "message": "Værktøjer"
+  },
+  "currentApp": {
+    "message": "Nuværende app"
+  },
+  "techLookup": {
+    "message": "Find app-id"
+  },
+  "copyDone": {
+    "message": "Kopieret"
+  },
+  "copyFailed": {
+    "message": "Kopiering mislykkedes"
+  },
+  "noActiveApp": {
+    "message": "Åbn en Fiori-app for at se dens tekniske detaljer."
+  },
+  "switchApp": {
+    "message": "Åben i et andet miljø"
+  },
+  "shareApp": {
+    "message": "Del app"
+  },
+  "copyLink": {
+    "message": "Kopiér link"
+  },
+  "catalogLookup": {
+    "message": "Virksomhedskataloger"
+  },
+  "lookupEmpty": {
+    "message": "Ingen kampe"
+  },
+  "metadataLoading": {
+    "message": "Indlæser data..."
+  },
+  "metadataError": {
+    "message": "Kunne ikke indlæse dataene."
+  },
+  "cdsQuery": {
+    "message": "Teknisk navn eller komponent"
+  },
+  "component": {
+    "message": "Komponent"
+  },
+  "successor": {
+    "message": "Efterfølger"
+  },
+  "technicalDetails": {
+    "message": "Tekniske detaljer"
+  },
+  "linkHint": {
+    "message": "Post-id'er og forespørgselsparametre er udelukket."
+  },
+  "bcHint": {
+    "message": "Katalogmedlemskab bekræfter ikke dine tilladelser."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Offentlige CDS-metadata fra SAP på GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registrer denne lejer for at skifte miljø."
   }
 }

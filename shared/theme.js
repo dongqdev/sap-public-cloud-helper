@@ -1,33 +1,11 @@
-// Shared light/dark/system theme toggle for popup.html and options.html.
-// Loaded first in <head>, before any stylesheet, so the stored preference
-// is applied to <html data-theme> before first paint (no flash of the
-// wrong theme). localStorage is used instead of chrome.storage because the
-// read must be synchronous and this is a per-device UI preference, not
-// data worth syncing across machines.
+// Synchronous, device-local preferences avoid a flash of the wrong palette.
 (function () {
-  var STORAGE_KEY = 'sap-helper-theme'; // 'system' | 'light' | 'dark'
-  var root = document.documentElement;
-
-  function getStored() {
-    try {
-      return localStorage.getItem(STORAGE_KEY) || 'system';
-    } catch (e) {
-      return 'system';
-    }
-  }
-
-  function apply(mode) {
-    if (mode === 'light' || mode === 'dark') {
-      root.setAttribute('data-theme', mode);
-    } else {
-      root.removeAttribute('data-theme');
-    }
-  }
-
-  // Apply immediately, before CSS/paint.
-  apply(getStored());
-
-  var ICONS = {
+  const modeKey = 'sap-helper-theme';
+  const paletteKey = 'sap-helper-palette';
+  const palettes = ['sap', 'jade', 'pink', 'github', 'claude', 'nord', 'dracula', 'hc'];
+  const root = document.documentElement;
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  const ICONS = {
     system:
       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>',
     light:
@@ -35,39 +13,98 @@
     dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>',
   };
 
-  var LABELS = { system: 'theme', light: 'light', dark: 'dark' };
+  const LABELS = { system: 'theme', light: 'light', dark: 'dark' };
 
-  var NEXT = { system: 'light', light: 'dark', dark: 'system' };
+  const NEXT = { system: 'light', light: 'dark', dark: 'system' };
 
-  function wireToggle() {
-    var btn = document.getElementById('themeToggleBtn');
-    if (!btn) return;
+  function read(key, valid) {
+    try {
+      const value = localStorage.getItem(key);
+      if (valid.includes(value)) return value;
+    } catch {
+      /* Use the device default if storage is disabled. */
+    }
+    return valid[0];
+  }
 
-    function render(mode) {
-      btn.innerHTML = ICONS[mode];
-      btn.title = t(LABELS[mode]);
-      btn.setAttribute('aria-label', t(LABELS[mode]));
+  let mode = read(modeKey, Object.keys(NEXT));
+  let palette = read(paletteKey, palettes);
+
+  // Export only resolved color roles for our isolated automation overlay.
+  // Loading the global palette stylesheet in a launchpad would restyle SAP itself.
+  let lastColors;
+  function syncOverlay() {
+    const style = getComputedStyle(root);
+    const roles = [
+      'surface',
+      'color-foreground',
+      'btn-primary-bg',
+      'btn-primary-ink',
+      'line-strong',
+      'status-good',
+      'status-bad',
+      'color-accent',
+    ];
+    const colors = Object.fromEntries(
+      roles.map((key) => [key, style.getPropertyValue('--' + key).trim()]),
+    );
+    const snapshot = JSON.stringify(colors);
+    if (colors.surface && snapshot !== lastColors) {
+      lastColors = snapshot;
+      chrome.storage.local.set({ overlayColors: colors }).catch(() => {});
+    }
+  }
+  function apply() {
+    const dark = mode === 'system' ? system.matches : mode === 'dark';
+    root.dataset.theme = dark ? 'dark' : 'light';
+    root.classList.toggle('dark', dark);
+    if (palette === 'jade') delete root.dataset.palette;
+    else root.dataset.palette = palette;
+    if (document.readyState !== 'loading') syncOverlay();
+  }
+
+  apply();
+  system.addEventListener('change', apply);
+
+  function wireControls() {
+    const toggle = document.getElementById('themeToggleBtn');
+    const colors = document.getElementById('paletteSelect');
+    const appearance = document.getElementById('appearanceSelect');
+
+    function render() {
+      apply();
+      if (colors) colors.value = palette;
+      if (appearance) appearance.value = mode;
+      toggle.innerHTML = ICONS[mode];
+      toggle.title = t(LABELS[mode]);
+      toggle.setAttribute('aria-label', toggle.title);
+    }
+    function change(key, value) {
+      if (key === modeKey) mode = value;
+      else palette = value;
+      render();
+      try {
+        localStorage.setItem(key, value);
+      } catch {
+        /* Continue with the current tab's preference. */
+      }
     }
 
-    var current = getStored();
-    render(current);
-    btn.addEventListener('translate', () => render(current));
-
-    btn.addEventListener('click', function () {
-      current = NEXT[current] || 'system';
-      apply(current);
-      render(current);
-      try {
-        localStorage.setItem(STORAGE_KEY, current);
-      } catch (e) {
-        /* storage unavailable, theme just won't persist */
+    toggle.addEventListener('translate', render);
+    toggle.addEventListener('click', () => change(modeKey, NEXT[mode]));
+    colors?.addEventListener('change', () => change(paletteKey, colors.value));
+    appearance?.addEventListener('change', () => change(modeKey, appearance.value));
+    window.addEventListener('storage', (event) => {
+      if (event.key === modeKey || event.key === paletteKey || event.key === null) {
+        mode = read(modeKey, Object.keys(NEXT));
+        palette = read(paletteKey, palettes);
+        render();
       }
     });
+    render();
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', wireToggle);
-  } else {
-    wireToggle();
-  }
+  if (document.readyState === 'loading')
+    document.addEventListener('DOMContentLoaded', wireControls);
+  else wireControls();
 })();

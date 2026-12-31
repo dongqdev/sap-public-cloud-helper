@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Нет возможности запуска"
+  },
+  "palette": {
+    "message": "Цветовая палитра"
+  },
+  "highContrast": {
+    "message": "Высокая контрастность"
+  },
+  "brightness": {
+    "message": "Внешний вид"
+  },
+  "tools": {
+    "message": "Инструменты"
+  },
+  "currentApp": {
+    "message": "Текущее приложение"
+  },
+  "techLookup": {
+    "message": "Найти идентификатор приложения"
+  },
+  "copyDone": {
+    "message": "Скопировано"
+  },
+  "copyFailed": {
+    "message": "Не удалось скопировать"
+  },
+  "noActiveApp": {
+    "message": "Откройте приложение Fiori, чтобы просмотреть его технические подробности."
+  },
+  "switchApp": {
+    "message": "Открыть в другой среде"
+  },
+  "shareApp": {
+    "message": "Поделиться приложением"
+  },
+  "copyLink": {
+    "message": "Скопировать ссылку"
+  },
+  "catalogLookup": {
+    "message": "Бизнес-каталоги"
+  },
+  "lookupEmpty": {
+    "message": "Нет совпадений"
+  },
+  "metadataLoading": {
+    "message": "Загрузка данных…"
+  },
+  "metadataError": {
+    "message": "Не удалось загрузить данные."
+  },
+  "cdsQuery": {
+    "message": "Техническое название или компонент"
+  },
+  "component": {
+    "message": "Компонент"
+  },
+  "successor": {
+    "message": "Преемник"
+  },
+  "technicalDetails": {
+    "message": "Технические детали"
+  },
+  "linkHint": {
+    "message": "Идентификаторы записей и параметры запроса исключаются."
+  },
+  "bcHint": {
+    "message": "Членство в каталоге не подтверждает ваши права."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Общедоступные метаданные CDS из SAP на GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Зарегистрируйте этого клиента, чтобы переключить среду."
   }
 }

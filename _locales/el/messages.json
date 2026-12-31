@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Δεν υπάρχει επιλογή εκκίνησης"
+  },
+  "palette": {
+    "message": "Παλέτα χρωμάτων"
+  },
+  "highContrast": {
+    "message": "Υψηλή αντίθεση"
+  },
+  "brightness": {
+    "message": "Εμφάνιση"
+  },
+  "tools": {
+    "message": "Εργαλεία"
+  },
+  "currentApp": {
+    "message": "Τρέχουσα εφαρμογή"
+  },
+  "techLookup": {
+    "message": "Βρείτε το αναγνωριστικό εφαρμογής"
+  },
+  "copyDone": {
+    "message": "Αντιγράφηκε"
+  },
+  "copyFailed": {
+    "message": "Η αντιγραφή απέτυχε"
+  },
+  "noActiveApp": {
+    "message": "Ανοίξτε μια εφαρμογή Fiori για να δείτε τις τεχνικές λεπτομέρειες."
+  },
+  "switchApp": {
+    "message": "Ανοιχτό σε άλλο περιβάλλον"
+  },
+  "shareApp": {
+    "message": "Κοινή χρήση εφαρμογής"
+  },
+  "copyLink": {
+    "message": "Αντιγραφή συνδέσμου"
+  },
+  "catalogLookup": {
+    "message": "Κατάλογοι επιχειρήσεων"
+  },
+  "lookupEmpty": {
+    "message": "Χωρίς αγώνες"
+  },
+  "metadataLoading": {
+    "message": "Φόρτωση δεδομένων…"
+  },
+  "metadataError": {
+    "message": "Δεν ήταν δυνατή η φόρτωση των δεδομένων."
+  },
+  "cdsQuery": {
+    "message": "Τεχνική ονομασία ή εξάρτημα"
+  },
+  "component": {
+    "message": "Εξάρτημα"
+  },
+  "successor": {
+    "message": "Διάδοχος"
+  },
+  "technicalDetails": {
+    "message": "Τεχνικές λεπτομέρειες"
+  },
+  "linkHint": {
+    "message": "Τα αναγνωριστικά εγγραφών και οι παράμετροι ερωτήματος εξαιρούνται."
+  },
+  "bcHint": {
+    "message": "Η εγγραφή στον κατάλογο δεν επιβεβαιώνει τα δικαιώματά σας."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Δημόσια μεταδεδομένα CDS από το SAP στο GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Καταχωρίστε αυτόν τον μισθωτή για εναλλαγή περιβάλλοντος."
   }
 }

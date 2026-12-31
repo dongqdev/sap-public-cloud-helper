@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "ലോഞ്ച് ഓപ്ഷൻ ഇല്ല"
+  },
+  "palette": {
+    "message": "വർണ്ണ പാലറ്റ്"
+  },
+  "highContrast": {
+    "message": "ഉയർന്ന ദൃശ്യതീവ്രത"
+  },
+  "brightness": {
+    "message": "രൂപഭാവം"
+  },
+  "tools": {
+    "message": "ഉപകരണങ്ങൾ"
+  },
+  "currentApp": {
+    "message": "നിലവിലെ ആപ്പ്"
+  },
+  "techLookup": {
+    "message": "ആപ്പ് ഐഡി കണ്ടെത്തുക"
+  },
+  "copyDone": {
+    "message": "പകർത്തി"
+  },
+  "copyFailed": {
+    "message": "പകർത്താനായില്ല"
+  },
+  "noActiveApp": {
+    "message": "അതിൻ്റെ സാങ്കേതിക വിശദാംശങ്ങൾ കാണാൻ ഒരു ഫിയോറി ആപ്പ് തുറക്കുക."
+  },
+  "switchApp": {
+    "message": "മറ്റൊരു പരിതസ്ഥിതിയിൽ തുറക്കുക"
+  },
+  "shareApp": {
+    "message": "ആപ്പ് പങ്കിടുക"
+  },
+  "copyLink": {
+    "message": "ലിങ്ക് പകർത്തുക"
+  },
+  "catalogLookup": {
+    "message": "ബിസിനസ് കാറ്റലോഗുകൾ"
+  },
+  "lookupEmpty": {
+    "message": "പൊരുത്തങ്ങളൊന്നുമില്ല"
+  },
+  "metadataLoading": {
+    "message": "ഡാറ്റ ലോഡുചെയ്യുന്നു..."
+  },
+  "metadataError": {
+    "message": "ഡാറ്റ ലോഡ് ചെയ്യാനായില്ല."
+  },
+  "cdsQuery": {
+    "message": "സാങ്കേതിക നാമം അല്ലെങ്കിൽ ഘടകം"
+  },
+  "component": {
+    "message": "ഘടകം"
+  },
+  "successor": {
+    "message": "പിൻഗാമി"
+  },
+  "technicalDetails": {
+    "message": "സാങ്കേതിക വിശദാംശങ്ങൾ"
+  },
+  "linkHint": {
+    "message": "റെക്കോർഡ് ഐഡികളും അന്വേഷണ പാരാമീറ്ററുകളും ഒഴിവാക്കിയിരിക്കുന്നു."
+  },
+  "bcHint": {
+    "message": "കാറ്റലോഗ് അംഗത്വം നിങ്ങളുടെ അനുമതികൾ സ്ഥിരീകരിക്കുന്നില്ല."
+  },
+  "cdsHint": {
+    "message": "SAP ക്ലൗഡ് ERP · GitHub-ലെ SAP-ൽ നിന്നുള്ള പൊതു CDS മെറ്റാഡാറ്റ"
+  },
+  "unregisteredTenant": {
+    "message": "പരിസ്ഥിതി മാറാൻ ഈ വാടകക്കാരനെ രജിസ്റ്റർ ചെയ്യുക."
   }
 }

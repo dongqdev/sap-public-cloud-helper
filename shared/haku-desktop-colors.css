@@ -1,0 +1,437 @@
+/* HAKU Desktop 92b203d61 | Standalone color reference. Do not import over the app. */
+:root {
+  --frame: var(--color-secondary);
+  --ink-primary: var(--color-foreground);
+  --status-bad: var(--color-destructive);
+  --status-bad-bg: color-mix(in srgb, var(--color-destructive) 14%, transparent);
+  --selected: #008379;
+  --selected-foreground: #ffffff;
+  --selected-done: #008379;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --ink-danger: #b3261e;
+  --btn-primary-bg: #00756d;
+  --btn-primary-ink: #ffffff;
+  --btn-primary-hover: #005f59;
+  --color-background: #ffffff;
+  --color-foreground: #1c2b2a;
+  --color-primary: #007068;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f1f7f6;
+  --color-secondary-foreground: #1c2b2a;
+  --color-accent: #e2eeec;
+  --color-accent-foreground: #1c2b2a;
+  --color-emphasis: #9c5200;
+  --color-emphasis-foreground: #ffffff;
+  --color-destructive: #b3261e;
+  --color-border: #e9f0ef;
+  --line: #e0eceb;
+  --line-strong: #c3d6d4;
+  --color-input: #7c9693;
+  --color-ring: #00938a;
+  --surface: #ffffff;
+  --surface-3: #e8f1f0;
+  --ink-secondary: #5b6b6a;
+  --ink-muted: #5b6b6a;
+  --control-background: #f1f7f6;
+  --field-background: #ffffff;
+  --field-border: #7c9693;
+  --brand: #00a99d;
+  --data: #0068b7;
+  --data-soft: #dbeaf6;
+  --button-hover: #005f59;
+  --button-secondary: #ffffff;
+  --button-secondary-foreground: #1c2b2a;
+  --button-secondary-hover: #eaf3f2;
+  --button-secondary-border: #7c9693;
+  --status-good: #00793f;
+  --status-good-bg: #e1f4ea;
+  --status-warn: #9c5200;
+  --status-warn-ink: #ffffff;
+  --status-warn-bg: #fdeed6;
+  --shadow-pop: 0 8px 24px rgb(6 14 14 / 0.14);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink-danger: #ff8a80;
+  --btn-primary-bg: #14b8aa;
+  --btn-primary-ink: #04211f;
+  --btn-primary-hover: #3cc9bd;
+  --color-background: #122020;
+  --color-foreground: #e6f0ef;
+  --color-primary: #4fd8cc;
+  --color-primary-foreground: #04211f;
+  --color-secondary: #0c1717;
+  --color-secondary-foreground: #e6f0ef;
+  --color-accent: #1b2f2d;
+  --color-accent-foreground: #e6f0ef;
+  --color-emphasis: #f2a85a;
+  --color-emphasis-foreground: #04211f;
+  --color-destructive: #ff8a80;
+  --color-border: #1b2d2c;
+  --line: #1f3331;
+  --line-strong: #38504e;
+  --color-input: #5a7573;
+  --color-ring: #1cc7b9;
+  --surface: #122020;
+  --surface-3: #1b2d2c;
+  --ink-secondary: #97aaa8;
+  --ink-muted: #97aaa8;
+  --control-background: #0f1c1c;
+  --field-background: #0f1c1c;
+  --field-border: #5a7573;
+  --brand: #1cc7b9;
+  --data: #5aaee8;
+  --data-soft: #16303f;
+  --button-hover: #3cc9bd;
+  --button-secondary: #122020;
+  --button-secondary-foreground: #e6f0ef;
+  --button-secondary-hover: #182927;
+  --button-secondary-border: #5a7573;
+  --status-good: #58d08e;
+  --status-good-bg: #12301f;
+  --status-warn: #f2a85a;
+  --status-warn-ink: #04211f;
+  --status-warn-bg: #3a2810;
+  --shadow-pop: 0 8px 28px rgb(0 0 0 / 0.5);
+}
+:root:root[data-palette] {
+  --color-background: var(--p-surface);
+  --surface: var(--p-surface);
+  --color-foreground: var(--p-ink);
+  --color-secondary: var(--p-frame);
+  --color-secondary-foreground: var(--p-ink);
+  --color-accent: var(--p-sel);
+  --color-accent-foreground: var(--p-ink);
+  --color-primary: var(--p-link);
+  /* 링크색 면 위 글자: 링크/면 대비와 같은 비율이라 면 색을 쓴다. */
+  --color-primary-foreground: var(--p-surface);
+  --color-emphasis: var(--p-warn);
+  --color-emphasis-foreground: var(--p-warn-ink);
+  --color-border: var(--p-line);
+  --line: var(--p-line);
+  --line-strong: color-mix(in srgb, var(--p-ink) 30%, var(--p-surface));
+  --color-input: var(--p-field);
+  --color-ring: var(--p-brand);
+  --surface-3: var(--p-sel);
+  --ink-secondary: var(--p-ink2);
+  --ink-muted: var(--p-ink2);
+  --control-background: var(--p-frame);
+  --field-background: var(--p-surface);
+  --field-border: var(--p-field);
+  --brand: var(--p-brand);
+  --data: var(--p-data);
+  --data-soft: color-mix(in srgb, var(--p-data) 16%, var(--p-surface));
+  --btn-primary-bg: var(--p-btn);
+  --btn-primary-ink: var(--p-btn-ink);
+  --btn-primary-hover: color-mix(in srgb, var(--p-btn) 88%, #000);
+  --button-hover: var(--btn-primary-hover);
+  --button-secondary: var(--p-surface);
+  --button-secondary-foreground: var(--p-ink);
+  --button-secondary-hover: var(--p-sel);
+  --button-secondary-border: var(--p-field);
+  --status-good: var(--p-good);
+  --status-good-bg: var(--p-good-bg);
+  --status-warn: var(--p-warn);
+  --status-warn-ink: var(--p-warn-ink);
+  --status-warn-bg: var(--p-warn-bg);
+  /* 선택 표시(눌린 알약·진행 막대·고리·완료 점·단계 원): Jade 밖의 팔레트에서는 그 팔레트의 주 버튼 색이다.
+   * 이 둘은 이미 글자 4.5:1 이상이고 면(--p-surface) 위에서도 3:1 이상이라 시험이 같은 쌍으로 검사한다. */
+  --selected: var(--p-btn);
+  --selected-foreground: var(--p-btn-ink);
+  --selected-done: var(--p-btn);
+}
+:root:root[data-palette].dark {
+  --btn-primary-hover: color-mix(in srgb, var(--p-btn) 88%, #fff);
+}
+/* 고대비 흑백: 면 경계를 윤곽선 2px 로 그린다. */
+:root[data-palette='hc'] .app-content,
+:root[data-palette='hc'] .ui-popover-panel,
+:root[data-palette='hc'] .theme-seg,
+:root[data-palette='hc'] .hdr-btn {
+  border-width: 2px;
+}
+:root[data-palette='pink'] {
+  --p-frame: #fdf1f6;
+  --p-surface: #ffffff;
+  --p-ink: #2b1a22;
+  --p-ink2: #6e5560;
+  --p-line: #f3dce6;
+  --p-btn: #b0225f;
+  --p-btn-ink: #ffffff;
+  --p-brand: #e0558f;
+  --p-data: #0068b7;
+  --p-sel: #fbe0ec;
+  --p-warn: #8a3a00;
+  --p-warn-bg: #fdeed6;
+  --p-good: #00793f;
+  --p-good-bg: #e1f4ea;
+  --p-field: #a8808f;
+  --p-link: #b0225f;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='pink'].dark {
+  --p-frame: #1a0d14;
+  --p-surface: #24131c;
+  --p-ink: #f6e6ee;
+  --p-ink2: #c4a0b1;
+  --p-line: #3a2130;
+  --p-btn: #ee6fa8;
+  --p-btn-ink: #2a0a1a;
+  --p-brand: #f58bbd;
+  --p-data: #5aaee8;
+  --p-sel: #3a1b2c;
+  --p-warn: #f2a85a;
+  --p-warn-bg: #3a2810;
+  --p-good: #58d08e;
+  --p-good-bg: #12301f;
+  --p-field: #8a6577;
+  --p-link: #ee6fa8;
+  --p-warn-ink: #2a0a1a;
+}
+:root[data-palette='github'] {
+  --p-frame: #f6f8fa;
+  --p-surface: #ffffff;
+  --p-ink: #1f2328;
+  --p-ink2: #59636e;
+  --p-line: #d1d9e0;
+  --p-btn: #1f883d;
+  --p-btn-ink: #ffffff;
+  --p-brand: #0969da;
+  --p-data: #0969da;
+  --p-sel: #ddf4ff;
+  --p-warn: #9a6700;
+  --p-warn-bg: #fff8c5;
+  --p-good: #1a7f37;
+  --p-good-bg: #dafbe1;
+  --p-field: #818b98;
+  --p-link: #0969da;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='github'].dark {
+  --p-frame: #010409;
+  --p-surface: #0d1117;
+  --p-ink: #e6edf3;
+  --p-ink2: #9198a1;
+  --p-line: #30363d;
+  --p-btn: #238636;
+  --p-btn-ink: #ffffff;
+  --p-brand: #58a6ff;
+  --p-data: #58a6ff;
+  --p-sel: #121d2f;
+  --p-warn: #d29922;
+  --p-warn-bg: #272115;
+  --p-good: #3fb950;
+  --p-good-bg: #12261e;
+  --p-field: #6e7681;
+  --p-link: #58a6ff;
+  --p-warn-ink: #0d1117;
+}
+:root[data-palette='claude'] {
+  --p-frame: #f0eee6;
+  --p-surface: #faf9f5;
+  --p-ink: #141413;
+  --p-ink2: #5e5d59;
+  --p-line: #e3dfd2;
+  --p-btn: #b8532f;
+  --p-btn-ink: #ffffff;
+  --p-brand: #d97757;
+  --p-data: #3d6b8f;
+  --p-sel: #ebe6d8;
+  --p-warn: #8a5a00;
+  --p-warn-bg: #f7ecd2;
+  --p-good: #487638;
+  --p-good-bg: #e6efd9;
+  --p-field: #949084;
+  --p-link: #a74c2b;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='claude'].dark {
+  --p-frame: #1f1e1d;
+  --p-surface: #262624;
+  --p-ink: #faf9f5;
+  --p-ink2: #b0aea5;
+  --p-line: #3a3935;
+  --p-btn: #d97757;
+  --p-btn-ink: #1a0e08;
+  --p-brand: #e8977a;
+  --p-data: #8fb5d6;
+  --p-sel: #34322e;
+  --p-warn: #e0b25a;
+  --p-warn-bg: #332a14;
+  --p-good: #9cc486;
+  --p-good-bg: #222c1b;
+  --p-field: #76736a;
+  --p-link: #e8977a;
+  --p-warn-ink: #1a0e08;
+}
+:root[data-palette='sap'] {
+  --p-frame: #eef2f7;
+  --p-surface: #ffffff;
+  --p-ink: #1d2d3e;
+  --p-ink2: #556b82;
+  --p-line: #d9e1ea;
+  --p-btn: #0a6ed1;
+  --p-btn-ink: #ffffff;
+  --p-brand: #0070f2;
+  --p-data: #0070f2;
+  --p-sel: #e3effc;
+  --p-warn: #a35200;
+  --p-warn-bg: #fdeed6;
+  --p-good: #107e3e;
+  --p-good-bg: #e3f4e8;
+  --p-field: #758ca4;
+  --p-link: #0a6bcb;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='sap'].dark {
+  --p-frame: #0e1a2b;
+  --p-surface: #16253a;
+  --p-ink: #eaf1f8;
+  --p-ink2: #9fb3c8;
+  --p-line: #26405e;
+  --p-btn: #4a9df8;
+  --p-btn-ink: #04162b;
+  --p-brand: #6db1ff;
+  --p-data: #6db1ff;
+  --p-sel: #1c3350;
+  --p-warn: #f2a85a;
+  --p-warn-bg: #3a2810;
+  --p-good: #58d08e;
+  --p-good-bg: #12301f;
+  --p-field: #6b84a0;
+  --p-link: #6db1ff;
+  --p-warn-ink: #04162b;
+}
+:root[data-palette='nord'] {
+  --p-frame: #e5e9f0;
+  --p-surface: #eceff4;
+  --p-ink: #2e3440;
+  --p-ink2: #4c566a;
+  --p-line: #d8dee9;
+  --p-btn: #486384;
+  --p-btn-ink: #ffffff;
+  --p-brand: #88c0d0;
+  --p-data: #5e81ac;
+  --p-sel: #d8dee9;
+  --p-warn: #8a5a00;
+  --p-warn-bg: #f5ebd0;
+  --p-good: #4b7437;
+  --p-good-bg: #e3eed9;
+  --p-field: #7b88a1;
+  --p-link: #486384;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='nord'].dark {
+  --p-frame: #2e3440;
+  --p-surface: #3b4252;
+  --p-ink: #eceff4;
+  --p-ink2: #b3bccd;
+  --p-line: #4c566a;
+  --p-btn: #88c0d0;
+  --p-btn-ink: #1f2933;
+  --p-brand: #88c0d0;
+  --p-data: #81a1c1;
+  --p-sel: #434c5e;
+  --p-warn: #ebcb8b;
+  --p-warn-bg: #4a4030;
+  --p-good: #a3be8c;
+  --p-good-bg: #3a4a3a;
+  --p-field: #808da5;
+  --p-link: #8fc4d3;
+  --p-warn-ink: #1f2933;
+}
+:root[data-palette='dracula'] {
+  --p-frame: #f1eff7;
+  --p-surface: #ffffff;
+  --p-ink: #282a36;
+  --p-ink2: #5f6180;
+  --p-line: #e2dff0;
+  --p-btn: #6b46c1;
+  --p-btn-ink: #ffffff;
+  --p-brand: #bd93f9;
+  --p-data: #3b6fd4;
+  --p-sel: #e9e2fb;
+  --p-warn: #9a5200;
+  --p-warn-bg: #fdeed6;
+  --p-good: #1b7a3f;
+  --p-good-bg: #dff3e6;
+  --p-field: #8b88a8;
+  --p-link: #6b46c1;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='dracula'].dark {
+  --p-frame: #21222c;
+  --p-surface: #282a36;
+  --p-ink: #f8f8f2;
+  --p-ink2: #a4a8c4;
+  --p-line: #44475a;
+  --p-btn: #bd93f9;
+  --p-btn-ink: #1d1630;
+  --p-brand: #bd93f9;
+  --p-data: #8be9fd;
+  --p-sel: #343746;
+  --p-warn: #ffb86c;
+  --p-warn-bg: #40301f;
+  --p-good: #50fa7b;
+  --p-good-bg: #1f3a2a;
+  --p-field: #6272a4;
+  --p-link: #bd93f9;
+  --p-warn-ink: #1d1630;
+}
+:root[data-palette='hc'] {
+  --p-frame: #ffffff;
+  --p-surface: #ffffff;
+  --p-ink: #000000;
+  --p-ink2: #2b2b2b;
+  --p-line: #000000;
+  --p-btn: #000000;
+  --p-btn-ink: #ffffff;
+  --p-brand: #0000d6;
+  --p-data: #0000d6;
+  --p-sel: #ffe9a8;
+  --p-warn: #7a3b00;
+  --p-warn-bg: #ffe6c4;
+  --p-good: #006b2b;
+  --p-good-bg: #d4f5e0;
+  --p-field: #000000;
+  --p-link: #0000d6;
+  --p-warn-ink: #ffffff;
+}
+:root[data-palette='hc'].dark {
+  --p-frame: #000000;
+  --p-surface: #000000;
+  --p-ink: #ffffff;
+  --p-ink2: #e6e6e6;
+  --p-line: #ffffff;
+  --p-btn: #ffe14d;
+  --p-btn-ink: #000000;
+  --p-brand: #6cb7ff;
+  --p-data: #6cb7ff;
+  --p-sel: #2a2a00;
+  --p-warn: #ffb347;
+  --p-warn-bg: #3a2200;
+  --p-good: #5cff9a;
+  --p-good-bg: #00331a;
+  --p-field: #ffffff;
+  --p-link: #6cb7ff;
+  --p-warn-ink: #000000;
+}
+
+/* The five series colours of the widget pictures (F-PRS-003 rule 19). They name series, not the theme, so they stay the
+ * same under every palette; the dark theme lightens them. */
+:root {
+  --chart-1: #4c72b0;
+  --chart-2: #dd8452;
+  --chart-3: #55a868;
+  --chart-4: #c44e52;
+  --chart-5: #8172b3;
+}
+:root[data-theme='dark'] {
+  --chart-1: #7aa2d8;
+  --chart-2: #f0a375;
+  --chart-3: #7fcf92;
+  --chart-4: #e38a8e;
+  --chart-5: #a99be0;
+}

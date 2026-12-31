@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "কোন লঞ্চ বিকল্প নেই"
+  },
+  "palette": {
+    "message": "রঙ প্যালেট"
+  },
+  "highContrast": {
+    "message": "উচ্চ বৈসাদৃশ্য"
+  },
+  "brightness": {
+    "message": "চেহারা"
+  },
+  "tools": {
+    "message": "টুলস"
+  },
+  "currentApp": {
+    "message": "বর্তমান অ্যাপ"
+  },
+  "techLookup": {
+    "message": "অ্যাপ আইডি খুঁজুন"
+  },
+  "copyDone": {
+    "message": "কপি করা হয়েছে"
+  },
+  "copyFailed": {
+    "message": "অনুলিপি ব্যর্থ হয়েছে"
+  },
+  "noActiveApp": {
+    "message": "এর প্রযুক্তিগত বিবরণ দেখতে একটি Fiori অ্যাপ খুলুন।"
+  },
+  "switchApp": {
+    "message": "অন্য পরিবেশে খুলুন"
+  },
+  "shareApp": {
+    "message": "অ্যাপ শেয়ার করুন"
+  },
+  "copyLink": {
+    "message": "লিঙ্ক কপি করুন"
+  },
+  "catalogLookup": {
+    "message": "ব্যবসার ক্যাটালগ"
+  },
+  "lookupEmpty": {
+    "message": "কোন মিল নেই"
+  },
+  "metadataLoading": {
+    "message": "ডেটা লোড হচ্ছে..."
+  },
+  "metadataError": {
+    "message": "ডেটা লোড করা যায়নি।"
+  },
+  "cdsQuery": {
+    "message": "প্রযুক্তিগত নাম বা উপাদান"
+  },
+  "component": {
+    "message": "কম্পোনেন্ট"
+  },
+  "successor": {
+    "message": "উত্তরসূরি"
+  },
+  "technicalDetails": {
+    "message": "প্রযুক্তিগত বিবরণ"
+  },
+  "linkHint": {
+    "message": "রেকর্ড আইডি এবং ক্যোয়ারী প্যারামিটারগুলি বাদ দেওয়া হয়েছে৷"
+  },
+  "bcHint": {
+    "message": "ক্যাটালগ সদস্যতা আপনার অনুমতি নিশ্চিত করে না."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHub-এ SAP থেকে পাবলিক CDS মেটাডেটা"
+  },
+  "unregisteredTenant": {
+    "message": "পরিবেশ পরিবর্তন করতে এই ভাড়াটে নিবন্ধন করুন।"
   }
 }

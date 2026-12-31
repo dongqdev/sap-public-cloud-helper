@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "لا يوجد خيار الإطلاق"
+  },
+  "palette": {
+    "message": "لوحة الألوان"
+  },
+  "highContrast": {
+    "message": "التباين العالي"
+  },
+  "brightness": {
+    "message": "المظهر"
+  },
+  "tools": {
+    "message": "أدوات"
+  },
+  "currentApp": {
+    "message": "التطبيق الحالي"
+  },
+  "techLookup": {
+    "message": "ابحث عن معرف التطبيق"
+  },
+  "copyDone": {
+    "message": "منقول"
+  },
+  "copyFailed": {
+    "message": "فشل النسخ"
+  },
+  "noActiveApp": {
+    "message": "افتح تطبيق Fiori للاطلاع على تفاصيله الفنية."
+  },
+  "switchApp": {
+    "message": "فتح في بيئة أخرى"
+  },
+  "shareApp": {
+    "message": "مشاركة التطبيق"
+  },
+  "copyLink": {
+    "message": "انسخ الرابط"
+  },
+  "catalogLookup": {
+    "message": "كتالوجات الأعمال"
+  },
+  "lookupEmpty": {
+    "message": "لا توجد مباريات"
+  },
+  "metadataLoading": {
+    "message": "جارٍ تحميل البيانات…"
+  },
+  "metadataError": {
+    "message": "لا يمكن تحميل البيانات."
+  },
+  "cdsQuery": {
+    "message": "الاسم الفني أو المكون"
+  },
+  "component": {
+    "message": "مكون"
+  },
+  "successor": {
+    "message": "خليفة"
+  },
+  "technicalDetails": {
+    "message": "التفاصيل الفنية"
+  },
+  "linkHint": {
+    "message": "يتم استبعاد معرفات السجلات ومعلمات الاستعلام."
+  },
+  "bcHint": {
+    "message": "عضوية الكتالوج لا تؤكد أذوناتك."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · بيانات تعريف CDS العامة من SAP على GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "قم بتسجيل هذا المستأجر لتبديل البيئات."
   }
 }
