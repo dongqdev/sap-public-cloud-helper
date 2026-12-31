@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Sense opció de llançament"
+  },
+  "palette": {
+    "message": "Paleta de colors"
+  },
+  "highContrast": {
+    "message": "Alt contrast"
+  },
+  "brightness": {
+    "message": "Aparença"
+  },
+  "tools": {
+    "message": "Eines"
+  },
+  "currentApp": {
+    "message": "Aplicació actual"
+  },
+  "techLookup": {
+    "message": "Cerca l'identificador de l'aplicació"
+  },
+  "copyDone": {
+    "message": "Copiat"
+  },
+  "copyFailed": {
+    "message": "La còpia ha fallat"
+  },
+  "noActiveApp": {
+    "message": "Obriu una aplicació Fiori per veure'n els detalls tècnics."
+  },
+  "switchApp": {
+    "message": "Obrir en un altre entorn"
+  },
+  "shareApp": {
+    "message": "Comparteix l'aplicació"
+  },
+  "copyLink": {
+    "message": "Copia l'enllaç"
+  },
+  "catalogLookup": {
+    "message": "Catàlegs empresarials"
+  },
+  "lookupEmpty": {
+    "message": "Sense coincidències"
+  },
+  "metadataLoading": {
+    "message": "S'estan carregant les dades..."
+  },
+  "metadataError": {
+    "message": "No s'han pogut carregar les dades."
+  },
+  "cdsQuery": {
+    "message": "Nom tècnic o component"
+  },
+  "component": {
+    "message": "Component"
+  },
+  "successor": {
+    "message": "Successor"
+  },
+  "technicalDetails": {
+    "message": "Detalls tècnics"
+  },
+  "linkHint": {
+    "message": "S'exclouen els ID de registre i els paràmetres de consulta."
+  },
+  "bcHint": {
+    "message": "La pertinença al catàleg no confirma els vostres permisos."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadades de CDS públics de SAP a GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registreu aquest inquilí per canviar d'entorn."
   }
 }

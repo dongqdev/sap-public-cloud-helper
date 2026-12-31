@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "گزینه راه اندازی وجود ندارد"
+  },
+  "palette": {
+    "message": "پالت رنگ"
+  },
+  "highContrast": {
+    "message": "کنتراست بالا"
+  },
+  "brightness": {
+    "message": "ظاهر"
+  },
+  "tools": {
+    "message": "ابزار"
+  },
+  "currentApp": {
+    "message": "برنامه فعلی"
+  },
+  "techLookup": {
+    "message": "شناسه برنامه را پیدا کنید"
+  },
+  "copyDone": {
+    "message": "کپی شده است"
+  },
+  "copyFailed": {
+    "message": "کپی ناموفق بود"
+  },
+  "noActiveApp": {
+    "message": "یک برنامه Fiori را باز کنید تا جزئیات فنی آن را ببینید."
+  },
+  "switchApp": {
+    "message": "در محیط دیگری باز کنید"
+  },
+  "shareApp": {
+    "message": "برنامه را به اشتراک بگذارید"
+  },
+  "copyLink": {
+    "message": "لینک را کپی کنید"
+  },
+  "catalogLookup": {
+    "message": "کاتالوگ های تجاری"
+  },
+  "lookupEmpty": {
+    "message": "هیچ مسابقه ای وجود ندارد"
+  },
+  "metadataLoading": {
+    "message": "در حال بارگیری داده ها…"
+  },
+  "metadataError": {
+    "message": "داده ها بارگیری نشد."
+  },
+  "cdsQuery": {
+    "message": "نام فنی یا جزء"
+  },
+  "component": {
+    "message": "جزء"
+  },
+  "successor": {
+    "message": "جانشین"
+  },
+  "technicalDetails": {
+    "message": "جزئیات فنی"
+  },
+  "linkHint": {
+    "message": "شناسه های رکورد و پارامترهای پرس و جو مستثنی هستند."
+  },
+  "bcHint": {
+    "message": "عضویت در کاتالوگ مجوزهای شما را تایید نمی کند."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · فراداده CDS عمومی از SAP در GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "این مستاجر را برای تغییر محیط ثبت کنید."
   }
 }

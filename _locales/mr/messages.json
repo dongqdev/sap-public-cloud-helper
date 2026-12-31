@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "प्रक्षेपण पर्याय नाही"
+  },
+  "palette": {
+    "message": "रंग पॅलेट"
+  },
+  "highContrast": {
+    "message": "उच्च कॉन्ट्रास्ट"
+  },
+  "brightness": {
+    "message": "देखावा"
+  },
+  "tools": {
+    "message": "साधने"
+  },
+  "currentApp": {
+    "message": "वर्तमान ॲप"
+  },
+  "techLookup": {
+    "message": "ॲप आयडी शोधा"
+  },
+  "copyDone": {
+    "message": "कॉपी केले"
+  },
+  "copyFailed": {
+    "message": "कॉपी अयशस्वी"
+  },
+  "noActiveApp": {
+    "message": "Fiori ॲपचे तांत्रिक तपशील पाहण्यासाठी उघडा."
+  },
+  "switchApp": {
+    "message": "दुसर्या वातावरणात उघडा"
+  },
+  "shareApp": {
+    "message": "ॲप शेअर करा"
+  },
+  "copyLink": {
+    "message": "लिंक कॉपी करा"
+  },
+  "catalogLookup": {
+    "message": "व्यवसाय कॅटलॉग"
+  },
+  "lookupEmpty": {
+    "message": "कोणतेही सामने नाहीत"
+  },
+  "metadataLoading": {
+    "message": "डेटा लोड करत आहे..."
+  },
+  "metadataError": {
+    "message": "डेटा लोड करू शकलो नाही."
+  },
+  "cdsQuery": {
+    "message": "तांत्रिक नाव किंवा घटक"
+  },
+  "component": {
+    "message": "घटक"
+  },
+  "successor": {
+    "message": "उत्तराधिकारी"
+  },
+  "technicalDetails": {
+    "message": "तांत्रिक तपशील"
+  },
+  "linkHint": {
+    "message": "रेकॉर्ड आयडी आणि क्वेरी पॅरामीटर्स वगळले आहेत."
+  },
+  "bcHint": {
+    "message": "कॅटलॉग सदस्यत्व तुमच्या परवानग्यांची पुष्टी करत नाही."
+  },
+  "cdsHint": {
+    "message": "SAP क्लाउड ERP · GitHub वर SAP वरून सार्वजनिक CDS मेटाडेटा"
+  },
+  "unregisteredTenant": {
+    "message": "वातावरण बदलण्यासाठी या भाडेकरूची नोंदणी करा."
   }
 }

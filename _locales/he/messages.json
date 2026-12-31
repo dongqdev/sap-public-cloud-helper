@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "אין אפשרות הפעלה"
+  },
+  "palette": {
+    "message": "פלטת צבעים"
+  },
+  "highContrast": {
+    "message": "ניגודיות גבוהה"
+  },
+  "brightness": {
+    "message": "מראה"
+  },
+  "tools": {
+    "message": "כלים"
+  },
+  "currentApp": {
+    "message": "אפליקציה נוכחית"
+  },
+  "techLookup": {
+    "message": "מצא את מזהה האפליקציה"
+  },
+  "copyDone": {
+    "message": "הועתק"
+  },
+  "copyFailed": {
+    "message": "ההעתקה נכשלה"
+  },
+  "noActiveApp": {
+    "message": "פתח אפליקציית Fiori כדי לראות את הפרטים הטכניים שלה."
+  },
+  "switchApp": {
+    "message": "פתוח בסביבה אחרת"
+  },
+  "shareApp": {
+    "message": "שתף אפליקציה"
+  },
+  "copyLink": {
+    "message": "העתק קישור"
+  },
+  "catalogLookup": {
+    "message": "קטלוגים לעסקים"
+  },
+  "lookupEmpty": {
+    "message": "אין התאמות"
+  },
+  "metadataLoading": {
+    "message": "טוען נתונים..."
+  },
+  "metadataError": {
+    "message": "לא ניתן היה לטעון את הנתונים."
+  },
+  "cdsQuery": {
+    "message": "שם טכני או רכיב"
+  },
+  "component": {
+    "message": "רכיב"
+  },
+  "successor": {
+    "message": "יורש"
+  },
+  "technicalDetails": {
+    "message": "פרטים טכניים"
+  },
+  "linkHint": {
+    "message": "מזהי רשומות ופרמטרים של שאילתה אינם נכללים."
+  },
+  "bcHint": {
+    "message": "חברות בקטלוג אינה מאשרת את ההרשאות שלך."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · מטא נתונים ציבוריים של CDS מ-SAP ב-GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "רשום דייר זה כדי להחליף סביבות."
   }
 }

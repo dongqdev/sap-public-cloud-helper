@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Walang opsyon sa paglunsad"
+  },
+  "palette": {
+    "message": "Palette ng kulay"
+  },
+  "highContrast": {
+    "message": "Mataas na contrast"
+  },
+  "brightness": {
+    "message": "Hitsura"
+  },
+  "tools": {
+    "message": "Mga gamit"
+  },
+  "currentApp": {
+    "message": "Kasalukuyang app"
+  },
+  "techLookup": {
+    "message": "Hanapin ang App ID"
+  },
+  "copyDone": {
+    "message": "Kinopya"
+  },
+  "copyFailed": {
+    "message": "Nabigo ang pagkopya"
+  },
+  "noActiveApp": {
+    "message": "Magbukas ng Fiori app para makita ang mga teknikal na detalye nito."
+  },
+  "switchApp": {
+    "message": "Buksan sa ibang kapaligiran"
+  },
+  "shareApp": {
+    "message": "Ibahagi ang app"
+  },
+  "copyLink": {
+    "message": "Kopyahin ang link"
+  },
+  "catalogLookup": {
+    "message": "Mga katalogo ng negosyo"
+  },
+  "lookupEmpty": {
+    "message": "Walang tugma"
+  },
+  "metadataLoading": {
+    "message": "Nilo-load ang data..."
+  },
+  "metadataError": {
+    "message": "Hindi ma-load ang data."
+  },
+  "cdsQuery": {
+    "message": "Teknikal na pangalan o bahagi"
+  },
+  "component": {
+    "message": "Component"
+  },
+  "successor": {
+    "message": "Kapalit"
+  },
+  "technicalDetails": {
+    "message": "Mga teknikal na detalye"
+  },
+  "linkHint": {
+    "message": "Ang mga record ID at mga parameter ng query ay hindi kasama."
+  },
+  "bcHint": {
+    "message": "Hindi kinukumpirma ng membership sa Catalog ang iyong mga pahintulot."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Pampublikong CDS metadata mula sa SAP sa GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Irehistro ang nangungupahan na ito upang lumipat ng kapaligiran."
   }
 }

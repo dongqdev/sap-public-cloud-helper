@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Geen startoptie"
+  },
+  "palette": {
+    "message": "Kleurenpalet"
+  },
+  "highContrast": {
+    "message": "Hoog contrast"
+  },
+  "brightness": {
+    "message": "Uiterlijk"
+  },
+  "tools": {
+    "message": "Gereedschap"
+  },
+  "currentApp": {
+    "message": "Huidige app"
+  },
+  "techLookup": {
+    "message": "Zoek app-ID"
+  },
+  "copyDone": {
+    "message": "Gekopieerd"
+  },
+  "copyFailed": {
+    "message": "Kopiëren mislukt"
+  },
+  "noActiveApp": {
+    "message": "Open een Fiori-app om de technische details ervan te bekijken."
+  },
+  "switchApp": {
+    "message": "Openen in een andere omgeving"
+  },
+  "shareApp": {
+    "message": "Deel app"
+  },
+  "copyLink": {
+    "message": "Kopieer link"
+  },
+  "catalogLookup": {
+    "message": "Zakelijke catalogi"
+  },
+  "lookupEmpty": {
+    "message": "Geen overeenkomsten"
+  },
+  "metadataLoading": {
+    "message": "Gegevens laden…"
+  },
+  "metadataError": {
+    "message": "Kan de gegevens niet laden."
+  },
+  "cdsQuery": {
+    "message": "Technische naam of onderdeel"
+  },
+  "component": {
+    "message": "Onderdeel"
+  },
+  "successor": {
+    "message": "Opvolger"
+  },
+  "technicalDetails": {
+    "message": "Technische details"
+  },
+  "linkHint": {
+    "message": "Record-ID's en queryparameters zijn uitgesloten."
+  },
+  "bcHint": {
+    "message": "Lidmaatschap van de catalogus bevestigt niet uw machtigingen."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Openbare CDS-metagegevens van SAP op GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registreer deze tenant om van omgeving te wisselen."
   }
 }

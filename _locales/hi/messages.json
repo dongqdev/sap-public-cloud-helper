@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "कोई लॉन्च विकल्प नहीं"
+  },
+  "palette": {
+    "message": "रंग पैलेट"
+  },
+  "highContrast": {
+    "message": "उच्च कंट्रास्ट"
+  },
+  "brightness": {
+    "message": "दिखावट"
+  },
+  "tools": {
+    "message": "उपकरण"
+  },
+  "currentApp": {
+    "message": "वर्तमान ऐप"
+  },
+  "techLookup": {
+    "message": "ऐप आईडी ढूंढें"
+  },
+  "copyDone": {
+    "message": "नकल की गई"
+  },
+  "copyFailed": {
+    "message": "प्रतिलिपि विफल"
+  },
+  "noActiveApp": {
+    "message": "इसके तकनीकी विवरण देखने के लिए फियोरी ऐप खोलें।"
+  },
+  "switchApp": {
+    "message": "दूसरे परिवेश में खोलें"
+  },
+  "shareApp": {
+    "message": "ऐप साझा करें"
+  },
+  "copyLink": {
+    "message": "लिंक कॉपी करें"
+  },
+  "catalogLookup": {
+    "message": "व्यवसाय कैटलॉग"
+  },
+  "lookupEmpty": {
+    "message": "कोई मेल नहीं"
+  },
+  "metadataLoading": {
+    "message": "डेटा लोड हो रहा है..."
+  },
+  "metadataError": {
+    "message": "डेटा लोड नहीं हो सका."
+  },
+  "cdsQuery": {
+    "message": "तकनीकी नाम या घटक"
+  },
+  "component": {
+    "message": "घटक"
+  },
+  "successor": {
+    "message": "उत्तराधिकारी"
+  },
+  "technicalDetails": {
+    "message": "तकनीकी विवरण"
+  },
+  "linkHint": {
+    "message": "रिकॉर्ड आईडी और क्वेरी पैरामीटर को बाहर रखा गया है।"
+  },
+  "bcHint": {
+    "message": "कैटलॉग सदस्यता आपकी अनुमतियों की पुष्टि नहीं करती."
+  },
+  "cdsHint": {
+    "message": "एसएपी क्लाउड ईआरपी · गिटहब पर एसएपी से सार्वजनिक सीडीएस मेटाडेटा"
+  },
+  "unregisteredTenant": {
+    "message": "परिवेश बदलने के लिए इस किरायेदार को पंजीकृत करें।"
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nėra paleidimo parinkties"
+  },
+  "palette": {
+    "message": "Spalvų paletė"
+  },
+  "highContrast": {
+    "message": "Didelis kontrastas"
+  },
+  "brightness": {
+    "message": "Išvaizda"
+  },
+  "tools": {
+    "message": "Įrankiai"
+  },
+  "currentApp": {
+    "message": "Dabartinė programa"
+  },
+  "techLookup": {
+    "message": "Raskite programos ID"
+  },
+  "copyDone": {
+    "message": "Nukopijuota"
+  },
+  "copyFailed": {
+    "message": "Kopijuoti nepavyko"
+  },
+  "noActiveApp": {
+    "message": "Atidarykite Fiori programą, kad pamatytumėte jos techninę informaciją."
+  },
+  "switchApp": {
+    "message": "Atidaryti kitoje aplinkoje"
+  },
+  "shareApp": {
+    "message": "Bendrinkite programą"
+  },
+  "copyLink": {
+    "message": "Nukopijuoti nuorodą"
+  },
+  "catalogLookup": {
+    "message": "Verslo katalogai"
+  },
+  "lookupEmpty": {
+    "message": "Jokių atitikmenų"
+  },
+  "metadataLoading": {
+    "message": "Įkeliami duomenys…"
+  },
+  "metadataError": {
+    "message": "Nepavyko įkelti duomenų."
+  },
+  "cdsQuery": {
+    "message": "Techninis pavadinimas arba komponentas"
+  },
+  "component": {
+    "message": "Komponentas"
+  },
+  "successor": {
+    "message": "Įpėdinis"
+  },
+  "technicalDetails": {
+    "message": "Techninės detalės"
+  },
+  "linkHint": {
+    "message": "Įrašų ID ir užklausos parametrai neįtraukiami."
+  },
+  "bcHint": {
+    "message": "Katalogo narystė nepatvirtina jūsų leidimų."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Vieši CDS metaduomenys iš SAP „GitHub“."
+  },
+  "unregisteredTenant": {
+    "message": "Užregistruokite šį nuomininką, kad perjungtumėte aplinką."
   }
 }

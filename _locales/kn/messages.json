@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "ಉಡಾವಣೆ ಆಯ್ಕೆ ಇಲ್ಲ"
+  },
+  "palette": {
+    "message": "ಬಣ್ಣದ ಪ್ಯಾಲೆಟ್"
+  },
+  "highContrast": {
+    "message": "ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್"
+  },
+  "brightness": {
+    "message": "ಗೋಚರತೆ"
+  },
+  "tools": {
+    "message": "ಪರಿಕರಗಳು"
+  },
+  "currentApp": {
+    "message": "ಪ್ರಸ್ತುತ ಅಪ್ಲಿಕೇಶನ್"
+  },
+  "techLookup": {
+    "message": "ಅಪ್ಲಿಕೇಶನ್ ಐಡಿ ಹುಡುಕಿ"
+  },
+  "copyDone": {
+    "message": "ನಕಲು ಮಾಡಲಾಗಿದೆ"
+  },
+  "copyFailed": {
+    "message": "ನಕಲು ವಿಫಲವಾಗಿದೆ"
+  },
+  "noActiveApp": {
+    "message": "ಅದರ ತಾಂತ್ರಿಕ ವಿವರಗಳನ್ನು ನೋಡಲು ಫಿಯೋರಿ ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ."
+  },
+  "switchApp": {
+    "message": "ಇನ್ನೊಂದು ಪರಿಸರದಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "shareApp": {
+    "message": "ಅಪ್ಲಿಕೇಶನ್ ಹಂಚಿಕೊಳ್ಳಿ"
+  },
+  "copyLink": {
+    "message": "ಲಿಂಕ್ ನಕಲಿಸಿ"
+  },
+  "catalogLookup": {
+    "message": "ವ್ಯಾಪಾರ ಕ್ಯಾಟಲಾಗ್‌ಗಳು"
+  },
+  "lookupEmpty": {
+    "message": "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಗಳಿಲ್ಲ"
+  },
+  "metadataLoading": {
+    "message": "ಡೇಟಾವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ..."
+  },
+  "metadataError": {
+    "message": "ಡೇಟಾವನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ."
+  },
+  "cdsQuery": {
+    "message": "ತಾಂತ್ರಿಕ ಹೆಸರು ಅಥವಾ ಘಟಕ"
+  },
+  "component": {
+    "message": "ಘಟಕ"
+  },
+  "successor": {
+    "message": "ಉತ್ತರಾಧಿಕಾರಿ"
+  },
+  "technicalDetails": {
+    "message": "ತಾಂತ್ರಿಕ ವಿವರಗಳು"
+  },
+  "linkHint": {
+    "message": "ರೆಕಾರ್ಡ್ ಐಡಿಗಳು ಮತ್ತು ಪ್ರಶ್ನೆ ಪ್ಯಾರಾಮೀಟರ್‌ಗಳನ್ನು ಹೊರತುಪಡಿಸಲಾಗಿದೆ."
+  },
+  "bcHint": {
+    "message": "ಕ್ಯಾಟಲಾಗ್ ಸದಸ್ಯತ್ವವು ನಿಮ್ಮ ಅನುಮತಿಗಳನ್ನು ದೃಢೀಕರಿಸುವುದಿಲ್ಲ."
+  },
+  "cdsHint": {
+    "message": "SAP ಕ್ಲೌಡ್ ERP · GitHub ನಲ್ಲಿ SAP ನಿಂದ ಸಾರ್ವಜನಿಕ CDS ಮೆಟಾಡೇಟಾ"
+  },
+  "unregisteredTenant": {
+    "message": "ಪರಿಸರವನ್ನು ಬದಲಾಯಿಸಲು ಈ ಹಿಡುವಳಿದಾರನನ್ನು ನೋಂದಾಯಿಸಿ."
   }
 }

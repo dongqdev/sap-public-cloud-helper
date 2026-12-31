@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "无启动选项"
+  },
+  "palette": {
+    "message": "调色板"
+  },
+  "highContrast": {
+    "message": "高对比度"
+  },
+  "brightness": {
+    "message": "外观"
+  },
+  "tools": {
+    "message": "工具"
+  },
+  "currentApp": {
+    "message": "当前应用程序"
+  },
+  "techLookup": {
+    "message": "查找应用程序 ID"
+  },
+  "copyDone": {
+    "message": "已复制"
+  },
+  "copyFailed": {
+    "message": "复制失败"
+  },
+  "noActiveApp": {
+    "message": "打开 Fiori 应用程序以查看其技术详细信息。"
+  },
+  "switchApp": {
+    "message": "在另一个环境中打开"
+  },
+  "shareApp": {
+    "message": "分享应用程序"
+  },
+  "copyLink": {
+    "message": "复制链接"
+  },
+  "catalogLookup": {
+    "message": "企业目录"
+  },
+  "lookupEmpty": {
+    "message": "没有匹配项"
+  },
+  "metadataLoading": {
+    "message": "正在加载数据..."
+  },
+  "metadataError": {
+    "message": "无法加载数据。"
+  },
+  "cdsQuery": {
+    "message": "技术名称或组件"
+  },
+  "component": {
+    "message": "组件"
+  },
+  "successor": {
+    "message": "继任者"
+  },
+  "technicalDetails": {
+    "message": "技术细节"
+  },
+  "linkHint": {
+    "message": "记录 ID 和查询参数被排除。"
+  },
+  "bcHint": {
+    "message": "目录成员资格并不确认您的权限。"
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHub 上来自 SAP 的公共 CDS 元数据"
+  },
+  "unregisteredTenant": {
+    "message": "注册该租户以切换环境。"
   }
 }

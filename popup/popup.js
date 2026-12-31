@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       navTabs.forEach((t) => t.classList.remove('active'));
       tabContents.forEach((c) => c.classList.remove('active'));
 
+      document.querySelector('.content-container').scrollTop = 0;
       tab.classList.add('active');
       const targetContent = document.getElementById(tab.dataset.tab);
       if (targetContent) targetContent.classList.add('active');
@@ -554,7 +555,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
       const section = document.createElement('details');
       const heading = document.createElement('summary');
-      heading.textContent = `${group || t('ungrouped')} (${items.length})`;
+      heading.textContent = group || t('ungrouped');
+      const count = document.createElement('span');
+      count.textContent = items.length;
+      heading.append(count);
       section.open = !!query || !collapsed.has(group);
       heading.addEventListener('click', (event) => {
         if (query) return;
@@ -581,8 +585,36 @@ document.addEventListener('DOMContentLoaded', async () => {
     const hash = document.createElement('span');
     hash.className = 'shortcut-tile-hash';
     hash.textContent = app.hash;
-    open.append(name, hash);
-    open.title = app.name;
+    const glyph = document.createElement('span');
+    glyph.className = 'app-glyph';
+    glyph.setAttribute('aria-hidden', 'true');
+    const symbol = app.hash.slice(1);
+    const paths = {
+      'BusinessUserRole-maintainNew': 'M12 2 4 5v6q0 7 8 11 8-4 8-11V5zM8 12l3 3 5-6',
+      'CustomCatalogExtension-maintain': 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 17h6m-3-3v6',
+      'WorkforcePerson-manage_v2':
+        'M14 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 20a7 6 0 0 1 14 0M17 5q5 4 0 7M19 15q3 1 3 5',
+      'CDSView-worklist':
+        'M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0M4 6v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0',
+      'ABAPSystem-displayRuntimeErrors': 'M12 3 2 21h20zM12 10v4m0 3v.2',
+      'CDSView-browse':
+        'M3 4h17v6M3 4v15h6M3 9h10M8 4v15M19 15a4 4 0 1 1-8 0 4 4 0 1 1 8 0M18 18l4 4',
+      'SoftwareCollection-export': 'M4 14v6h16v-6M12 15V3m-5 5 5-5 5 5',
+      'SoftwareCollection-import': 'M4 14v6h16v-6M12 3v12m-5-5 5 5 5-5',
+      'CommunicationArrangement-maintain':
+        'M9 2h6v6H9zM3 16h6v6H3zM15 16h6v6h-6zM12 8v4M6 16v-4h12v4',
+      'CommunicationSystem-maintain': 'M3 4h18v12H3zM12 16v4m-5 0h10',
+      'CommunicationUser-maintain':
+        'M14 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 20a7 6 0 0 1 14 0M18 8l2 2 3-4',
+    };
+    const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    icon.setAttribute('viewBox', '0 0 24 24');
+    const path = document.createElementNS(icon.namespaceURI, 'path');
+    path.setAttribute('d', paths[symbol] || 'M3 4h18v16H3zM3 9h18M7 6.5h.1m3 0h.1');
+    icon.append(path);
+    glyph.append(icon);
+    open.append(glyph, name, hash);
+    open.title = app.name + '\n' + app.hash;
     open.addEventListener('click', () => openApp(app.hash));
     tile.append(open);
     return tile;
@@ -597,6 +629,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   filter.addEventListener('input', renderTiles);
   const capture = document.getElementById('captureApp');
   const intent = activeOrigin && appIntent(activeTabObj.url);
+  setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatus });
   capture.disabled = !intent;
   capture.addEventListener('click', async () => {
     const list = await getAppShortcuts();
@@ -612,16 +645,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   if (btnManageShortcuts) {
     btnManageShortcuts.addEventListener('click', () => {
-      if (chrome.runtime.openOptionsPage) {
-        chrome.runtime.openOptionsPage();
-      } else {
-        chrome.tabs.create({ url: chrome.runtime.getURL('options/options.html') });
-      }
+      chrome.tabs.create({ url: chrome.runtime.getURL('options/options.html#shortcuts') });
     });
   }
 
   // 5-2. Fiori App Search Logic
-  const appSearchQueryInput = document.getElementById('appSearchQuery');
+  const appSearchQueryInput = filter;
   const btnSearchApp = document.getElementById('btnSearchApp');
 
   async function performAppSearch() {
@@ -714,14 +743,15 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // Utility
-  const DEFAULT_STATUS = 'SAP PUBLIC CLOUD HELPER v' + chrome.runtime.getManifest().version;
-  if (statusMessage) statusMessage.textContent = DEFAULT_STATUS;
-
+  let statusTimer;
   function showStatus(msg) {
+    const footer = statusMessage.closest('.app-footer');
+    clearTimeout(statusTimer);
     statusMessage.textContent = msg;
-    setTimeout(() => {
-      statusMessage.textContent = DEFAULT_STATUS;
-    }, 4000);
+    footer.hidden = false;
+    statusTimer = setTimeout(() => {
+      footer.hidden = true;
+    }, 3200);
   }
 
   function escapeHtml(str) {

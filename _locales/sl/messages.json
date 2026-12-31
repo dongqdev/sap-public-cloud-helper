@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Ni možnosti zagona"
+  },
+  "palette": {
+    "message": "Barvna paleta"
+  },
+  "highContrast": {
+    "message": "Visok kontrast"
+  },
+  "brightness": {
+    "message": "Videz"
+  },
+  "tools": {
+    "message": "Orodja"
+  },
+  "currentApp": {
+    "message": "Trenutna aplikacija"
+  },
+  "techLookup": {
+    "message": "Poiščite ID aplikacije"
+  },
+  "copyDone": {
+    "message": "Kopirano"
+  },
+  "copyFailed": {
+    "message": "Kopiranje ni uspelo"
+  },
+  "noActiveApp": {
+    "message": "Odprite aplikacijo Fiori, da si ogledate njene tehnične podrobnosti."
+  },
+  "switchApp": {
+    "message": "Odprite v drugem okolju"
+  },
+  "shareApp": {
+    "message": "Delite aplikacijo"
+  },
+  "copyLink": {
+    "message": "Kopiraj povezavo"
+  },
+  "catalogLookup": {
+    "message": "Poslovni katalogi"
+  },
+  "lookupEmpty": {
+    "message": "Ni ujemanja"
+  },
+  "metadataLoading": {
+    "message": "Nalaganje podatkov ..."
+  },
+  "metadataError": {
+    "message": "Podatkov ni bilo mogoče naložiti."
+  },
+  "cdsQuery": {
+    "message": "Tehnično ime ali komponenta"
+  },
+  "component": {
+    "message": "Komponenta"
+  },
+  "successor": {
+    "message": "Naslednik"
+  },
+  "technicalDetails": {
+    "message": "Tehnične podrobnosti"
+  },
+  "linkHint": {
+    "message": "ID-ji zapisov in parametri poizvedbe so izključeni."
+  },
+  "bcHint": {
+    "message": "Članstvo v katalogu ne potrjuje vaših dovoljenj."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Javni metapodatki CDS iz SAP na GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registrirajte tega najemnika za zamenjavo okolja."
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nessuna opzione di lancio"
+  },
+  "palette": {
+    "message": "Tavolozza dei colori"
+  },
+  "highContrast": {
+    "message": "Contrasto elevato"
+  },
+  "brightness": {
+    "message": "Aspetto"
+  },
+  "tools": {
+    "message": "Strumenti"
+  },
+  "currentApp": {
+    "message": "Applicazione attuale"
+  },
+  "techLookup": {
+    "message": "Trova l'ID dell'app"
+  },
+  "copyDone": {
+    "message": "Copiato"
+  },
+  "copyFailed": {
+    "message": "Copia non riuscita"
+  },
+  "noActiveApp": {
+    "message": "Apri un'app Fiori per visualizzarne i dettagli tecnici."
+  },
+  "switchApp": {
+    "message": "Apri in un altro ambiente"
+  },
+  "shareApp": {
+    "message": "Condividi l'app"
+  },
+  "copyLink": {
+    "message": "Copia collegamento"
+  },
+  "catalogLookup": {
+    "message": "Cataloghi aziendali"
+  },
+  "lookupEmpty": {
+    "message": "Nessuna corrispondenza"
+  },
+  "metadataLoading": {
+    "message": "Caricamento dati..."
+  },
+  "metadataError": {
+    "message": "Impossibile caricare i dati."
+  },
+  "cdsQuery": {
+    "message": "Nome tecnico o componente"
+  },
+  "component": {
+    "message": "Componente"
+  },
+  "successor": {
+    "message": "Successore"
+  },
+  "technicalDetails": {
+    "message": "Dettagli tecnici"
+  },
+  "linkHint": {
+    "message": "Sono esclusi gli ID record e i parametri di query."
+  },
+  "bcHint": {
+    "message": "L'appartenenza al catalogo non conferma le tue autorizzazioni."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadati CDS pubblici da SAP su GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registra questo tenant per cambiare ambiente."
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "沒有啟動選項"
+  },
+  "palette": {
+    "message": "調色盤"
+  },
+  "highContrast": {
+    "message": "高對比度"
+  },
+  "brightness": {
+    "message": "外觀"
+  },
+  "tools": {
+    "message": "工具"
+  },
+  "currentApp": {
+    "message": "目前應用程式"
+  },
+  "techLookup": {
+    "message": "尋找應用程式 ID"
+  },
+  "copyDone": {
+    "message": "已複製"
+  },
+  "copyFailed": {
+    "message": "複製失敗"
+  },
+  "noActiveApp": {
+    "message": "打開 Fiori 應用程式以查看其技術詳細資訊。"
+  },
+  "switchApp": {
+    "message": "在另一個環境中開啟"
+  },
+  "shareApp": {
+    "message": "分享應用程式"
+  },
+  "copyLink": {
+    "message": "複製連結"
+  },
+  "catalogLookup": {
+    "message": "企業目錄"
+  },
+  "lookupEmpty": {
+    "message": "沒有匹配項"
+  },
+  "metadataLoading": {
+    "message": "正在載入資料..."
+  },
+  "metadataError": {
+    "message": "無法載入資料。"
+  },
+  "cdsQuery": {
+    "message": "技術名稱或組件"
+  },
+  "component": {
+    "message": "組件"
+  },
+  "successor": {
+    "message": "繼任者"
+  },
+  "technicalDetails": {
+    "message": "技術細節"
+  },
+  "linkHint": {
+    "message": "記錄 ID 和查詢參數被排除。"
+  },
+  "bcHint": {
+    "message": "目錄成員資格並不確認您的權限。"
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHub 上來自 SAP 的公共 CDS 元數據"
+  },
+  "unregisteredTenant": {
+    "message": "註冊該租戶以切換環境。"
   }
 }

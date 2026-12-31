@@ -3,6 +3,83 @@
 (() => {
   console.log('[SAP PUBLIC CLOUD HELPER] Content Script Loaded.');
 
+  // Match the same launchpad origin as the tenant picker. A numeric ID alone
+  // must not expose a registered alias on API hosts or other SAP subdomains.
+  function watchTenantEnvironment() {
+    const match = location.origin.match(/^https:\/\/my(\d{6})\.s4hana\.cloud\.sap$/);
+    if (!match || window !== window.top) return;
+    const id = 'sap-helper-environment';
+    const number = match[1];
+    let strip = document.getElementById(id);
+
+    // The label sits over the shell without changing SAP's layout. Move it out
+    // of the way when the user reaches for a top-row control.
+    function onPointerMove(event) {
+      strip.toggleAttribute('data-compact', event.clientY < 24);
+    }
+
+    function render(tenants) {
+      const tenant = Array.isArray(tenants)
+        ? tenants.find((entry) => String(entry?.num) === number)
+        : null;
+      if (!tenant || !['DEV', 'CUST', 'TEST', 'PROD'].includes(tenant.env)) {
+        document.removeEventListener('pointermove', onPointerMove, true);
+        strip?.remove();
+        strip = null;
+        return;
+      }
+
+      if (!strip) {
+        strip = document.createElement('div');
+        strip.id = id;
+        strip.setAttribute('role', 'status');
+        strip.setAttribute('aria-atomic', 'true');
+        document.body.append(strip);
+      }
+      const company = document.createElement('bdi');
+      company.textContent = tenant.alias?.trim() || 'COMPANY';
+      strip.dataset.env = tenant.env;
+      strip.replaceChildren(tenant.env + ' · ', company, ' / my' + number);
+      document.addEventListener('pointermove', onPointerMove, { capture: true, passive: true });
+    }
+
+    chrome.storage.sync.get('sap_tenants', ({ sap_tenants }) => render(sap_tenants));
+    chrome.storage.onChanged.addListener((changes, area) => {
+      if (area === 'sync' && changes.sap_tenants) render(changes.sap_tenants.newValue);
+    });
+  }
+
+  watchTenantEnvironment();
+
+  const overlayRoles = [
+    'surface',
+    'color-foreground',
+    'btn-primary-bg',
+    'btn-primary-ink',
+    'line-strong',
+    'status-good',
+    'status-bad',
+    'color-accent',
+  ];
+  let overlayColors = {};
+  function paintWidget(node) {
+    if (!node) return;
+    for (const key of overlayRoles) {
+      const value = overlayColors[key];
+      if (value && CSS.supports('color', value)) node.style.setProperty('--helper-' + key, value);
+      else node.style.removeProperty('--helper-' + key);
+    }
+  }
+  function updateColors(colors) {
+    overlayColors = colors || {};
+    paintWidget(document.getElementById('sap-helper-toast'));
+    paintWidget(document.getElementById('sap-auto-overlay'));
+  }
+  chrome.storage.local.get('overlayColors').then((data) => updateColors(data.overlayColors));
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === 'local' && changes.overlayColors) updateColors(changes.overlayColors.newValue);
+  });
+
   // Toast Notification
   function showToast(msg) {
     let toast = document.getElementById('sap-helper-toast');
@@ -11,6 +88,7 @@
       toast.id = 'sap-helper-toast';
       document.body.appendChild(toast);
     }
+    paintWidget(toast);
     toast.textContent = msg;
     toast.classList.add('show');
     setTimeout(() => {
@@ -28,6 +106,7 @@
 
     overlay = document.createElement('div');
     overlay.id = 'sap-auto-overlay';
+    paintWidget(overlay);
     overlay.innerHTML = `
       <div class="auto-card">
         <div class="auto-card-header">

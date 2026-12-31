@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Keine Startoption"
+  },
+  "palette": {
+    "message": "Farbpalette"
+  },
+  "highContrast": {
+    "message": "Hoher Kontrast"
+  },
+  "brightness": {
+    "message": "Aussehen"
+  },
+  "tools": {
+    "message": "Werkzeuge"
+  },
+  "currentApp": {
+    "message": "Aktuelle App"
+  },
+  "techLookup": {
+    "message": "Finden Sie die App-ID"
+  },
+  "copyDone": {
+    "message": "Kopiert"
+  },
+  "copyFailed": {
+    "message": "Der Kopiervorgang ist fehlgeschlagen"
+  },
+  "noActiveApp": {
+    "message": "Öffnen Sie eine Fiori-App, um deren technische Details anzuzeigen."
+  },
+  "switchApp": {
+    "message": "In einer anderen Umgebung öffnen"
+  },
+  "shareApp": {
+    "message": "App teilen"
+  },
+  "copyLink": {
+    "message": "Link kopieren"
+  },
+  "catalogLookup": {
+    "message": "Geschäftskataloge"
+  },
+  "lookupEmpty": {
+    "message": "Keine Übereinstimmungen"
+  },
+  "metadataLoading": {
+    "message": "Daten werden geladen…"
+  },
+  "metadataError": {
+    "message": "Die Daten konnten nicht geladen werden."
+  },
+  "cdsQuery": {
+    "message": "Technischer Name oder Komponente"
+  },
+  "component": {
+    "message": "Komponente"
+  },
+  "successor": {
+    "message": "Nachfolger"
+  },
+  "technicalDetails": {
+    "message": "Technische Details"
+  },
+  "linkHint": {
+    "message": "Datensatz-IDs und Abfrageparameter sind ausgeschlossen."
+  },
+  "bcHint": {
+    "message": "Durch die Katalogmitgliedschaft werden Ihre Berechtigungen nicht bestätigt."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Öffentliche CDS-Metadaten von SAP auf GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registrieren Sie diesen Mandanten, um die Umgebung zu wechseln."
   }
 }

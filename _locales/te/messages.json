@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "ప్రయోగ ఎంపిక లేదు"
+  },
+  "palette": {
+    "message": "రంగుల పాలెట్"
+  },
+  "highContrast": {
+    "message": "అధిక కాంట్రాస్ట్"
+  },
+  "brightness": {
+    "message": "స్వరూపం"
+  },
+  "tools": {
+    "message": "ఉపకరణాలు"
+  },
+  "currentApp": {
+    "message": "ప్రస్తుత యాప్"
+  },
+  "techLookup": {
+    "message": "యాప్ IDని కనుగొనండి"
+  },
+  "copyDone": {
+    "message": "కాపీ చేయబడింది"
+  },
+  "copyFailed": {
+    "message": "కాపీ విఫలమైంది"
+  },
+  "noActiveApp": {
+    "message": "దాని సాంకేతిక వివరాలను చూడటానికి ఫియోరి యాప్‌ను తెరవండి."
+  },
+  "switchApp": {
+    "message": "మరొక వాతావరణంలో తెరవండి"
+  },
+  "shareApp": {
+    "message": "యాప్‌ను భాగస్వామ్యం చేయండి"
+  },
+  "copyLink": {
+    "message": "లింక్‌ని కాపీ చేయండి"
+  },
+  "catalogLookup": {
+    "message": "వ్యాపార కేటలాగ్‌లు"
+  },
+  "lookupEmpty": {
+    "message": "మ్యాచ్‌లు లేవు"
+  },
+  "metadataLoading": {
+    "message": "డేటా లోడ్ అవుతోంది…"
+  },
+  "metadataError": {
+    "message": "డేటాను లోడ్ చేయడం సాధ్యపడలేదు."
+  },
+  "cdsQuery": {
+    "message": "సాంకేతిక పేరు లేదా భాగం"
+  },
+  "component": {
+    "message": "భాగం"
+  },
+  "successor": {
+    "message": "వారసుడు"
+  },
+  "technicalDetails": {
+    "message": "సాంకేతిక వివరాలు"
+  },
+  "linkHint": {
+    "message": "రికార్డ్ IDలు మరియు ప్రశ్న పారామీటర్‌లు మినహాయించబడ్డాయి."
+  },
+  "bcHint": {
+    "message": "కేటలాగ్ సభ్యత్వం మీ అనుమతులను నిర్ధారించదు."
+  },
+  "cdsHint": {
+    "message": "SAP క్లౌడ్ ERP · GitHubలో SAP నుండి పబ్లిక్ CDS మెటాడేటా"
+  },
+  "unregisteredTenant": {
+    "message": "పరిసరాలను మార్చడానికి ఈ అద్దెదారుని నమోదు చేయండి."
   }
 }

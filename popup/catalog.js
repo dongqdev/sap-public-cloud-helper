@@ -18,7 +18,7 @@ async function catalogRows(path) {
   return d.results;
 }
 
-async function fetchFioriCatalog() {
+async function latestPublicRelease() {
   const releases = await catalogRows('Releases?$format=json&$top=500');
   const latest = releases
     .filter(
@@ -26,6 +26,11 @@ async function fetchFioriCatalog() {
     )
     .sort((a, b) => Number(b.releaseRank) - Number(a.releaseRank))[0];
   if (!latest) throw new Error('No Public Cloud release');
+  return latest;
+}
+
+async function fetchFioriCatalog() {
+  const latest = await latestPublicRelease();
   // Shared apps may list another product as their primary release.
   const id = latest.releaseId;
   const filter = encodeURIComponent(`releaseId eq '${id}' or substringof('"${id}"',otherReleases)`);

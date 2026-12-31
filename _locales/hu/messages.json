@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nincs indítási lehetőség"
+  },
+  "palette": {
+    "message": "Színpaletta"
+  },
+  "highContrast": {
+    "message": "Magas kontraszt"
+  },
+  "brightness": {
+    "message": "Megjelenés"
+  },
+  "tools": {
+    "message": "Eszközök"
+  },
+  "currentApp": {
+    "message": "Jelenlegi alkalmazás"
+  },
+  "techLookup": {
+    "message": "Keresse meg az alkalmazásazonosítót"
+  },
+  "copyDone": {
+    "message": "Másolva"
+  },
+  "copyFailed": {
+    "message": "A másolás nem sikerült"
+  },
+  "noActiveApp": {
+    "message": "Nyisson meg egy Fiori alkalmazást a technikai részleteinek megtekintéséhez."
+  },
+  "switchApp": {
+    "message": "Nyissa meg egy másik környezetben"
+  },
+  "shareApp": {
+    "message": "Alkalmazás megosztása"
+  },
+  "copyLink": {
+    "message": "Link másolása"
+  },
+  "catalogLookup": {
+    "message": "Üzleti katalógusok"
+  },
+  "lookupEmpty": {
+    "message": "Nincs egyezés"
+  },
+  "metadataLoading": {
+    "message": "Adatok betöltése…"
+  },
+  "metadataError": {
+    "message": "Nem sikerült betölteni az adatokat."
+  },
+  "cdsQuery": {
+    "message": "Műszaki név vagy alkatrész"
+  },
+  "component": {
+    "message": "Összetevő"
+  },
+  "successor": {
+    "message": "utódja"
+  },
+  "technicalDetails": {
+    "message": "Műszaki részletek"
+  },
+  "linkHint": {
+    "message": "A rekordazonosítók és a lekérdezési paraméterek ki vannak zárva."
+  },
+  "bcHint": {
+    "message": "A katalógustagság nem erősíti meg az Ön engedélyeit."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Nyilvános CDS-metaadatok az SAP-tól a GitHubon"
+  },
+  "unregisteredTenant": {
+    "message": "Regisztrálja ezt a bérlőt a környezetváltáshoz."
   }
 }

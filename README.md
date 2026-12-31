@@ -94,3 +94,11 @@ Update the extension version in `manifest.json` only when publishing a release. 
 Open **App library** beside your shortcuts to fetch the latest Public Cloud catalog from SAP. Search by English app name or App ID. Choose a launch intent if prompted, pick a folder and save. The entry is hidden in Korean. No API key or additional extension permission is required.
 
 The popup fetches public release and app data without cookies. It searches locally, caches results on this device and refreshes them on first use after 24 hours. If SAP is unavailable, the last cached list is labeled as such. The catalog depends on SAP's library service and can change. Entries without a supported launch intent cannot be added. Actual access depends on tenant configuration and roles.
+
+### Workspace and tools
+
+Choose a palette and appearance under Settings. Jade follows the device brightness until you choose light or dark. The popup and settings share preferences on the same browser profile. Start typing to filter shortcuts. Use the Fiori search button or Enter to run the search on the selected tenant.
+
+On a registered launchpad, a thin environment marker identifies the company and system. In Tools, open the same app in a different registered environment or copy its link. Only the launch intent is retained. Record paths and query parameters are dropped, so apps requiring parameters may need further input. Check the target tenant number before sharing.
+
+App ID lookup matches the current intent against SAP's public app data. Select a match to inspect related business catalogs for the latest Public Cloud release. These associations do not verify user authorizations. CDS View search uses the [SAP Cloudification Repository](https://github.com/SAP/abap-atc-cr-cv-s4hc) public Cloud ERP metadata. Search by technical name or component, then inspect release state and available successor names. This does not query custom views in your tenant. Public data is loaded on demand, cached locally for 24 hours, and searched on device.

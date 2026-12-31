@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Nema mogućnosti pokretanja"
+  },
+  "palette": {
+    "message": "Paleta boja"
+  },
+  "highContrast": {
+    "message": "Visoki kontrast"
+  },
+  "brightness": {
+    "message": "Izgled"
+  },
+  "tools": {
+    "message": "Alati"
+  },
+  "currentApp": {
+    "message": "Trenutna aplikacija"
+  },
+  "techLookup": {
+    "message": "Pronađite ID aplikacije"
+  },
+  "copyDone": {
+    "message": "Kopirano"
+  },
+  "copyFailed": {
+    "message": "Kopiranje nije uspjelo"
+  },
+  "noActiveApp": {
+    "message": "Otvorite aplikaciju Fiori da vidite njezine tehničke detalje."
+  },
+  "switchApp": {
+    "message": "Otvoreno u drugom okruženju"
+  },
+  "shareApp": {
+    "message": "Dijeli aplikaciju"
+  },
+  "copyLink": {
+    "message": "Kopiraj vezu"
+  },
+  "catalogLookup": {
+    "message": "Poslovni katalozi"
+  },
+  "lookupEmpty": {
+    "message": "Nema podudaranja"
+  },
+  "metadataLoading": {
+    "message": "Učitavanje podataka..."
+  },
+  "metadataError": {
+    "message": "Nije moguće učitati podatke."
+  },
+  "cdsQuery": {
+    "message": "Tehnički naziv ili komponenta"
+  },
+  "component": {
+    "message": "komponenta"
+  },
+  "successor": {
+    "message": "Nasljednik"
+  },
+  "technicalDetails": {
+    "message": "Tehnički detalji"
+  },
+  "linkHint": {
+    "message": "ID-ovi zapisa i parametri upita su izuzeti."
+  },
+  "bcHint": {
+    "message": "Članstvo u katalogu ne potvrđuje vaša dopuštenja."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Javni CDS metapodaci iz SAP-a na GitHubu"
+  },
+  "unregisteredTenant": {
+    "message": "Registrirajte ovog stanara za promjenu okruženja."
   }
 }

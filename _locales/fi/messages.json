@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Ei käynnistysvaihtoehtoa"
+  },
+  "palette": {
+    "message": "Väripaletti"
+  },
+  "highContrast": {
+    "message": "Korkea kontrasti"
+  },
+  "brightness": {
+    "message": "Ulkonäkö"
+  },
+  "tools": {
+    "message": "Työkalut"
+  },
+  "currentApp": {
+    "message": "Nykyinen sovellus"
+  },
+  "techLookup": {
+    "message": "Etsi sovellustunnus"
+  },
+  "copyDone": {
+    "message": "Kopioitu"
+  },
+  "copyFailed": {
+    "message": "Kopiointi epäonnistui"
+  },
+  "noActiveApp": {
+    "message": "Avaa Fiori-sovellus nähdäksesi sen tekniset tiedot."
+  },
+  "switchApp": {
+    "message": "Avaa toisessa ympäristössä"
+  },
+  "shareApp": {
+    "message": "Jaa sovellus"
+  },
+  "copyLink": {
+    "message": "Kopioi linkki"
+  },
+  "catalogLookup": {
+    "message": "Yritysluettelot"
+  },
+  "lookupEmpty": {
+    "message": "Ei osumia"
+  },
+  "metadataLoading": {
+    "message": "Ladataan tietoja…"
+  },
+  "metadataError": {
+    "message": "Tietoja ei voitu ladata."
+  },
+  "cdsQuery": {
+    "message": "Tekninen nimi tai komponentti"
+  },
+  "component": {
+    "message": "Komponentti"
+  },
+  "successor": {
+    "message": "Seuraaja"
+  },
+  "technicalDetails": {
+    "message": "Tekniset tiedot"
+  },
+  "linkHint": {
+    "message": "Tietuetunnukset ja kyselyparametrit eivät sisälly."
+  },
+  "bcHint": {
+    "message": "Katalogin jäsenyys ei vahvista oikeuksiasi."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Julkiset CDS-metatiedot SAP:lta GitHubissa"
+  },
+  "unregisteredTenant": {
+    "message": "Rekisteröi tämä vuokralainen vaihtaaksesi ympäristöä."
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "துவக்க விருப்பம் இல்லை"
+  },
+  "palette": {
+    "message": "வண்ணத் தட்டு"
+  },
+  "highContrast": {
+    "message": "உயர் மாறுபாடு"
+  },
+  "brightness": {
+    "message": "தோற்றம்"
+  },
+  "tools": {
+    "message": "கருவிகள்"
+  },
+  "currentApp": {
+    "message": "தற்போதைய பயன்பாடு"
+  },
+  "techLookup": {
+    "message": "பயன்பாட்டு ஐடியைக் கண்டறியவும்"
+  },
+  "copyDone": {
+    "message": "நகலெடுக்கப்பட்டது"
+  },
+  "copyFailed": {
+    "message": "நகலெடுக்க முடியவில்லை"
+  },
+  "noActiveApp": {
+    "message": "அதன் தொழில்நுட்ப விவரங்களைப் பார்க்க, ஃபியோரி பயன்பாட்டைத் திறக்கவும்."
+  },
+  "switchApp": {
+    "message": "மற்றொரு சூழலில் திறக்கவும்"
+  },
+  "shareApp": {
+    "message": "பயன்பாட்டைப் பகிரவும்"
+  },
+  "copyLink": {
+    "message": "இணைப்பை நகலெடுக்கவும்"
+  },
+  "catalogLookup": {
+    "message": "வணிக பட்டியல்கள்"
+  },
+  "lookupEmpty": {
+    "message": "பொருத்தங்கள் இல்லை"
+  },
+  "metadataLoading": {
+    "message": "தரவை ஏற்றுகிறது…"
+  },
+  "metadataError": {
+    "message": "தரவை ஏற்ற முடியவில்லை."
+  },
+  "cdsQuery": {
+    "message": "தொழில்நுட்ப பெயர் அல்லது கூறு"
+  },
+  "component": {
+    "message": "கூறு"
+  },
+  "successor": {
+    "message": "வாரிசு"
+  },
+  "technicalDetails": {
+    "message": "தொழில்நுட்ப விவரங்கள்"
+  },
+  "linkHint": {
+    "message": "பதிவு ஐடிகள் மற்றும் வினவல் அளவுருக்கள் விலக்கப்பட்டுள்ளன."
+  },
+  "bcHint": {
+    "message": "பட்டியல் உறுப்பினர் உங்கள் அனுமதிகளை உறுதிப்படுத்தவில்லை."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHub இல் SAP இலிருந்து பொது CDS மெட்டாடேட்டா"
+  },
+  "unregisteredTenant": {
+    "message": "சூழலை மாற்ற இந்தக் குத்தகைதாரரைப் பதிவு செய்யவும்."
   }
 }

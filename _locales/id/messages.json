@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Tidak ada opsi peluncuran"
+  },
+  "palette": {
+    "message": "Palet warna"
+  },
+  "highContrast": {
+    "message": "Kontras tinggi"
+  },
+  "brightness": {
+    "message": "Penampilan"
+  },
+  "tools": {
+    "message": "Alat"
+  },
+  "currentApp": {
+    "message": "Aplikasi saat ini"
+  },
+  "techLookup": {
+    "message": "Temukan ID Aplikasi"
+  },
+  "copyDone": {
+    "message": "Disalin"
+  },
+  "copyFailed": {
+    "message": "Penyalinan gagal"
+  },
+  "noActiveApp": {
+    "message": "Buka aplikasi Fiori untuk melihat detail teknisnya."
+  },
+  "switchApp": {
+    "message": "Buka di lingkungan lain"
+  },
+  "shareApp": {
+    "message": "Bagikan aplikasi"
+  },
+  "copyLink": {
+    "message": "Salin tautan"
+  },
+  "catalogLookup": {
+    "message": "Katalog bisnis"
+  },
+  "lookupEmpty": {
+    "message": "Tidak ada kecocokan"
+  },
+  "metadataLoading": {
+    "message": "Memuat data…"
+  },
+  "metadataError": {
+    "message": "Tidak dapat memuat data."
+  },
+  "cdsQuery": {
+    "message": "Nama atau komponen teknis"
+  },
+  "component": {
+    "message": "Komponen"
+  },
+  "successor": {
+    "message": "Penerus"
+  },
+  "technicalDetails": {
+    "message": "Detail teknis"
+  },
+  "linkHint": {
+    "message": "ID rekaman dan parameter kueri dikecualikan."
+  },
+  "bcHint": {
+    "message": "Keanggotaan katalog tidak mengonfirmasi izin Anda."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadata CDS publik dari SAP di GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Daftarkan penyewa ini untuk berpindah lingkungan."
   }
 }

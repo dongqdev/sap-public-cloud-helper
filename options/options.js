@@ -2,6 +2,7 @@
 
 document.addEventListener('DOMContentLoaded', async () => {
   const language = await translatePage();
+  setupPreferences();
   const selector = document.getElementById('language');
   selector.value = language;
   selector.addEventListener('change', async () => {
@@ -25,7 +26,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const optionsVersion = document.getElementById('optionsVersion');
   if (optionsVersion) {
-    optionsVersion.textContent = 'SAP PUBLIC CLOUD HELPER v' + chrome.runtime.getManifest().version;
+    optionsVersion.textContent = 'v' + chrome.runtime.getManifest().version;
   }
 
   // --- 1. Tenants Logic ---
@@ -64,7 +65,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (list.length === 0) {
       tenantTableBody.innerHTML = `
         <tr>
-          <td colspan="6" style="text-align: center; color: #94a3b8; padding: 20px;">
+          <td colspan="6" style="text-align: center; color: var(--text-muted); padding: 20px;">
             ${t('empty')}
           </td>
         </tr>

@@ -1,106 +1,192 @@
-/* Shared color tokens for popup.html and options.html.
-   Light values live on :root. Dark values apply either from the OS
-   (prefers-color-scheme, when the user hasn't picked a mode) or from
-   an explicit [data-theme] set by shared/theme.js. */
+@import url('haku-desktop-colors.css');
 
+/* Shared extension controls map to the public Haku palette roles. */
 :root {
-  --bg: #f6f8fa;
-  --bg-elevated: #ffffff;
-  --bg-sunken: #f1f5f9;
-  --border: #d9e1e8;
-  --border-strong: #c2ccd6;
-  --text-main: #0f2537;
-  --text-muted: #62778f;
-
-  /* SAP logo palette: German Blue for light-mode accent (readable on white),
-     Marine/Rainbow Blue for the header band. */
-  --accent: #019ce0;
-  --accent-strong: #0854a0;
-  --accent-soft: #e6f6fd;
-  --header-grad-start: #0c7ecf;
-  --header-grad-end: #1661be;
-
-  --danger: #dc2626;
-  --danger-strong: #b91c1c;
-  --success: #1a8754;
-  --warning: #d97706;
-
-  --env-dev: #2b7d2b;
-  --env-cust: #0891b2;
-  --env-test: #d97706;
-  --env-prod: #bb0000;
-
+  --bg: var(--frame);
+  --bg-elevated: var(--surface);
+  --bg-sunken: var(--surface-3);
+  --border: var(--line);
+  --border-strong: var(--line-strong);
+  --text-main: var(--color-foreground);
+  --text-muted: var(--ink-secondary);
+  --accent: var(--color-primary);
+  --accent-strong: var(--color-primary);
+  --accent-soft: var(--color-accent);
+  --danger: var(--status-bad);
+  --danger-strong: var(--color-destructive);
+  --success: var(--status-good);
+  --warning: var(--status-warn);
+  --env-dev: var(--status-good);
+  --env-cust: var(--data);
+  --env-test: var(--status-warn);
+  --env-prod: var(--status-bad);
   --radius-sm: 6px;
-  --radius-md: 8px;
-  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --radius-md: 10px;
+  --font-ui:
+    'Segoe UI Variable Text', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui,
+    sans-serif;
+  --font-title:
+    'Segoe UI Variable Display', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui,
+    sans-serif;
+  --font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace;
+  --stroke: 1px;
+  accent-color: var(--btn-primary-bg);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+:root[data-palette='hc'] {
+  --stroke: 2px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --bg: #0d1117;
-    --bg-elevated: #12181f;
-    --bg-sunken: #161b22;
-    --border: #30363d;
-    --border-strong: #3f4753;
-    --text-main: #e6edf3;
-    --text-muted: #8b949e;
-
-    /* SAP Capri for dark-mode accent: pops against the dark surface where
-       German Blue would look muddy. */
-    --accent: #00b9f2;
-    --accent-strong: #33c9f5;
-    --accent-soft: rgba(0, 185, 242, 0.14);
-
-    --danger: #f85149;
-    --danger-strong: #ff7b72;
-    --success: #3fb950;
-    --warning: #d29922;
-  }
+* {
+  box-sizing: border-box;
 }
-
-:root[data-theme='dark'] {
-  --bg: #0d1117;
-  --bg-elevated: #12181f;
-  --bg-sunken: #161b22;
-  --border: #30363d;
-  --border-strong: #3f4753;
-  --text-main: #e6edf3;
-  --text-muted: #8b949e;
-
-  --accent: #00b9f2;
-  --accent-strong: #33c9f5;
-  --accent-soft: rgba(0, 185, 242, 0.14);
-
-  --danger: #f85149;
-  --danger-strong: #ff7b72;
-  --success: #3fb950;
-  --warning: #d29922;
+body {
+  margin: 0;
+  font: 13px/1.45 var(--font-ui);
+  background: var(--frame);
+  color: var(--color-foreground);
+  overflow-wrap: anywhere;
 }
-
-/* Theme toggle button, shared by popup and options headers. */
-.theme-toggle {
-  background: transparent;
-  border: none;
-  cursor: pointer;
-  padding: 4px;
-  border-radius: var(--radius-sm);
+button,
+input,
+select {
+  font: inherit;
   color: inherit;
+  min-width: 0;
+}
+button,
+summary,
+select {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+:where(input[type='text'], input[type='search'], select) {
+  color: var(--color-foreground);
+  background: var(--field-background);
+  border: var(--stroke) solid var(--field-border);
+  border-radius: var(--radius-sm);
+  min-height: 34px;
+  padding: 6px 10px;
+}
+input::placeholder {
+  color: var(--ink-secondary);
+  opacity: 1;
+}
+
+.btn,
+.theme-toggle {
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.15s ease;
+  border: var(--stroke) solid transparent;
+  border-radius: var(--radius-sm);
+  color: var(--color-foreground);
+  background: transparent;
+  gap: 6px;
+  font-weight: 600;
+  line-height: 1.35;
+  min-height: 34px;
+  padding: 6px 12px;
+  overflow-wrap: anywhere;
 }
-
+.btn[hidden] {
+  display: none;
+}
+.btn svg,
 .theme-toggle svg {
-  width: 16px;
-  height: 16px;
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
 }
-
+.theme-toggle {
+  width: 32px;
+  height: 32px;
+  min-height: 32px;
+  padding: 0;
+}
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+}
 .theme-toggle:hover {
-  background: rgba(255, 255, 255, 0.15);
+  background: var(--color-accent);
+}
+.btn-sm {
+  padding: 4px 9px;
+  min-height: 28px;
+  font-size: 12px;
+}
+.btn:disabled {
+  opacity: 0.55;
+}
+.btn-primary,
+.btn-accent {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
+}
+.btn-primary:enabled:hover,
+.btn-accent:enabled:hover {
+  background: var(--btn-primary-hover);
+}
+.btn-outline,
+.btn-secondary {
+  border-color: var(--button-secondary-border);
+  color: var(--button-secondary-foreground);
+  background: var(--button-secondary);
+}
+:is(.btn-secondary, .btn-outline):hover:not(:disabled) {
+  background: var(--button-secondary-hover);
+}
+.btn-danger {
+  color: var(--status-bad);
+}
+.btn-danger:hover:not(:disabled) {
+  background: var(--status-bad-bg);
 }
 
-.theme-toggle:focus-visible {
-  outline: 2px solid #ffffff;
-  outline-offset: 1px;
+.env-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 700 11px/1.55 var(--font-mono);
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--surface-3);
+  color: var(--ink-secondary);
+}
+.env-tag.DEV {
+  color: var(--env-dev);
+  background: var(--status-good-bg);
+}
+.env-tag.CUST {
+  color: var(--env-cust);
+  background: var(--data-soft);
+}
+.env-tag.TEST {
+  color: var(--env-test);
+  background: var(--status-warn-bg);
+}
+.env-tag.PROD,
+.env-tag.PRD {
+  color: var(--env-prod);
+  background: var(--status-bad-bg);
+}
+:root[data-palette='hc'] :is(.icon-btn, .theme-toggle, .btn-danger) {
+  border-color: currentColor;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :where(.btn, .icon-btn, .nav-tab, .app-link) {
+    transition:
+      color 0.12s ease,
+      background-color 0.12s ease,
+      border-color 0.12s ease;
+  }
 }

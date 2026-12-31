@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Žádná možnost spuštění"
+  },
+  "palette": {
+    "message": "Barevná paleta"
+  },
+  "highContrast": {
+    "message": "Vysoký kontrast"
+  },
+  "brightness": {
+    "message": "Vzhled"
+  },
+  "tools": {
+    "message": "Nástroje"
+  },
+  "currentApp": {
+    "message": "Aktuální aplikace"
+  },
+  "techLookup": {
+    "message": "Najděte ID aplikace"
+  },
+  "copyDone": {
+    "message": "Zkopírováno"
+  },
+  "copyFailed": {
+    "message": "Kopírování se nezdařilo"
+  },
+  "noActiveApp": {
+    "message": "Otevřete aplikaci Fiori a zobrazte její technické podrobnosti."
+  },
+  "switchApp": {
+    "message": "Otevřít v jiném prostředí"
+  },
+  "shareApp": {
+    "message": "Sdílet aplikaci"
+  },
+  "copyLink": {
+    "message": "Zkopírujte odkaz"
+  },
+  "catalogLookup": {
+    "message": "Obchodní katalogy"
+  },
+  "lookupEmpty": {
+    "message": "Žádné zápasy"
+  },
+  "metadataLoading": {
+    "message": "Načítání dat…"
+  },
+  "metadataError": {
+    "message": "Data se nepodařilo načíst."
+  },
+  "cdsQuery": {
+    "message": "Technický název nebo součást"
+  },
+  "component": {
+    "message": "Komponenta"
+  },
+  "successor": {
+    "message": "Nástupce"
+  },
+  "technicalDetails": {
+    "message": "Technické detaily"
+  },
+  "linkHint": {
+    "message": "ID záznamů a parametry dotazu jsou vyloučeny."
+  },
+  "bcHint": {
+    "message": "Členství v katalogu nepotvrzuje vaše oprávnění."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Veřejná metadata CDS ze SAP na GitHubu"
+  },
+  "unregisteredTenant": {
+    "message": "Zaregistrujte tohoto tenanta pro přepínání prostředí."
   }
 }

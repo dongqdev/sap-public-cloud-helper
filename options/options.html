@@ -2,6 +2,7 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title data-i18n="optionsTitle">SAP PUBLIC CLOUD HELPER 설정</title>
     <script src="../shared/i18n.js"></script>
     <script src="../shared/theme.js"></script>
@@ -10,16 +11,34 @@
   </head>
 
   <body>
-    <div class="options-container">
-      <header class="options-header">
-        <img src="../icons/helper-wide.png" alt="" class="logo" />
-        <div>
-          <h1 data-i18n="optionsTitle">SAP PUBLIC CLOUD HELPER 설정</h1>
-          <p data-i18n="optionsDesc">테넌트 및 앱 바로가기 관리</p>
-        </div>
-        <label
-          ><span data-i18n="language">언어</span>
-          <select id="language">
+    <aside class="settings-sidebar">
+      <header>
+        <img src="../icons/helper-wide.png" alt="" class="logo" /><strong
+          >SAP Public Cloud Helper</strong
+        >
+      </header>
+      <nav>
+        <a href="#appearance"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg
+          ><span data-i18n="palette"></span></a
+        ><a href="#tenants"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21h18M5 21V3h10v18M15 10h4v11M9 7h2M9 11h2M9 15h2" /></svg
+          ><span data-i18n="saved"></span></a
+        ><a href="#shortcuts"
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18l-7-5-7 5z" /></svg
+          ><span data-i18n="apps"></span></a
+        ><a href="#backup"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 15v4q0 2 2 2h12q2 0 2-2v-4M12 3v12M7 10l5 5 5-5" /></svg
+          ><span data-i18n="backup"></span
+        ></a>
+      </nav>
+      <footer>
+        <div class="language">
+          <label for="language" data-i18n="language"></label
+          ><select id="language">
             <option value="" data-i18n="system">브라우저 언어</option>
             <option value="ca">català</option>
             <option value="da">dansk</option>
@@ -75,193 +94,178 @@
             <option value="zh_TW">繁體中文</option>
             <option value="ko">한국어</option>
           </select>
-        </label>
-        <button id="themeToggleBtn" class="theme-toggle" type="button"></button>
-      </header>
-
-      <!-- Data Backup & Restore Section -->
-      <section class="card">
-        <h2>
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.6"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <ellipse cx="12" cy="5" rx="8" ry="3" />
-            <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
-          </svg>
-          <span data-i18n="backup">데이터 백업 및 복원 (Export / Import)</span>
-        </h2>
-        <p class="desc" data-i18n="backupHint">
-          앱이나 테넌트만 공유하거나 전체 설정을 백업하세요. 가져올 때 같은 테넌트 ID 또는 해시의
-          항목은 업데이트됩니다.
-        </p>
-
-        <div class="btn-group">
-          <button id="btnExportJson" class="btn btn-primary">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 3v12M7 10l5 5 5-5M4 21h16" />
-            </svg>
-            <span data-i18n="exportAll">전체 내보내기</span>
-          </button>
-          <button id="exportApps" class="btn btn-secondary" data-i18n="exportApps">
-            앱만 내보내기
-          </button>
-          <button id="exportTenants" class="btn btn-secondary" data-i18n="exportTenants">
-            테넌트만 내보내기
-          </button>
-          <label for="importFileInput" class="btn btn-secondary">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M12 21V9M7 14l5-5 5 5M4 3h16" />
-            </svg>
-            <span data-i18n="import">설정 파일 불러오기 (Import JSON)</span>
-          </label>
-          <input type="file" id="importFileInput" accept=".json" style="display: none" />
         </div>
-      </section>
-
-      <!-- Registered Tenants Table -->
-      <section class="card">
-        <div class="table-header">
-          <h2>
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path
-                d="M3 21h18M6 21V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16M9 8h1M9 12h1M9 16h1M15 21v-7h4a1 1 0 0 1 1 1v6"
-              />
-            </svg>
-            <span data-i18n="saved">등록된 SAP 테넌트 목록</span>
-          </h2>
-          <button id="btnClearAll" class="btn btn-danger btn-sm" data-i18n="clear">
-            전체 삭제
-          </button>
+        <div class="sidebar-end">
+          <span id="optionsVersion"></span
+          ><button id="themeToggleBtn" class="theme-toggle" type="button"></button>
         </div>
-
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th data-i18n="env">환경</th>
-              <th data-i18n="aliasShort">별칭 (Alias)</th>
-              <th data-i18n="tenantId">테넌트 ID</th>
-              <th data-i18n="url">주소 (URL)</th>
-              <th data-i18n="api">-api 주소</th>
-              <th data-i18n="actions">작업</th>
-            </tr>
-          </thead>
-          <tbody id="tenantTableBody">
-            <!-- JS로 동적 생성 -->
-          </tbody>
-        </table>
-      </section>
-
-      <section class="card">
-        <h2 data-i18n="groups">Fiori 앱 그룹</h2>
-        <form id="groupForm" class="form-row group-form">
-          <input
-            id="groupNameInput"
-            type="text"
-            maxlength="60"
-            required
-            data-i18n-placeholder="groupName"
-            placeholder="폴더 이름"
-          />
-          <button id="btnAddGroup" class="btn btn-primary" data-i18n="addGroup">폴더 추가</button>
-        </form>
-        <ul id="appGroupList"></ul>
-      </section>
-
-      <!-- Fiori App Shortcuts Section -->
-      <section class="card">
-        <div class="table-header">
-          <h2>
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M4 4h16v6H4zM4 14h16v6H4zM4 4v16M20 4v16" />
-            </svg>
-            <span data-i18n="manageApps">Fiori 앱 바로가기 해시 관리</span>
-          </h2>
-          <button id="btnResetAppShortcuts" class="btn btn-secondary btn-sm">
-            <span data-i18n="reset">기본 앱 목록 복원</span>
-          </button>
-        </div>
-        <p class="desc" data-i18n="appHint">Fiori 앱의 해시 또는 전체 URL을 입력하세요.</p>
-
-        <div class="form-row mb-16" style="display: flex; gap: 8px; margin-bottom: 16px">
-          <input
-            type="text"
-            id="appNameInput"
-            data-i18n-placeholder="appName"
-            placeholder="앱 명칭"
-            style="flex: 1; padding: 8px; border: 1px solid var(--border); border-radius: 6px"
-          />
-          <input
-            type="text"
-            id="appHashInput"
-            data-i18n-title="hash"
-            placeholder="#BusinessUserRole-maintainNew"
-            style="flex: 1.5; padding: 8px; border: 1px solid var(--border); border-radius: 6px"
-          />
-          <select id="appGroupInput" data-i18n-title="group" title="폴더"></select>
-          <button id="btnAddAppShortcut" class="btn btn-primary" data-i18n="add">추가하기</button>
-          <button id="cancelEdit" class="btn btn-secondary" hidden data-i18n="cancel">취소</button>
-        </div>
-
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th data-i18n="appName">앱 명칭</th>
-              <th data-i18n="hash"># 라우팅 해시 주소</th>
-              <th data-i18n="group">폴더</th>
-              <th data-i18n="actions">작업</th>
-            </tr>
-          </thead>
-          <tbody id="appShortcutTableBody">
-            <!-- JS 동적 생성 -->
-          </tbody>
-        </table>
-      </section>
-
-      <footer class="options-footer">
-        <span id="optionsVersion">SAP PUBLIC CLOUD HELPER</span>
       </footer>
-    </div>
+    </aside>
+    <main>
+      <section id="appearance" class="settings-page">
+        <section class="choices">
+          <h2 id="paletteSelectTitle" data-i18n="palette"></h2>
+          <select class="visually-hidden" aria-hidden="true" tabindex="-1" id="paletteSelect">
+            <option value="jade">Jade</option>
+            <option value="pink">Pink</option>
+            <option value="github">GitHub</option>
+            <option value="claude">Claude</option>
+            <option value="sap">Blue</option>
+            <option value="nord">Nord</option>
+            <option value="dracula">Dracula</option>
+            <option value="hc" data-i18n="highContrast">High contrast</option>
+          </select>
+          <div
+            class="preview-list"
+            id="paletteSelectList"
+            role="group"
+            aria-labelledby="paletteSelectTitle"
+          ></div>
+        </section>
+        <section class="choices">
+          <h2 id="appearanceSelectTitle" data-i18n="brightness"></h2>
+          <select class="visually-hidden" aria-hidden="true" tabindex="-1" id="appearanceSelect">
+            <option value="system" data-i18n="theme">System theme</option>
+            <option value="light" data-i18n="light">Light theme</option>
+            <option value="dark" data-i18n="dark">Dark theme</option>
+          </select>
+          <div
+            class="preview-list"
+            id="appearanceSelectList"
+            role="group"
+            aria-labelledby="appearanceSelectTitle"
+          ></div>
+        </section>
+      </section>
+      <section id="tenants" class="settings-page" hidden>
+        <!-- Registered Tenants Table -->
+        <section class="card">
+          <div class="table-header">
+            <h2>
+              <span data-i18n="saved">등록된 SAP 테넌트 목록</span>
+            </h2>
+            <button id="btnClearAll" class="btn btn-danger btn-sm" data-i18n="clear">
+              전체 삭제
+            </button>
+          </div>
 
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="env">환경</th>
+                  <th data-i18n="aliasShort">별칭 (Alias)</th>
+                  <th data-i18n="tenantId">테넌트 ID</th>
+                  <th data-i18n="url">주소 (URL)</th>
+                  <th data-i18n="api">-api 주소</th>
+                  <th data-i18n="actions">작업</th>
+                </tr>
+              </thead>
+              <tbody id="tenantTableBody">
+                <!-- JS로 동적 생성 -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+      <section id="shortcuts" class="settings-page" hidden>
+        <section class="card">
+          <h2 data-i18n="groups">Fiori 앱 그룹</h2>
+          <form id="groupForm" class="form-row group-form">
+            <input
+              id="groupNameInput"
+              type="text"
+              maxlength="60"
+              required
+              data-i18n-placeholder="groupName"
+              placeholder="폴더 이름"
+            />
+            <button id="btnAddGroup" class="btn btn-primary" data-i18n="addGroup">폴더 추가</button>
+          </form>
+          <ul id="appGroupList"></ul>
+        </section>
+
+        <!-- Fiori App Shortcuts Section -->
+        <section class="card">
+          <div class="table-header">
+            <h2>
+              <span data-i18n="manageApps">Fiori 앱 바로가기 해시 관리</span>
+            </h2>
+            <button id="btnResetAppShortcuts" class="btn btn-secondary btn-sm">
+              <span data-i18n="reset">기본 앱 목록 복원</span>
+            </button>
+          </div>
+          <p class="desc" data-i18n="appHint">Fiori 앱의 해시 또는 전체 URL을 입력하세요.</p>
+
+          <div class="form-row app-form">
+            <input
+              type="text"
+              id="appNameInput"
+              data-i18n-placeholder="appName"
+              placeholder="앱 명칭"
+            />
+            <input
+              type="text"
+              id="appHashInput"
+              data-i18n-title="hash"
+              placeholder="#BusinessUserRole-maintainNew"
+            />
+            <select id="appGroupInput" data-i18n-title="group" title="폴더"></select>
+            <button id="btnAddAppShortcut" class="btn btn-primary" data-i18n="add">추가하기</button>
+            <button id="cancelEdit" class="btn btn-secondary" hidden data-i18n="cancel">
+              취소
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="appName">앱 명칭</th>
+                  <th data-i18n="hash"># 라우팅 해시 주소</th>
+                  <th data-i18n="group">폴더</th>
+                  <th data-i18n="actions">작업</th>
+                </tr>
+              </thead>
+              <tbody id="appShortcutTableBody">
+                <!-- JS 동적 생성 -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+      <section id="backup" class="settings-page" hidden>
+        <!-- Data Backup & Restore Section -->
+        <section class="card">
+          <h2>
+            <span data-i18n="backup">데이터 백업 및 복원 (Export / Import)</span>
+          </h2>
+          <p class="desc" data-i18n="backupHint">
+            앱이나 테넌트만 공유하거나 전체 설정을 백업하세요. 가져올 때 같은 테넌트 ID 또는 해시의
+            항목은 업데이트됩니다.
+          </p>
+
+          <div class="btn-group">
+            <button id="btnExportJson" class="btn btn-primary">
+              <span data-i18n="exportAll">전체 내보내기</span>
+            </button>
+            <button id="exportApps" class="btn btn-secondary" data-i18n="exportApps">
+              앱만 내보내기
+            </button>
+            <button id="exportTenants" class="btn btn-secondary" data-i18n="exportTenants">
+              테넌트만 내보내기
+            </button>
+            <label for="importFileInput" class="btn btn-secondary import-file">
+              <span data-i18n="import">설정 파일 불러오기 (Import JSON)</span>
+            </label>
+            <input type="file" id="importFileInput" accept=".json" />
+          </div>
+        </section>
+      </section>
+    </main>
     <script src="../shared/shortcuts.js"></script>
     <script src="../shared/appShortcutDefaults.js"></script>
+    <script src="preferences.js"></script>
     <script src="options.js"></script>
   </body>
 </html>

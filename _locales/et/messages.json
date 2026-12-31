@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Käivitamisvõimalus puudub"
+  },
+  "palette": {
+    "message": "Värvipalett"
+  },
+  "highContrast": {
+    "message": "Kõrge kontrastsus"
+  },
+  "brightness": {
+    "message": "Välimus"
+  },
+  "tools": {
+    "message": "Tööriistad"
+  },
+  "currentApp": {
+    "message": "Praegune rakendus"
+  },
+  "techLookup": {
+    "message": "Leidke rakenduse ID"
+  },
+  "copyDone": {
+    "message": "Kopeeritud"
+  },
+  "copyFailed": {
+    "message": "Kopeerimine ebaõnnestus"
+  },
+  "noActiveApp": {
+    "message": "Avage Fiori rakendus, et näha selle tehnilisi üksikasju."
+  },
+  "switchApp": {
+    "message": "Avage teises keskkonnas"
+  },
+  "shareApp": {
+    "message": "Jaga rakendust"
+  },
+  "copyLink": {
+    "message": "Kopeeri link"
+  },
+  "catalogLookup": {
+    "message": "Ärikataloogid"
+  },
+  "lookupEmpty": {
+    "message": "Vasteid pole"
+  },
+  "metadataLoading": {
+    "message": "Andmete laadimine…"
+  },
+  "metadataError": {
+    "message": "Andmeid ei saanud laadida."
+  },
+  "cdsQuery": {
+    "message": "Tehniline nimetus või komponent"
+  },
+  "component": {
+    "message": "Komponent"
+  },
+  "successor": {
+    "message": "järglane"
+  },
+  "technicalDetails": {
+    "message": "Tehnilised üksikasjad"
+  },
+  "linkHint": {
+    "message": "Kirje ID-d ja päringuparameetrid on välistatud."
+  },
+  "bcHint": {
+    "message": "Kataloogi liikmelisus ei kinnita teie õigusi."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · GitHubi SAP-i avalikud CDS-i metaandmed"
+  },
+  "unregisteredTenant": {
+    "message": "Keskkondade vahetamiseks registreerige see rentnik."
   }
 }

@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Нема опције покретања"
+  },
+  "palette": {
+    "message": "Палета боја"
+  },
+  "highContrast": {
+    "message": "Висок контраст"
+  },
+  "brightness": {
+    "message": "Изглед"
+  },
+  "tools": {
+    "message": "Алати"
+  },
+  "currentApp": {
+    "message": "Тренутна апликација"
+  },
+  "techLookup": {
+    "message": "Пронађите ИД апликације"
+  },
+  "copyDone": {
+    "message": "Копирано"
+  },
+  "copyFailed": {
+    "message": "Копирање није успело"
+  },
+  "noActiveApp": {
+    "message": "Отворите апликацију Фиори да бисте видели њене техничке детаље."
+  },
+  "switchApp": {
+    "message": "Отворите у другом окружењу"
+  },
+  "shareApp": {
+    "message": "Делите апликацију"
+  },
+  "copyLink": {
+    "message": "Копирај везу"
+  },
+  "catalogLookup": {
+    "message": "Пословни каталози"
+  },
+  "lookupEmpty": {
+    "message": "Нема поклапања"
+  },
+  "metadataLoading": {
+    "message": "Учитавање података…"
+  },
+  "metadataError": {
+    "message": "Није могуће учитати податке."
+  },
+  "cdsQuery": {
+    "message": "Технички назив или компонента"
+  },
+  "component": {
+    "message": "Компонента"
+  },
+  "successor": {
+    "message": "Наследник"
+  },
+  "technicalDetails": {
+    "message": "Технички детаљи"
+  },
+  "linkHint": {
+    "message": "ИД-ови записа и параметри упита су искључени."
+  },
+  "bcHint": {
+    "message": "Чланство у каталогу не потврђује ваше дозволе."
+  },
+  "cdsHint": {
+    "message": "САП Цлоуд ЕРП · Јавни ЦДС метаподаци из САП-а на ГитХуб-у"
+  },
+  "unregisteredTenant": {
+    "message": "Региструјте овог закупца за промену окружења."
   }
 }

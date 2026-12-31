@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Hakuna chaguo la uzinduzi"
+  },
+  "palette": {
+    "message": "Palette ya rangi"
+  },
+  "highContrast": {
+    "message": "Tofauti ya juu"
+  },
+  "brightness": {
+    "message": "Muonekano"
+  },
+  "tools": {
+    "message": "Zana"
+  },
+  "currentApp": {
+    "message": "Programu ya sasa"
+  },
+  "techLookup": {
+    "message": "Tafuta Kitambulisho cha Programu"
+  },
+  "copyDone": {
+    "message": "Imenakiliwa"
+  },
+  "copyFailed": {
+    "message": "Imeshindwa kunakili"
+  },
+  "noActiveApp": {
+    "message": "Fungua programu ya Fiori ili kuona maelezo yake ya kiufundi."
+  },
+  "switchApp": {
+    "message": "Fungua katika mazingira mengine"
+  },
+  "shareApp": {
+    "message": "Shiriki programu"
+  },
+  "copyLink": {
+    "message": "Nakili kiungo"
+  },
+  "catalogLookup": {
+    "message": "Katalogi za biashara"
+  },
+  "lookupEmpty": {
+    "message": "Hakuna zinazolingana"
+  },
+  "metadataLoading": {
+    "message": "Inapakia data..."
+  },
+  "metadataError": {
+    "message": "Haikuweza kupakia data."
+  },
+  "cdsQuery": {
+    "message": "Jina la kiufundi au sehemu"
+  },
+  "component": {
+    "message": "Sehemu"
+  },
+  "successor": {
+    "message": "Mrithi"
+  },
+  "technicalDetails": {
+    "message": "Maelezo ya kiufundi"
+  },
+  "linkHint": {
+    "message": "Vitambulisho vya rekodi na vigezo vya hoja havijajumuishwa."
+  },
+  "bcHint": {
+    "message": "Uanachama wa katalogi hauthibitishi ruhusa zako."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadata ya CDS ya Umma kutoka SAP kwenye GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Sajili mpangaji huyu ili kubadilisha mazingira."
   }
 }

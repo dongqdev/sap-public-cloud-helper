@@ -848,5 +848,77 @@
   },
   "libraryMissing": {
     "message": "Sem opção de lançamento"
+  },
+  "palette": {
+    "message": "Paleta de cores"
+  },
+  "highContrast": {
+    "message": "Alto contraste"
+  },
+  "brightness": {
+    "message": "Aparência"
+  },
+  "tools": {
+    "message": "Ferramentas"
+  },
+  "currentApp": {
+    "message": "Aplicativo atual"
+  },
+  "techLookup": {
+    "message": "Encontre o ID da aplicação"
+  },
+  "copyDone": {
+    "message": "Copiado"
+  },
+  "copyFailed": {
+    "message": "Falha na cópia"
+  },
+  "noActiveApp": {
+    "message": "Abra uma aplicação Fiori para ver os seus detalhes técnicos."
+  },
+  "switchApp": {
+    "message": "Abrir noutro ambiente"
+  },
+  "shareApp": {
+    "message": "Partilhar aplicativo"
+  },
+  "copyLink": {
+    "message": "Copiar link"
+  },
+  "catalogLookup": {
+    "message": "Catálogos de negócios"
+  },
+  "lookupEmpty": {
+    "message": "Nenhuma correspondência"
+  },
+  "metadataLoading": {
+    "message": "Carregando dados…"
+  },
+  "metadataError": {
+    "message": "Não foi possível carregar os dados."
+  },
+  "cdsQuery": {
+    "message": "Nome técnico ou componente"
+  },
+  "component": {
+    "message": "Componente"
+  },
+  "successor": {
+    "message": "Sucessor"
+  },
+  "technicalDetails": {
+    "message": "Detalhes técnicos"
+  },
+  "linkHint": {
+    "message": "Os IDs de registo e os parâmetros de consulta são eliminados."
+  },
+  "bcHint": {
+    "message": "A associação ao catálogo não confirma as suas permissões."
+  },
+  "cdsHint": {
+    "message": "SAP Cloud ERP · Metadados CDS públicos da SAP no GitHub"
+  },
+  "unregisteredTenant": {
+    "message": "Registe este locatário para alternar ambientes."
   }
 }
