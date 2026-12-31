@@ -9,7 +9,7 @@ This project is not affiliated with or endorsed by SAP SE.
 ## Key Features
 
 - **Dynamic bookmarks**: save the current Fiori app from the popup, then open the same intent on any saved tenant. Record paths and parameters are omitted when capturing a tab.
-- **Fiori app groups**: create folders in Settings and assign shortcuts to them. Expand or collapse each folder in the popup. Searches include collapsed apps. Deleting a folder moves its apps to Ungrouped.
+- **Fiori app groups**: Start with IAM, ABAP / CDS, Software Collection and Communication. Create folders in Settings and assign shortcuts to them. Expand or collapse each folder in the popup. Searches include collapsed apps. Deleting a folder moves its apps to Ungrouped.
 - **Shortcut search**: find apps by name or hash and edit them in Settings.
 - **Sharing**: export apps, tenants or both as JSON. Import previews the counts and merges by tenant ID or app hash.
 - **Languages**: choose one of 53 Chrome locales under Settings or follow the browser language. The extension UI language is independent of the SAP system language.
@@ -84,3 +84,7 @@ This project is not affiliated with or endorsed by SAP SE.
 ## License
 
 This project is licensed under the MIT License.
+
+## Release version
+
+Update the extension version in `manifest.json` only when publishing a release. Keep the current version for development changes and merges to main.

@@ -27,18 +27,26 @@ function appIntent(value) {
 
 async function getAppGroups() {
   const { sap_app_groups } = await chrome.storage.sync.get('sap_app_groups');
-  return sap_app_groups || [];
+  return sap_app_groups ?? [...defaultAppGroups];
 }
 
 async function getAppShortcuts() {
-  const { sap_app_shortcuts } = await chrome.storage.sync.get('sap_app_shortcuts');
+  const { sap_app_shortcuts, sap_app_groups = defaultAppGroups } = await chrome.storage.sync.get([
+    'sap_app_shortcuts',
+    'sap_app_groups',
+  ]);
   const defaults = defaultShortcuts();
-  if (!sap_app_shortcuts) return defaults;
-  return sap_app_shortcuts.map((app) => {
+  return (sap_app_shortcuts ?? defaults).map((app) => {
     const original = defaults.find((item) => item.hash === app.hash);
-    return (app.defaultName || !app.name?.trim()) && original
-      ? { ...app, name: original.name, defaultName: true }
-      : app;
+    if (!original) return app;
+    // A missing group predates folders. An empty string is an explicit choice.
+    const group = app.group ?? original.group;
+    const result = { ...app, group: sap_app_groups.includes(group) ? group : '' };
+    if (app.defaultName || !app.name?.trim()) {
+      result.name = original.name;
+      result.defaultName = true;
+    }
+    return result;
   });
 }
 
