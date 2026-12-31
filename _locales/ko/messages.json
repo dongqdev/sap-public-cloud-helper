@@ -216,7 +216,7 @@
     "message": "올바른 테넌트 ID/번호를 입력해 주세요 (예: my400000 또는 400000)"
   },
   "removeConfirm": {
-    "message": "$arg1$을(를) 삭제할까요?",
+    "message": "다음 항목을 삭제할까요?\n“$arg1$”",
     "placeholders": {
       "arg1": {
         "content": "$1"

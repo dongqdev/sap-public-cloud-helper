@@ -534,6 +534,57 @@ document.addEventListener('DOMContentLoaded', async () => {
     renderTiles();
   }
 
+  document.getElementById('createFolder').onclick = async () => {
+    const name = prompt(t('groupName'))?.trim();
+    if (!name) return;
+    if (name.length > 60) return alert(t('groupName') + ' (≤ 60)');
+    const current = await getAppGroups();
+    if (current.includes(name) || name === t('ungrouped')) return alert(t('duplicateGroup'));
+    if (!(await saveData({ sap_app_groups: [...current, name] }))) return;
+    filter.value = '';
+    await renderAppShortcutsTab();
+    const heading = appShortcutList.querySelectorAll('summary')[current.length];
+    heading?.scrollIntoView({ block: 'nearest' });
+  };
+
+  let draggedHash;
+  function endDrag() {
+    draggedHash = null;
+    appShortcutList.classList.remove('dragging');
+    for (const target of appShortcutList.querySelectorAll('.drop-target')) {
+      target.classList.remove('drop-target');
+    }
+  }
+
+  function allowDrop(section, group) {
+    section.ondragover = (event) => {
+      if (!draggedHash) return;
+      event.preventDefault();
+      event.dataTransfer.dropEffect = 'move';
+      section.classList.add('drop-target');
+    };
+    section.ondragleave = (event) => {
+      if (!section.contains(event.relatedTarget)) section.classList.remove('drop-target');
+    };
+    section.ondrop = async (event) => {
+      if (!draggedHash) return;
+      event.preventDefault();
+      const hash = draggedHash;
+      endDrag();
+      const list = await getAppShortcuts();
+      const app = list.find((item) => item.hash === hash);
+      if (!app || (group && !(await getAppGroups()).includes(group))) {
+        return renderAppShortcutsTab();
+      }
+      if ((app.group || '') === group) return;
+      app.group = group;
+      if (!(await saveData({ sap_app_shortcuts: list }))) return;
+      collapsed.delete(group);
+      await chrome.storage.local.set({ collapsedGroups: [...collapsed] });
+      await renderAppShortcutsTab();
+    };
+  }
+
   function renderTiles() {
     appShortcutList.replaceChildren();
     const query = filter.value.trim().toLowerCase();
@@ -544,8 +595,9 @@ document.addEventListener('DOMContentLoaded', async () => {
       const bucket = sections.get(app.group) || sections.get('');
       bucket.push(app);
     }
+    const hasMatches = [...sections.values()].some((items) => items.length);
     for (const [group, items] of sections) {
-      if (!items.length) continue;
+      if (!items.length && (!groups.length || (query && !hasMatches))) continue;
       const grid = document.createElement('div');
       grid.className = 'shortcut-grid';
       for (const app of items) grid.append(createTile(app));
@@ -554,6 +606,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         continue;
       }
       const section = document.createElement('details');
+      allowDrop(section, group);
+      if (!items.length && (query || !group)) section.classList.add('drag-only');
       const heading = document.createElement('summary');
       heading.textContent = group || t('ungrouped');
       const count = document.createElement('span');
@@ -616,7 +670,28 @@ document.addEventListener('DOMContentLoaded', async () => {
     open.append(glyph, name, hash);
     open.title = app.name + '\n' + app.hash;
     open.addEventListener('click', () => openApp(app.hash));
-    tile.append(open);
+    open.draggable = true;
+    open.ondragstart = (event) => {
+      draggedHash = app.hash;
+      event.dataTransfer.effectAllowed = 'move';
+      event.dataTransfer.setData('application/x-fiori-shortcut', app.hash);
+      requestAnimationFrame(() => {
+        if (draggedHash) appShortcutList.classList.add('dragging');
+      });
+    };
+    open.ondragend = endDrag;
+    const remove = document.createElement('button');
+    remove.className = 'shortcut-remove';
+    remove.title = t('remove') + ' · ' + app.name;
+    remove.setAttribute('aria-label', remove.title);
+    remove.textContent = '×';
+    remove.onclick = async () => {
+      if (!confirm(t('removeConfirm', app.name))) return;
+      const current = await getAppShortcuts();
+      const next = current.filter((item) => item.hash !== app.hash);
+      if (await saveData({ sap_app_shortcuts: next })) await renderAppShortcutsTab();
+    };
+    tile.append(open, remove);
     return tile;
   }
 
