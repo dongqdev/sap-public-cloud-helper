@@ -37,17 +37,17 @@
       if (!ctx) return;
       ctx.fillStyle = colors.get(env);
       ctx.beginPath();
-      // Center a 2:1 trapezoid with a 45-degree edge in the square tab icon.
-      ctx.moveTo(0, 8);
-      ctx.lineTo(32, 8);
-      ctx.lineTo(16, 24);
-      ctx.lineTo(0, 24);
+      // Center a 1.6:1 trapezoid in the square tab icon.
+      ctx.moveTo(0, 6);
+      ctx.lineTo(32, 6);
+      ctx.lineTo(16, 26);
+      ctx.lineTo(0, 26);
       ctx.closePath();
       ctx.fill();
       ctx.fillStyle = 'white';
-      ctx.font = 'bold 17px Arial, sans-serif';
+      ctx.font = 'bold 20px Arial, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(env[0], 11, 22);
+      ctx.fillText(env[0], 11, 23);
       icon.rel = 'icon';
       icon.type = 'image/png';
       icon.href = canvas.toDataURL();
