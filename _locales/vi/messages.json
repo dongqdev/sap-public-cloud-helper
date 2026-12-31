@@ -311,12 +311,6 @@
   "home": {
     "message": "Mở nhà Fiori"
   },
-  "contextSearch": {
-    "message": "Tìm kiếm Fiori để lựa chọn"
-  },
-  "contextTenant": {
-    "message": "Mở ID đối tượng thuê đã chọn"
-  },
   "filter": {
     "message": "Lọc phím tắt"
   },

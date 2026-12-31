@@ -311,12 +311,6 @@
   "home": {
     "message": "Otevřete domov Fiori"
   },
-  "contextSearch": {
-    "message": "Vyhledejte výběr ve Fiori"
-  },
-  "contextTenant": {
-    "message": "Otevřete vybrané ID tenanta"
-  },
   "filter": {
     "message": "Filtrování zkratek"
   },

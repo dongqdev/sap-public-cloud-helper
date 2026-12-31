@@ -311,12 +311,6 @@
   "home": {
     "message": "फियोरी होम खोलें"
   },
-  "contextSearch": {
-    "message": "चयन के लिए फियोरी खोजें"
-  },
-  "contextTenant": {
-    "message": "चयनित किरायेदार आईडी खोलें"
-  },
   "filter": {
     "message": "शॉर्टकट फ़िल्टर करें"
   },

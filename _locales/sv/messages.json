@@ -311,12 +311,6 @@
   "home": {
     "message": "Öppna Fiori hem"
   },
-  "contextSearch": {
-    "message": "Sök i Fiori för urval"
-  },
-  "contextTenant": {
-    "message": "Öppna valt hyresgäst-ID"
-  },
   "filter": {
     "message": "Filtrera genvägar"
   },

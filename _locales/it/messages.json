@@ -311,12 +311,6 @@
   "home": {
     "message": "Apri Casa Fiori"
   },
-  "contextSearch": {
-    "message": "Cerca Fiori per la selezione"
-  },
-  "contextTenant": {
-    "message": "Apri l'ID tenant selezionato"
-  },
   "filter": {
     "message": "Filtra scorciatoie"
   },

@@ -311,12 +311,6 @@
   "home": {
     "message": "Fiori घर उघडा"
   },
-  "contextSearch": {
-    "message": "निवडीसाठी Fiori शोधा"
-  },
-  "contextTenant": {
-    "message": "निवडलेला भाडेकरू आयडी उघडा"
-  },
   "filter": {
     "message": "शॉर्टकट फिल्टर करा"
   },

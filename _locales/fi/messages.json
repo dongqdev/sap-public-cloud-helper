@@ -311,12 +311,6 @@
   "home": {
     "message": "Avaa Fiorin koti"
   },
-  "contextSearch": {
-    "message": "Hae Fiorista valintaa"
-  },
-  "contextTenant": {
-    "message": "Avaa valittu vuokralaisen tunnus"
-  },
   "filter": {
     "message": "Suodata pikakuvakkeet"
   },

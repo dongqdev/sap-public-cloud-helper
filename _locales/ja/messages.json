@@ -311,12 +311,6 @@
   "home": {
     "message": "Fiori ホームを開く"
   },
-  "contextSearch": {
-    "message": "選択した文字で Fiori を検索"
-  },
-  "contextTenant": {
-    "message": "選択したテナント ID を開く"
-  },
   "filter": {
     "message": "ショートカットを検索"
   },

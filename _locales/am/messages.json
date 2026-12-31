@@ -311,12 +311,6 @@
   "home": {
     "message": "Fiori ቤትን ይክፈቱ"
   },
-  "contextSearch": {
-    "message": "ለመምረጥ Fioriን ይፈልጉ"
-  },
-  "contextTenant": {
-    "message": "የተመረጠውን የተከራይ መታወቂያ ይክፈቱ"
-  },
   "filter": {
     "message": "አቋራጮችን አጣራ"
   },

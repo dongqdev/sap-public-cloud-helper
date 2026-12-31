@@ -311,12 +311,6 @@
   "home": {
     "message": "Abra a casa do Fiori"
   },
-  "contextSearch": {
-    "message": "Pesquise Fiori para seleção"
-  },
-  "contextTenant": {
-    "message": "Abrir o ID do locatário selecionado"
-  },
   "filter": {
     "message": "Filtrar atalhos"
   },

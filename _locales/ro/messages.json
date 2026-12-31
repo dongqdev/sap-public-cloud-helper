@@ -311,12 +311,6 @@
   "home": {
     "message": "Deschideți acasă Fiori"
   },
-  "contextSearch": {
-    "message": "Căutați Fiori pentru selecție"
-  },
-  "contextTenant": {
-    "message": "Deschideți ID-ul chiriașului selectat"
-  },
   "filter": {
     "message": "Comenzile rapide de filtrare"
   },

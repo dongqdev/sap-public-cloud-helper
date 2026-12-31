@@ -311,12 +311,6 @@
   "home": {
     "message": "Отворете дома на Fiori"
   },
-  "contextSearch": {
-    "message": "Търсете Fiori за избор"
-  },
-  "contextTenant": {
-    "message": "Отворете избрания ИД на наемател"
-  },
   "filter": {
     "message": "Преки пътища за филтриране"
   },

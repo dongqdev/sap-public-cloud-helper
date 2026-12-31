@@ -311,12 +311,6 @@
   "home": {
     "message": "פתח את בית פיורי"
   },
-  "contextSearch": {
-    "message": "חפש פיורי לבחירה"
-  },
-  "contextTenant": {
-    "message": "פתח את מזהה הדייר שנבחר"
-  },
   "filter": {
     "message": "קיצורי דרך לסנן"
   },

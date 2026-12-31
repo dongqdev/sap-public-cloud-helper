@@ -311,12 +311,6 @@
   "home": {
     "message": "Atveriet Fiori mājas lapu"
   },
-  "contextSearch": {
-    "message": "Atlasi meklējiet Fiori"
-  },
-  "contextTenant": {
-    "message": "Atveriet atlasīto nomnieka ID"
-  },
   "filter": {
     "message": "Filtru saīsnes"
   },

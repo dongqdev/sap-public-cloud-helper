@@ -311,12 +311,6 @@
   "home": {
     "message": "ফিওরি বাড়ি খুলুন"
   },
-  "contextSearch": {
-    "message": "নির্বাচনের জন্য Fiori অনুসন্ধান করুন"
-  },
-  "contextTenant": {
-    "message": "নির্বাচিত ভাড়াটে আইডি খুলুন"
-  },
   "filter": {
     "message": "শর্টকাট ফিল্টার করুন"
   },

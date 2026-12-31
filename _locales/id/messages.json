@@ -311,12 +311,6 @@
   "home": {
     "message": "Buka rumah Fiori"
   },
-  "contextSearch": {
-    "message": "Cari Fiori untuk seleksi"
-  },
-  "contextTenant": {
-    "message": "Buka ID penyewa yang dipilih"
-  },
   "filter": {
     "message": "Filter pintasan"
   },

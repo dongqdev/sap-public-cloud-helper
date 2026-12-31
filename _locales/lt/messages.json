@@ -311,12 +311,6 @@
   "home": {
     "message": "Atidarykite „Fiori“ namus"
   },
-  "contextSearch": {
-    "message": "Ieškokite „Fiori“ pasirinkimo"
-  },
-  "contextTenant": {
-    "message": "Atidarykite pasirinktą nuomininko ID"
-  },
   "filter": {
     "message": "Filtruoti sparčiuosius klavišus"
   },

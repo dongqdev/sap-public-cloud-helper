@@ -311,12 +311,6 @@
   "home": {
     "message": "Open Fiori home"
   },
-  "contextSearch": {
-    "message": "Search Fiori for selection"
-  },
-  "contextTenant": {
-    "message": "開啟選定的租戶 ID"
-  },
   "filter": {
     "message": "Filter shortcuts"
   },
