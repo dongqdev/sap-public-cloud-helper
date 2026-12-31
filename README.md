@@ -97,7 +97,7 @@ The popup fetches public release and app data without cookies. It searches local
 
 ### Workspace and tools
 
-Choose a palette and appearance under Settings. Jade follows the device brightness until you choose light or dark. The popup and settings share preferences on the same browser profile. Start typing to filter shortcuts. Use the Fiori search button or Enter to run the search on the selected tenant.
+Choose a palette and appearance under Settings. Blue is the default palette. The interface follows the device brightness until you choose light or dark. The popup and settings share preferences on the same browser profile. Start typing to filter shortcuts. Use the Fiori search button or Enter to run the search on the selected tenant.
 
 On a registered launchpad, a thin environment marker identifies the company and system. In Tools, open the same app in a different registered environment or copy its link. Only the launch intent is retained. Record paths and query parameters are dropped, so apps requiring parameters may need further input. Check the target tenant number before sharing.
 

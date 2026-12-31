@@ -1,5 +1,13 @@
 @import url('haku-desktop-colors.css');
 
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('fonts/NotoSansKR.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-024F, U+1100-11FF, U+3130-318F, U+AC00-D7AF, U+20A9;
+}
+
 /* Shared extension controls map to the public Haku palette roles. */
 :root {
   --bg: var(--frame);
@@ -22,12 +30,8 @@
   --env-prod: var(--status-bad);
   --radius-sm: 6px;
   --radius-md: 10px;
-  --font-ui:
-    'Segoe UI Variable Text', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui,
-    sans-serif;
-  --font-title:
-    'Segoe UI Variable Display', 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui,
-    sans-serif;
+  --font-ui: 'Noto Sans KR', system-ui, sans-serif;
+  --font-title: var(--font-ui);
   --font-mono: 'Cascadia Mono', 'SFMono-Regular', Consolas, ui-monospace, monospace;
   --stroke: 1px;
   accent-color: var(--btn-primary-bg);
@@ -189,11 +193,4 @@ input::placeholder {
       background-color 0.12s ease,
       border-color 0.12s ease;
   }
-}
-
-:root:lang(ko) {
-  --font-ui:
-    'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', 'NanumBarunGothic',
-    sans-serif;
-  --font-title: var(--font-ui);
 }
