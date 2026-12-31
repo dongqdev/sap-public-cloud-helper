@@ -44,7 +44,6 @@
     el('h1').textContent = copy.title;
     el('section > p').textContent = copy.description;
     el('.cta').textContent = key === 'ko' ? 'Chrome 웹 스토어에서 설치 ↗' : 'Chrome Web Store ↗';
-    el('aside').textContent = 'HAKU Extension 1.1.0 · SAP Public Cloud Helper';
     picker.setAttribute('aria-label', copy.language);
     el('section nav:last-of-type').setAttribute('aria-label', 'HAKU Extension');
     el('footer').firstChild.textContent = 'HAKU Extension · dongqdev';
