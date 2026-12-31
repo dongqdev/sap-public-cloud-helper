@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Avage valitud üürniku ID"
   },
-  "pin": {
-    "message": "Lisa lemmikute hulka"
-  },
-  "unpin": {
-    "message": "Eemalda lemmikutest"
-  },
   "filter": {
     "message": "Filtreeri otseteid"
   },

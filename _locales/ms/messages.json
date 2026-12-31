@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Buka ID penyewa yang dipilih"
   },
-  "pin": {
-    "message": "Tambahkan pada kegemaran"
-  },
-  "unpin": {
-    "message": "Alih keluar daripada kegemaran"
-  },
   "filter": {
     "message": "Pintasan penapis"
   },

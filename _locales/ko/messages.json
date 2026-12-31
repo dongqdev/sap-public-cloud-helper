@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "선택한 6자리 숫자로 테넌트 이동"
   },
-  "pin": {
-    "message": "즐겨찾기 추가"
-  },
-  "unpin": {
-    "message": "즐겨찾기 해제"
-  },
   "filter": {
     "message": "바로가기 검색"
   },

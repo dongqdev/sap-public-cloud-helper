@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Mở ID đối tượng thuê đã chọn"
   },
-  "pin": {
-    "message": "Thêm vào mục yêu thích"
-  },
-  "unpin": {
-    "message": "Xóa khỏi mục yêu thích"
-  },
   "filter": {
     "message": "Lọc phím tắt"
   },

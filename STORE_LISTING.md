@@ -20,7 +20,7 @@ SAP PUBLIC CLOUD HELPER — Smart Automation Pilot Public Cloud Helper
 
 SAP S/4HANA Cloud Public Edition을 위한 비공식 Chrome 확장 프로그램입니다. SAP SE와 제휴 관계가 없습니다.
 
-테넌트에 이름을 붙이고 즐겨찾기로 등록하세요. 하나의 Fiori 바로가기로 DEV, TEST, PROD에서 같은 앱을 열 수 있습니다.
+하나의 Fiori 바로가기로 DEV, TEST, PROD에서 같은 앱을 열 수 있습니다.
 
 현재 탭의 앱을 저장하고 이름이나 해시로 검색하세요. 앱 목록과 테넌트 목록은 JSON으로 따로 공유할 수 있습니다.
 

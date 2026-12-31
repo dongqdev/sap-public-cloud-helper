@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           const orderB = envOrder[b.env] || 99;
           return orderA - orderB;
         });
-        resolve(favoriteFirst(list));
+        resolve(list);
       });
     });
   }
@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
-            <span class="tenant-alias">${tenant.favorite ? '★ ' : ''}${escapeHtml(alias)}</span>
+            <span class="tenant-alias">${escapeHtml(alias)}</span>
             <span class="tenant-num-badge">(my${numStr})</span>
           </div>
           <div class="tenant-url-preview">my${numStr}.s4hana.cloud.sap</div>
@@ -239,8 +239,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     const labels = Object.fromEntries(keys.map((key) => [key, t(key)]));
     for (let i = 1; i <= 69; i++) {
       const key = 'step' + i;
-      labels[key] =
-        messages?.[key].message || chrome.i18n.getMessage(key, ['$arg1$', '$arg2$', '$arg3$']);
+      labels[key] = t(key, '$arg1$', '$arg2$', '$arg3$');
     }
     return labels;
   }
@@ -334,9 +333,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // 5. App Shortcuts Tab Logic
   const filter = document.getElementById('filterShortcuts');
-  const pinTenant = document.getElementById('pinTenant');
   let apps = [];
-  let tenants = [];
 
   function openApp(hash) {
     const target = selectTargetTenant.value;
@@ -349,37 +346,18 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.close();
   }
 
-  function updateTenantPin() {
-    const selected = tenants.find((item) => item.num === selectTargetTenant.value);
-    pinTenant.disabled = !selected;
-    setStar(pinTenant, selected?.favorite);
-  }
-
-  selectTargetTenant.addEventListener('change', updateTenantPin);
-  pinTenant.addEventListener('click', async () => {
-    const list = await getTenants();
-    const item = list.find((tenant) => tenant.num === selectTargetTenant.value);
-    if (!item) return;
-    item.favorite = !item.favorite;
-    if (!(await saveTenants(list))) return;
-    await renderTenantList();
-    await renderAppShortcutsTab();
-  });
-
   async function renderAppShortcutsTab() {
     const previous = selectTargetTenant.value;
-    tenants = await getTenants();
-    apps = favoriteFirst(await getAppShortcuts());
+    const tenants = await getTenants();
+    apps = await getAppShortcuts();
     selectTargetTenant.replaceChildren(new Option(t('current'), 'CURRENT'));
     for (const tenant of tenants) {
-      const label = `${tenant.favorite ? '★ ' : ''}[${tenant.env}] ${tenant.alias} (my${tenant.num})`;
+      const label = `[${tenant.env}] ${tenant.alias} (my${tenant.num})`;
       selectTargetTenant.add(new Option(label, tenant.num));
     }
-    const preferred = !activeOrigin && tenants.find((item) => item.favorite);
     selectTargetTenant.value = tenants.some((item) => item.num === previous)
       ? previous
-      : preferred?.num || 'CURRENT';
-    updateTenantPin();
+      : 'CURRENT';
     renderTiles();
   }
 
@@ -401,17 +379,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       open.append(name, hash);
       open.title = app.name;
       open.addEventListener('click', () => openApp(app.hash));
-      const star = document.createElement('button');
-      star.className = 'star';
-      setStar(star, app.favorite);
-      star.addEventListener('click', async () => {
-        const list = await getAppShortcuts();
-        const item = list.find((entry) => entry.hash === app.hash);
-        if (!item) return;
-        item.favorite = !item.favorite;
-        if (await saveData({ sap_app_shortcuts: list })) await renderAppShortcutsTab();
-      });
-      tile.append(open, star);
+      tile.append(open);
       appShortcutList.append(tile);
     }
     if (!appShortcutList.childElementCount) appShortcutList.textContent = t('noResults');
@@ -426,7 +394,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (list.some((app) => app.hash === intent)) return showStatus(t('duplicate'));
     const name = prompt(t('appName'), activeTabObj.title || intent.slice(1))?.trim();
     if (!name) return;
-    list.push({ name, hash: intent, favorite: true });
+    list.push({ name, hash: intent });
     if (!(await saveData({ sap_app_shortcuts: list }))) return;
     filter.value = '';
     await renderAppShortcutsTab();

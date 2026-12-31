@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "פתח את מזהה הדייר שנבחר"
   },
-  "pin": {
-    "message": "הוסף למועדפים"
-  },
-  "unpin": {
-    "message": "הסר מהמועדפים"
-  },
   "filter": {
     "message": "קיצורי דרך לסנן"
   },

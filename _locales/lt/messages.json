@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Atidarykite pasirinktą nuomininko ID"
   },
-  "pin": {
-    "message": "Pridėti prie mėgstamiausių"
-  },
-  "unpin": {
-    "message": "Pašalinti iš mėgstamiausių"
-  },
   "filter": {
     "message": "Filtruoti sparčiuosius klavišus"
   },

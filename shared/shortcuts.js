@@ -31,7 +31,9 @@ async function getAppShortcuts() {
   if (!sap_app_shortcuts) return defaults;
   return sap_app_shortcuts.map((app) => {
     const original = defaults.find((item) => item.hash === app.hash);
-    return app.defaultName && original ? { ...app, name: original.name } : app;
+    return (app.defaultName || !app.name?.trim()) && original
+      ? { ...app, name: original.name, defaultName: true }
+      : app;
   });
 }
 
@@ -43,15 +45,4 @@ async function saveData(data) {
     alert(t('storageError'));
     return false;
   }
-}
-
-function favoriteFirst(items) {
-  return [...items].sort((a, b) => Number(!!b.favorite) - Number(!!a.favorite));
-}
-
-function setStar(button, favorite) {
-  button.textContent = favorite ? '★' : '☆';
-  button.title = t(favorite ? 'unpin' : 'pin');
-  button.setAttribute('aria-label', button.title);
-  button.setAttribute('aria-pressed', String(!!favorite));
 }

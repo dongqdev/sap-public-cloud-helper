@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Nyissa meg a kiválasztott bérlői azonosítót"
   },
-  "pin": {
-    "message": "Hozzáadás a kedvencekhez"
-  },
-  "unpin": {
-    "message": "Eltávolítás a kedvencek közül"
-  },
   "filter": {
     "message": "Parancsikonok szűrése"
   },

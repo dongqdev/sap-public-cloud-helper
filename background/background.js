@@ -91,7 +91,7 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
               const orderB = envOrder[b.env] || 99;
               return orderA - orderB;
             });
-            const defaultTenant = favoriteFirst(list)[0].num;
+            const defaultTenant = list[0].num;
             const finalUrl = `https://my${defaultTenant}.s4hana.cloud.sap/ui${targetHash}`;
             chrome.tabs.create({ url: finalUrl });
           } else {

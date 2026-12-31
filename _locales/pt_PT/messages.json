@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Abrir o ID do locatário selecionado"
   },
-  "pin": {
-    "message": "Adicionar aos favoritos"
-  },
-  "unpin": {
-    "message": "Remover dos favoritos"
-  },
   "filter": {
     "message": "Filtrar atalhos"
   },

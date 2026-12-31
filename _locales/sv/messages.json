@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "Öppna valt hyresgäst-ID"
   },
-  "pin": {
-    "message": "Lägg till i favoriter"
-  },
-  "unpin": {
-    "message": "Ta bort från favoriter"
-  },
   "filter": {
     "message": "Filtrera genvägar"
   },

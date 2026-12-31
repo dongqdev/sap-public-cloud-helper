@@ -317,12 +317,6 @@
   "contextTenant": {
     "message": "પસંદ કરેલ ભાડૂત ID ખોલો"
   },
-  "pin": {
-    "message": "મનપસંદમાં ઉમેરો"
-  },
-  "unpin": {
-    "message": "મનપસંદમાંથી દૂર કરો"
-  },
   "filter": {
     "message": "ફિલ્ટર શોર્ટકટ્સ"
   },
