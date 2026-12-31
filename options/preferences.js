@@ -16,7 +16,7 @@ function loadPreviewStyles() {
 }
 
 function setupPreferences() {
-  const links = document.querySelectorAll('.settings-sidebar nav a');
+  const links = document.querySelectorAll('.settings-header nav a');
   function navigate() {
     const current = [...links].find((link) => link.hash === location.hash) || links[0];
     for (const link of links) {
