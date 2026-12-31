@@ -106,34 +106,10 @@
   font-weight: 700;
 }
 
-/* Keep environment signals consistent across SAP shell themes. */
 #sap-helper-environment {
-  all: initial;
-  --env-dev: #20653a;
-  --env-cust: #006b73;
-  --env-test: #905200;
-  --env-prod: #a30928;
-  --env-fill: var(--env-dev);
-  position: fixed;
-  inset: 0 0 auto;
-  z-index: 9999998;
-  height: 2px;
-  background: var(--env-fill);
+  font: inherit;
+  color: inherit;
+  margin-inline-end: 0.35em;
+  white-space: nowrap;
   pointer-events: none;
-}
-
-#sap-helper-environment[data-env='CUST'] {
-  --env-fill: var(--env-cust);
-}
-#sap-helper-environment[data-env='TEST'] {
-  --env-fill: var(--env-test);
-}
-#sap-helper-environment[data-env='PROD'] {
-  --env-fill: var(--env-prod);
-}
-
-@media print {
-  #sap-helper-environment {
-    display: none;
-  }
 }

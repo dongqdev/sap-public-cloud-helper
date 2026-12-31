@@ -8,29 +8,71 @@
   function watchTenantEnvironment() {
     const match = location.origin.match(/^https:\/\/my(\d{6})\.s4hana\.cloud\.sap$/);
     if (!match || window !== window.top) return;
-    const id = 'sap-helper-environment';
-    const number = match[1];
-    let strip = document.getElementById(id);
+    const label = document.createElement('bdi');
+    label.id = 'sap-helper-environment';
+    let timer;
+    let observed;
+    const observer = new MutationObserver(update);
+
+    // Insert only the company before SAP's own environment text. Never replace
+    // SAP nodes, shell event handlers or user/system information.
+    function findEnvironment() {
+      const center = document.elementFromPoint(innerWidth / 2, 12);
+      for (let bar = center; bar && bar !== document.body; bar = bar.parentElement) {
+        const rect = bar.getBoundingClientRect();
+        if (rect.height > 40) break;
+        if (rect.top > 4 || rect.height < 16 || rect.width < innerWidth * 0.8) continue;
+        const walker = document.createTreeWalker(bar, NodeFilter.SHOW_TEXT);
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+          if (label.contains(node)) continue;
+          if (!/^\s*(Development|Customizing|Test|Production|Quality)\b/i.test(node.data)) continue;
+          if (node.parentElement.closest('button,script,style,[hidden]')) continue;
+          const range = document.createRange();
+          range.selectNodeContents(node);
+          if (range.getBoundingClientRect().width) return { bar, node };
+        }
+      }
+    }
+
+    function update() {
+      const target = findEnvironment();
+      observer.disconnect();
+      if (!target) {
+        label.remove();
+        observed = null;
+        return;
+      }
+      const { bar, node } = target;
+      observed = bar;
+      if (label.nextSibling !== node) node.before(label);
+      label.hidden = false;
+      const box = label.getBoundingClientRect();
+      const range = document.createRange();
+      range.selectNodeContents(node);
+      const first = range.getClientRects()[0];
+      const wraps = !first || first.top >= box.bottom || first.bottom <= box.top;
+      const overflow = bar.scrollWidth > bar.clientWidth || bar.scrollHeight > bar.clientHeight;
+      label.hidden = wraps || overflow || bar.getBoundingClientRect().height > 40;
+      observer.observe(bar, { childList: true, subtree: true, characterData: true });
+    }
 
     function render(tenants) {
       const tenant = Array.isArray(tenants)
-        ? tenants.find((entry) => String(entry?.num) === number)
+        ? tenants.find((entry) => String(entry?.num) === match[1])
         : null;
-      if (!tenant || !['DEV', 'CUST', 'TEST', 'PROD'].includes(tenant.env)) {
-        strip?.remove();
-        strip = null;
-        return;
-      }
-
-      if (!strip) {
-        strip = document.createElement('div');
-        strip.id = id;
-        strip.setAttribute('role', 'status');
-        strip.setAttribute('aria-atomic', 'true');
-        document.body.append(strip);
-      }
-      strip.dataset.env = tenant.env;
-      strip.setAttribute('aria-label', tenant.env + ' / my' + number);
+      const alias = tenant?.alias?.trim();
+      clearInterval(timer);
+      observer.disconnect();
+      window.removeEventListener('resize', update);
+      label.remove();
+      if (!alias || alias === 'COMPANY') return;
+      label.textContent = alias;
+      update();
+      window.addEventListener('resize', update);
+      // SAP can replace the entire system bar during navigation.
+      timer = setInterval(() => {
+        if (!observed?.isConnected || !label.isConnected) update();
+      }, 1500);
     }
 
     chrome.storage.sync.get('sap_tenants', ({ sap_tenants }) => render(sap_tenants));
