@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "ลงทะเบียนผู้เช่ารายนี้เพื่อสลับสภาพแวดล้อม"
+  },
+  "activeTenant": {
+    "message": "ใช้งานอยู่"
+  },
+  "openView": {
+    "message": "เปิด"
   }
 }

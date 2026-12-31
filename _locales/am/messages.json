@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "አካባቢዎችን ለመቀየር ይህንን ተከራይ ያስመዝግቡ።"
+  },
+  "activeTenant": {
+    "message": "ንቁ"
+  },
+  "openView": {
+    "message": "ክፈት"
   }
 }

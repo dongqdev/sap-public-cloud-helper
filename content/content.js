@@ -14,45 +14,53 @@
     let observed;
     const observer = new MutationObserver(update);
 
-    // Insert only the company before SAP's own environment text. Never replace
-    // SAP nodes, shell event handlers or user/system information.
-    function findEnvironment() {
-      const center = document.elementFromPoint(innerWidth / 2, 12);
-      for (let bar = center; bar && bar !== document.body; bar = bar.parentElement) {
-        const rect = bar.getBoundingClientRect();
-        if (rect.height > 40) break;
-        if (rect.top > 4 || rect.height < 16 || rect.width < innerWidth * 0.8) continue;
-        const walker = document.createTreeWalker(bar, NodeFilter.SHOW_TEXT);
-        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-          if (label.contains(node)) continue;
-          if (!/^\s*(Development|Customizing|Test|Production|Quality)\b/i.test(node.data)) continue;
-          if (node.parentElement.closest('button,script,style,[hidden]')) continue;
-          const range = document.createRange();
-          range.selectNodeContents(node);
-          if (range.getBoundingClientRect().width) return { bar, node };
+    // Inspect the top strip only. UI5 may split the system/client across spans
+    // or place the whole status line inside an interactive control.
+    function findSystem() {
+      const seen = new Set();
+      for (const fraction of [0.5, 0.25, 0.75, 0.1, 0.9]) {
+        const x = innerWidth * fraction;
+        let hit = document.elementFromPoint(x, 14);
+        while (hit?.shadowRoot) {
+          const inner = hit.shadowRoot.elementFromPoint(x, 14);
+          if (!inner || inner === hit) break;
+          hit = inner;
+        }
+        for (let bar = hit; bar && bar !== document.body; bar = bar.parentElement) {
+          if (seen.has(bar)) break;
+          seen.add(bar);
+          const rect = bar.getBoundingClientRect();
+          if (rect.height > 64 || rect.top > 28) break;
+          if (!rect.height || bar === label || !bar.textContent.includes('/')) continue;
+          const walker = document.createTreeWalker(bar, NodeFilter.SHOW_TEXT);
+          let text = '';
+          for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+            if (label.contains(node) || node.parentElement.closest('script,style,[hidden]'))
+              continue;
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            if (!range.getBoundingClientRect().width) continue;
+            const start = text.length;
+            text += node.data;
+            const id = /[A-Z][A-Z0-9]{2}\s*\/\s*\d{3}(?!\d)/.exec(text);
+            if (id) return { bar, node, offset: id.index + id[0].length - start };
+          }
         }
       }
     }
 
     function update() {
-      const target = findEnvironment();
       observer.disconnect();
+      const target = findSystem();
       if (!target) {
         label.remove();
         observed = null;
         return;
       }
-      const { bar, node } = target;
+      const { bar, node, offset } = target;
       observed = bar;
-      if (label.nextSibling !== node) node.before(label);
-      label.hidden = false;
-      const box = label.getBoundingClientRect();
-      const range = document.createRange();
-      range.selectNodeContents(node);
-      const first = range.getClientRects()[0];
-      const wraps = !first || first.top >= box.bottom || first.bottom <= box.top;
-      const overflow = bar.scrollWidth > bar.clientWidth || bar.scrollHeight > bar.clientHeight;
-      label.hidden = wraps || overflow || bar.getBoundingClientRect().height > 40;
+      if (offset < node.length) node.splitText(offset);
+      if (node.nextSibling !== label) node.after(label);
       observer.observe(bar, { childList: true, subtree: true, characterData: true });
     }
 
@@ -66,7 +74,7 @@
       window.removeEventListener('resize', update);
       label.remove();
       if (!alias || alias === 'COMPANY') return;
-      label.textContent = alias;
+      label.textContent = '\u00a0(' + alias + ')';
       update();
       window.addEventListener('resize', update);
       // SAP can replace the entire system bar during navigation.

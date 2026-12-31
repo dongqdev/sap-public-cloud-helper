@@ -86,7 +86,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
     const catalog = pane === 'catalogTool';
     const page = results.slice(offset, offset + 25);
     for (const row of page) {
-      const [name, description, status, component, successor] = row;
+      const [name, description, status] = row;
       const card = make('div', '', 'tool-block');
       const head = make('div', '', 'tool-heading');
       const text = catalog ? [status, name, description].join(' · ') : name;
@@ -99,25 +99,17 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         card.append(make('div', description), make('small', 'App ID · ' + status));
       } else {
         card.classList.add('cds-row');
-        const summary = make('summary', '');
-        summary.title = name + ' · ' + t('technicalDetails');
-        summary.append(head.firstChild, make('small', status, 'tool-state'));
-        const browser = action(t('app5'), () => {
+        const code = head.firstChild;
+        code.title = name;
+        const state = status === 'released' ? 'Cloud Released' : status;
+        head.insertBefore(make('small', state, 'tool-state'), code.nextSibling);
+        const browser = action(t('openView'), () => {
           const key = encodeURIComponent(name).replaceAll("'", '%27%27');
           openApp("#CDSView-browse&/viewDetails/CDSVIEWS('" + key + "')");
         });
-        if (document.documentElement.lang.startsWith('ko')) {
-          browser.textContent = '뷰 브라우저에서 확인';
-        }
-        browser.title = browser.textContent;
+        browser.title = t('app5') + ' · ' + name;
+        browser.setAttribute('aria-label', browser.title);
         head.append(browser);
-        const details = make('details', '');
-        details.append(
-          summary,
-          make('p', t('component') + ' · ' + [description, component].filter(Boolean).join(' / ')),
-        );
-        if (successor) details.append(make('p', t('successor') + ' · ' + successor));
-        card.prepend(details);
       }
       el('toolResults').append(card);
     }
@@ -239,7 +231,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         row.append(make('span', env, 'env-tag ' + env), make('span', label));
         row.append(
           current === tenant
-            ? make('small', t('current'))
+            ? make('span', t('activeTenant'), 'active-tenant')
             : action(t('jump'), () => chrome.tabs.create({ url })),
         );
         list.append(row);

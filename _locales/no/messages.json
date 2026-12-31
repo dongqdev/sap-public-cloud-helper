@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registrer denne leietakeren for å bytte miljø."
+  },
+  "activeTenant": {
+    "message": "Aktiv"
+  },
+  "openView": {
+    "message": "Åpne"
   }
 }

@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Keskkondade vahetamiseks registreerige see rentnik."
+  },
+  "activeTenant": {
+    "message": "Aktiivne"
+  },
+  "openView": {
+    "message": "Ava"
   }
 }

@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "পরিবেশ পরিবর্তন করতে এই ভাড়াটে নিবন্ধন করুন।"
+  },
+  "activeTenant": {
+    "message": "সক্রিয়"
+  },
+  "openView": {
+    "message": "খুলুন"
   }
 }

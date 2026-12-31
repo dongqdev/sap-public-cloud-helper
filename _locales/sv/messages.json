@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registrera den här hyresgästen för att byta miljö."
+  },
+  "activeTenant": {
+    "message": "Aktiv"
+  },
+  "openView": {
+    "message": "Öppna"
   }
 }

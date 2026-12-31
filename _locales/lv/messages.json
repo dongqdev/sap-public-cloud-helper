@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Reģistrējiet šo nomnieku, lai pārslēgtu vidi."
+  },
+  "activeTenant": {
+    "message": "Aktīvs"
+  },
+  "openView": {
+    "message": "Atvērt"
   }
 }

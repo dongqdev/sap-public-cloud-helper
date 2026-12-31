@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "این مستاجر را برای تغییر محیط ثبت کنید."
+  },
+  "activeTenant": {
+    "message": "فعال"
+  },
+  "openView": {
+    "message": "باز کردن"
   }
 }

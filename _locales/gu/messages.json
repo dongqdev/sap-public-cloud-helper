@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "વાતાવરણમાં સ્વિચ કરવા માટે આ ભાડૂતની નોંધણી કરો."
+  },
+  "activeTenant": {
+    "message": "સક્રિય"
+  },
+  "openView": {
+    "message": "ખોલો"
   }
 }

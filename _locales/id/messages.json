@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Daftarkan penyewa ini untuk berpindah lingkungan."
+  },
+  "activeTenant": {
+    "message": "Aktif"
+  },
+  "openView": {
+    "message": "Buka"
   }
 }

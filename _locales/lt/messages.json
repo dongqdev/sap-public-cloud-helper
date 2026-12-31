@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Užregistruokite šį nuomininką, kad perjungtumėte aplinką."
+  },
+  "activeTenant": {
+    "message": "Aktyvus"
+  },
+  "openView": {
+    "message": "Atidaryti"
   }
 }

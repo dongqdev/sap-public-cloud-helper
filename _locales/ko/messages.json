@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "환경을 전환하려면 현재 테넌트를 등록하세요."
+  },
+  "activeTenant": {
+    "message": "활성"
+  },
+  "openView": {
+    "message": "열기"
   }
 }

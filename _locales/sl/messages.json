@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registrirajte tega najemnika za zamenjavo okolja."
+  },
+  "activeTenant": {
+    "message": "Aktivno"
+  },
+  "openView": {
+    "message": "Odpri"
   }
 }

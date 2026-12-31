@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registre este locatário para alternar ambientes."
+  },
+  "activeTenant": {
+    "message": "Ativo"
+  },
+  "openView": {
+    "message": "Abrir"
   }
 }

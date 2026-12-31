@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Irehistro ang nangungupahan na ito upang lumipat ng kapaligiran."
+  },
+  "activeTenant": {
+    "message": "Aktibo"
+  },
+  "openView": {
+    "message": "Buksan"
   }
 }

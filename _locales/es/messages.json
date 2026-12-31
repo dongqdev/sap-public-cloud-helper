@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registre este inquilino para cambiar de entorno."
+  },
+  "activeTenant": {
+    "message": "Activo"
+  },
+  "openView": {
+    "message": "Abrir"
   }
 }

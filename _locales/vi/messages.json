@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Đăng ký đối tượng thuê này để chuyển đổi môi trường."
+  },
+  "activeTenant": {
+    "message": "Đang dùng"
+  },
+  "openView": {
+    "message": "Mở"
   }
 }

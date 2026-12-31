@@ -86,3 +86,48 @@ async function saveData(data) {
     return false;
   }
 }
+
+function bindTenantRegistration(companyForm, cancel, getTenants, onSaved) {
+  const tenantAliasInput = companyForm.querySelector('#tenantAlias');
+  const tenantInputs = [...companyForm.querySelectorAll('input[data-env]')];
+  const btnAddTenant = companyForm.querySelector('#btnAddTenant');
+  companyForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (btnAddTenant.disabled) return;
+    const alias = tenantAliasInput.value.trim();
+    if (!alias) return tenantAliasInput.focus();
+    const pending = [];
+    for (const input of tenantInputs) {
+      const raw = input.value.trim();
+      if (!raw) continue;
+      const num = raw.replace(/^my/i, '');
+      if (!/^\d{6}$/.test(num)) {
+        alert(t('invalid'));
+        return input.focus();
+      }
+      if (pending.some((item) => item.num === num)) {
+        alert(t('duplicateTenant'));
+        return input.focus();
+      }
+      pending.push({ num, alias, env: input.dataset.env });
+    }
+    if (!pending.length) {
+      alert(t('invalid'));
+      return tenantInputs[0].focus();
+    }
+    btnAddTenant.disabled = cancel.disabled = true;
+    try {
+      const list = await getTenants();
+      for (const entry of pending) {
+        if (list.some((item) => String(item.num) === entry.num)) {
+          alert(t('duplicateTenant'));
+          return document.getElementById('tenant' + entry.env).focus();
+        }
+      }
+      if (!(await saveData({ sap_tenants: [...list, ...pending] }))) return;
+      await onSaved(alias);
+    } finally {
+      btnAddTenant.disabled = cancel.disabled = false;
+    }
+  });
+}

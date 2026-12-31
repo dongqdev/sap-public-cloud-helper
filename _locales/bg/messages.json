@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Регистрирайте този клиент, за да превключите среди."
+  },
+  "activeTenant": {
+    "message": "Активен"
+  },
+  "openView": {
+    "message": "Отвори"
   }
 }

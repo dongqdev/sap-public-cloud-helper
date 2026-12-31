@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registrieren Sie diesen Mandanten, um die Umgebung zu wechseln."
+  },
+  "activeTenant": {
+    "message": "Aktiv"
+  },
+  "openView": {
+    "message": "Öffnen"
   }
 }

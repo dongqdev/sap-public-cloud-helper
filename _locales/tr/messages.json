@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Ortamları değiştirmek için bu kiracıyı kaydedin."
+  },
+  "activeTenant": {
+    "message": "Etkin"
+  },
+  "openView": {
+    "message": "Aç"
   }
 }

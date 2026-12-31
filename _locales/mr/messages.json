@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "वातावरण बदलण्यासाठी या भाडेकरूची नोंदणी करा."
+  },
+  "activeTenant": {
+    "message": "सक्रिय"
+  },
+  "openView": {
+    "message": "उघडा"
   }
 }

@@ -920,5 +920,11 @@
   },
   "unregisteredTenant": {
     "message": "Registreu aquest inquilí per canviar d'entorn."
+  },
+  "activeTenant": {
+    "message": "Actiu"
+  },
+  "openView": {
+    "message": "Obre"
   }
 }
