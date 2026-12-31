@@ -82,7 +82,7 @@ async function saveData(data) {
     await chrome.storage.sync.set(data);
     return true;
   } catch {
-    alert(t('storageError'));
+    hakuNotice(t('storageError'));
     return false;
   }
 }
@@ -102,17 +102,17 @@ function bindTenantRegistration(companyForm, cancel, getTenants, onSaved) {
       if (!raw) continue;
       const num = raw.replace(/^my/i, '');
       if (!/^\d{6}$/.test(num)) {
-        alert(t('invalid'));
+        hakuNotice(t('invalid'));
         return input.focus();
       }
       if (pending.some((item) => item.num === num)) {
-        alert(t('duplicateTenant'));
+        hakuNotice(t('duplicateTenant'));
         return input.focus();
       }
       pending.push({ num, alias, env: input.dataset.env });
     }
     if (!pending.length) {
-      alert(t('invalid'));
+      hakuNotice(t('invalid'));
       return tenantInputs[0].focus();
     }
     btnAddTenant.disabled = cancel.disabled = true;
@@ -120,7 +120,7 @@ function bindTenantRegistration(companyForm, cancel, getTenants, onSaved) {
       const list = await getTenants();
       for (const entry of pending) {
         if (list.some((item) => String(item.num) === entry.num)) {
-          alert(t('duplicateTenant'));
+          hakuNotice(t('duplicateTenant'));
           return document.getElementById('tenant' + entry.env).focus();
         }
       }

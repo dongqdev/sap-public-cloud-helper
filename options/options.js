@@ -122,7 +122,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const alias = target.alias || 'COMPANY';
         const num = target.num || '';
 
-        if (confirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
+        if (await hakuConfirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
           tenants.splice(idx, 1);
           if (!(await saveTenants(tenants))) return;
           renderTenantTable();
@@ -140,16 +140,16 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('groupForm').addEventListener('submit', async (event) => {
     event.preventDefault();
     const name = groupNameInput.value.trim();
-    if (!name) return alert(t('groupName'));
+    if (!name) return hakuNotice(t('groupName'));
     const groups = await getAppGroups();
-    if (groups.includes(name)) return alert(t('duplicateGroup'));
+    if (groups.includes(name)) return hakuNotice(t('duplicateGroup'));
     if (!(await saveData({ sap_app_groups: [...groups, name] }))) return;
     groupNameInput.value = '';
     await renderAppShortcutTable();
   });
 
   async function deleteGroup(group) {
-    if (!confirm(t('deleteGroupConfirm', group))) return;
+    if (!(await hakuConfirm(t('deleteGroupConfirm', group)))) return;
     const [groups, apps] = await Promise.all([getAppGroups(), getAppShortcuts()]);
     for (const app of apps) {
       if (app.group === group) app.group = '';
@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       remove.className = 'btn btn-danger btn-sm';
       remove.textContent = t('remove');
       remove.onclick = async () => {
-        if (!confirm(t('removeConfirm', item.name))) return;
+        if (!(await hakuConfirm(t('removeConfirm', item.name)))) return;
         const current = await getAppShortcuts();
         const next = current.filter((app) => app.hash !== item.hash);
         if (!(await saveData({ sap_app_shortcuts: next }))) return;
@@ -254,11 +254,11 @@ document.addEventListener('DOMContentLoaded', async () => {
   btnAddAppShortcut.addEventListener('click', async () => {
     const name = appNameInput.value.trim();
     const hash = appIntent(appHashInput.value);
-    if (!name) return alert(t('nameRequired'));
-    if (!hash) return alert(t('hashRequired'));
+    if (!name) return hakuNotice(t('nameRequired'));
+    if (!hash) return hakuNotice(t('hashRequired'));
     const list = await getAppShortcuts();
     const index = list.findIndex((app) => app.hash === editing);
-    if (list.some((app, i) => app.hash === hash && i !== index)) return alert(t('duplicate'));
+    if (list.some((app, i) => app.hash === hash && i !== index)) return hakuNotice(t('duplicate'));
     const item = { name, hash, group: appGroupInput.value };
     if (item.group && !(await getAppGroups()).includes(item.group)) {
       await renderAppShortcutTable();
@@ -275,7 +275,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   btnResetAppShortcuts.addEventListener('click', async () => {
-    if (!confirm(t('resetConfirm'))) return;
+    if (!(await hakuConfirm(t('resetConfirm')))) return;
     const previous = new Map((await getAppShortcuts()).map((app) => [app.hash, app.group]));
     const groups = await getAppGroups();
     const defaults = defaultShortcuts().map((app) => ({
@@ -371,10 +371,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
       parsed = parseBackup(JSON.parse(await file.text()));
     } catch {
-      return alert(t('invalidFile'));
+      return hakuNotice(t('invalidFile'));
     }
     const { tenants, apps, groups } = parsed;
-    if (!confirm(t('confirmImport', String(tenants.length), String(apps.length)))) return;
+    if (!(await hakuConfirm(t('confirmImport', String(tenants.length), String(apps.length))))) return;
     const changes = {};
     if (tenants.length) {
       const merged = new Map((await getTenants()).map((item) => [item.num, item]));
@@ -397,11 +397,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     endEdit();
     await renderTenantTable();
     await renderAppShortcutTable();
-    alert(t('imported'));
+    hakuNotice(t('imported'));
   });
 
   btnClearAll.addEventListener('click', async () => {
-    if (confirm(t('clearConfirm'))) {
+    if (await hakuConfirm(t('clearConfirm'))) {
       if (!(await saveTenants([]))) return;
       renderTenantTable();
     }
