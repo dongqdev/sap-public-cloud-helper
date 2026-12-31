@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "SAP UI5 is not loaded. Open a Fiori app and try again."
+  },
+  "groups": {
+    "message": "Fiori app groups"
+  },
+  "groupName": {
+    "message": "Folder name"
+  },
+  "addGroup": {
+    "message": "Create folder"
+  },
+  "ungrouped": {
+    "message": "Ungrouped"
+  },
+  "deleteGroupConfirm": {
+    "message": "Delete “$arg1$”? Its apps will move to the ungrouped list.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "A folder with this name already exists."
+  },
+  "group": {
+    "message": "Folder"
   }
 }

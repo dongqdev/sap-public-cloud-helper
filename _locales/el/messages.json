@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Σφάλμα: Το πλαίσιο SAP UI5 δεν έχει φορτωθεί στο κύριο παράθυρο. Δοκιμάστε το στην οθόνη Fiori."
+  },
+  "groups": {
+    "message": "Ομάδες εφαρμογών Fiori"
+  },
+  "groupName": {
+    "message": "Όνομα φακέλου"
+  },
+  "addGroup": {
+    "message": "Δημιουργία φακέλου"
+  },
+  "ungrouped": {
+    "message": "Μη ομαδοποιημένος"
+  },
+  "deleteGroupConfirm": {
+    "message": "Διαγραφή \"$arg1$\"; Οι εφαρμογές του θα μετακινηθούν στη μη ομαδοποιημένη λίστα.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Ένας φάκελος με αυτό το όνομα υπάρχει ήδη."
+  },
+  "group": {
+    "message": "Ντοσιέ"
   }
 }

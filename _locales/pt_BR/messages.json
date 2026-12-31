@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Erro: a estrutura SAP UI5 não está carregada na janela principal. Por favor, experimente na tela do Fiori."
+  },
+  "groups": {
+    "message": "Grupos de aplicativos Fiori"
+  },
+  "groupName": {
+    "message": "Nome da pasta"
+  },
+  "addGroup": {
+    "message": "Criar pasta"
+  },
+  "ungrouped": {
+    "message": "Desagrupado"
+  },
+  "deleteGroupConfirm": {
+    "message": "Excluir “$arg1$”? Seus aplicativos serão movidos para a lista desagrupada.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Já existe uma pasta com este nome."
+  },
+  "group": {
+    "message": "Pasta"
   }
 }

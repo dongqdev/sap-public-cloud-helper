@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Hitilafu: Mfumo wa SAP UI5 haujapakiwa kwenye dirisha kuu. Tafadhali ijaribu kwenye skrini ya Fiori."
+  },
+  "groups": {
+    "message": "Vikundi vya programu za Fiori"
+  },
+  "groupName": {
+    "message": "Jina la folda"
+  },
+  "addGroup": {
+    "message": "Unda folda"
+  },
+  "ungrouped": {
+    "message": "Isiyojumuishwa"
+  },
+  "deleteGroupConfirm": {
+    "message": "Ungependa kufuta \"$arg1$\"? Programu zake zitahamishwa hadi kwenye orodha isiyojumuishwa.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Folda iliyo na jina hili tayari ipo."
+  },
+  "group": {
+    "message": "Folda"
   }
 }

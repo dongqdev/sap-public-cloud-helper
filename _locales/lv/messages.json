@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Kļūda: SAP UI5 ietvars nav ielādēts galvenajā logā. Lūdzu, izmēģiniet to Fiori ekrānā."
+  },
+  "groups": {
+    "message": "Fiori lietotņu grupas"
+  },
+  "groupName": {
+    "message": "Mapes nosaukums"
+  },
+  "addGroup": {
+    "message": "Izveidot mapi"
+  },
+  "ungrouped": {
+    "message": "Negrupēts"
+  },
+  "deleteGroupConfirm": {
+    "message": "Vai dzēst “$arg1$”? Tās lietotnes tiks pārvietotas uz negrupēto sarakstu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Mape ar šādu nosaukumu jau pastāv."
+  },
+  "group": {
+    "message": "Mape"
   }
 }

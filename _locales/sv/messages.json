@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Fel: SAP UI5-ramverket laddas inte i huvudfönstret. Prova det på Fiori-skärmen."
+  },
+  "groups": {
+    "message": "Fiori-appgrupper"
+  },
+  "groupName": {
+    "message": "Mappnamn"
+  },
+  "addGroup": {
+    "message": "Skapa mapp"
+  },
+  "ungrouped": {
+    "message": "Ogrupperad"
+  },
+  "deleteGroupConfirm": {
+    "message": "Ta bort \"$arg1$\"? Dess appar flyttas till den ogrupperade listan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "En mapp med detta namn finns redan."
+  },
+  "group": {
+    "message": "Mapp"
   }
 }

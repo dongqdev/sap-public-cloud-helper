@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "错误：SAP UI5 框架未加载到主窗口中。请在 Fiori 屏幕上尝试一下。"
+  },
+  "groups": {
+    "message": "Fiori 应用分组"
+  },
+  "groupName": {
+    "message": "文件夹名称"
+  },
+  "addGroup": {
+    "message": "新建文件夹"
+  },
+  "ungrouped": {
+    "message": "未分组"
+  },
+  "deleteGroupConfirm": {
+    "message": "删除“$arg1$”吗？其中的应用将移至未分组。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "已存在同名文件夹。"
+  },
+  "group": {
+    "message": "文件夹"
   }
 }

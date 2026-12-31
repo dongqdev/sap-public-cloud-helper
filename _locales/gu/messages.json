@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "ભૂલ: SAP UI5 ફ્રેમવર્ક મુખ્ય વિંડોમાં લોડ થયેલ નથી. કૃપા કરીને તેને ફિઓરી સ્ક્રીન પર અજમાવી જુઓ."
+  },
+  "groups": {
+    "message": "ફિઓરી એપ્લિકેશન જૂથો"
+  },
+  "groupName": {
+    "message": "ફોલ્ડરનું નામ"
+  },
+  "addGroup": {
+    "message": "ફોલ્ડર બનાવો"
+  },
+  "ungrouped": {
+    "message": "જૂથ વિનાનું"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" કાઢી નાખીએ? તેની એપ્સ અનગ્રુપ લિસ્ટમાં જશે.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "આ નામનું ફોલ્ડર પહેલેથી જ અસ્તિત્વમાં છે."
+  },
+  "group": {
+    "message": "ફોલ્ડર"
   }
 }

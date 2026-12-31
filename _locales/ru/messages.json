@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Ошибка: платформа SAP UI5 не загружена в главном окне. Пожалуйста, попробуйте это на экране Fiori."
+  },
+  "groups": {
+    "message": "Группы приложений Fiori"
+  },
+  "groupName": {
+    "message": "Имя папки"
+  },
+  "addGroup": {
+    "message": "Создать папку"
+  },
+  "ungrouped": {
+    "message": "Разгруппировано"
+  },
+  "deleteGroupConfirm": {
+    "message": "Удалить «$arg1$»? Его приложения переместятся в разгруппированный список.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Папка с таким именем уже существует."
+  },
+  "group": {
+    "message": "Папка"
   }
 }

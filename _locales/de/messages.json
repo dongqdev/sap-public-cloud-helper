@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Fehler: Das SAP UI5-Framework ist nicht im Hauptfenster geladen. Bitte versuchen Sie es auf dem Fiori-Bildschirm."
+  },
+  "groups": {
+    "message": "Fiori-App-Gruppen"
+  },
+  "groupName": {
+    "message": "Ordnername"
+  },
+  "addGroup": {
+    "message": "Ordner erstellen"
+  },
+  "ungrouped": {
+    "message": "Nicht gruppiert"
+  },
+  "deleteGroupConfirm": {
+    "message": "„$arg1$“ löschen? Seine Apps werden in die nicht gruppierte Liste verschoben.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Ein Ordner mit diesem Namen existiert bereits."
+  },
+  "group": {
+    "message": "Ordner"
   }
 }

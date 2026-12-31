@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Errore: il framework SAP UI5 non è caricato nella finestra principale. Provalo sulla schermata Fiori."
+  },
+  "groups": {
+    "message": "Gruppi dell'app Fiori"
+  },
+  "groupName": {
+    "message": "Nome della cartella"
+  },
+  "addGroup": {
+    "message": "Crea cartella"
+  },
+  "ungrouped": {
+    "message": "Non raggruppato"
+  },
+  "deleteGroupConfirm": {
+    "message": "Eliminare \"$arg1$\"? Le sue app verranno spostate nell'elenco non raggruppato.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Esiste già una cartella con questo nome."
+  },
+  "group": {
+    "message": "Cartella"
   }
 }

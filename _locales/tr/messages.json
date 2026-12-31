@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Hata: SAP UI5 çerçevesi ana pencereye yüklenmedi. Lütfen Fiori ekranında deneyin."
+  },
+  "groups": {
+    "message": "Fiori uygulama grupları"
+  },
+  "groupName": {
+    "message": "Klasör adı"
+  },
+  "addGroup": {
+    "message": "Klasör oluştur"
+  },
+  "ungrouped": {
+    "message": "Gruplandırılmamış"
+  },
+  "deleteGroupConfirm": {
+    "message": "“$arg1$” silinsin mi? Uygulamaları gruplandırılmamış listeye taşınacaktır.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Bu ada sahip bir klasör zaten mevcut."
+  },
+  "group": {
+    "message": "Dosya"
   }
 }

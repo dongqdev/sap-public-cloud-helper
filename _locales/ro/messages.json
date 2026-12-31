@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Eroare: framework-ul SAP UI5 nu este încărcat în fereastra principală. Vă rugăm să încercați pe ecranul Fiori."
+  },
+  "groups": {
+    "message": "Grupuri de aplicații Fiori"
+  },
+  "groupName": {
+    "message": "Numele dosarului"
+  },
+  "addGroup": {
+    "message": "Creați folder"
+  },
+  "ungrouped": {
+    "message": "Negrupat"
+  },
+  "deleteGroupConfirm": {
+    "message": "Ștergeți „$arg1$”? Aplicațiile sale se vor muta în lista negrupată.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Un folder cu acest nume există deja."
+  },
+  "group": {
+    "message": "Pliant"
   }
 }

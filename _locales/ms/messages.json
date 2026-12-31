@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Ralat: Rangka kerja SAP UI5 tidak dimuatkan dalam tetingkap utama. Sila cuba pada skrin Fiori."
+  },
+  "groups": {
+    "message": "Kumpulan aplikasi Fiori"
+  },
+  "groupName": {
+    "message": "Nama folder"
+  },
+  "addGroup": {
+    "message": "Buat folder"
+  },
+  "ungrouped": {
+    "message": "Tidak berkumpulan"
+  },
+  "deleteGroupConfirm": {
+    "message": "Padamkan \"$arg1$\"? Aplnya akan berpindah ke senarai yang tidak dihimpunkan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Folder dengan nama ini sudah wujud."
+  },
+  "group": {
+    "message": "folder"
   }
 }

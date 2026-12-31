@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Fejl: SAP UI5 framework er ikke indlæst i hovedvinduet. Prøv det på Fiori-skærmen."
+  },
+  "groups": {
+    "message": "Fiori-appgrupper"
+  },
+  "groupName": {
+    "message": "Mappenavn"
+  },
+  "addGroup": {
+    "message": "Opret mappe"
+  },
+  "ungrouped": {
+    "message": "Ugrupperet"
+  },
+  "deleteGroupConfirm": {
+    "message": "Vil du slette \"$arg1$\"? Dens apps vil flytte til den ikke-grupperede liste.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Der findes allerede en mappe med dette navn."
+  },
+  "group": {
+    "message": "Folder"
   }
 }

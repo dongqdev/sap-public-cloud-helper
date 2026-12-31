@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "خطا: چارچوب SAP UI5 در پنجره اصلی بارگیری نمی شود. لطفاً آن را روی صفحه فیوری امتحان کنید."
+  },
+  "groups": {
+    "message": "گروه های برنامه Fiori"
+  },
+  "groupName": {
+    "message": "نام پوشه"
+  },
+  "addGroup": {
+    "message": "پوشه ایجاد کنید"
+  },
+  "ungrouped": {
+    "message": "گروه بندی نشده"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" حذف شود؟ برنامه های آن به لیست گروه بندی نشده منتقل می شوند.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "پوشه ای با این نام از قبل وجود دارد."
+  },
+  "group": {
+    "message": "پوشه"
   }
 }

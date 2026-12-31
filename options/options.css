@@ -230,7 +230,10 @@ body {
   display: grid;
   gap: 6px;
 }
-#language {
+#language,
+#groupNameInput,
+#appGroupInput,
+.app-group-select {
   padding: 8px;
   border: 1px solid var(--border);
   border-radius: 6px;
@@ -248,4 +251,42 @@ body {
 }
 .btn[hidden] {
   display: none;
+}
+
+.group-form,
+#appGroupList,
+#appGroupList li {
+  display: flex;
+  gap: 8px;
+}
+
+#groupNameInput {
+  flex: 1;
+  min-width: 0;
+}
+
+#appGroupList {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  flex-wrap: wrap;
+}
+
+#appGroupList:empty {
+  margin: 0;
+}
+
+#appGroupList li {
+  align-items: center;
+  padding: 5px 6px 5px 10px;
+  border-radius: 6px;
+  background: var(--bg-sunken);
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+#appGroupInput,
+.app-group-select {
+  width: clamp(96px, 17vw, 160px);
+  text-overflow: ellipsis;
 }

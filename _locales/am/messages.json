@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "ስህተት፡ የ SAP UI5 መዋቅር በዋናው መስኮት ላይ አልተጫነም። እባክህ በFiori ስክሪን ላይ ሞክር።"
+  },
+  "groups": {
+    "message": "Fiori መተግበሪያ ቡድኖች"
+  },
+  "groupName": {
+    "message": "የአቃፊ ስም"
+  },
+  "addGroup": {
+    "message": "አቃፊ ፍጠር"
+  },
+  "ungrouped": {
+    "message": "ያልተሰበሰበ"
+  },
+  "deleteGroupConfirm": {
+    "message": "\"$arg1$\" ይሰርዙ? የእሱ መተግበሪያ ወደ ያልተሰበሰበ ዝርዝር ይንቀሳቀሳል።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "ይህ ስም ያለው አቃፊ አስቀድሞ አለ።"
+  },
+  "group": {
+    "message": "አቃፊ"
   }
 }

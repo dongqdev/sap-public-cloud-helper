@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Грешка: САП УИ5 оквир није учитан у главном прозору. Покушајте на екрану Фиори."
+  },
+  "groups": {
+    "message": "Групе Fiori апликација"
+  },
+  "groupName": {
+    "message": "Назив фасцикле"
+  },
+  "addGroup": {
+    "message": "Направи фасциклу"
+  },
+  "ungrouped": {
+    "message": "Негруписано"
+  },
+  "deleteGroupConfirm": {
+    "message": "Избрисати фасциклу „$arg1$“? Апликације ће остати негруписане.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Фасцикла са овим називом већ постоји."
+  },
+  "group": {
+    "message": "Фасцикла"
   }
 }

@@ -334,6 +334,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 5. App Shortcuts Tab Logic
   const filter = document.getElementById('filterShortcuts');
   let apps = [];
+  let groups = [];
+  const { collapsedGroups = [] } = await chrome.storage.local.get('collapsedGroups');
+  const collapsed = new Set(collapsedGroups);
 
   function openApp(hash) {
     const target = selectTargetTenant.value;
@@ -349,40 +352,67 @@ document.addEventListener('DOMContentLoaded', async () => {
   async function renderAppShortcutsTab() {
     const previous = selectTargetTenant.value;
     const tenants = await getTenants();
-    apps = await getAppShortcuts();
+    [apps, groups] = await Promise.all([getAppShortcuts(), getAppGroups()]);
     selectTargetTenant.replaceChildren(new Option(t('current'), 'CURRENT'));
     for (const tenant of tenants) {
       const label = `[${tenant.env}] ${tenant.alias} (my${tenant.num})`;
       selectTargetTenant.add(new Option(label, tenant.num));
     }
-    selectTargetTenant.value = tenants.some((item) => item.num === previous)
-      ? previous
-      : 'CURRENT';
+    selectTargetTenant.value = tenants.some((item) => item.num === previous) ? previous : 'CURRENT';
     renderTiles();
   }
 
   function renderTiles() {
     appShortcutList.replaceChildren();
     const query = filter.value.trim().toLowerCase();
+    const sections = new Map(groups.map((group) => [group, []]));
+    sections.set('', []);
     for (const app of apps) {
       if (!`${app.name} ${app.hash}`.toLowerCase().includes(query)) continue;
-      const tile = document.createElement('div');
-      tile.className = 'shortcut-tile';
-      const open = document.createElement('button');
-      open.className = 'app-link';
-      const name = document.createElement('span');
-      name.className = 'shortcut-tile-name';
-      name.textContent = app.name;
-      const hash = document.createElement('span');
-      hash.className = 'shortcut-tile-hash';
-      hash.textContent = app.hash;
-      open.append(name, hash);
-      open.title = app.name;
-      open.addEventListener('click', () => openApp(app.hash));
-      tile.append(open);
-      appShortcutList.append(tile);
+      const bucket = sections.get(app.group) || sections.get('');
+      bucket.push(app);
+    }
+    for (const [group, items] of sections) {
+      if (!items.length) continue;
+      const grid = document.createElement('div');
+      grid.className = 'shortcut-grid';
+      for (const app of items) grid.append(createTile(app));
+      if (!groups.length) {
+        appShortcutList.append(grid);
+        continue;
+      }
+      const section = document.createElement('details');
+      const heading = document.createElement('summary');
+      heading.textContent = `${group || t('ungrouped')} (${items.length})`;
+      section.open = !!query || !collapsed.has(group);
+      section.addEventListener('toggle', () => {
+        if (query || !section.isConnected || section.open === !collapsed.has(group)) return;
+        if (section.open) collapsed.delete(group);
+        else collapsed.add(group);
+        chrome.storage.local.set({ collapsedGroups: [...collapsed] });
+      });
+      section.append(heading, grid);
+      appShortcutList.append(section);
     }
     if (!appShortcutList.childElementCount) appShortcutList.textContent = t('noResults');
+  }
+
+  function createTile(app) {
+    const tile = document.createElement('div');
+    tile.className = 'shortcut-tile';
+    const open = document.createElement('button');
+    open.className = 'app-link';
+    const name = document.createElement('span');
+    name.className = 'shortcut-tile-name';
+    name.textContent = app.name;
+    const hash = document.createElement('span');
+    hash.className = 'shortcut-tile-hash';
+    hash.textContent = app.hash;
+    open.append(name, hash);
+    open.title = app.name;
+    open.addEventListener('click', () => openApp(app.hash));
+    tile.append(open);
+    return tile;
   }
 
   filter.addEventListener('input', renderTiles);

@@ -759,5 +759,31 @@
   },
   "step69": {
     "message": "Klaida: SAP UI5 sistema neįkelta pagrindiniame lange. Išbandykite tai „Fiori“ ekrane."
+  },
+  "groups": {
+    "message": "„Fiori“ programų grupės"
+  },
+  "groupName": {
+    "message": "Aplanko pavadinimas"
+  },
+  "addGroup": {
+    "message": "Sukurti aplanką"
+  },
+  "ungrouped": {
+    "message": "Nesugrupuota"
+  },
+  "deleteGroupConfirm": {
+    "message": "Ištrinti „$arg1$“? Jo programos bus perkeltos į nesugrupuotą sąrašą.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "duplicateGroup": {
+    "message": "Aplankas tokiu pavadinimu jau yra."
+  },
+  "group": {
+    "message": "Aplankas"
   }
 }
