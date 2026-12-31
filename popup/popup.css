@@ -750,3 +750,18 @@ select:focus {
 .app-footer {
   overflow-wrap: anywhere;
 }
+
+.company-row[aria-expanded='true'] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+.company-row[aria-expanded='true']::after {
+  transform: rotate(135deg);
+}
+.company-tenants:not([hidden]) {
+  display: grid;
+  gap: 6px;
+  border-inline-start: 2px solid var(--border);
+  margin-inline-start: 10px;
+  padding-inline-start: 8px;
+}

@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const companyTitle = document.getElementById('companyTitle');
   const openCompanyForm = document.getElementById('openCompanyForm');
   const tenantInputs = [...companyForm.querySelectorAll('input[data-env]')];
-  let selectedCompany = '';
+  const expandedCompanies = new Set();
   const tenantAliasInput = document.getElementById('tenantAlias');
   const btnAddTenant = document.getElementById('btnAddTenant');
   const tenantListContainer = document.getElementById('tenantList');
@@ -89,8 +89,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     tenantListContainer.classList.toggle('hidden', registering);
     tenantCountBadge.classList.toggle('hidden', registering);
     openCompanyForm.classList.toggle('hidden', registering);
-    companyBack.classList.toggle('hidden', !registering && !selectedCompany);
-    companyTitle.textContent = registering ? t('register') : selectedCompany || t('companies');
+    companyBack.classList.toggle('hidden', !registering);
+    companyTitle.textContent = registering ? t('register') : t('companies');
     document.querySelector('.content-container').scrollTop = 0;
   }
 
@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       if (!companies.has(name)) companies.set(name, []);
       companies.get(name).push(tenant);
     }
-    if (!companies.has(selectedCompany)) selectedCompany = '';
+    for (const name of expandedCompanies) if (!companies.has(name)) expandedCompanies.delete(name);
     setCompanyView(false);
     tenantListContainer.replaceChildren();
     tenantCountBadge.textContent = companies.size;
@@ -113,41 +113,42 @@ document.addEventListener('DOMContentLoaded', async () => {
       return;
     }
 
-    if (!selectedCompany) {
-      for (const [name, entries] of companies) {
-        const row = document.createElement('button');
-        row.className = 'company-row';
-        const label = document.createElement('span');
-        label.className = 'tenant-alias';
-        label.textContent = name;
-        row.append(label);
-        for (const env of new Set(entries.map((entry) => entry.env || 'DEV'))) {
-          const tag = document.createElement('span');
-          tag.className = 'env-tag ' + env;
-          tag.textContent = env;
-          row.append(tag);
-        }
-        row.onclick = () => {
-          selectedCompany = name;
-          renderTenantList();
-        };
-        tenantListContainer.append(row);
+    for (const [name, entries] of companies) {
+      const row = document.createElement('button');
+      row.className = 'company-row';
+      const label = document.createElement('span');
+      label.className = 'tenant-alias';
+      label.textContent = name;
+      row.append(label);
+      for (const env of new Set(entries.map((entry) => entry.env || 'DEV'))) {
+        const tag = document.createElement('span');
+        tag.className = 'env-tag ' + env;
+        tag.textContent = env;
+        row.append(tag);
       }
-      return;
-    }
+      const panel = document.createElement('div');
+      panel.className = 'company-tenants';
+      panel.id = 'company-tenants-' + tenantListContainer.childElementCount;
+      row.setAttribute('aria-controls', panel.id);
+      function setExpanded(open) {
+        panel.hidden = !open;
+        row.setAttribute('aria-expanded', String(open));
+        if (open) expandedCompanies.add(name);
+        else expandedCompanies.delete(name);
+      }
+      setExpanded(expandedCompanies.has(name));
+      row.onclick = () => setExpanded(panel.hidden);
+      tenantListContainer.append(row, panel);
+      entries.forEach((tenant) => {
+        const item = document.createElement('div');
+        item.className = 'tenant-item';
+        const numStr = tenant.num;
+        const alias = tenant.alias || `COMPANY`;
+        const env = tenant.env || 'DEV';
+        const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
+        const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap`;
 
-    const tenants = companies.get(selectedCompany);
-    tenantCountBadge.textContent = tenants.length;
-    tenants.forEach((tenant) => {
-      const item = document.createElement('div');
-      item.className = 'tenant-item';
-      const numStr = tenant.num;
-      const alias = tenant.alias || `COMPANY`;
-      const env = tenant.env || 'DEV';
-      const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
-      const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap`;
-
-      item.innerHTML = `
+        item.innerHTML = `
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
@@ -161,8 +162,9 @@ document.addEventListener('DOMContentLoaded', async () => {
           <button class="btn btn-outline btn-sm btn-del" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${t('remove')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
       `;
-      tenantListContainer.appendChild(item);
-    });
+        panel.appendChild(item);
+      });
+    }
 
     // Event Delegation for tenant list buttons
     tenantListContainer.querySelectorAll('.btn-jump').forEach((btn) => {
@@ -205,16 +207,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   }
 
-  companyBack.onclick = () => {
-    if (companyForm.classList.contains('hidden')) selectedCompany = '';
-    renderTenantList();
-  };
+  companyBack.onclick = () => setCompanyView(false);
 
   openCompanyForm.onclick = () => {
     companyForm.reset();
-    tenantAliasInput.value = selectedCompany;
     setCompanyView(true);
-    (selectedCompany ? tenantInputs[0] : tenantAliasInput).focus();
+    tenantAliasInput.focus();
   };
 
   companyForm.addEventListener('submit', async (event) => {
@@ -251,8 +249,12 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
       }
       if (!(await saveTenants([...list, ...pending]))) return;
-      selectedCompany = alias;
+      expandedCompanies.add(alias);
       await renderTenantList();
+      const row = [...tenantListContainer.querySelectorAll('.company-row')].find(
+        (button) => button.firstElementChild.textContent === alias,
+      );
+      row?.scrollIntoView({ block: 'start' });
       await renderAppShortcutsTab();
       showStatus(t('savedTenant', alias));
     } finally {
