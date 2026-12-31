@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Quản lý đối tượng thuê trên nền tảng đám mây SAP S/4HANA, phím tắt Fiori và tự động hóa"
+  },
+  "cookies": {
+    "message": "Xóa cookie SAP"
+  },
+  "settings": {
+    "message": "Cài đặt và sao lưu"
+  },
+  "apps": {
+    "message": "Phím tắt"
+  },
+  "tenants": {
+    "message": "Người thuê nhà"
+  },
+  "automation": {
+    "message": "Tự động hóa"
+  },
+  "target": {
+    "message": "Đối tượng thuê"
+  },
+  "current": {
+    "message": "Tab Fiori hiện tại"
+  },
+  "searchApps": {
+    "message": "Tìm kiếm ứng dụng Fiori"
+  },
+  "query": {
+    "message": "Tên ứng dụng hoặc từ khóa"
+  },
+  "search": {
+    "message": "Tìm kiếm"
+  },
+  "shortcuts": {
+    "message": "Phím tắt Fiori"
+  },
+  "manage": {
+    "message": "Quản lý"
+  },
+  "register": {
+    "message": "Thêm người thuê"
+  },
+  "syncHint": {
+    "message": "Đã lưu vào bộ nhớ đồng bộ hóa Chrome"
+  },
+  "sync": {
+    "message": "Đồng bộ hóa"
+  },
+  "number": {
+    "message": "ID người thuê"
+  },
+  "numberHint": {
+    "message": "my400000 hoặc 400000"
+  },
+  "alias": {
+    "message": "Bí danh/Tên hệ thống"
+  },
+  "environment": {
+    "message": "Môi trường"
+  },
+  "dev": {
+    "message": "DEV (Phát triển)"
+  },
+  "cust": {
+    "message": "CUST (Tùy chỉnh)"
+  },
+  "test": {
+    "message": "KIỂM TRA (QA)"
+  },
+  "prod": {
+    "message": "SẢN PHẨM (Sản xuất)"
+  },
+  "addTenant": {
+    "message": "Lưu"
+  },
+  "tenantList": {
+    "message": "Người thuê đã lưu"
+  },
+  "macro": {
+    "message": "Tự động hóa Fiori"
+  },
+  "macroHint": {
+    "message": "Chạy quy trình làm việc về vai trò hoặc tiện ích mở rộng danh mục trong tab Fiori hiện tại."
+  },
+  "mode": {
+    "message": "Quy trình làm việc"
+  },
+  "role": {
+    "message": "Duy trì vai trò kinh doanh"
+  },
+  "catalog": {
+    "message": "Tiện ích mở rộng danh mục tùy chỉnh"
+  },
+  "deployed": {
+    "message": "Tên ứng dụng đã triển khai"
+  },
+  "deployName": {
+    "message": "app.name trong ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID danh mục, phân tách bằng dấu phẩy"
+  },
+  "publishHint": {
+    "message": "Phân cách các ID bằng dấu phẩy. Tên ứng dụng trở thành YY1_<NAME>_UI5R và tiện ích mở rộng được xuất bản tự động."
+  },
+  "iam": {
+    "message": "ứng dụng IAM"
+  },
+  "desc": {
+    "message": "Mô tả"
+  },
+  "service": {
+    "message": "URL dịch vụ OData"
+  },
+  "businessCatalog": {
+    "message": "Danh mục doanh nghiệp tùy chỉnh"
+  },
+  "roleInfo": {
+    "message": "Vai trò kinh doanh"
+  },
+  "fill": {
+    "message": "Điền giá trị mẫu"
+  },
+  "catalogId": {
+    "message": "ID danh mục doanh nghiệp (không bắt buộc)"
+  },
+  "write": {
+    "message": "Quyền truy cập ghi không hạn chế"
+  },
+  "run": {
+    "message": "Chạy trong tab Fiori hiện tại"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · Cài đặt và sao lưu"
+  },
+  "optionsDesc": {
+    "message": "Quản lý đối tượng thuê và lối tắt ứng dụng"
+  },
+  "backup": {
+    "message": "Sao lưu và khôi phục"
+  },
+  "backupHint": {
+    "message": "Chia sẻ ứng dụng hoặc đối tượng thuê riêng biệt hoặc sao lưu cả hai. Nhập các bản cập nhật phù hợp với ID đối tượng thuê và hàm băm ứng dụng."
+  },
+  "exportAll": {
+    "message": "Xuất tất cả"
+  },
+  "exportApps": {
+    "message": "Xuất ứng dụng"
+  },
+  "exportTenants": {
+    "message": "Xuất khẩu khách thuê"
+  },
+  "import": {
+    "message": "Nhập JSON"
+  },
+  "saved": {
+    "message": "Người thuê đã lưu"
+  },
+  "clear": {
+    "message": "Xóa tất cả"
+  },
+  "env": {
+    "message": "Môi trường"
+  },
+  "aliasShort": {
+    "message": "Bí danh"
+  },
+  "tenantId": {
+    "message": "ID người thuê"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL API"
+  },
+  "actions": {
+    "message": "hành động"
+  },
+  "manageApps": {
+    "message": "Phím tắt Fiori"
+  },
+  "reset": {
+    "message": "Khôi phục mặc định"
+  },
+  "appHint": {
+    "message": "Nhập hàm băm ý định Fiori hoặc URL đầy đủ."
+  },
+  "appName": {
+    "message": "Tên ứng dụng"
+  },
+  "hash": {
+    "message": "Băm ý định"
+  },
+  "add": {
+    "message": "Thêm"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "jump": {
+    "message": "Mở"
+  },
+  "copy": {
+    "message": "Sao chép"
+  },
+  "copied": {
+    "message": "Đã sao chép URL."
+  },
+  "empty": {
+    "message": "Thêm người thuê bằng ID có sáu chữ số của họ."
+  },
+  "invalid": {
+    "message": "Nhập ID gồm sáu chữ số, ví dụ: my400000."
+  },
+  "removeConfirm": {
+    "message": "Xóa $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Người thuê nhà đã lưu $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Đã xóa."
+  },
+  "testData": {
+    "message": "Kiểm tra tự động hóa"
+  },
+  "filled": {
+    "message": "Đã chèn giá trị mẫu."
+  },
+  "noTab": {
+    "message": "Không tìm thấy tab hoạt động."
+  },
+  "launchFirst": {
+    "message": "Trước tiên hãy mở tab Fiori."
+  },
+  "selectTenant": {
+    "message": "Mở tab Fiori hoặc chọn đối tượng thuê đã lưu."
+  },
+  "started": {
+    "message": "Quá trình tự động hóa Fiori bắt đầu."
+  },
+  "enterSearch": {
+    "message": "Nhập cụm từ tìm kiếm."
+  },
+  "all": {
+    "message": "Tất cả"
+  },
+  "clearCookies": {
+    "message": "Xóa cookie SAP? Bạn có thể cần phải đăng nhập lại."
+  },
+  "noCookies": {
+    "message": "Không tìm thấy cookie SAP."
+  },
+  "deletedCookies": {
+    "message": "Đã xóa $arg1$ cookie. Làm mới trang.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Nhập tên ứng dụng."
+  },
+  "hashRequired": {
+    "message": "Nhập URL Fiori hoặc hàm băm ý định."
+  },
+  "resetConfirm": {
+    "message": "Khôi phục các phím tắt mặc định?"
+  },
+  "clearConfirm": {
+    "message": "Xóa tất cả người thuê đã lưu?"
+  },
+  "imported": {
+    "message": "Nhập khẩu hoàn tất."
+  },
+  "invalidFile": {
+    "message": "Kiểm tra định dạng tập tin sao lưu."
+  },
+  "storageError": {
+    "message": "Không thể lưu. Kiểm tra bộ nhớ đồng bộ hóa Chrome."
+  },
+  "language": {
+    "message": "Ngôn ngữ"
+  },
+  "system": {
+    "message": "Ngôn ngữ trình duyệt"
+  },
+  "light": {
+    "message": "Chủ đề nhẹ nhàng"
+  },
+  "dark": {
+    "message": "Chủ đề tối"
+  },
+  "theme": {
+    "message": "Chủ đề hệ thống"
+  },
+  "home": {
+    "message": "Mở nhà Fiori"
+  },
+  "contextSearch": {
+    "message": "Tìm kiếm Fiori để lựa chọn"
+  },
+  "contextTenant": {
+    "message": "Mở ID đối tượng thuê đã chọn"
+  },
+  "pin": {
+    "message": "Thêm vào mục yêu thích"
+  },
+  "unpin": {
+    "message": "Xóa khỏi mục yêu thích"
+  },
+  "filter": {
+    "message": "Lọc phím tắt"
+  },
+  "noResults": {
+    "message": "Không có phím tắt phù hợp."
+  },
+  "capture": {
+    "message": "Lưu ứng dụng hiện tại"
+  },
+  "savedApp": {
+    "message": "Đã lưu lối tắt."
+  },
+  "duplicate": {
+    "message": "Phím tắt đã tồn tại."
+  },
+  "edit": {
+    "message": "Chỉnh sửa"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "cancel": {
+    "message": "Hủy bỏ"
+  },
+  "close": {
+    "message": "Đóng"
+  },
+  "confirmImport": {
+    "message": "Hợp nhất $arg1$ người thuê và $arg2$ ứng dụng?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Chế độ xem CDS tùy chỉnh"
+  },
+  "app4": {
+    "message": "Lỗi thời gian chạy ABAP"
+  },
+  "app5": {
+    "message": "Xem trình duyệt"
+  },
+  "app6": {
+    "message": "Quản lý lực lượng lao động"
+  },
+  "app7": {
+    "message": "Xuất bộ sưu tập phần mềm"
+  },
+  "app8": {
+    "message": "Bộ sưu tập nhập khẩu"
+  },
+  "app9": {
+    "message": "Sắp xếp liên lạc"
+  },
+  "app10": {
+    "message": "Hệ thống thông tin liên lạc"
+  },
+  "app11": {
+    "message": "Duy trì người dùng liên lạc"
+  },
+  "tab": {
+    "message": "Thẻ"
+  },
+  "copyApi": {
+    "message": "Sao chép URL API"
+  },
+  "step1": {
+    "message": "[Tab] Cố gắng chuyển sang tab '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Đã chuyển tab thành công '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Cảnh báo khi cố gắng chuyển tab: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Chuyển đổi tab '$arg1$' cuối cùng không thành công.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Vai trò] Bắt đầu đặt các mục ‘$arg1$’ là không giới hạn.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Vai trò] (Thử $arg1$/$arg2$) Đã tìm thấy các mục 'không giới hạn' đối sánh văn bản (Khóa: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Vai trò] [Cảnh báo] (Thử $arg1$/$arg2$) Không tìm thấy mục nào có văn bản 'không giới hạn', do đó quay lại mục đầu tiên (Chỉ mục 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Vai trò] [Cảnh báo] (Thử $arg1$/$arg2$) Không tìm thấy mục có thể chọn nào trong hộp chọn '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Vai trò] Chúng tôi đã xác nhận rằng mục '$arg1$' được phản ánh là 'Không giới hạn'. (thử $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Vai trò] [Cảnh báo] Giá trị '$arg1$' chưa được phản ánh là 'Không giới hạn'. Thử lại...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Vai trò] [Cảnh báo] Không thể đặt mục '$arg1$' thành 'Không giới hạn'. (Bỏ cuộc sau tối đa $arg2$ lần thử)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Công việc tự động hóa tiện ích mở rộng danh mục tùy chỉnh của bạn đã được thực hiện thành công!"
+  },
+  "step13": {
+    "message": "Đã thiết lập tiện ích mở rộng danh mục tùy chỉnh! Nhấp vào nút [Lưu] ở cuối màn hình."
+  },
+  "step14": {
+    "message": "Quá trình tự động hóa, ngoại trừ việc lưu vai trò kinh doanh theo cách thủ công, đã được thực hiện thành công!"
+  },
+  "step15": {
+    "message": "Quá trình thiết lập vai trò doanh nghiệp đã hoàn tất! Nhấp vào nút [Lưu] ở cuối màn hình."
+  },
+  "step16": {
+    "message": "Đã xảy ra lỗi: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Không có dữ liệu đầu vào cho app.name(ID ứng dụng IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Bắt đầu xử lý tiện ích mở rộng danh mục tùy chỉnh: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Chuyển đến màn hình [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Đang chờ tải màn hình..."
+  },
+  "step21": {
+    "message": "Di chuyển không thành công: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Hết thời gian tải màn hình hoặc không thành công"
+  },
+  "step23": {
+    "message": "[CatalogExt] Việc nhập vào màn hình chi tiết mở rộng danh mục đã hoàn tất."
+  },
+  "step24": {
+    "message": "Tôi không thể tìm thấy nút 'Thêm'."
+  },
+  "step25": {
+    "message": "[CatalogExt] Nhấp vào nút 'Thêm'..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Trong hộp tìm kiếm vai trò, nhập: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Tôi không thể tìm thấy hộp tìm kiếm trong hộp thoại chọn vai trò."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Cảnh báo] Không tìm thấy bảng kết quả tìm kiếm."
+  },
+  "step29": {
+    "message": "[CatalogExt] Chọn hàng vai trò '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Vai trò '$arg1$' đã được chọn.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Cảnh báo] Không tìm thấy vai trò '$arg1$' trong kết quả tìm kiếm.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Nhấp vào nút 'OK' trong hộp thoại [CatalogExt] để thêm nó."
+  },
+  "step33": {
+    "message": "Không thể tìm thấy nút 'Xác nhận' trong hộp thoại."
+  },
+  "step34": {
+    "message": "Nhấp vào hộp kiểm 'Chọn tất cả' trong tiêu đề bảng [CatalogExt] để chọn tất cả các vai trò."
+  },
+  "step35": {
+    "message": "[Cảnh báo] Không tìm thấy hộp kiểm 'Chọn tất cả' (businesscatalogTable)."
+  },
+  "step36": {
+    "message": "[CatalogExt] Nhấp vào nút 'Xuất bản'."
+  },
+  "step37": {
+    "message": "[CatalogExt] Nhấp vào nút 'Xuất bản/Xác nhận' trong hộp thoại xác nhận đăng bài."
+  },
+  "step38": {
+    "message": "[CatalogExt] Nhấp vào nút 'Làm mới'."
+  },
+  "step39": {
+    "message": "[CatalogExt] Quá trình xử lý xuất bản cuối cùng đã hoàn tất thành công."
+  },
+  "step40": {
+    "message": "[Cảnh báo] Không tìm thấy nút 'Xuất bản'."
+  },
+  "step41": {
+    "message": "[Vai trò] Bắt đầu xử lý vai trò doanh nghiệp: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Vai trò] Chúng tôi phát hiện thấy bạn đã vào màn hình chỉnh sửa chi tiết của vai trò hiện có theo cách thủ công."
+  },
+  "step43": {
+    "message": "[Vai trò] Bỏ qua quá trình tạo mới và chuyển thẳng đến bước thêm danh mục."
+  },
+  "step44": {
+    "message": "[Vai trò] Chuyển đến màn hình 'Duy trì vai trò kinh doanh'..."
+  },
+  "step45": {
+    "message": "[Vai trò] Điều hướng đến nút 'Mới' để tạo vai trò mới..."
+  },
+  "step46": {
+    "message": "Tôi không thể tìm thấy nút 'Mới'."
+  },
+  "step47": {
+    "message": "[Vai trò] Nhấp vào nút 'Mới'..."
+  },
+  "step48": {
+    "message": "[Vai trò] Nhập ID vai trò doanh nghiệp: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Vai trò] Nhập chi tiết vai trò kinh doanh: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Vai trò] Phát hiện các vai trò trùng lặp (vô hiệu hóa ID dành riêng hoặc tạo). Hủy hộp thoại và kết thúc tự động hóa sớm sau khi tìm kiếm trên màn hình chính."
+  },
+  "step51": {
+    "message": "Nhấp vào nút Hủy trong hộp thoại tạo [Vai trò]."
+  },
+  "step52": {
+    "message": "[Vai trò] Cố gắng tìm kiếm ID vai trò ($arg1$) trong thanh bộ lọc màn hình chính...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Vai trò] Nhấp vào nút Chạy Tìm kiếm."
+  },
+  "step54": {
+    "message": "Nhấp vào nút 'Tạo' trong hộp thoại [Vai trò]..."
+  },
+  "step55": {
+    "message": "[Vai trò] Đang chờ tải màn hình xem chi tiết..."
+  },
+  "step56": {
+    "message": "[Vai trò] Vì vai trò đã được lưu, hãy nhấp vào nút 'Chỉnh sửa' để vào chế độ chỉnh sửa."
+  },
+  "step57": {
+    "message": "[Vai trò] Danh sách ID danh mục được phân tích cú pháp: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Vai trò] Nhấp vào nút Thêm danh mục."
+  },
+  "step59": {
+    "message": "[Vai trò] Đặt nút chuyển bảng bổ sung danh mục thành 'Tắt'."
+  },
+  "step60": {
+    "message": "[Vai trò] Nhập tìm kiếm ($arg1$) vào hộp tìm kiếm danh mục...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Vai trò] Chọn hàng danh mục doanh nghiệp phù hợp ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Vai trò] Nhấp vào nút Áp dụng Danh mục ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Vai trò] Đã phát hiện thấy hộp thoại phụ thuộc danh mục. Các phần phụ thuộc sẽ được áp dụng ngay lập tức trừ khi được chọn."
+  },
+  "step64": {
+    "message": "[Vai trò] Nhấp vào nút Áp dụng phụ thuộc."
+  },
+  "step65": {
+    "message": "[Cảnh báo] Không tìm thấy danh mục doanh nghiệp phù hợp ($arg1$) trong bảng.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Vai trò] Đóng hộp thoại danh mục (nhấp vào nút Hủy/Đóng)."
+  },
+  "step67": {
+    "message": "[Cảnh báo] Không thể điều hướng lựa chọn. Kiểm soát quyền truy cập cho các cài đặt không bị hạn chế."
+  },
+  "step68": {
+    "message": "[Vai trò] Bước tự động cấu hình vai trò kinh doanh đã hoàn tất!"
+  },
+  "step69": {
+    "message": "Lỗi: Khung SAP UI5 không được tải trong cửa sổ chính. Hãy thử trên màn hình Fiori."
+  }
+}

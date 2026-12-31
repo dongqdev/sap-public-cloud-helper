@@ -1,7 +1,9 @@
-// Background Service Worker for SAP Public Cloud Helper
+importScripts('../shared/i18n.js', '../shared/shortcuts.js');
+// Background Service Worker for SAP PUBLIC CLOUD HELPER
 
-chrome.runtime.onInstalled.addListener(() => {
-  console.log('[SAP Public Cloud Helper] Extension installed successfully.');
+async function registerMenus() {
+  await loadLanguage();
+  console.log('[SAP PUBLIC CLOUD HELPER] Extension installed successfully.');
 
   if (chrome.contextMenus) {
     // Context Menu 생성 (마우스 우클릭 메뉴)
@@ -11,40 +13,36 @@ chrome.runtime.onInstalled.addListener(() => {
     chrome.contextMenus.removeAll(() => {
       chrome.contextMenus.create({
         id: 'sap-fiori-home-jump',
-        title: 'SAP Fiori 홈 화면으로 이동 (초기화)',
+        title: t('home'),
         contexts: ['page', 'selection'],
       });
 
       chrome.contextMenus.create({
         id: 'sap-fiori-app-search',
-        title: '선택한 텍스트로 Fiori 앱 검색',
+        title: t('contextSearch'),
         contexts: ['selection'],
       });
 
       chrome.contextMenus.create({
         id: 'sap-quick-tenant-jump',
-        title: '선택한 6자리 숫자로 테넌트 이동',
+        title: t('contextTenant'),
         contexts: ['selection'],
       });
     });
   }
+}
+chrome.runtime.onInstalled.addListener(registerMenus);
+chrome.storage.local.onChanged.addListener((changes) => {
+  if (changes.language) registerMenus();
 });
 
 // 컨텍스트 메뉴 클릭 핸들러
 if (chrome.contextMenus && chrome.contextMenus.onClicked) {
-  chrome.contextMenus.onClicked.addListener((info, tab) => {
+  chrome.contextMenus.onClicked.addListener(async (info, tab) => {
+    await loadLanguage();
     if (info.menuItemId === 'sap-fiori-home-jump') {
-      if (
-        tab &&
-        tab.url &&
-        (tab.url.includes('s4hana.cloud.sap') || tab.url.includes('oncnd.sap'))
-      ) {
-        let baseUrl = tab.url;
-        if (baseUrl.includes('/ui#')) {
-          baseUrl = baseUrl.split('/ui#')[0];
-        } else if (baseUrl.includes('/ui')) {
-          baseUrl = baseUrl.split('/ui')[0];
-        }
+      if (fioriOrigin(tab?.url)) {
+        const baseUrl = fioriOrigin(tab.url);
         const finalUrl = `${baseUrl}/ui#Shell-home`;
         chrome.tabs.update(tab.id, { url: finalUrl });
       }
@@ -56,8 +54,8 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
         dataSource: {
           type: 'Category',
           id: 'All',
-          label: '모두',
-          labelPlural: '모두',
+          label: t('all'),
+          labelPlural: t('all'),
         },
         searchTerm: selectedText,
         rootCondition: {
@@ -69,17 +67,8 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
       const targetHash = `#Action-search&/top=10&filter=${encodeURIComponent(JSON.stringify(filterObj))}`;
 
       // 현재 탭이 Fiori 페이지인지 검증
-      if (
-        tab &&
-        tab.url &&
-        (tab.url.includes('s4hana.cloud.sap') || tab.url.includes('oncnd.sap'))
-      ) {
-        let baseUrl = tab.url;
-        if (baseUrl.includes('/ui#')) {
-          baseUrl = baseUrl.split('/ui#')[0];
-        } else if (baseUrl.includes('/ui')) {
-          baseUrl = baseUrl.split('/ui')[0];
-        }
+      if (fioriOrigin(tab?.url)) {
+        const baseUrl = fioriOrigin(tab.url);
         const finalUrl = `${baseUrl}/ui${targetHash}`;
         chrome.tabs.update(tab.id, { url: finalUrl });
       } else {
@@ -102,12 +91,12 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
               const orderB = envOrder[b.env] || 99;
               return orderA - orderB;
             });
-            const defaultTenant = list[0].num;
+            const defaultTenant = favoriteFirst(list)[0].num;
             const finalUrl = `https://my${defaultTenant}.s4hana.cloud.sap/ui${targetHash}`;
             chrome.tabs.create({ url: finalUrl });
           } else {
             console.warn(
-              '[SAP Helper] 등록된 테넌트가 없어 새 탭으로 Fiori 앱 검색을 수행할 수 없습니다.',
+              '[SAP PUBLIC CLOUD HELPER] 등록된 테넌트가 없어 새 탭으로 Fiori 앱 검색을 수행할 수 없습니다.',
             );
           }
         });
@@ -119,7 +108,7 @@ if (chrome.contextMenus && chrome.contextMenus.onClicked) {
         const tenantUrl = `https://my${tenantNum}.s4hana.cloud.sap/ui#Shell-home`;
         chrome.tabs.create({ url: tenantUrl });
       } else {
-        console.warn('[SAP Helper] 6자리 숫자가 아닙니다:', selectedText);
+        console.warn('[SAP PUBLIC CLOUD HELPER] 6자리 숫자가 아닙니다:', selectedText);
       }
     }
   });

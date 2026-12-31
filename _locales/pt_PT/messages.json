@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Gerir locatários do SAP S/4HANA Cloud, atalhos Fiori e automatização"
+  },
+  "cookies": {
+    "message": "Limpar cookies SAP"
+  },
+  "settings": {
+    "message": "Configurações e backup"
+  },
+  "apps": {
+    "message": "Atalhos"
+  },
+  "tenants": {
+    "message": "Inquilinos"
+  },
+  "automation": {
+    "message": "Automação"
+  },
+  "target": {
+    "message": "Inquilino alvo"
+  },
+  "current": {
+    "message": "Guia Fiori atual"
+  },
+  "searchApps": {
+    "message": "Pesquisar aplicações Fiori"
+  },
+  "query": {
+    "message": "Nome ou palavra-chave da aplicação"
+  },
+  "search": {
+    "message": "Pesquisar"
+  },
+  "shortcuts": {
+    "message": "Atalhos Fiori"
+  },
+  "manage": {
+    "message": "Gerir"
+  },
+  "register": {
+    "message": "Adicionar inquilino"
+  },
+  "syncHint": {
+    "message": "Guardado no armazenamento de sincronização do Chrome"
+  },
+  "sync": {
+    "message": "Sincronizar"
+  },
+  "number": {
+    "message": "ID do locatário"
+  },
+  "numberHint": {
+    "message": "meu400000 ou 400000"
+  },
+  "alias": {
+    "message": "Alias/Nome do sistema"
+  },
+  "environment": {
+    "message": "Meio Ambiente"
+  },
+  "dev": {
+    "message": "DEV (Desenvolvimento)"
+  },
+  "cust": {
+    "message": "CUSTO (Personalização)"
+  },
+  "test": {
+    "message": "TESTE (QA)"
+  },
+  "prod": {
+    "message": "PROD (Produção)"
+  },
+  "addTenant": {
+    "message": "Salvar"
+  },
+  "tenantList": {
+    "message": "Inquilinos salvos"
+  },
+  "macro": {
+    "message": "Automação Fiori"
+  },
+  "macroHint": {
+    "message": "Execute um fluxo de trabalho de função ou extensão de catálogo no separador Fiori atual."
+  },
+  "mode": {
+    "message": "Fluxo de trabalho"
+  },
+  "role": {
+    "message": "Manter as funções comerciais"
+  },
+  "catalog": {
+    "message": "Extensões de catálogo personalizadas"
+  },
+  "deployed": {
+    "message": "Nome do aplicativo implantado"
+  },
+  "deployName": {
+    "message": "nome da aplicação em ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "IDs de catálogo, separados por vírgulas"
+  },
+  "publishHint": {
+    "message": "Separe os IDs com vírgulas. O nome da aplicação passa a ser YY1_<NAME>_UI5R e a extensão é publicada automaticamente."
+  },
+  "iam": {
+    "message": "Aplicativo IAM"
+  },
+  "desc": {
+    "message": "Descrição"
+  },
+  "service": {
+    "message": "URL do serviço OData"
+  },
+  "businessCatalog": {
+    "message": "Catálogo comercial personalizado"
+  },
+  "roleInfo": {
+    "message": "Função empresarial"
+  },
+  "fill": {
+    "message": "Preencha os valores de amostra"
+  },
+  "catalogId": {
+    "message": "ID do catálogo comercial (opcional)"
+  },
+  "write": {
+    "message": "Acesso de gravação irrestrito"
+  },
+  "run": {
+    "message": "Executar no separador atual do Fiori"
+  },
+  "optionsTitle": {
+    "message": "Configurações do SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Gerir locatários e atalhos de aplicações"
+  },
+  "backup": {
+    "message": "Backup e restauro"
+  },
+  "backupHint": {
+    "message": "Partilhe aplicações ou locatários separadamente ou faça backup de ambos. Importe atualizações correspondentes a IDs de locatário e hashes de aplicações."
+  },
+  "exportAll": {
+    "message": "Exportar tudo"
+  },
+  "exportApps": {
+    "message": "Exportar aplicações"
+  },
+  "exportTenants": {
+    "message": "Exportar inquilinos"
+  },
+  "import": {
+    "message": "Importar JSON"
+  },
+  "saved": {
+    "message": "Inquilinos salvos"
+  },
+  "clear": {
+    "message": "Apagar tudo"
+  },
+  "env": {
+    "message": "Meio Ambiente"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID do locatário"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL da API"
+  },
+  "actions": {
+    "message": "Ações"
+  },
+  "manageApps": {
+    "message": "Atalhos Fiori"
+  },
+  "reset": {
+    "message": "Restaurar padrões"
+  },
+  "appHint": {
+    "message": "Introduza um hash de intenção Fiori ou URL completo."
+  },
+  "appName": {
+    "message": "Nome do aplicativo"
+  },
+  "hash": {
+    "message": "Hash de intenção"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "remove": {
+    "message": "Excluir"
+  },
+  "jump": {
+    "message": "Abrir"
+  },
+  "copy": {
+    "message": "Copiar"
+  },
+  "copied": {
+    "message": "URL copiado."
+  },
+  "empty": {
+    "message": "Adicione um locatário utilizando o seu ID de seis dígitos."
+  },
+  "invalid": {
+    "message": "Introduza um ID de seis dígitos, p. meus400000."
+  },
+  "removeConfirm": {
+    "message": "Apagar $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Inquilino salvo $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Excluído."
+  },
+  "testData": {
+    "message": "Teste de automação"
+  },
+  "filled": {
+    "message": "Valores de amostra introduzidos."
+  },
+  "noTab": {
+    "message": "Nenhuma guia ativa encontrada."
+  },
+  "launchFirst": {
+    "message": "Abra primeiro um separador Fiori."
+  },
+  "selectTenant": {
+    "message": "Abra um separador Fiori ou escolha um inquilino salvo."
+  },
+  "started": {
+    "message": "A automatização Fiori foi iniciada."
+  },
+  "enterSearch": {
+    "message": "Introduza um termo de pesquisa."
+  },
+  "all": {
+    "message": "Todos"
+  },
+  "clearCookies": {
+    "message": "Limpar cookies SAP? Talvez seja necessário fazer login novamente."
+  },
+  "noCookies": {
+    "message": "Nenhum cookie SAP encontrado."
+  },
+  "deletedCookies": {
+    "message": "Eliminados $arg1$ cookies. Atualize a página.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Introduza um nome de aplicação."
+  },
+  "hashRequired": {
+    "message": "Introduza um URL Fiori ou hash de intenção."
+  },
+  "resetConfirm": {
+    "message": "Restaurar os atalhos padrão?"
+  },
+  "clearConfirm": {
+    "message": "Apagar todos os locatários guardados?"
+  },
+  "imported": {
+    "message": "Importação concluída."
+  },
+  "invalidFile": {
+    "message": "Verifique o formato do ficheiro de cópia de segurança."
+  },
+  "storageError": {
+    "message": "Não foi possível guardar. Verifique o armazenamento de sincronização do Chrome."
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "system": {
+    "message": "Idioma do navegador"
+  },
+  "light": {
+    "message": "Tema claro"
+  },
+  "dark": {
+    "message": "Tema escuro"
+  },
+  "theme": {
+    "message": "Tema do sistema"
+  },
+  "home": {
+    "message": "Abra a casa do Fiori"
+  },
+  "contextSearch": {
+    "message": "Pesquise Fiori para seleção"
+  },
+  "contextTenant": {
+    "message": "Abrir o ID do locatário selecionado"
+  },
+  "pin": {
+    "message": "Adicionar aos favoritos"
+  },
+  "unpin": {
+    "message": "Remover dos favoritos"
+  },
+  "filter": {
+    "message": "Filtrar atalhos"
+  },
+  "noResults": {
+    "message": "Sem atalho correspondente."
+  },
+  "capture": {
+    "message": "Guardar aplicação atual"
+  },
+  "savedApp": {
+    "message": "Atalho guardado."
+  },
+  "duplicate": {
+    "message": "O atalho já existe."
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "confirmImport": {
+    "message": "Mesclar $arg1$ locatários e $arg2$ aplicações?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Visualizações de CDS personalizadas"
+  },
+  "app4": {
+    "message": "Erros de tempo de execução do ABAP"
+  },
+  "app5": {
+    "message": "Ver navegador"
+  },
+  "app6": {
+    "message": "Gerir força de trabalho"
+  },
+  "app7": {
+    "message": "Exportar coleção de software"
+  },
+  "app8": {
+    "message": "Coleção de importação"
+  },
+  "app9": {
+    "message": "Arranjos de comunicação"
+  },
+  "app10": {
+    "message": "Sistemas de Comunicação"
+  },
+  "app11": {
+    "message": "Manter os utilizadores de comunicação"
+  },
+  "tab": {
+    "message": "Guia"
+  },
+  "copyApi": {
+    "message": "Copiar URL da API"
+  },
+  "step1": {
+    "message": "[Tab] Tentativa de mudar para o separador '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Separador '$arg1$' trocado com sucesso.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Aviso ao tentar mudar de separador: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "A troca de separadores '$arg1$' falhou.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Função] Comece a definir os itens ‘$arg1$’ como ilimitados.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Role] (Try $arg1$/$arg2$) A correspondência de texto encontrou itens 'ilimitados' (chave: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Role] [Warning] (Tentativa $arg1$/$arg2$) Nenhum item com texto 'ilimitado' encontrado, pelo que volta ao primeiro item (Índice 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Role] [Aviso] (Tentativa $arg1$/$arg2$) Nenhum item selecionável encontrado na caixa de seleção '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Função] Confirmamos que o item '$arg1$' foi refletido como 'Ilimitado'. (experimente $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Role] [Aviso] O valor '$arg1$' ainda não está refletido como 'Ilimitado'. Tente novamente...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [Aviso] Falha ao definir o item '$arg1$' como 'Ilimitado'. (Desistir após até $arg2$ tentativas)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "O seu trabalho de automatização de extensão de catálogo personalizado foi executado com sucesso!"
+  },
+  "step13": {
+    "message": "Configuração de extensão de catálogo personalizada! Clique no botão [Guardar] na parte inferior do ecrã."
+  },
+  "step14": {
+    "message": "A automatização, exceto guardar manualmente a função de negócio, foi realizada com sucesso!"
+  },
+  "step15": {
+    "message": "Configuração da função empresarial concluída! Clique no botão [Guardar] na parte inferior do ecrã."
+  },
+  "step16": {
+    "message": "Ocorreu um erro: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Não existe entrada para app.name(ID da aplicação IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Começar a processar a extensão de catálogo personalizada: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Vá para o ecrã [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Aguarda o carregamento do ecrã..."
+  },
+  "step21": {
+    "message": "Falha na movimentação: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "O carregamento do ecrã expira ou falha"
+  },
+  "step23": {
+    "message": "[CatalogExt] Entrada no ecrã de detalhes da expansão do catálogo concluída."
+  },
+  "step24": {
+    "message": "Não consigo encontrar o botão 'Adicionar'."
+  },
+  "step25": {
+    "message": "[CatalogExt] Clique no botão ‘Add’..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Na caixa de pesquisa de funções, digite: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Não consegui encontrar a caixa de pesquisa na caixa de diálogo de seleção de funções."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Aviso] Tabela de resultados de pesquisa não encontrada."
+  },
+  "step29": {
+    "message": "[CatalogExt] Selecione a linha da função '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] A função '$arg1$' já está selecionada.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Aviso] Função '$arg1$' não encontrada nos resultados da pesquisa.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Clique no botão ‘OK’ na caixa de diálogo [CatalogExt] para o adicionar."
+  },
+  "step33": {
+    "message": "O botão de diálogo 'Confirmar' não pode ser encontrado."
+  },
+  "step34": {
+    "message": "Clique na caixa de seleção ‘Selecionar tudo’ no cabeçalho da tabela [CatalogExt] para selecionar todas as funções."
+  },
+  "step35": {
+    "message": "[Aviso] A caixa de seleção 'Selecionar tudo' (businesscatalogTable) não foi encontrada."
+  },
+  "step36": {
+    "message": "[CatalogExt] Clique no botão ‘Publicar’."
+  },
+  "step37": {
+    "message": "[CatalogExt] Clique no botão ‘Publicar/Confirmar’ na caixa de diálogo de confirmação de publicação."
+  },
+  "step38": {
+    "message": "[CatalogExt] Clique no botão ‘Atualizar’."
+  },
+  "step39": {
+    "message": "[CatalogExt] O processamento final da publicação foi concluído com sucesso."
+  },
+  "step40": {
+    "message": "[Aviso] Não foi possível encontrar o botão 'Publicar'."
+  },
+  "step41": {
+    "message": "[Função] Iniciar o processamento da função comercial: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Função] Detetámos que já entrou manualmente no ecrã de edição detalhada de uma função existente."
+  },
+  "step43": {
+    "message": "[Função] Ignore o novo processo de criação e vá diretamente para a etapa de adição do catálogo."
+  },
+  "step44": {
+    "message": "[Função] Vá para o ecrã ‘Manter Funções Empresariais’..."
+  },
+  "step45": {
+    "message": "[Função] Navegue até ao botão ‘Novo’ para criar uma nova função..."
+  },
+  "step46": {
+    "message": "Não consigo encontrar o botão 'Novo'."
+  },
+  "step47": {
+    "message": "[Função] Clique no botão ‘Novo’..."
+  },
+  "step48": {
+    "message": "[Função] Introdução do ID da função empresarial: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Função] Inserir detalhes da função empresarial: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] Detetar funções duplicadas (desativar IDs reservados ou criação). Cancele a caixa de diálogo e termine a automatização logo após a pesquisa no ecrã principal."
+  },
+  "step51": {
+    "message": "Clique no botão Cancelar da caixa de diálogo de criação de [Função]."
+  },
+  "step52": {
+    "message": "[Role] Tentativa de pesquisar o ID da função ($arg1$) na barra de filtro do ecrã principal...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Função] Clique no botão Executar pesquisa."
+  },
+  "step54": {
+    "message": "Clique no botão ‘Criar’ da caixa de diálogo [Função]..."
+  },
+  "step55": {
+    "message": "[Função] Aguarda carregar o ecrã de visualização detalhada..."
+  },
+  "step56": {
+    "message": "[Função] Como a função já foi guardada, clique no botão ‘Editar’ para entrar no modo de edição."
+  },
+  "step57": {
+    "message": "[Função] Lista de IDs de catálogo analisados: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Função] Clique no botão Adicionar Catálogo."
+  },
+  "step59": {
+    "message": "[Função] Defina o interruptor da tabela de adição de catálogo para ‘Desligado’."
+  },
+  "step60": {
+    "message": "[Função] Introduza a pesquisa por ($arg1$) na caixa de pesquisa do catálogo...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Função] Selecione a linha do catálogo comercial correspondente ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Função] Clique no botão Aplicar Catálogo ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Função] Caixa de diálogo de dependência de catálogo detectada. As dependências são aplicadas imediatamente, a menos que sejam marcadas."
+  },
+  "step64": {
+    "message": "[Função] Clique no botão Aplicar Dependência."
+  },
+  "step65": {
+    "message": "[Aviso] Não foi encontrado nenhum catálogo comercial correspondente ($arg1$) na tabela.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Função] Fechar a caixa de diálogo do catálogo (clique no botão Cancelar/Fechar)."
+  },
+  "step67": {
+    "message": "[Aviso] Falha ao navegar no controlo select.WriteAccess para definições sem restrições."
+  },
+  "step68": {
+    "message": "[Função] A etapa de configuração automática da função comercial foi concluída!"
+  },
+  "step69": {
+    "message": "Erro: a estrutura SAP UI5 não está carregada na janela principal. Por favor, experimente no ecrã do Fiori."
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Manage SAP S/4HANA Cloud tenants, Fiori shortcuts and automation"
+  },
+  "cookies": {
+    "message": "Clear SAP cookies"
+  },
+  "settings": {
+    "message": "Settings and backup"
+  },
+  "apps": {
+    "message": "Shortcuts"
+  },
+  "tenants": {
+    "message": "Tenants"
+  },
+  "automation": {
+    "message": "Automation"
+  },
+  "target": {
+    "message": "Target tenant"
+  },
+  "current": {
+    "message": "Current Fiori tab"
+  },
+  "searchApps": {
+    "message": "Search Fiori apps"
+  },
+  "query": {
+    "message": "App name or keyword"
+  },
+  "search": {
+    "message": "Search"
+  },
+  "shortcuts": {
+    "message": "Fiori shortcuts"
+  },
+  "manage": {
+    "message": "Manage"
+  },
+  "register": {
+    "message": "Add tenant"
+  },
+  "syncHint": {
+    "message": "Saved in Chrome sync storage"
+  },
+  "sync": {
+    "message": "Sync"
+  },
+  "number": {
+    "message": "Tenant ID"
+  },
+  "numberHint": {
+    "message": "my400000 or 400000"
+  },
+  "alias": {
+    "message": "Alias / System name"
+  },
+  "environment": {
+    "message": "Environment"
+  },
+  "dev": {
+    "message": "DEV (Development)"
+  },
+  "cust": {
+    "message": "CUST (Customizing)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (Production)"
+  },
+  "addTenant": {
+    "message": "Save"
+  },
+  "tenantList": {
+    "message": "Saved tenants"
+  },
+  "macro": {
+    "message": "Fiori automation"
+  },
+  "macroHint": {
+    "message": "Run a role or catalog extension workflow in the current Fiori tab."
+  },
+  "mode": {
+    "message": "Workflow"
+  },
+  "role": {
+    "message": "Maintain Business Roles"
+  },
+  "catalog": {
+    "message": "Custom Catalog Extensions"
+  },
+  "deployed": {
+    "message": "Deployed app name"
+  },
+  "deployName": {
+    "message": "app.name in ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Catalog IDs, separated by commas"
+  },
+  "publishHint": {
+    "message": "Separate IDs with commas. The app name becomes YY1_<NAME>_UI5R and the extension is published automatically."
+  },
+  "iam": {
+    "message": "IAM app"
+  },
+  "desc": {
+    "message": "Description"
+  },
+  "service": {
+    "message": "OData service URL"
+  },
+  "businessCatalog": {
+    "message": "Custom business catalog"
+  },
+  "roleInfo": {
+    "message": "Business role"
+  },
+  "fill": {
+    "message": "Fill sample values"
+  },
+  "catalogId": {
+    "message": "Business catalog ID (optional)"
+  },
+  "write": {
+    "message": "Unrestricted write access"
+  },
+  "run": {
+    "message": "Run in current Fiori tab"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER settings"
+  },
+  "optionsDesc": {
+    "message": "Manage tenants and app shortcuts"
+  },
+  "backup": {
+    "message": "Backup and restore"
+  },
+  "backupHint": {
+    "message": "Share apps or tenants separately, or back up both. Import updates matching tenant IDs and app hashes."
+  },
+  "exportAll": {
+    "message": "Export all"
+  },
+  "exportApps": {
+    "message": "Export apps"
+  },
+  "exportTenants": {
+    "message": "Export tenants"
+  },
+  "import": {
+    "message": "Import JSON"
+  },
+  "saved": {
+    "message": "Saved tenants"
+  },
+  "clear": {
+    "message": "Delete all"
+  },
+  "env": {
+    "message": "Environment"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Tenant ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Actions"
+  },
+  "manageApps": {
+    "message": "Fiori shortcuts"
+  },
+  "reset": {
+    "message": "Restore defaults"
+  },
+  "appHint": {
+    "message": "Enter a Fiori intent hash or full URL."
+  },
+  "appName": {
+    "message": "App name"
+  },
+  "hash": {
+    "message": "Intent hash"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "remove": {
+    "message": "Delete"
+  },
+  "jump": {
+    "message": "Open"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copied": {
+    "message": "URL copied."
+  },
+  "empty": {
+    "message": "Add a tenant using its six-digit ID."
+  },
+  "invalid": {
+    "message": "Enter a six-digit ID, e.g. my400000."
+  },
+  "removeConfirm": {
+    "message": "Delete $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Saved tenant $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Deleted."
+  },
+  "testData": {
+    "message": "Automation test"
+  },
+  "filled": {
+    "message": "Sample values inserted."
+  },
+  "noTab": {
+    "message": "No active tab found."
+  },
+  "launchFirst": {
+    "message": "Open a Fiori tab first."
+  },
+  "selectTenant": {
+    "message": "Open a Fiori tab or choose a saved tenant."
+  },
+  "started": {
+    "message": "Fiori automation started."
+  },
+  "enterSearch": {
+    "message": "Enter a search term."
+  },
+  "all": {
+    "message": "All"
+  },
+  "clearCookies": {
+    "message": "Clear SAP cookies? You may need to sign in again."
+  },
+  "noCookies": {
+    "message": "No SAP cookies found."
+  },
+  "deletedCookies": {
+    "message": "Deleted $arg1$ cookies. Refresh the page.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Enter an app name."
+  },
+  "hashRequired": {
+    "message": "Enter a Fiori URL or intent hash."
+  },
+  "resetConfirm": {
+    "message": "Restore the default shortcuts?"
+  },
+  "clearConfirm": {
+    "message": "Delete all saved tenants?"
+  },
+  "imported": {
+    "message": "Import complete."
+  },
+  "invalidFile": {
+    "message": "Check the backup file format."
+  },
+  "storageError": {
+    "message": "Could not save. Check Chrome sync storage."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "system": {
+    "message": "Browser language"
+  },
+  "light": {
+    "message": "Light theme"
+  },
+  "dark": {
+    "message": "Dark theme"
+  },
+  "theme": {
+    "message": "System theme"
+  },
+  "home": {
+    "message": "Open Fiori home"
+  },
+  "contextSearch": {
+    "message": "Search Fiori for selection"
+  },
+  "contextTenant": {
+    "message": "Open selected tenant ID"
+  },
+  "pin": {
+    "message": "Add to favorites"
+  },
+  "unpin": {
+    "message": "Remove from favorites"
+  },
+  "filter": {
+    "message": "Filter shortcuts"
+  },
+  "noResults": {
+    "message": "No matching shortcuts."
+  },
+  "capture": {
+    "message": "Save current app"
+  },
+  "savedApp": {
+    "message": "Shortcut saved."
+  },
+  "duplicate": {
+    "message": "Shortcut already exists."
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "confirmImport": {
+    "message": "Merge $arg1$ tenants and $arg2$ apps?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Custom CDS Views"
+  },
+  "app4": {
+    "message": "ABAP Runtime Errors"
+  },
+  "app5": {
+    "message": "View Browser"
+  },
+  "app6": {
+    "message": "Manage Workforce"
+  },
+  "app7": {
+    "message": "Export Software Collection"
+  },
+  "app8": {
+    "message": "Import Collection"
+  },
+  "app9": {
+    "message": "Communication Arrangements"
+  },
+  "app10": {
+    "message": "Communication Systems"
+  },
+  "app11": {
+    "message": "Maintain Communication Users"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Copy API URL"
+  },
+  "step1": {
+    "message": "[Tab] Attempt to switch to tab '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Successfully switched tab '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Warning while attempting to switch tab: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Tab switching '$arg1$' ultimately failed.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Role] Start setting ‘$arg1$’ items as unlimited.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Role] (Try $arg1$/$arg2$) Text matching found 'unlimited' items (Key: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Role] [Warning] (Attempt $arg1$/$arg2$) No item with text 'unlimited' found, so falls back to the first item (Index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Role] [Warning] (Attempt $arg1$/$arg2$) No selectable items found in select box '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Role] We confirmed that the '$arg1$' item was reflected as 'Unlimited'. (try $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Role] [Warning] The value '$arg1$' is not yet reflected as 'Unlimited'. Retry...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [Warning] Failed to set item '$arg1$' to 'Unlimited'. (Give up after up to $arg2$ attempts)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Custom catalog extension completed."
+  },
+  "step13": {
+    "message": "Review the catalog extension in Fiori."
+  },
+  "step14": {
+    "message": "Business role setup completed. Review and save the role."
+  },
+  "step15": {
+    "message": "Review the business role and save it."
+  },
+  "step16": {
+    "message": "An error occurred: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Enter the deployed app name (app.name)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Start processing custom catalog extension: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Go to the [CatalogExt] screen..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Waiting for screen to load..."
+  },
+  "step21": {
+    "message": "Move failed: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Screen load times out or fails"
+  },
+  "step23": {
+    "message": "[CatalogExt] Entry to catalog expansion details screen completed."
+  },
+  "step24": {
+    "message": "I can't find the 'Add' button."
+  },
+  "step25": {
+    "message": "[CatalogExt] Click the ‘Add’ button..."
+  },
+  "step26": {
+    "message": "[CatalogExt] In the role search box, enter: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "I couldn't find the search box in the role selection dialog."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Warning] Search results table not found."
+  },
+  "step29": {
+    "message": "[CatalogExt] Select the role '$arg1$' row.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Role '$arg1$' is already selected.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Warning] Role '$arg1$' not found in search results.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Click the ‘OK’ button in the [CatalogExt] dialog box to add it."
+  },
+  "step33": {
+    "message": "The dialog 'Confirm' button cannot be found."
+  },
+  "step34": {
+    "message": "Click the ‘Select All’ checkbox in the [CatalogExt] table header to select all roles."
+  },
+  "step35": {
+    "message": "[Warning] The 'Select All' checkbox (businesscatalogTable) was not found."
+  },
+  "step36": {
+    "message": "[CatalogExt] Click the ‘Publish’ button."
+  },
+  "step37": {
+    "message": "[CatalogExt] Click the ‘Publish/Confirm’ button in the posting confirmation dialog."
+  },
+  "step38": {
+    "message": "[CatalogExt] Click the ‘Refresh’ button."
+  },
+  "step39": {
+    "message": "[CatalogExt] Final publication processing completed successfully."
+  },
+  "step40": {
+    "message": "[Warning] Couldn't find the 'Publish' button."
+  },
+  "step41": {
+    "message": "[Role] Start processing business role: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Role] We have detected that you have already manually entered the detailed editing screen of an existing role."
+  },
+  "step43": {
+    "message": "[Role] Skip the new creation process and go straight to the catalog addition step."
+  },
+  "step44": {
+    "message": "[Role] Go to the ‘Maintain Business Roles’ screen..."
+  },
+  "step45": {
+    "message": "[Role] Navigate to the ‘New’ button to create a new role..."
+  },
+  "step46": {
+    "message": "I can't find the 'New' button."
+  },
+  "step47": {
+    "message": "[Role] Click the ‘New’ button..."
+  },
+  "step48": {
+    "message": "[Role] Entering business role ID: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Role] Entering business role details: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] Detect duplicate roles (disable reserved IDs or creation). Cancel the dialog and end automation early after searching on the main screen."
+  },
+  "step51": {
+    "message": "Click the Cancel button in the [Role] creation dialog."
+  },
+  "step52": {
+    "message": "[Role] Attempt to search for role ID ($arg1$) in the main screen filter bar...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Role] Click the Run Search button."
+  },
+  "step54": {
+    "message": "Click the ‘Create’ button in the [Role] dialog..."
+  },
+  "step55": {
+    "message": "[Role] Waiting to load the detailed view screen..."
+  },
+  "step56": {
+    "message": "[Role] Since the role has already been saved, click the ‘Edit’ button to enter edit mode."
+  },
+  "step57": {
+    "message": "[Role] List of parsed catalog IDs: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Role] Click the Add Catalog button."
+  },
+  "step59": {
+    "message": "[Role] Set the catalog addition table switch to ‘Off’."
+  },
+  "step60": {
+    "message": "[Role] Enter search for ($arg1$) in the catalog search box...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Role] Select the matching business catalog row ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Role] Click the Apply Catalog button ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Role] Catalog dependency dialog detected. Dependencies are applied immediately unless checked."
+  },
+  "step64": {
+    "message": "[Role] Click the Apply Dependency button."
+  },
+  "step65": {
+    "message": "[Warning] No matching business catalog ($arg1$) was found in the table.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Role] Close the catalog dialog (click the Cancel/Close button)."
+  },
+  "step67": {
+    "message": "[Warning] Failed to navigate select.WriteAccess control for unrestricted settings."
+  },
+  "step68": {
+    "message": "[Role] The business role auto-configuration step is complete!"
+  },
+  "step69": {
+    "message": "SAP UI5 is not loaded. Open a Fiori app and try again."
+  }
+}

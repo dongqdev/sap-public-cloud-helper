@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "נהל את דיירי הענן של SAP S/4HANA, קיצורי דרך של Fiori ואוטומציה"
+  },
+  "cookies": {
+    "message": "נקה קובצי Cookie של SAP"
+  },
+  "settings": {
+    "message": "הגדרות וגיבוי"
+  },
+  "apps": {
+    "message": "קיצורי דרך"
+  },
+  "tenants": {
+    "message": "דיירים"
+  },
+  "automation": {
+    "message": "אוטומציה"
+  },
+  "target": {
+    "message": "שוכר יעד"
+  },
+  "current": {
+    "message": "הכרטיסייה הנוכחית של פיורי"
+  },
+  "searchApps": {
+    "message": "חפש באפליקציות Fiori"
+  },
+  "query": {
+    "message": "שם אפליקציה או מילת מפתח"
+  },
+  "search": {
+    "message": "חפש"
+  },
+  "shortcuts": {
+    "message": "קיצורי דרך של פיורי"
+  },
+  "manage": {
+    "message": "נהל"
+  },
+  "register": {
+    "message": "הוסף דייר"
+  },
+  "syncHint": {
+    "message": "נשמר באחסון הסנכרון של Chrome"
+  },
+  "sync": {
+    "message": "סנכרון"
+  },
+  "number": {
+    "message": "זיהוי דייר"
+  },
+  "numberHint": {
+    "message": "my400000 או 400000"
+  },
+  "alias": {
+    "message": "כינוי / שם מערכת"
+  },
+  "environment": {
+    "message": "סביבה"
+  },
+  "dev": {
+    "message": "DEV (פיתוח)"
+  },
+  "cust": {
+    "message": "CUST (התאמה אישית)"
+  },
+  "test": {
+    "message": "בדיקה (QA)"
+  },
+  "prod": {
+    "message": "PROD (הפקה)"
+  },
+  "addTenant": {
+    "message": "שמור"
+  },
+  "tenantList": {
+    "message": "הצילו דיירים"
+  },
+  "macro": {
+    "message": "אוטומציה של פיורי"
+  },
+  "macroHint": {
+    "message": "הפעל זרימת עבודה של הרחבת תפקיד או קטלוג בלשונית Fiori הנוכחית."
+  },
+  "mode": {
+    "message": "זרימת עבודה"
+  },
+  "role": {
+    "message": "לשמור על תפקידים עסקיים"
+  },
+  "catalog": {
+    "message": "הרחבות קטלוג מותאמות אישית"
+  },
+  "deployed": {
+    "message": "שם האפליקציה שנפרסה"
+  },
+  "deployName": {
+    "message": "app.name ב-ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "מזהי קטלוג, מופרדים בפסיקים"
+  },
+  "publishHint": {
+    "message": "הפרד מזהים עם פסיקים. שם האפליקציה הופך ל-YY1_<NAME>_UI5R והתוסף מתפרסם באופן אוטומטי."
+  },
+  "iam": {
+    "message": "אפליקציית IAM"
+  },
+  "desc": {
+    "message": "תיאור"
+  },
+  "service": {
+    "message": "כתובת URL של שירות OData"
+  },
+  "businessCatalog": {
+    "message": "קטלוג עסקים בהתאמה אישית"
+  },
+  "roleInfo": {
+    "message": "תפקיד עסקי"
+  },
+  "fill": {
+    "message": "מלא ערכים לדוגמה"
+  },
+  "catalogId": {
+    "message": "מזהה קטלוג עסקים (אופציונלי)"
+  },
+  "write": {
+    "message": "גישת כתיבה בלתי מוגבלת"
+  },
+  "run": {
+    "message": "הפעל בכרטיסייה Fiori הנוכחית"
+  },
+  "optionsTitle": {
+    "message": "הגדרות SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "ניהול דיירים וקיצורי דרך לאפליקציות"
+  },
+  "backup": {
+    "message": "גיבוי ושחזור"
+  },
+  "backupHint": {
+    "message": "שתף אפליקציות או דיירים בנפרד, או גבה את שניהם. ייבא עדכונים התואמים מזהי דיירים ו-hash של אפליקציות."
+  },
+  "exportAll": {
+    "message": "ייצא הכל"
+  },
+  "exportApps": {
+    "message": "ייצוא אפליקציות"
+  },
+  "exportTenants": {
+    "message": "ייצוא שוכרים"
+  },
+  "import": {
+    "message": "ייבוא JSON"
+  },
+  "saved": {
+    "message": "הצילו דיירים"
+  },
+  "clear": {
+    "message": "מחק הכל"
+  },
+  "env": {
+    "message": "סביבה"
+  },
+  "aliasShort": {
+    "message": "כינוי"
+  },
+  "tenantId": {
+    "message": "זיהוי דייר"
+  },
+  "url": {
+    "message": "כתובת אתר"
+  },
+  "api": {
+    "message": "כתובת ה-API"
+  },
+  "actions": {
+    "message": "פעולות"
+  },
+  "manageApps": {
+    "message": "קיצורי דרך של פיורי"
+  },
+  "reset": {
+    "message": "שחזר ברירת מחדל"
+  },
+  "appHint": {
+    "message": "הזן Hash של Fiori או כתובת URL מלאה."
+  },
+  "appName": {
+    "message": "שם האפליקציה"
+  },
+  "hash": {
+    "message": "Hash של כוונות"
+  },
+  "add": {
+    "message": "הוסף"
+  },
+  "remove": {
+    "message": "מחק"
+  },
+  "jump": {
+    "message": "פתוח"
+  },
+  "copy": {
+    "message": "העתק"
+  },
+  "copied": {
+    "message": "כתובת האתר הועתקה."
+  },
+  "empty": {
+    "message": "הוסף דייר באמצעות מזהה בן שש הספרות שלו."
+  },
+  "invalid": {
+    "message": "הזן מזהה בן שש ספרות, למשל. שלי400000."
+  },
+  "removeConfirm": {
+    "message": "למחוק את $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "שוכר הציל $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "נמחק."
+  },
+  "testData": {
+    "message": "מבחן אוטומציה"
+  },
+  "filled": {
+    "message": "נוספו ערכים לדוגמה."
+  },
+  "noTab": {
+    "message": "לא נמצאה כרטיסייה פעילה."
+  },
+  "launchFirst": {
+    "message": "פתח תחילה כרטיסייה של פיורי."
+  },
+  "selectTenant": {
+    "message": "פתח לשונית Fiori או בחר דייר שמור."
+  },
+  "started": {
+    "message": "אוטומציה של פיורי התחילה."
+  },
+  "enterSearch": {
+    "message": "הזן מונח חיפוש."
+  },
+  "all": {
+    "message": "הכל"
+  },
+  "clearCookies": {
+    "message": "לנקות קובצי Cookie של SAP? ייתכן שתצטרך להיכנס שוב."
+  },
+  "noCookies": {
+    "message": "לא נמצאו קובצי Cookie של SAP."
+  },
+  "deletedCookies": {
+    "message": "נמחקו $arg1$ עוגיות. רענן את הדף.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "הזן שם אפליקציה."
+  },
+  "hashRequired": {
+    "message": "הזן כתובת אתר של Fiori או hash של כוונות."
+  },
+  "resetConfirm": {
+    "message": "לשחזר את קיצורי ברירת המחדל?"
+  },
+  "clearConfirm": {
+    "message": "למחוק את כל הדיירים שנשמרו?"
+  },
+  "imported": {
+    "message": "הייבוא ​​הושלם."
+  },
+  "invalidFile": {
+    "message": "בדוק את פורמט קובץ הגיבוי."
+  },
+  "storageError": {
+    "message": "לא ניתן היה לשמור. בדוק את אחסון הסנכרון של Chrome."
+  },
+  "language": {
+    "message": "שפה"
+  },
+  "system": {
+    "message": "שפת הדפדפן"
+  },
+  "light": {
+    "message": "נושא קליל"
+  },
+  "dark": {
+    "message": "נושא אפל"
+  },
+  "theme": {
+    "message": "נושא המערכת"
+  },
+  "home": {
+    "message": "פתח את בית פיורי"
+  },
+  "contextSearch": {
+    "message": "חפש פיורי לבחירה"
+  },
+  "contextTenant": {
+    "message": "פתח את מזהה הדייר שנבחר"
+  },
+  "pin": {
+    "message": "הוסף למועדפים"
+  },
+  "unpin": {
+    "message": "הסר מהמועדפים"
+  },
+  "filter": {
+    "message": "קיצורי דרך לסנן"
+  },
+  "noResults": {
+    "message": "אין קיצורי דרך תואמים."
+  },
+  "capture": {
+    "message": "שמור את האפליקציה הנוכחית"
+  },
+  "savedApp": {
+    "message": "קיצור הדרך נשמר."
+  },
+  "duplicate": {
+    "message": "קיצור דרך כבר קיים."
+  },
+  "edit": {
+    "message": "ערוך"
+  },
+  "save": {
+    "message": "שמור"
+  },
+  "cancel": {
+    "message": "בטל"
+  },
+  "close": {
+    "message": "סגור"
+  },
+  "confirmImport": {
+    "message": "למזג $arg1$ דיירים ו-$arg2$ אפליקציות?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "תצוגות CDS מותאמות אישית"
+  },
+  "app4": {
+    "message": "שגיאות זמן ריצה של ABAP"
+  },
+  "app5": {
+    "message": "צפה בדפדפן"
+  },
+  "app6": {
+    "message": "ניהול כוח אדם"
+  },
+  "app7": {
+    "message": "ייצוא אוסף תוכנות"
+  },
+  "app8": {
+    "message": "ייבוא אוסף"
+  },
+  "app9": {
+    "message": "הסדרי תקשורת"
+  },
+  "app10": {
+    "message": "מערכות תקשורת"
+  },
+  "app11": {
+    "message": "לשמור על משתמשי תקשורת"
+  },
+  "tab": {
+    "message": "כרטיסייה"
+  },
+  "copyApi": {
+    "message": "העתק כתובת URL של ממשק API"
+  },
+  "step1": {
+    "message": "[Tab] נסה לעבור לכרטיסייה '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] הכרטיסייה '$arg1$' עברה בהצלחה.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] אזהרה בעת ניסיון להחליף כרטיסייה: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "החלפת כרטיסיות '$arg1$' נכשלה בסופו של דבר.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[תפקיד] התחל להגדיר פריטי '$arg1$' כבלתי מוגבלים.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[תפקיד] (נסה $arg1$/$arg2$) התאמת טקסט נמצאה פריטים 'בלתי מוגבלים' (מפתח: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[תפקיד] [אזהרה] (ניסיון $arg1$/$arg2$) לא נמצא פריט עם הטקסט 'ללא הגבלה', אז נופל חזרה לפריט הראשון (אינדקס 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[תפקיד] [אזהרה] (ניסיון $arg1$/$arg2$) לא נמצאו פריטים ניתנים לבחירה בתיבת הבחירה '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[תפקיד] אישרנו שהפריט '$arg1$' בא לידי ביטוי כ'בלתי מוגבל'. (נסה $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[תפקיד] [אזהרה] הערך '$arg1$' עדיין לא משתקף כ'בלתי מוגבל'. נסה שוב...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[תפקיד] [אזהרה] נכשל הגדרת הפריט '$arg1$' ל'בלתי מוגבל'. (לוותר לאחר עד $arg2$ ניסיונות)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "עבודת האוטומציה של הרחבת הקטלוג המותאמת אישית שלך בוצעה בהצלחה!"
+  },
+  "step13": {
+    "message": "הגדרת תוסף קטלוג מותאם אישית! לחץ על הלחצן [שמור] בתחתית המסך."
+  },
+  "step14": {
+    "message": "האוטומציה, למעט שמירה ידנית של התפקיד העסקי, בוצעה בהצלחה!"
+  },
+  "step15": {
+    "message": "הגדרת תפקיד עסקי הושלמה! לחץ על הלחצן [שמור] בתחתית המסך."
+  },
+  "step16": {
+    "message": "אירעה שגיאה: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "אין קלט עבור app.name (ID App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] התחל לעבד תוסף קטלוג מותאם אישית: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "עבור למסך [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] ממתין לטעינת המסך..."
+  },
+  "step21": {
+    "message": "ההעברה נכשלה: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "פסק זמן טעינת המסך או נכשל"
+  },
+  "step23": {
+    "message": "[CatalogExt] הכניסה למסך פרטי הרחבת הקטלוג הושלמה."
+  },
+  "step24": {
+    "message": "אני לא מוצא את כפתור 'הוסף'."
+  },
+  "step25": {
+    "message": "[CatalogExt] לחץ על כפתור 'הוסף'..."
+  },
+  "step26": {
+    "message": "[CatalogExt] בתיבת חיפוש התפקידים, הזן: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "לא הצלחתי למצוא את תיבת החיפוש בתיבת הדו-שיח לבחירת תפקידים."
+  },
+  "step28": {
+    "message": "[CatalogExt] [אזהרה] טבלת תוצאות החיפוש לא נמצאה."
+  },
+  "step29": {
+    "message": "[CatalogExt] בחר את שורת התפקיד '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] התפקיד '$arg1$' כבר נבחר.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [אזהרה] התפקיד '$arg1$' לא נמצא בתוצאות החיפוש.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "לחץ על הלחצן 'אישור' בתיבת הדו-שיח [CatalogExt] כדי להוסיף אותו."
+  },
+  "step33": {
+    "message": "לא ניתן למצוא את כפתור הדו-שיח 'אשר'."
+  },
+  "step34": {
+    "message": "לחץ על תיבת הסימון 'בחר הכל' בכותרת הטבלה [CatalogExt] כדי לבחור את כל התפקידים."
+  },
+  "step35": {
+    "message": "[אזהרה] תיבת הסימון 'בחר הכל' (BusinesscatalogTable) לא נמצאה."
+  },
+  "step36": {
+    "message": "[CatalogExt] לחץ על הלחצן 'פרסם'."
+  },
+  "step37": {
+    "message": "[CatalogExt] לחץ על הלחצן 'פרסם/אשר' בתיבת הדו-שיח לאישור הפרסום."
+  },
+  "step38": {
+    "message": "[CatalogExt] לחץ על הלחצן 'רענן'."
+  },
+  "step39": {
+    "message": "[CatalogExt] עיבוד הפרסום הסופי הושלם בהצלחה."
+  },
+  "step40": {
+    "message": "[אזהרה] לא ניתן היה למצוא את הלחצן 'פרסם'."
+  },
+  "step41": {
+    "message": "[תפקיד] התחל לעבד תפקיד עסקי: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[תפקיד] זיהינו שכבר נכנסת ידנית למסך העריכה המפורט של תפקיד קיים."
+  },
+  "step43": {
+    "message": "[תפקיד] דלג על תהליך היצירה החדש ועבור ישר לשלב הוספת הקטלוג."
+  },
+  "step44": {
+    "message": "[תפקיד] עבור למסך 'שמור על תפקידים עסקיים'..."
+  },
+  "step45": {
+    "message": "[תפקיד] נווט אל הלחצן 'חדש' כדי ליצור תפקיד חדש..."
+  },
+  "step46": {
+    "message": "אני לא מוצא את הכפתור 'חדש'."
+  },
+  "step47": {
+    "message": "[תפקיד] לחץ על הלחצן 'חדש'..."
+  },
+  "step48": {
+    "message": "[תפקיד] הזנת מזהה תפקיד עסקי: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[תפקיד] הזנת פרטי תפקיד עסקי: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[תפקיד] זיהוי תפקידים כפולים (השבת מזהים שמורים או יצירה). בטל את תיבת הדו-שיח וסיים את האוטומציה מוקדם לאחר חיפוש במסך הראשי."
+  },
+  "step51": {
+    "message": "לחץ על הלחצן ביטול בתיבת הדו-שיח ליצירת [תפקיד]."
+  },
+  "step52": {
+    "message": "[תפקיד] נסה לחפש את מזהה התפקיד ($arg1$) בסרגל הסינון הראשי של המסך...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[תפקיד] לחץ על כפתור הפעל חיפוש."
+  },
+  "step54": {
+    "message": "לחץ על הלחצן 'צור' בתיבת הדו-שיח [תפקיד]..."
+  },
+  "step55": {
+    "message": "[תפקיד] ממתין לטעינת מסך התצוגה המפורטת..."
+  },
+  "step56": {
+    "message": "[תפקיד] מכיוון שהתפקיד כבר נשמר, לחץ על הלחצן 'ערוך' כדי להיכנס למצב עריכה."
+  },
+  "step57": {
+    "message": "[תפקיד] רשימת מזהי קטלוגים מנותחים: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[תפקיד] לחץ על הלחצן הוסף קטלוג."
+  },
+  "step59": {
+    "message": "[תפקיד] הגדר את מתג טבלת הוספות הקטלוג ל'כבוי'."
+  },
+  "step60": {
+    "message": "[תפקיד] הזן חיפוש עבור ($arg1$) בתיבת החיפוש של הקטלוג...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[תפקיד] בחר את שורת הקטלוג העסקי התואם ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[תפקיד] לחץ על הלחצן החל קטלוג ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[תפקיד] זוהתה דו-שיח תלות בקטלוג. התלות מוחלת באופן מיידי אלא אם כן מסומנת."
+  },
+  "step64": {
+    "message": "[תפקיד] לחץ על הלחצן החל תלות."
+  },
+  "step65": {
+    "message": "[אזהרה] לא נמצא קטלוג עסקים תואם ($arg1$) בטבלה.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[תפקיד] סגור את תיבת הדו-שיח של הקטלוג (לחץ על הלחצן ביטול/סגור)."
+  },
+  "step67": {
+    "message": "[אזהרה] נכשל בניווט select.WriteAccess בקרת גישה להגדרות בלתי מוגבלות."
+  },
+  "step68": {
+    "message": "[תפקיד] שלב ההגדרה האוטומטית של התפקיד העסקי הושלם!"
+  },
+  "step69": {
+    "message": "שגיאה: מסגרת SAP UI5 אינה נטענת בחלון הראשי. אנא נסה זאת במסך פיורי."
+  }
+}

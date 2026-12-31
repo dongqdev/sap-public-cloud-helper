@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "管理 SAP S/4HANA Cloud 租户、Fiori 快捷方式和自动化"
+  },
+  "cookies": {
+    "message": "清除 SAP Cookie"
+  },
+  "settings": {
+    "message": "设置与备份"
+  },
+  "apps": {
+    "message": "快捷方式"
+  },
+  "tenants": {
+    "message": "租户"
+  },
+  "automation": {
+    "message": "自动化"
+  },
+  "target": {
+    "message": "目标租户"
+  },
+  "current": {
+    "message": "当前 Fiori 标签页"
+  },
+  "searchApps": {
+    "message": "搜索 Fiori 应用"
+  },
+  "query": {
+    "message": "应用名称或关键词"
+  },
+  "search": {
+    "message": "搜索"
+  },
+  "shortcuts": {
+    "message": "Fiori 快捷方式"
+  },
+  "manage": {
+    "message": "管理"
+  },
+  "register": {
+    "message": "添加租户"
+  },
+  "syncHint": {
+    "message": "保存在 Chrome 同步存储中"
+  },
+  "sync": {
+    "message": "同步"
+  },
+  "number": {
+    "message": "租户 ID"
+  },
+  "numberHint": {
+    "message": "my400000 或 400000"
+  },
+  "alias": {
+    "message": "别名 / 系统名称"
+  },
+  "environment": {
+    "message": "环境"
+  },
+  "dev": {
+    "message": "DEV（开发）"
+  },
+  "cust": {
+    "message": "CUST（定制）"
+  },
+  "test": {
+    "message": "TEST（测试）"
+  },
+  "prod": {
+    "message": "PROD（生产）"
+  },
+  "addTenant": {
+    "message": "保存"
+  },
+  "tenantList": {
+    "message": "已保存的租户"
+  },
+  "macro": {
+    "message": "Fiori 自动化"
+  },
+  "macroHint": {
+    "message": "在当前 Fiori 标签页中执行角色维护或目录扩展。"
+  },
+  "mode": {
+    "message": "选择流程"
+  },
+  "role": {
+    "message": "维护业务角色"
+  },
+  "catalog": {
+    "message": "自定义目录扩展"
+  },
+  "deployed": {
+    "message": "已部署的应用名称"
+  },
+  "deployName": {
+    "message": "ui5-deploy.yaml 中的 app.name"
+  },
+  "roleIds": {
+    "message": "目录 ID（用逗号分隔）"
+  },
+  "publishHint": {
+    "message": "用逗号分隔 ID。应用名称将转换为 YY1_<NAME>_UI5R，扩展会自动发布。"
+  },
+  "iam": {
+    "message": "IAM 应用"
+  },
+  "desc": {
+    "message": "描述"
+  },
+  "service": {
+    "message": "OData 服务 URL"
+  },
+  "businessCatalog": {
+    "message": "自定义业务目录"
+  },
+  "roleInfo": {
+    "message": "业务角色"
+  },
+  "fill": {
+    "message": "填入示例"
+  },
+  "catalogId": {
+    "message": "业务目录 ID（可选）"
+  },
+  "write": {
+    "message": "设置无限制写入权限"
+  },
+  "run": {
+    "message": "在当前 Fiori 标签页中运行"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER 设置"
+  },
+  "optionsDesc": {
+    "message": "管理租户和应用快捷方式"
+  },
+  "backup": {
+    "message": "备份与恢复"
+  },
+  "backupHint": {
+    "message": "可单独分享应用或租户，也可一起备份。导入时会更新相同租户 ID 或应用哈希的条目。"
+  },
+  "exportAll": {
+    "message": "全部导出"
+  },
+  "exportApps": {
+    "message": "导出应用"
+  },
+  "exportTenants": {
+    "message": "导出租户"
+  },
+  "import": {
+    "message": "导入 JSON"
+  },
+  "saved": {
+    "message": "已保存的租户"
+  },
+  "clear": {
+    "message": "全部删除"
+  },
+  "env": {
+    "message": "环境"
+  },
+  "aliasShort": {
+    "message": "别名"
+  },
+  "tenantId": {
+    "message": "租户 ID"
+  },
+  "url": {
+    "message": "网址"
+  },
+  "api": {
+    "message": "API 网址"
+  },
+  "actions": {
+    "message": "操作"
+  },
+  "manageApps": {
+    "message": "Fiori 快捷方式"
+  },
+  "reset": {
+    "message": "恢复默认"
+  },
+  "appHint": {
+    "message": "输入 Fiori 哈希或完整网址。"
+  },
+  "appName": {
+    "message": "应用名称"
+  },
+  "hash": {
+    "message": "意图哈希"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "remove": {
+    "message": "删除"
+  },
+  "jump": {
+    "message": "打开"
+  },
+  "copy": {
+    "message": "复制"
+  },
+  "copied": {
+    "message": "已复制网址。"
+  },
+  "empty": {
+    "message": "请使用六位 ID 添加租户。"
+  },
+  "invalid": {
+    "message": "请输入六位 ID，例如 my400000。"
+  },
+  "removeConfirm": {
+    "message": "删除 $arg1$ 吗？",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "已保存租户 $arg1$。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "已删除。"
+  },
+  "testData": {
+    "message": "自动化测试"
+  },
+  "filled": {
+    "message": "已填入示例。"
+  },
+  "noTab": {
+    "message": "找不到活动标签页。"
+  },
+  "launchFirst": {
+    "message": "请先打开 Fiori 标签页。"
+  },
+  "selectTenant": {
+    "message": "请打开 Fiori 标签页或选择已保存的租户。"
+  },
+  "started": {
+    "message": "已启动 Fiori 自动化。"
+  },
+  "enterSearch": {
+    "message": "请输入搜索词。"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "clearCookies": {
+    "message": "清除 SAP Cookie 吗？可能需要重新登录。"
+  },
+  "noCookies": {
+    "message": "没有 SAP Cookie。"
+  },
+  "deletedCookies": {
+    "message": "已删除 $arg1$ 个 Cookie。请刷新页面。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "请输入应用名称。"
+  },
+  "hashRequired": {
+    "message": "请输入 Fiori 网址或意图哈希。"
+  },
+  "resetConfirm": {
+    "message": "恢复默认快捷方式吗？"
+  },
+  "clearConfirm": {
+    "message": "删除所有已保存的租户吗？"
+  },
+  "imported": {
+    "message": "导入完成。"
+  },
+  "invalidFile": {
+    "message": "请检查备份文件格式。"
+  },
+  "storageError": {
+    "message": "保存失败，请检查同步存储空间。"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "system": {
+    "message": "浏览器语言"
+  },
+  "light": {
+    "message": "浅色主题"
+  },
+  "dark": {
+    "message": "深色主题"
+  },
+  "theme": {
+    "message": "系统主题"
+  },
+  "home": {
+    "message": "打开 Fiori 首页"
+  },
+  "contextSearch": {
+    "message": "在 Fiori 中搜索所选文本"
+  },
+  "contextTenant": {
+    "message": "打开所选租户 ID"
+  },
+  "pin": {
+    "message": "添加到收藏"
+  },
+  "unpin": {
+    "message": "取消收藏"
+  },
+  "filter": {
+    "message": "筛选快捷方式"
+  },
+  "noResults": {
+    "message": "没有匹配的快捷方式。"
+  },
+  "capture": {
+    "message": "保存当前应用"
+  },
+  "savedApp": {
+    "message": "已保存快捷方式。"
+  },
+  "duplicate": {
+    "message": "快捷方式已存在。"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "confirmImport": {
+    "message": "合并 $arg1$ 个租户和 $arg2$ 个应用吗？",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "自定义 CDS 视图"
+  },
+  "app4": {
+    "message": "ABAP 运行时错误"
+  },
+  "app5": {
+    "message": "视图浏览器"
+  },
+  "app6": {
+    "message": "人员管理"
+  },
+  "app7": {
+    "message": "导出软件集合"
+  },
+  "app8": {
+    "message": "导入集合"
+  },
+  "app9": {
+    "message": "通信安排"
+  },
+  "app10": {
+    "message": "通信系统"
+  },
+  "app11": {
+    "message": "维护通信用户"
+  },
+  "tab": {
+    "message": "标签页"
+  },
+  "copyApi": {
+    "message": "复制 API 网址"
+  },
+  "step1": {
+    "message": "[Tab] 尝试切换到选项卡“$arg1$”($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[选项卡] 已成功切换选项卡“$arg1$”。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] 尝试切换选项卡时出现警告：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "选项卡切换“$arg1$”最终失败。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[作用] 开始将‘$arg1$’项目设置为无限制。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[作用]（尝试 $arg1$/$arg2$）文本匹配找到“无限”项（键：$arg3$）。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[作用] [警告]（尝试 $arg1$/$arg2$）未找到带有“unlimited”文本的项目，因此退回到第一项（索引 0）。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[作用] [警告]（尝试 $arg1$/$arg2$）在选择框“$arg3$”中找不到可选择的项目。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[作用] 我们确认“$arg1$”项目反映为“无限制”。 （尝试$arg2$/$arg3$）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[作用] [警告] 值“$arg1$”尚未反映为“无限制”。重试...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[作用] [警告] 无法将项目“$arg1$”设置为“无限制”。 （最多尝试 $arg2$ 次后放弃）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "您的自定义目录扩展自动化作业已成功执行！"
+  },
+  "step13": {
+    "message": "自定义目录扩展已设置！单击屏幕底部的[保存]按钮。"
+  },
+  "step14": {
+    "message": "除了手动保存业务角色外，自动化已成功执行！"
+  },
+  "step15": {
+    "message": "业务角色设置完成！单击屏幕底部的[保存]按钮。"
+  },
+  "step16": {
+    "message": "发生错误：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "app.name(IAM 应用程序 ID) 没有输入。"
+  },
+  "step18": {
+    "message": "[CatalogExt] 开始处理自定义目录扩展：ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "转至 [CatalogExt] 屏幕..."
+  },
+  "step20": {
+    "message": "[CatalogExt] 正在等待屏幕加载..."
+  },
+  "step21": {
+    "message": "移动失败：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "屏幕加载超时或失败"
+  },
+  "step23": {
+    "message": "[CatalogExt] 已完成目录扩展详细信息屏幕的输入。"
+  },
+  "step24": {
+    "message": "我找不到“添加”按钮。"
+  },
+  "step25": {
+    "message": "[CatalogExt] 单击“添加”按钮..."
+  },
+  "step26": {
+    "message": "[CatalogExt] 在角色搜索框中输入：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "我在角色选择对话框中找不到搜索框。"
+  },
+  "step28": {
+    "message": "[CatalogExt] [警告] 未找到搜索结果表。"
+  },
+  "step29": {
+    "message": "[CatalogExt] 选择角色“$arg1$”行。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] 角色“$arg1$”已选择。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [警告] 在搜索结果中找不到角色“$arg1$”。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "单击[CatalogExt]对话框中的“确定”按钮进行添加。"
+  },
+  "step33": {
+    "message": "找不到对话框“确认”按钮。"
+  },
+  "step34": {
+    "message": "单击 [CatalogExt] 表标题中的“全选”复选框以选择所有角色。"
+  },
+  "step35": {
+    "message": "[警告] 未找到“全选”复选框（businesscatalogTable）。"
+  },
+  "step36": {
+    "message": "[CatalogExt] 单击“发布”按钮。"
+  },
+  "step37": {
+    "message": "[CatalogExt] 单击发布确认对话框中的“发布/确认”按钮。"
+  },
+  "step38": {
+    "message": "[CatalogExt] 单击“刷新”按钮。"
+  },
+  "step39": {
+    "message": "[CatalogExt] 最终发布处理已成功完成。"
+  },
+  "step40": {
+    "message": "[警告] 找不到“发布”按钮。"
+  },
+  "step41": {
+    "message": "【角色】开始处理业务角色：ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "【角色】我们检测到您已经手动进入了现有角色的详细编辑界面。"
+  },
+  "step43": {
+    "message": "【作用】跳过新建过程，直接进入目录添加步骤。"
+  },
+  "step44": {
+    "message": "[角色] 转到“维护业务角色”屏幕..."
+  },
+  "step45": {
+    "message": "[角色] 导航至“新建”按钮以创建新角色..."
+  },
+  "step46": {
+    "message": "我找不到“新建”按钮。"
+  },
+  "step47": {
+    "message": "[角色] 单击“新建”按钮..."
+  },
+  "step48": {
+    "message": "[角色] 输入业务角色 ID：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[角色] 输入业务角色详细信息：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[角色] 检测重复角色（禁用保留 ID 或创建）。在主屏幕上搜索后尽早取消对话框并结束自动化。"
+  },
+  "step51": {
+    "message": "单击[角色]创建对话框中的取消按钮。"
+  },
+  "step52": {
+    "message": "[角色] 尝试在主屏幕过滤栏中搜索角色 ID ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[作用] 单击运行搜索按钮。"
+  },
+  "step54": {
+    "message": "单击[角色]对话框中的“创建”按钮..."
+  },
+  "step55": {
+    "message": "[作用] 等待加载详细视图屏幕..."
+  },
+  "step56": {
+    "message": "【角色】由于角色已经保存，点击“编辑”按钮即可进入编辑模式。"
+  },
+  "step57": {
+    "message": "[作用] 已解析的目录 ID 列表：[$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[角色] 单击添加目录按钮。"
+  },
+  "step59": {
+    "message": "【作用】将目录添加表开关设置为‘关闭’。"
+  },
+  "step60": {
+    "message": "[角色] 在目录搜索框中输入搜索 ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[角色] 选择匹配的业务目录行 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[角色] 单击应用目录按钮 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[作用] 检测到目录依赖性对话框。除非选中，否则将立即应用依赖项。"
+  },
+  "step64": {
+    "message": "[角色] 单击“应用依赖关系”按钮。"
+  },
+  "step65": {
+    "message": "[警告] 在表中找不到匹配的业务目录 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[作用] 关闭目录对话框（单击取消/关闭按钮）。"
+  },
+  "step67": {
+    "message": "[警告] 无法导航 select.WriteAccess 控件以获取不受限制的设置。"
+  },
+  "step68": {
+    "message": "【角色】业务角色自动配置步骤完成！"
+  },
+  "step69": {
+    "message": "错误：SAP UI5 框架未加载到主窗口中。请在 Fiori 屏幕上尝试一下。"
+  }
+}

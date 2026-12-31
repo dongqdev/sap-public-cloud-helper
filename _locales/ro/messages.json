@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Gestionați chiriașii SAP S/4HANA Cloud, comenzile rapide Fiori și automatizarea"
+  },
+  "cookies": {
+    "message": "Ștergeți cookie-urile SAP"
+  },
+  "settings": {
+    "message": "Setări și backup"
+  },
+  "apps": {
+    "message": "Comenzi rapide"
+  },
+  "tenants": {
+    "message": "Chiriașii"
+  },
+  "automation": {
+    "message": "Automatizare"
+  },
+  "target": {
+    "message": "Chiriaș țintă"
+  },
+  "current": {
+    "message": "Fila actuală Fiori"
+  },
+  "searchApps": {
+    "message": "Căutați aplicații Fiori"
+  },
+  "query": {
+    "message": "Numele aplicației sau cuvântul cheie"
+  },
+  "search": {
+    "message": "Caută"
+  },
+  "shortcuts": {
+    "message": "Comenzi rapide Fiori"
+  },
+  "manage": {
+    "message": "Gestionează"
+  },
+  "register": {
+    "message": "Adăugați chiriaș"
+  },
+  "syncHint": {
+    "message": "Salvat în spațiul de stocare sincronizat Chrome"
+  },
+  "sync": {
+    "message": "Sincronizare"
+  },
+  "number": {
+    "message": "ID locatar"
+  },
+  "numberHint": {
+    "message": "my400000 sau 400000"
+  },
+  "alias": {
+    "message": "Alias / Nume sistem"
+  },
+  "environment": {
+    "message": "Mediul"
+  },
+  "dev": {
+    "message": "DEV (dezvoltare)"
+  },
+  "cust": {
+    "message": "CUST (Personalizare)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (producție)"
+  },
+  "addTenant": {
+    "message": "Salvați"
+  },
+  "tenantList": {
+    "message": "Chiriașii salvați"
+  },
+  "macro": {
+    "message": "automatizare Fiori"
+  },
+  "macroHint": {
+    "message": "Rulați un flux de lucru cu extensii de rol sau catalog în fila actuală Fiori."
+  },
+  "mode": {
+    "message": "Fluxul de lucru"
+  },
+  "role": {
+    "message": "Menține rolurile de afaceri"
+  },
+  "catalog": {
+    "message": "Extensii de catalog personalizate"
+  },
+  "deployed": {
+    "message": "Numele aplicației implementate"
+  },
+  "deployName": {
+    "message": "app.name în ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID-uri de catalog, separate prin virgule"
+  },
+  "publishHint": {
+    "message": "Separați ID-urile cu virgule. Numele aplicației devine YY1_<NAME>_UI5R și extensia este publicată automat."
+  },
+  "iam": {
+    "message": "aplicația IAM"
+  },
+  "desc": {
+    "message": "Descriere"
+  },
+  "service": {
+    "message": "Adresa URL a serviciului OData"
+  },
+  "businessCatalog": {
+    "message": "Catalog personalizat de afaceri"
+  },
+  "roleInfo": {
+    "message": "Rolul de afaceri"
+  },
+  "fill": {
+    "message": "Completați valorile eșantionului"
+  },
+  "catalogId": {
+    "message": "ID catalog de afaceri (opțional)"
+  },
+  "write": {
+    "message": "Acces nerestricționat la scriere"
+  },
+  "run": {
+    "message": "Rulați în fila actuală Fiori"
+  },
+  "optionsTitle": {
+    "message": "Setări SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Gestionați chiriașii și comenzile rapide ale aplicațiilor"
+  },
+  "backup": {
+    "message": "Backup și restaurare"
+  },
+  "backupHint": {
+    "message": "Partajați aplicații sau chiriași separat sau faceți copii de rezervă pentru ambele. Importați actualizări care se potrivesc cu ID-urile chiriașilor și hash-urile aplicațiilor."
+  },
+  "exportAll": {
+    "message": "Exportați tot"
+  },
+  "exportApps": {
+    "message": "Exportați aplicații"
+  },
+  "exportTenants": {
+    "message": "Export chiriași"
+  },
+  "import": {
+    "message": "Importați JSON"
+  },
+  "saved": {
+    "message": "Chiriașii salvați"
+  },
+  "clear": {
+    "message": "Ștergeți toate"
+  },
+  "env": {
+    "message": "Mediul"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID locatar"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL API"
+  },
+  "actions": {
+    "message": "Acțiuni"
+  },
+  "manageApps": {
+    "message": "Comenzi rapide Fiori"
+  },
+  "reset": {
+    "message": "Restabiliți valorile implicite"
+  },
+  "appHint": {
+    "message": "Introduceți un hash de intenție Fiori sau o adresă URL completă."
+  },
+  "appName": {
+    "message": "Numele aplicației"
+  },
+  "hash": {
+    "message": "Hash de intenție"
+  },
+  "add": {
+    "message": "Adăugați"
+  },
+  "remove": {
+    "message": "Ștergeți"
+  },
+  "jump": {
+    "message": "Deschide"
+  },
+  "copy": {
+    "message": "Copiere"
+  },
+  "copied": {
+    "message": "Adresa URL a fost copiată."
+  },
+  "empty": {
+    "message": "Adăugați un chiriaș folosind ID-ul din șase cifre."
+  },
+  "invalid": {
+    "message": "Introduceți un ID din șase cifre, de ex. my400000."
+  },
+  "removeConfirm": {
+    "message": "Ștergeți $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Salvat chiriașul $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Șters."
+  },
+  "testData": {
+    "message": "Test de automatizare"
+  },
+  "filled": {
+    "message": "Valorile eșantionului introduse."
+  },
+  "noTab": {
+    "message": "Nu a fost găsită nicio filă activă."
+  },
+  "launchFirst": {
+    "message": "Deschideți mai întâi o filă Fiori."
+  },
+  "selectTenant": {
+    "message": "Deschideți o filă Fiori sau alegeți un chiriaș salvat."
+  },
+  "started": {
+    "message": "A început automatizarea Fiori."
+  },
+  "enterSearch": {
+    "message": "Introduceți un termen de căutare."
+  },
+  "all": {
+    "message": "Toate"
+  },
+  "clearCookies": {
+    "message": "Ștergeți cookie-urile SAP? Poate fi necesar să vă conectați din nou."
+  },
+  "noCookies": {
+    "message": "Nu s-au găsit cookie-uri SAP."
+  },
+  "deletedCookies": {
+    "message": "S-au șters $arg1$ cookie-uri. Reîmprospătați pagina.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Introduceți un nume de aplicație."
+  },
+  "hashRequired": {
+    "message": "Introduceți o adresă URL Fiori sau un hash de intenție."
+  },
+  "resetConfirm": {
+    "message": "Restabiliți comenzile rapide implicite?"
+  },
+  "clearConfirm": {
+    "message": "Ștergeți toți chiriașii salvați?"
+  },
+  "imported": {
+    "message": "Import finalizat."
+  },
+  "invalidFile": {
+    "message": "Verificați formatul fișierului de rezervă."
+  },
+  "storageError": {
+    "message": "Nu s-a putut salva. Verificați stocarea de sincronizare Chrome."
+  },
+  "language": {
+    "message": "Limba"
+  },
+  "system": {
+    "message": "Limba browserului"
+  },
+  "light": {
+    "message": "Tema ușoară"
+  },
+  "dark": {
+    "message": "Tema întunecată"
+  },
+  "theme": {
+    "message": "Tema sistemului"
+  },
+  "home": {
+    "message": "Deschideți acasă Fiori"
+  },
+  "contextSearch": {
+    "message": "Căutați Fiori pentru selecție"
+  },
+  "contextTenant": {
+    "message": "Deschideți ID-ul chiriașului selectat"
+  },
+  "pin": {
+    "message": "Adăugați la favorite"
+  },
+  "unpin": {
+    "message": "Eliminați din favorite"
+  },
+  "filter": {
+    "message": "Comenzile rapide de filtrare"
+  },
+  "noResults": {
+    "message": "Nu există comenzi rapide care se potrivesc."
+  },
+  "capture": {
+    "message": "Salvați aplicația curentă"
+  },
+  "savedApp": {
+    "message": "Scurtătură salvată."
+  },
+  "duplicate": {
+    "message": "Comandă rapidă există deja."
+  },
+  "edit": {
+    "message": "Editați"
+  },
+  "save": {
+    "message": "Salvați"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "close": {
+    "message": "Închide"
+  },
+  "confirmImport": {
+    "message": "Îmbinați $arg1$ de chiriași și $arg2$ de aplicații?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Vizualizări CDS personalizate"
+  },
+  "app4": {
+    "message": "Erori de rulare ABAP"
+  },
+  "app5": {
+    "message": "Vizualizare browser"
+  },
+  "app6": {
+    "message": "Gestionați forța de muncă"
+  },
+  "app7": {
+    "message": "Export Software Collection"
+  },
+  "app8": {
+    "message": "Import Collection"
+  },
+  "app9": {
+    "message": "Aranjamentele de comunicare"
+  },
+  "app10": {
+    "message": "Sisteme de comunicații"
+  },
+  "app11": {
+    "message": "Menține utilizatorii de comunicare"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Copiați adresa URL API"
+  },
+  "step1": {
+    "message": "[Tab] Încercați să comutați la fila „$arg1$” ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] S-a schimbat cu succes fila „$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Avertisment la încercarea de a schimba fila: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Schimbarea filelor „$arg1$” a eșuat în cele din urmă.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rol] Începeți să setați elementele „$arg1$” ca nelimitate.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rol] (Încercați $arg1$/$arg2$) Articole „nelimitate” găsite pentru potrivirea textului (Cheie: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rol] [Avertisment] (Încercare $arg1$/$arg2$) Nu s-a găsit niciun articol cu ​​text „nelimitat”, deci revine la primul element (Index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rol] [Avertisment] (Încercare $arg1$/$arg2$) Nu s-au găsit elemente selectabile în caseta de selectare „$arg3$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rol] Am confirmat că elementul „$arg1$” a fost reflectat ca „Nelimitat”. (încercați $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rol] [Avertisment] Valoarea „$arg1$” nu este încă reflectată ca „Nelimitat”. Reîncercați...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rol] [Avertisment] Nu s-a putut seta elementul „$arg1$” la „Nelimitat”. (Renunțați după până la $arg2$ încercări)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Lucrarea dvs. de automatizare a extensiilor de catalog personalizate a fost efectuată cu succes!"
+  },
+  "step13": {
+    "message": "Extensia de catalog personalizată configurată! Faceți clic pe butonul [Salvare] din partea de jos a ecranului."
+  },
+  "step14": {
+    "message": "Automatizarea, cu excepția salvării manuale a rolului de afaceri, a fost realizată cu succes!"
+  },
+  "step15": {
+    "message": "Configurarea rolului de afaceri este finalizată! Faceți clic pe butonul [Salvare] din partea de jos a ecranului."
+  },
+  "step16": {
+    "message": "A apărut o eroare: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Nu există nicio intrare pentru app.name(ID-ul aplicației IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Începeți procesarea extensiei de catalog personalizate: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Accesați ecranul [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Se așteaptă încărcarea ecranului..."
+  },
+  "step21": {
+    "message": "Mutare eșuată: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Încărcarea ecranului expiră sau eșuează"
+  },
+  "step23": {
+    "message": "[CatalogExt] Intrarea în ecranul cu detalii de extindere a catalogului a fost finalizată."
+  },
+  "step24": {
+    "message": "Nu găsesc butonul „Adăugați”."
+  },
+  "step25": {
+    "message": "[CatalogExt] Faceți clic pe butonul „Adăugați”..."
+  },
+  "step26": {
+    "message": "[CatalogExt] În caseta de căutare a rolului, introduceți: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Nu am putut găsi caseta de căutare în dialogul de selecție a rolului."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Avertisment] Tabelul cu rezultatele căutării nu a fost găsit."
+  },
+  "step29": {
+    "message": "[CatalogExt] Selectați rândul rol „$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rolul „$arg1$” este deja selectat.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Avertisment] Rolul „$arg1$” nu a fost găsit în rezultatele căutării.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Faceți clic pe butonul „OK” din caseta de dialog [CatalogExt] pentru a-l adăuga."
+  },
+  "step33": {
+    "message": "Butonul de dialog „Confirmare” nu poate fi găsit."
+  },
+  "step34": {
+    "message": "Faceți clic pe caseta de selectare „Select All” din antetul tabelului [CatalogExt] pentru a selecta toate rolurile."
+  },
+  "step35": {
+    "message": "[Avertisment] Caseta de selectare „Select All” (businesscatalogTable) nu a fost găsită."
+  },
+  "step36": {
+    "message": "[CatalogExt] Faceți clic pe butonul „Publicare”."
+  },
+  "step37": {
+    "message": "[CatalogExt] Faceți clic pe butonul „Publicare/Confirmare” din dialogul de confirmare a postării."
+  },
+  "step38": {
+    "message": "[CatalogExt] Faceți clic pe butonul „Reîmprospătare”."
+  },
+  "step39": {
+    "message": "[CatalogExt] Procesarea finală a publicației s-a încheiat cu succes."
+  },
+  "step40": {
+    "message": "[Avertisment] Nu s-a putut găsi butonul „Publicați”."
+  },
+  "step41": {
+    "message": "[Rol] Începeți procesarea rolului de afaceri: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rol] Am detectat că ați intrat deja manual în ecranul de editare detaliat al unui rol existent."
+  },
+  "step43": {
+    "message": "[Rol] Omiteți noul proces de creare și treceți direct la pasul de adăugare a catalogului."
+  },
+  "step44": {
+    "message": "[Rol] Accesați ecranul „Menține rolurile de afaceri”..."
+  },
+  "step45": {
+    "message": "[Rol] Navigați la butonul „Nou” pentru a crea un rol nou..."
+  },
+  "step46": {
+    "message": "Nu găsesc butonul „Nou”."
+  },
+  "step47": {
+    "message": "[Rol] Faceți clic pe butonul „Nou”..."
+  },
+  "step48": {
+    "message": "[Rol] Se introduce ID-ul rolului de companie: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rol] Introducerea detaliilor despre rolul companiei: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rol] Detectați roluri duplicate (dezactivați ID-urile rezervate sau crearea). Anulați dialogul și opriți automatizarea mai devreme după căutarea pe ecranul principal."
+  },
+  "step51": {
+    "message": "Faceți clic pe butonul Anulare din dialogul de creare a [Rol]."
+  },
+  "step52": {
+    "message": "[Rol] Încercați să căutați ID-ul rolului ($arg1$) în bara de filtrare a ecranului principal...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rol] Faceți clic pe butonul Run Search."
+  },
+  "step54": {
+    "message": "Faceți clic pe butonul „Creare” din caseta de dialog [Rol]..."
+  },
+  "step55": {
+    "message": "[Rol] Se așteaptă încărcarea ecranului de vizualizare detaliată..."
+  },
+  "step56": {
+    "message": "[Rol] Deoarece rolul a fost deja salvat, faceți clic pe butonul „Editare” pentru a intra în modul de editare."
+  },
+  "step57": {
+    "message": "[Rol] Lista codurilor de catalog analizate: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rol] Faceți clic pe butonul Adăugați catalog."
+  },
+  "step59": {
+    "message": "[Rol] Setați comutatorul tabelului de adăugare a catalogului pe „Oprit”."
+  },
+  "step60": {
+    "message": "[Rol] Introduceți căutarea pentru ($arg1$) în caseta de căutare în catalog...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rol] Selectați rândul corespunzător din catalogul de afaceri ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rol] Faceți clic pe butonul Aplicați catalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rol] Dialog de dependență de catalog a fost detectat. Dependențele sunt aplicate imediat, dacă nu sunt bifate."
+  },
+  "step64": {
+    "message": "[Rol] Faceți clic pe butonul Aplicați dependență."
+  },
+  "step65": {
+    "message": "[Avertisment] Nu s-a găsit niciun catalog de afaceri care să se potrivească ($arg1$) în tabel.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rol] Închideți dialogul de catalog (faceți clic pe butonul Anulare/Închidere)."
+  },
+  "step67": {
+    "message": "[Avertisment] Nu s-a putut naviga select.WriteAccess control pentru setări nerestricționate."
+  },
+  "step68": {
+    "message": "[Rol] Pasul de configurare automată a rolului de afaceri este finalizat!"
+  },
+  "step69": {
+    "message": "Eroare: framework-ul SAP UI5 nu este încărcat în fereastra principală. Vă rugăm să încercați pe ecranul Fiori."
+  }
+}

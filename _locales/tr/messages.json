@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "SAP S/4HANA Cloud kiracılarını, Fiori kısayollarını ve otomasyonu yönetin"
+  },
+  "cookies": {
+    "message": "SAP çerezlerini temizle"
+  },
+  "settings": {
+    "message": "Ayarlar ve yedekleme"
+  },
+  "apps": {
+    "message": "Kısayollar"
+  },
+  "tenants": {
+    "message": "Kiracılar"
+  },
+  "automation": {
+    "message": "Otomasyon"
+  },
+  "target": {
+    "message": "Hedef kiracı"
+  },
+  "current": {
+    "message": "Mevcut Fiori sekmesi"
+  },
+  "searchApps": {
+    "message": "Fiori uygulamalarını arayın"
+  },
+  "query": {
+    "message": "Uygulama adı veya anahtar kelime"
+  },
+  "search": {
+    "message": "Ara"
+  },
+  "shortcuts": {
+    "message": "Fiori kısayolları"
+  },
+  "manage": {
+    "message": "Yönet"
+  },
+  "register": {
+    "message": "Kiracı ekle"
+  },
+  "syncHint": {
+    "message": "Chrome senkronizasyon depolama alanına kaydedildi"
+  },
+  "sync": {
+    "message": "Senkronizasyon"
+  },
+  "number": {
+    "message": "Kiracı Kimliği"
+  },
+  "numberHint": {
+    "message": "my400000 veya 400000"
+  },
+  "alias": {
+    "message": "Takma ad / Sistem adı"
+  },
+  "environment": {
+    "message": "Çevre"
+  },
+  "dev": {
+    "message": "DEV (Geliştirme)"
+  },
+  "cust": {
+    "message": "CUST (Özelleştirme)"
+  },
+  "test": {
+    "message": "TEST (KG)"
+  },
+  "prod": {
+    "message": "PROD (Üretim)"
+  },
+  "addTenant": {
+    "message": "Kaydet"
+  },
+  "tenantList": {
+    "message": "Kaydedilen kiracılar"
+  },
+  "macro": {
+    "message": "Fiori otomasyonu"
+  },
+  "macroHint": {
+    "message": "Geçerli Fiori sekmesinde bir rol veya katalog uzantısı iş akışını çalıştırın."
+  },
+  "mode": {
+    "message": "İş akışı"
+  },
+  "role": {
+    "message": "İş Rollerini Sürdürün"
+  },
+  "catalog": {
+    "message": "Özel Katalog Uzantıları"
+  },
+  "deployed": {
+    "message": "Dağıtılan uygulama adı"
+  },
+  "deployName": {
+    "message": "ui5-deploy.yaml'deki uygulama.adı"
+  },
+  "roleIds": {
+    "message": "Virgülle ayrılmış katalog kimlikleri"
+  },
+  "publishHint": {
+    "message": "Kimlikleri virgülle ayırın. Uygulama adı YY1_<NAME>_UI5R olur ve uzantı otomatik olarak yayınlanır."
+  },
+  "iam": {
+    "message": "IAM uygulaması"
+  },
+  "desc": {
+    "message": "Açıklama"
+  },
+  "service": {
+    "message": "OData hizmeti URL'si"
+  },
+  "businessCatalog": {
+    "message": "Özel iş kataloğu"
+  },
+  "roleInfo": {
+    "message": "İş rolü"
+  },
+  "fill": {
+    "message": "Örnek değerleri doldurun"
+  },
+  "catalogId": {
+    "message": "İşletme kataloğu kimliği (isteğe bağlı)"
+  },
+  "write": {
+    "message": "Sınırsız yazma erişimi"
+  },
+  "run": {
+    "message": "Mevcut Fiori sekmesinde çalıştır"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · Ayarlar ve yedekleme"
+  },
+  "optionsDesc": {
+    "message": "Kiracıları ve uygulama kısayollarını yönetin"
+  },
+  "backup": {
+    "message": "Yedekleme ve geri yükleme"
+  },
+  "backupHint": {
+    "message": "Uygulamaları veya kiracıları ayrı ayrı paylaşın veya her ikisini de yedekleyin. Kiracı kimlikleri ve uygulama karmalarıyla eşleşen güncellemeleri içe aktarın."
+  },
+  "exportAll": {
+    "message": "Tümünü dışa aktar"
+  },
+  "exportApps": {
+    "message": "Uygulamaları dışa aktar"
+  },
+  "exportTenants": {
+    "message": "Kiracıları dışa aktar"
+  },
+  "import": {
+    "message": "JSON'u içe aktar"
+  },
+  "saved": {
+    "message": "Kaydedilen kiracılar"
+  },
+  "clear": {
+    "message": "Tümünü sil"
+  },
+  "env": {
+    "message": "Çevre"
+  },
+  "aliasShort": {
+    "message": "Takma ad"
+  },
+  "tenantId": {
+    "message": "Kiracı Kimliği"
+  },
+  "url": {
+    "message": "URL'si"
+  },
+  "api": {
+    "message": "API URL'si"
+  },
+  "actions": {
+    "message": "Eylemler"
+  },
+  "manageApps": {
+    "message": "Fiori kısayolları"
+  },
+  "reset": {
+    "message": "Varsayılanları geri yükle"
+  },
+  "appHint": {
+    "message": "Bir Fiori amaç karması veya tam URL girin."
+  },
+  "appName": {
+    "message": "Uygulama adı"
+  },
+  "hash": {
+    "message": "Niyet karması"
+  },
+  "add": {
+    "message": "Ekle"
+  },
+  "remove": {
+    "message": "Sil"
+  },
+  "jump": {
+    "message": "Açık"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copied": {
+    "message": "URL kopyalandı."
+  },
+  "empty": {
+    "message": "Altı haneli kimliğini kullanarak bir kiracı ekleyin."
+  },
+  "invalid": {
+    "message": "Altı haneli bir kimlik girin, ör. my400000."
+  },
+  "removeConfirm": {
+    "message": "$arg1$ silinsin mi?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Kiracı $arg1$ kaydedildi.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Silindi."
+  },
+  "testData": {
+    "message": "Otomasyon testi"
+  },
+  "filled": {
+    "message": "Örnek değerler eklendi."
+  },
+  "noTab": {
+    "message": "Etkin sekme bulunamadı."
+  },
+  "launchFirst": {
+    "message": "Önce bir Fiori sekmesi açın."
+  },
+  "selectTenant": {
+    "message": "Bir Fiori sekmesi açın veya kayıtlı bir kiracıyı seçin."
+  },
+  "started": {
+    "message": "Fiori otomasyonu başladı."
+  },
+  "enterSearch": {
+    "message": "Bir arama terimi girin."
+  },
+  "all": {
+    "message": "Hepsi"
+  },
+  "clearCookies": {
+    "message": "SAP çerezleri temizlensin mi? Tekrar oturum açmanız gerekebilir."
+  },
+  "noCookies": {
+    "message": "Hiçbir SAP çerezi bulunamadı."
+  },
+  "deletedCookies": {
+    "message": "$arg1$ çerez silindi. Sayfayı yenileyin.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Bir uygulama adı girin."
+  },
+  "hashRequired": {
+    "message": "Bir Fiori URL'si veya amaç karması girin."
+  },
+  "resetConfirm": {
+    "message": "Varsayılan kısayollar geri yüklensin mi?"
+  },
+  "clearConfirm": {
+    "message": "Kaydedilen tüm kiracılar silinsin mi?"
+  },
+  "imported": {
+    "message": "İçe aktarma tamamlandı."
+  },
+  "invalidFile": {
+    "message": "Yedekleme dosyası formatını kontrol edin."
+  },
+  "storageError": {
+    "message": "Kaydedilemedi. Chrome senkronizasyon depolama alanını kontrol edin."
+  },
+  "language": {
+    "message": "Dil"
+  },
+  "system": {
+    "message": "Tarayıcı dili"
+  },
+  "light": {
+    "message": "Işık teması"
+  },
+  "dark": {
+    "message": "Koyu tema"
+  },
+  "theme": {
+    "message": "Sistem teması"
+  },
+  "home": {
+    "message": "Fiori evini aç"
+  },
+  "contextSearch": {
+    "message": "Seçim için Fiori'yi arayın"
+  },
+  "contextTenant": {
+    "message": "Seçilen kiracı kimliğini aç"
+  },
+  "pin": {
+    "message": "Favorilere ekle"
+  },
+  "unpin": {
+    "message": "Favorilerden kaldır"
+  },
+  "filter": {
+    "message": "Kısayolları filtrele"
+  },
+  "noResults": {
+    "message": "Eşleşen kısayol yok."
+  },
+  "capture": {
+    "message": "Mevcut uygulamayı kaydet"
+  },
+  "savedApp": {
+    "message": "Kısayol kaydedildi."
+  },
+  "duplicate": {
+    "message": "Kısayol zaten mevcut."
+  },
+  "edit": {
+    "message": "Düzenle"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "confirmImport": {
+    "message": "$arg1$ kiracı ve $arg2$ uygulama birleştirilsin mi?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Özel CDS Görünümleri"
+  },
+  "app4": {
+    "message": "ABAP Çalışma Zamanı Hataları"
+  },
+  "app5": {
+    "message": "Tarayıcıyı Görüntüle"
+  },
+  "app6": {
+    "message": "İş Gücünü Yönet"
+  },
+  "app7": {
+    "message": "Yazılım Koleksiyonunu Dışa Aktarma"
+  },
+  "app8": {
+    "message": "Koleksiyonu İçe Aktar"
+  },
+  "app9": {
+    "message": "İletişim Düzenlemeleri"
+  },
+  "app10": {
+    "message": "İletişim Sistemleri"
+  },
+  "app11": {
+    "message": "İletişim Kullanıcılarını Koruyun"
+  },
+  "tab": {
+    "message": "Sekme"
+  },
+  "copyApi": {
+    "message": "API URL'sini kopyala"
+  },
+  "step1": {
+    "message": "[Sekme] '$arg1$' ($arg2$/$arg3$) sekmesine geçiş yapılmaya çalışılıyor...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Sekme] '$arg1$' sekmesi başarıyla değiştirildi.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Sekme] Sekmeyi değiştirmeye çalışırken uyarı: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Sekme değiştirme '$arg1$' sonuçta başarısız oldu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rol] '$arg1$' öğelerini sınırsız olarak ayarlamaya başlayın.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rol] ($arg1$/$arg2$'yi deneyin) Metin eşleştirmede 'sınırsız' öğe bulundu (Anahtar: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rol] [Uyarı] ($arg1$/$arg2$ Denemesi) 'Sınırsız' metnini içeren öğe bulunamadı, bu nedenle ilk öğeye (Dizin 0) geri dönülür.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rol] [Uyarı] ($arg1$/$arg2$ Denemesi) '$arg3$' seçim kutusunda seçilebilir öğe bulunamadı.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rol] '$arg1$' öğesinin 'Sınırsız' olarak yansıtıldığını doğruladık. ($arg2$/$arg3$'ı deneyin)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rol] [Uyarı] '$arg1$' değeri henüz 'Sınırsız' olarak yansıtılmıyor. Tekrar dene...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rol] [Uyarı] '$arg1$' öğesi 'Sınırsız' olarak ayarlanamadı. (En fazla $arg2$ denemeden sonra pes edin)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Özel katalog uzantısı otomasyon işiniz başarıyla gerçekleştirildi!"
+  },
+  "step13": {
+    "message": "Özel katalog uzantısı kuruldu! Ekranın altındaki [Kaydet] düğmesine tıklayın."
+  },
+  "step14": {
+    "message": "İş rolünün manuel olarak kaydedilmesi dışında otomasyon başarıyla gerçekleştirildi!"
+  },
+  "step15": {
+    "message": "İş rolü kurulumu tamamlandı! Ekranın altındaki [Kaydet] düğmesine tıklayın."
+  },
+  "step16": {
+    "message": "Bir hata oluştu: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "app.name(IAM Uygulama Kimliği) için giriş yok."
+  },
+  "step18": {
+    "message": "[CatalogExt] Özel katalog uzantısını işlemeye başlayın: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "[CatalogExt] ekranına gidin..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Ekranın yüklenmesi bekleniyor..."
+  },
+  "step21": {
+    "message": "Taşıma başarısız oldu: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Ekran yükleme zaman aşımına uğradı veya başarısız oluyor"
+  },
+  "step23": {
+    "message": "[CatalogExt] Katalog genişletme ayrıntıları ekranına giriş tamamlandı."
+  },
+  "step24": {
+    "message": "'Ekle' butonunu bulamıyorum."
+  },
+  "step25": {
+    "message": "[CatalogExt] 'Ekle' düğmesini tıklayın..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Rol arama kutusuna şunu girin: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Rol seçimi iletişim kutusunda arama kutusunu bulamadım."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Uyarı] Arama sonuçları tablosu bulunamadı."
+  },
+  "step29": {
+    "message": "[CatalogExt] '$arg1$' rolünün satırını seçin.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] '$arg1$' rolü zaten seçili.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Uyarı] '$arg1$' rolü arama sonuçlarında bulunamadı.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Eklemek için [CatalogExt] iletişim kutusunda 'Tamam' düğmesini tıklayın."
+  },
+  "step33": {
+    "message": "'Onayla' iletişim kutusu bulunamıyor."
+  },
+  "step34": {
+    "message": "Tüm rolleri seçmek için [CatalogExt] tablo başlığındaki 'Tümünü Seç' onay kutusunu tıklayın."
+  },
+  "step35": {
+    "message": "[Uyarı] 'Tümünü Seç' onay kutusu (businesscatalogTable) bulunamadı."
+  },
+  "step36": {
+    "message": "[CatalogExt] 'Yayınla' düğmesini tıklayın."
+  },
+  "step37": {
+    "message": "[CatalogExt] Gönderme onayı iletişim kutusunda 'Yayınla/Onayla' düğmesini tıklayın."
+  },
+  "step38": {
+    "message": "[CatalogExt] 'Yenile' düğmesini tıklayın."
+  },
+  "step39": {
+    "message": "[CatalogExt] Son yayın işlemi başarıyla tamamlandı."
+  },
+  "step40": {
+    "message": "[Uyarı] 'Yayınla' düğmesi bulunamadı."
+  },
+  "step41": {
+    "message": "[Rol] İş rolünü işlemeye başlayın: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rol] Mevcut bir rolün ayrıntılı düzenleme ekranına zaten manuel olarak girdiğinizi tespit ettik."
+  },
+  "step43": {
+    "message": "[Rol] Yeni oluşturma sürecini atlayın ve doğrudan katalog ekleme adımına geçin."
+  },
+  "step44": {
+    "message": "[Rol] 'İş Rollerini Sürdürün' ekranına gidin..."
+  },
+  "step45": {
+    "message": "[Rol] Yeni bir rol oluşturmak için 'Yeni' düğmesine gidin..."
+  },
+  "step46": {
+    "message": "'Yeni' düğmesini bulamıyorum."
+  },
+  "step47": {
+    "message": "[Rol] 'Yeni' düğmesini tıklayın..."
+  },
+  "step48": {
+    "message": "[Rol] İş rolü kimliğinin girilmesi: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rol] İş rolü ayrıntıları giriliyor: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rol] Yinelenen rolleri tespit edin (ayrılmış kimlikleri veya oluşturmayı devre dışı bırakın). Ana ekranda arama yaptıktan hemen sonra diyaloğu iptal edin ve otomasyonu sonlandırın."
+  },
+  "step51": {
+    "message": "[Rol] oluşturma iletişim kutusunda İptal düğmesini tıklayın."
+  },
+  "step52": {
+    "message": "[Rol] Ana ekran filtre çubuğunda rol kimliğini ($arg1$) arama girişimi...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rol] Aramayı Çalıştır düğmesini tıklayın."
+  },
+  "step54": {
+    "message": "[Rol] iletişim kutusunda 'Oluştur' düğmesini tıklayın..."
+  },
+  "step55": {
+    "message": "[Rol] Ayrıntılı görünüm ekranının yüklenmesi bekleniyor..."
+  },
+  "step56": {
+    "message": "[Rol] Rol zaten kayıtlı olduğundan, düzenleme moduna girmek için 'Düzenle' düğmesini tıklayın."
+  },
+  "step57": {
+    "message": "[Rol] Ayrıştırılmış katalog kimliklerinin listesi: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rol] Katalog Ekle düğmesini tıklayın."
+  },
+  "step59": {
+    "message": "[Rol] Katalog ekleme tablosu anahtarını 'Kapalı' olarak ayarlayın."
+  },
+  "step60": {
+    "message": "[Rol] Katalog arama kutusuna ($arg1$) aramasını girin...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rol] Eşleşen işletme kataloğu satırını seçin ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rol] Kataloğu Uygula düğmesini ($arg1$) tıklayın.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rol] Katalog bağımlılığı iletişim kutusu algılandı. Bağımlılıklar işaretlenmedikçe hemen uygulanır."
+  },
+  "step64": {
+    "message": "[Rol] Bağımlılığı Uygula düğmesini tıklayın."
+  },
+  "step65": {
+    "message": "[Uyarı] Tabloda eşleşen işletme kataloğu ($arg1$) bulunamadı.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rol] Katalog iletişim kutusunu kapatın (İptal/Kapat düğmesine tıklayın)."
+  },
+  "step67": {
+    "message": "[Uyarı] Kısıtlanmamış ayarlar için select.WriteAccess kontrolünde gezinilemedi."
+  },
+  "step68": {
+    "message": "[Rol] İş rolü otomatik yapılandırma adımı tamamlandı!"
+  },
+  "step69": {
+    "message": "Hata: SAP UI5 çerçevesi ana pencereye yüklenmedi. Lütfen Fiori ekranında deneyin."
+  }
+}

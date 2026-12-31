@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Upravljajte SAP S/4HANA Cloud stanarima, Fiori prečacima i automatizacijom"
+  },
+  "cookies": {
+    "message": "Izbrišite SAP kolačiće"
+  },
+  "settings": {
+    "message": "Postavke i sigurnosna kopija"
+  },
+  "apps": {
+    "message": "Prečaci"
+  },
+  "tenants": {
+    "message": "Stanari"
+  },
+  "automation": {
+    "message": "Automatizacija"
+  },
+  "target": {
+    "message": "Ciljani stanar"
+  },
+  "current": {
+    "message": "Trenutačna kartica Fiori"
+  },
+  "searchApps": {
+    "message": "Pretražite Fiori aplikacije"
+  },
+  "query": {
+    "message": "Naziv aplikacije ili ključna riječ"
+  },
+  "search": {
+    "message": "Traži"
+  },
+  "shortcuts": {
+    "message": "Fiori prečaci"
+  },
+  "manage": {
+    "message": "Upravljaj"
+  },
+  "register": {
+    "message": "Dodaj stanara"
+  },
+  "syncHint": {
+    "message": "Spremljeno u pohranu sinkronizacije Chrome"
+  },
+  "sync": {
+    "message": "Sinkronizacija"
+  },
+  "number": {
+    "message": "ID stanara"
+  },
+  "numberHint": {
+    "message": "mojih 400 000 ili 400 000"
+  },
+  "alias": {
+    "message": "Alias / Naziv sustava"
+  },
+  "environment": {
+    "message": "okoliš"
+  },
+  "dev": {
+    "message": "DEV (Razvoj)"
+  },
+  "cust": {
+    "message": "CUST (prilagodba)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (proizvodnja)"
+  },
+  "addTenant": {
+    "message": "spremiti"
+  },
+  "tenantList": {
+    "message": "Spašeni stanari"
+  },
+  "macro": {
+    "message": "Fiori automatizacija"
+  },
+  "macroHint": {
+    "message": "Pokrenite tijek rada proširenja uloge ili kataloga u trenutnoj kartici Fiori."
+  },
+  "mode": {
+    "message": "Tijek rada"
+  },
+  "role": {
+    "message": "Održavajte poslovne uloge"
+  },
+  "catalog": {
+    "message": "Prilagođena proširenja kataloga"
+  },
+  "deployed": {
+    "message": "Naziv implementirane aplikacije"
+  },
+  "deployName": {
+    "message": "app.name u ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID-ovi kataloga, odvojeni zarezima"
+  },
+  "publishHint": {
+    "message": "Odvojite ID-ove zarezima. Naziv aplikacije postaje YY1_<NAME>_UI5R i proširenje se automatski objavljuje."
+  },
+  "iam": {
+    "message": "IAM aplikacija"
+  },
+  "desc": {
+    "message": "Opis"
+  },
+  "service": {
+    "message": "URL usluge OData"
+  },
+  "businessCatalog": {
+    "message": "Prilagođeni poslovni katalog"
+  },
+  "roleInfo": {
+    "message": "Poslovna uloga"
+  },
+  "fill": {
+    "message": "Ispunite uzorke vrijednosti"
+  },
+  "catalogId": {
+    "message": "ID poslovnog kataloga (nije obavezno)"
+  },
+  "write": {
+    "message": "Neograničen pristup pisanju"
+  },
+  "run": {
+    "message": "Pokreni u trenutnoj kartici Fiori"
+  },
+  "optionsTitle": {
+    "message": "Postavke SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Upravljajte stanarima i prečacima aplikacija"
+  },
+  "backup": {
+    "message": "Sigurnosno kopiranje i vraćanje"
+  },
+  "backupHint": {
+    "message": "Odvojeno dijelite aplikacije ili stanare ili sigurnosno kopirajte oboje. Uvezite ažuriranja koja odgovaraju ID-ovima stanara i hashovima aplikacija."
+  },
+  "exportAll": {
+    "message": "Izvezi sve"
+  },
+  "exportApps": {
+    "message": "Izvoz aplikacija"
+  },
+  "exportTenants": {
+    "message": "Izvozni zakupci"
+  },
+  "import": {
+    "message": "Uvezi JSON"
+  },
+  "saved": {
+    "message": "Spašeni stanari"
+  },
+  "clear": {
+    "message": "Izbriši sve"
+  },
+  "env": {
+    "message": "okoliš"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID stanara"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Radnje"
+  },
+  "manageApps": {
+    "message": "Fiori prečaci"
+  },
+  "reset": {
+    "message": "Vrati zadane postavke"
+  },
+  "appHint": {
+    "message": "Unesite Fiori namjeru hash ili puni URL."
+  },
+  "appName": {
+    "message": "Naziv aplikacije"
+  },
+  "hash": {
+    "message": "Raspršivanje namjere"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "remove": {
+    "message": "Izbriši"
+  },
+  "jump": {
+    "message": "Otvoreno"
+  },
+  "copy": {
+    "message": "Kopiraj"
+  },
+  "copied": {
+    "message": "URL kopiran."
+  },
+  "empty": {
+    "message": "Dodajte stanara koristeći njegov šesteroznamenkasti ID."
+  },
+  "invalid": {
+    "message": "Unesite šesteroznamenkasti ID, npr. mojih 400000."
+  },
+  "removeConfirm": {
+    "message": "Izbrisati $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Spašeni stanar $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Izbrisano."
+  },
+  "testData": {
+    "message": "Test automatizacije"
+  },
+  "filled": {
+    "message": "Umetnute vrijednosti uzorka."
+  },
+  "noTab": {
+    "message": "Nije pronađena aktivna kartica."
+  },
+  "launchFirst": {
+    "message": "Prvo otvorite karticu Fiori."
+  },
+  "selectTenant": {
+    "message": "Otvorite karticu Fiori ili odaberite spremljenog stanara."
+  },
+  "started": {
+    "message": "Počela je automatizacija Fiori."
+  },
+  "enterSearch": {
+    "message": "Unesite pojam za pretraživanje."
+  },
+  "all": {
+    "message": "sve"
+  },
+  "clearCookies": {
+    "message": "Brisati SAP kolačiće? Možda ćete se morati ponovno prijaviti."
+  },
+  "noCookies": {
+    "message": "Nisu pronađeni SAP kolačići."
+  },
+  "deletedCookies": {
+    "message": "Izbrisano je $arg1$ kolačića. Osvježite stranicu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Unesite naziv aplikacije."
+  },
+  "hashRequired": {
+    "message": "Unesite Fiori URL ili hash namjere."
+  },
+  "resetConfirm": {
+    "message": "Vratiti zadane prečace?"
+  },
+  "clearConfirm": {
+    "message": "Izbrisati sve spremljene stanare?"
+  },
+  "imported": {
+    "message": "Uvoz dovršen."
+  },
+  "invalidFile": {
+    "message": "Provjerite format datoteke sigurnosne kopije."
+  },
+  "storageError": {
+    "message": "Nije moguće spremiti. Provjerite pohranu Chrome sinkronizacije."
+  },
+  "language": {
+    "message": "Jezik"
+  },
+  "system": {
+    "message": "Jezik preglednika"
+  },
+  "light": {
+    "message": "Lagana tema"
+  },
+  "dark": {
+    "message": "Tamna tema"
+  },
+  "theme": {
+    "message": "Tema sustava"
+  },
+  "home": {
+    "message": "Otvorite Fiori dom"
+  },
+  "contextSearch": {
+    "message": "Pretražite Fiori za odabir"
+  },
+  "contextTenant": {
+    "message": "Otvori odabrani ID stanara"
+  },
+  "pin": {
+    "message": "Dodaj u favorite"
+  },
+  "unpin": {
+    "message": "Ukloni iz favorita"
+  },
+  "filter": {
+    "message": "Prečaci za filtriranje"
+  },
+  "noResults": {
+    "message": "Nema odgovarajućih prečaca."
+  },
+  "capture": {
+    "message": "Spremi trenutnu aplikaciju"
+  },
+  "savedApp": {
+    "message": "Prečac spremljen."
+  },
+  "duplicate": {
+    "message": "Prečac već postoji."
+  },
+  "edit": {
+    "message": "Uredi"
+  },
+  "save": {
+    "message": "spremiti"
+  },
+  "cancel": {
+    "message": "Odustani"
+  },
+  "close": {
+    "message": "Zatvori"
+  },
+  "confirmImport": {
+    "message": "Spojiti $arg1$ stanara i $arg2$ aplikacija?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Prilagođeni CDS prikazi"
+  },
+  "app4": {
+    "message": "ABAP pogreške tijekom izvođenja"
+  },
+  "app5": {
+    "message": "Pregledaj preglednik"
+  },
+  "app6": {
+    "message": "Upravljanje radnom snagom"
+  },
+  "app7": {
+    "message": "Zbirka softvera za izvoz"
+  },
+  "app8": {
+    "message": "Uvoz zbirke"
+  },
+  "app9": {
+    "message": "Komunikacijski dogovori"
+  },
+  "app10": {
+    "message": "Komunikacijski sustavi"
+  },
+  "app11": {
+    "message": "Održavanje komunikacije s korisnicima"
+  },
+  "tab": {
+    "message": "tab"
+  },
+  "copyApi": {
+    "message": "Kopiraj API URL"
+  },
+  "step1": {
+    "message": "[Tab] Pokušaj prebacivanja na karticu '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Uspješno promijenjena kartica '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Kartica] Upozorenje pri pokušaju promjene kartice: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Promjena kartice '$arg1$' na kraju nije uspjela.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Uloga] Počnite postavljati stavke '$arg1$' kao neograničene.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Uloga] (Isprobajte $arg1$/$arg2$) Tekst koji odgovara pronađenim 'neograničenim' stavkama (Ključ: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Uloga] [Upozorenje] (Pokušaj $arg1$/$arg2$) Nije pronađena stavka s tekstom 'neograničeno', pa se vraća na prvu stavku (Indeks 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Uloga] [Upozorenje] (Pokušaj $arg1$/$arg2$) Nisu pronađene stavke koje se mogu odabrati u okviru za odabir '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Uloga] Potvrdili smo da je stavka '$arg1$' prikazana kao 'Neograničeno'. (pokušajte $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Uloga] [Upozorenje] Vrijednost '$arg1$' još se ne odražava kao 'Neograničeno'. Pokušaj ponovo...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Uloga] [Upozorenje] Nije uspjelo postavljanje stavke '$arg1$' na 'Neograničeno'. (Odustani nakon do $arg2$ pokušaja)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Vaš prilagođeni posao automatizacije proširenja kataloga uspješno je obavljen!"
+  },
+  "step13": {
+    "message": "Postavljeno prilagođeno proširenje kataloga! Pritisnite gumb [Spremi] na dnu ekrana."
+  },
+  "step14": {
+    "message": "Automatizacija je, osim ručnog spremanja poslovne uloge, uspješno provedena!"
+  },
+  "step15": {
+    "message": "Postavljanje poslovne uloge dovršeno! Pritisnite gumb [Spremi] na dnu ekrana."
+  },
+  "step16": {
+    "message": "Došlo je do greške: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Nema unosa za app.name(IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Početak obrade proširenja prilagođenog kataloga: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Idite na zaslon [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Čeka se učitavanje zaslona..."
+  },
+  "step21": {
+    "message": "Premještanje nije uspjelo: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Učitavanje zaslona isteklo ili ne uspijeva"
+  },
+  "step23": {
+    "message": "[CatalogExt] Završen je unos na zaslon s detaljima proširenja kataloga."
+  },
+  "step24": {
+    "message": "Ne mogu pronaći gumb \"Dodaj\"."
+  },
+  "step25": {
+    "message": "[CatalogExt] Kliknite gumb \"Dodaj\"..."
+  },
+  "step26": {
+    "message": "[CatalogExt] U okvir za pretraživanje uloga unesite: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Nisam mogao pronaći okvir za pretraživanje u dijaloškom okviru za odabir uloge."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Upozorenje] Tablica rezultata pretraživanja nije pronađena."
+  },
+  "step29": {
+    "message": "[CatalogExt] Odaberite redak uloge '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Uloga '$arg1$' je već odabrana.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Upozorenje] Uloga '$arg1$' nije pronađena u rezultatima pretraživanja.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Pritisnite gumb \"OK\" u dijaloškom okviru [CatalogExt] da biste ga dodali."
+  },
+  "step33": {
+    "message": "Dijaloški gumb 'Potvrdi' nije moguće pronaći."
+  },
+  "step34": {
+    "message": "Pritisnite potvrdni okvir 'Odaberi sve' u zaglavlju tablice [CatalogExt] da odaberete sve uloge."
+  },
+  "step35": {
+    "message": "[Upozorenje] Potvrdni okvir 'Odaberi sve' (tablica poslovnog kataloga) nije pronađen."
+  },
+  "step36": {
+    "message": "[CatalogExt] Kliknite gumb \"Objavi\"."
+  },
+  "step37": {
+    "message": "[CatalogExt] Kliknite gumb \"Objavi/Potvrdi\" u dijaloškom okviru za potvrdu objave."
+  },
+  "step38": {
+    "message": "[CatalogExt] Kliknite gumb \"Osvježi\"."
+  },
+  "step39": {
+    "message": "[CatalogExt] Završna obrada publikacije uspješno je dovršena."
+  },
+  "step40": {
+    "message": "[Upozorenje] Nisam mogao pronaći gumb \"Objavi\"."
+  },
+  "step41": {
+    "message": "[Uloga] Početak obrade poslovne uloge: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Uloga] Otkrili smo da ste već ručno unijeli detaljan ekran za uređivanje postojeće uloge."
+  },
+  "step43": {
+    "message": "[Uloga] Preskočite novi proces stvaranja i idite ravno na korak dodavanja kataloga."
+  },
+  "step44": {
+    "message": "[Uloga] Idite na zaslon \"Održavanje poslovnih uloga\"..."
+  },
+  "step45": {
+    "message": "[Uloga] Dođite do gumba \"Novo\" za stvaranje nove uloge..."
+  },
+  "step46": {
+    "message": "Ne mogu pronaći gumb \"Novo\"."
+  },
+  "step47": {
+    "message": "[Uloga] Kliknite gumb \"Novo\"..."
+  },
+  "step48": {
+    "message": "[Uloga] Unos ID poslovne uloge: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Uloga] Unos pojedinosti poslovne uloge: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Uloga] Otkrij duplicirane uloge (onemogući rezervirane ID-ove ili stvaranje). Otkažite dijaloški okvir i završite automatizaciju ranije nakon pretraživanja na glavnom zaslonu."
+  },
+  "step51": {
+    "message": "Pritisnite gumb Odustani u dijaloškom okviru za stvaranje [Uloga]."
+  },
+  "step52": {
+    "message": "[Uloga] Pokušaj tražiti ID uloge ($arg1$) u traci filtera glavnog zaslona...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Uloga] Pritisnite gumb Pokreni pretraživanje."
+  },
+  "step54": {
+    "message": "Kliknite gumb \"Stvori\" u dijaloškom okviru [Uloga]..."
+  },
+  "step55": {
+    "message": "[Uloga] Čeka se učitavanje zaslona s detaljnim prikazom..."
+  },
+  "step56": {
+    "message": "[Uloga] Budući da je uloga već spremljena, kliknite gumb \"Uredi\" za ulazak u način uređivanja."
+  },
+  "step57": {
+    "message": "[Uloga] Popis raščlanjenih ID-ova kataloga: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Uloga] Pritisnite gumb Dodaj katalog."
+  },
+  "step59": {
+    "message": "[Uloga] Postavite prekidač tablice dodavanja kataloga na \"Isključeno\"."
+  },
+  "step60": {
+    "message": "[Uloga] Unesite traženje ($arg1$) u okvir za pretraživanje kataloga...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Uloga] Odaberite odgovarajući red poslovnog kataloga ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Uloga] Pritisnite gumb Primijeni katalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Uloga] Otkriven je dijalog ovisnosti o katalogu. Ovisnosti se primjenjuju odmah osim ako nisu označene."
+  },
+  "step64": {
+    "message": "[Uloga] Pritisnite gumb Primijeni ovisnost."
+  },
+  "step65": {
+    "message": "[Upozorenje] U tablici nije pronađen odgovarajući poslovni katalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Uloga] Zatvorite dijaloški okvir kataloga (kliknite gumb Odustani/Zatvori)."
+  },
+  "step67": {
+    "message": "[Upozorenje] Nije uspjela navigacija select.WriteAccess kontrola za neograničene postavke."
+  },
+  "step68": {
+    "message": "[Uloga] Korak automatske konfiguracije poslovne uloge je završen!"
+  },
+  "step69": {
+    "message": "Pogreška: okvir SAP UI5 nije učitan u glavnom prozoru. Pokušajte na zaslonu Fiori."
+  }
+}

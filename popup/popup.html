@@ -2,7 +2,8 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <title>SAP Public Cloud Helper</title>
+    <title>SAP PUBLIC CLOUD HELPER</title>
+    <script src="../shared/i18n.js"></script>
     <script src="../shared/theme.js"></script>
     <link rel="stylesheet" href="../shared/theme.css" />
     <link rel="stylesheet" href="popup.css" />
@@ -12,15 +13,20 @@
     <!-- Header -->
     <header class="app-header">
       <div class="logo-area">
-        <img src="../icons/icon48.png" alt="SAP Logo" class="app-logo" />
+        <img src="../icons/icon48.png" alt="" class="app-logo" />
         <div class="header-text">
-          <h1 class="app-title">SAP Cloud Helper</h1>
-          <span class="app-subtitle">S/4HANA Cloud Assistant</span>
+          <h1 class="app-title">SAP PUBLIC CLOUD HELPER</h1>
+          <span class="app-subtitle">Smart Automation Pilot Public Cloud Helper</span>
         </div>
       </div>
       <div class="header-actions">
         <button id="themeToggleBtn" class="icon-btn theme-toggle" type="button"></button>
-        <button id="btnDeleteCookies" class="icon-btn" title="SAP 관련 쿠키 삭제">
+        <button
+          id="btnDeleteCookies"
+          class="icon-btn"
+          data-i18n-title="cookies"
+          title="SAP 관련 쿠키 삭제"
+        >
           <svg
             viewBox="0 0 24 24"
             fill="none"
@@ -33,7 +39,7 @@
             <path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5" />
           </svg>
         </button>
-        <button id="btnOptions" class="icon-btn" title="설정 & 백업">
+        <button id="btnOptions" class="icon-btn" data-i18n-title="settings" title="설정 & 백업">
           <svg
             viewBox="0 0 24 24"
             fill="none"
@@ -68,7 +74,7 @@
         >
           <path d="M4 4h16v6H4zM4 14h16v6H4zM4 4v16M20 4v16" />
         </svg>
-        앱 바로가기
+        <span data-i18n="apps">앱 바로가기</span>
       </button>
       <button class="nav-tab" data-tab="tabTenants">
         <svg
@@ -84,7 +90,7 @@
             d="M3 21h18M6 21V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16M9 8h1M9 12h1M9 16h1M15 21v-7h4a1 1 0 0 1 1 1v6"
           />
         </svg>
-        테넌트 이동
+        <span data-i18n="tenants">테넌트 이동</span>
       </button>
       <button class="nav-tab" data-tab="tabAutomation">
         <svg
@@ -98,7 +104,7 @@
         >
           <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" />
         </svg>
-        Fiori 자동화
+        <span data-i18n="automation">Fiori 자동화</span>
       </button>
     </nav>
 
@@ -108,16 +114,19 @@
       <section id="tabAppShortcuts" class="tab-content active">
         <div class="card">
           <div class="card-header">
-            <span class="card-title">대상 테넌트 선택</span>
+            <span class="card-title" data-i18n="target">대상 테넌트 선택</span>
           </div>
-          <div class="form-group">
+          <div class="form-row">
             <select id="selectTargetTenant" class="flex-1" style="width: 100%">
-              <option value="CURRENT">현재 활성화된 Fiori 탭 (주소 변경)</option>
+              <option value="CURRENT" data-i18n="current">
+                현재 활성화된 Fiori 탭 (주소 변경)
+              </option>
             </select>
+            <button id="pinTenant" class="star" type="button">☆</button>
           </div>
         </div>
 
-        <!-- Fiori 앱 검색 추가 -->
+        <!-- Fiori search -->
         <div class="card mt-12">
           <div class="card-header">
             <span class="card-title">
@@ -133,7 +142,7 @@
                 <circle cx="10" cy="10" r="6" />
                 <line x1="15" y1="15" x2="20" y2="20" />
               </svg>
-              Fiori 앱 검색
+              <span data-i18n="searchApps">Fiori 앱 검색</span>
             </span>
           </div>
           <div class="form-row">
@@ -141,7 +150,8 @@
               <input
                 type="text"
                 id="appSearchQuery"
-                placeholder="검색할 앱 명칭 입력 (예: 손익센터 관리)"
+                data-i18n-placeholder="query"
+                placeholder="Fiori"
               />
             </div>
             <button
@@ -149,14 +159,14 @@
               class="btn btn-primary"
               style="white-space: nowrap; height: 32px"
             >
-              검색
+              <span data-i18n="search">검색</span>
             </button>
           </div>
         </div>
 
         <div class="card mt-12">
           <div class="card-header">
-            <span class="card-title">Fiori 앱 바로가기 목록</span>
+            <span class="card-title" data-i18n="shortcuts">Fiori 앱 바로가기 목록</span>
             <button id="btnManageShortcuts" class="btn btn-outline btn-sm">
               <svg
                 viewBox="0 0 24 24"
@@ -174,7 +184,18 @@
                 <line x1="4" y1="17" x2="20" y2="17" />
                 <circle cx="16" cy="17" r="2" />
               </svg>
-              관리
+              <span data-i18n="manage">관리</span>
+            </button>
+          </div>
+          <div class="form-row shortcut-tools">
+            <input
+              id="filterShortcuts"
+              type="search"
+              data-i18n-placeholder="filter"
+              placeholder="바로가기 검색"
+            />
+            <button id="captureApp" class="btn btn-secondary btn-sm" data-i18n="capture">
+              현재 앱 저장
             </button>
           </div>
           <div id="appShortcutList" class="shortcut-grid">
@@ -201,9 +222,13 @@
                 <line x1="12" y1="5" x2="12" y2="19" />
                 <line x1="5" y1="12" x2="19" y2="12" />
               </svg>
-              신규 테넌트 등록
+              <span data-i18n="register">신규 테넌트 등록</span>
             </span>
-            <span class="badge sync-badge" title="chrome.storage.sync에 영구 보존됩니다">
+            <span
+              class="badge sync-badge"
+              data-i18n-title="syncHint"
+              title="chrome.storage.sync에 영구 보존됩니다"
+            >
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -216,42 +241,45 @@
                 <rect x="5" y="11" width="14" height="9" rx="2" />
                 <path d="M8 11V7a4 4 0 0 1 8 0v4" />
               </svg>
-              Sync 영구보관
+              <span data-i18n="sync">Sync 영구보관</span>
             </span>
           </div>
           <div class="form-row">
             <div class="input-group flex-1">
-              <label for="tenantNum">테넌트 ID / 번호</label>
+              <label for="tenantNum" data-i18n="number">테넌트 ID / 번호</label>
               <input
                 type="text"
                 id="tenantNum"
+                data-i18n-placeholder="numberHint"
                 placeholder="예: my400000 또는 400000"
                 maxlength="50"
               />
             </div>
             <div class="input-group flex-1">
-              <label for="tenantAlias">별칭 / 시스템명</label>
-              <input type="text" id="tenantAlias" placeholder="예: COMPANY" />
+              <label for="tenantAlias" data-i18n="alias">별칭 / 시스템명</label>
+              <input type="text" id="tenantAlias" placeholder="COMPANY" />
             </div>
           </div>
           <div class="form-row mt-8">
             <div class="input-group flex-1">
-              <label for="tenantEnv">환경 구분</label>
+              <label for="tenantEnv" data-i18n="environment">환경 구분</label>
               <select id="tenantEnv">
-                <option value="DEV">DEV (개발)</option>
-                <option value="CUST">CUST (커스터마이징)</option>
-                <option value="TEST">TEST (검증/QAS)</option>
-                <option value="PROD">PROD (운영)</option>
+                <option value="DEV" data-i18n="dev">DEV (개발)</option>
+                <option value="CUST" data-i18n="cust">CUST (커스터마이징)</option>
+                <option value="TEST" data-i18n="test">TEST (검증/QAS)</option>
+                <option value="PROD" data-i18n="prod">PROD (운영)</option>
               </select>
             </div>
-            <button id="btnAddTenant" class="btn btn-primary btn-add">등록하기</button>
+            <button id="btnAddTenant" class="btn btn-primary btn-add" data-i18n="addTenant">
+              등록하기
+            </button>
           </div>
         </div>
 
         <!-- 테넌트 목록 -->
         <div class="tenant-list-header">
-          <span class="list-title">등록된 SAP 테넌트 목록 (오름차순)</span>
-          <span id="tenantCount" class="count-badge">0개</span>
+          <span class="list-title" data-i18n="tenantList">등록된 SAP 테넌트 목록 (오름차순)</span>
+          <span id="tenantCount" class="count-badge">0</span>
         </div>
         <div id="tenantList" class="tenant-list">
           <!-- JS로 동적 생성됨 -->
@@ -262,43 +290,45 @@
       <section id="tabAutomation" class="tab-content">
         <div class="card">
           <div class="card-header">
-            <span class="card-title">Fiori IAM / Catalog / Role 매크로</span>
+            <span class="card-title" data-i18n="macro">Fiori IAM / Catalog / Role 매크로</span>
           </div>
-          <p class="card-desc">
+          <p class="card-desc" data-i18n="macroHint">
             현재 활성화된 S/4HANA Cloud Fiori 탭에서 IAM App 생성, Catalog 연동, Role 활성화를 자동
             수행합니다.
           </p>
 
           <div class="form-group">
-            <label>자동화 모드 선택</label>
+            <label data-i18n="mode">자동화 모드 선택</label>
             <div class="radio-group">
               <label class="radio-label">
                 <input type="radio" name="autoMode" value="ROLE_ONLY" checked />
-                비즈니스 역할 유지보수
+                <span data-i18n="role">비즈니스 역할 유지보수</span>
               </label>
               <label class="radio-label">
                 <input type="radio" name="autoMode" value="CATALOG_EXT" />
-                사용자 정의 카탈로그 확장
+                <span data-i18n="catalog">사용자 정의 카탈로그 확장</span>
               </label>
             </div>
           </div>
 
           <!-- 사용자 정의 카탈로그 확장 설정 (CATALOG_EXT 모드일 때만 사용) -->
           <div id="sectionCatalogExtOnly" class="auto-section hidden">
-            <div class="section-title">배포 애플리케이션 명칭 (app.name)</div>
+            <div class="section-title" data-i18n="deployed">배포 애플리케이션 명칭 (app.name)</div>
             <div class="form-row">
               <div class="input-group flex-1">
-                <label for="autoDeployAppName">ui5-deploy.yaml의 app.name</label>
+                <label for="autoDeployAppName" data-i18n="deployName"
+                  >ui5-deploy.yaml의 app.name</label
+                >
                 <input
                   type="text"
                   id="autoDeployAppName"
-                  placeholder="예: ZUMRCO0030 또는 YY1_ZUMRCO0030"
+                  placeholder="ZUMRCO0030 / YY1_ZUMRCO0030"
                 />
               </div>
             </div>
             <div class="form-row mt-8">
               <div class="input-group flex-1">
-                <label for="autoCatalogRolesExt"
+                <label for="autoCatalogRolesExt" data-i18n="roleIds"
                   >추가할 비즈니스 카탈로그 역할 ID (쉼표 구분)</label
                 >
                 <input
@@ -308,6 +338,7 @@
                 />
                 <div
                   class="input-helper-text"
+                  data-i18n="publishHint"
                   style="
                     font-size: 11px;
                     color: var(--text-muted);
@@ -315,8 +346,8 @@
                     line-height: 1.4;
                   "
                 >
-                  * 복수 등록 시 쉼표(,)로 구분해 주세요. 입력한 이름은 자동 대문자 및 IAM App ID
-                  규격(YY1_&lt;이름&gt;_UI5R)으로 변환되어 이동 및 최종 게시(Publish)됩니다.
+                  카탈로그 ID는 쉼표로 구분하세요. 앱 이름은 YY1_&lt;이름&gt;_UI5R 형식으로 변환되며
+                  자동으로 게시됩니다.
                 </div>
               </div>
             </div>
@@ -324,24 +355,24 @@
 
           <!-- IAM App 설정 (CATALOG_EXT 모드일 때 사용) -->
           <div id="sectionIAM" class="auto-section hidden">
-            <div class="section-title">IAM App 정보</div>
+            <div class="section-title" data-i18n="iam">IAM App 정보</div>
             <div class="form-row">
               <div class="input-group flex-1">
                 <label for="autoIamId">IAM App ID</label>
-                <input type="text" id="autoIamId" placeholder="예: ZIAM_MYAPP_001" />
+                <input type="text" id="autoIamId" placeholder="ZIAM_MYAPP_001" />
               </div>
               <div class="input-group flex-1">
-                <label for="autoIamDesc">내역 (Description)</label>
-                <input type="text" id="autoIamDesc" placeholder="예: My Custom App IAM" />
+                <label for="autoIamDesc" data-i18n="desc">내역 (Description)</label>
+                <input type="text" id="autoIamDesc" placeholder="My Custom App IAM" />
               </div>
             </div>
             <div class="form-row mt-6">
               <div class="input-group flex-1">
-                <label for="autoIamService">OData/서비스 URL</label>
+                <label for="autoIamService" data-i18n="service">OData/서비스 URL</label>
                 <input
                   type="text"
                   id="autoIamService"
-                  placeholder="예: /sap/opu/odata/sap/ZODATA_SRV"
+                  placeholder="/sap/opu/odata/sap/ZODATA_SRV"
                 />
               </div>
             </div>
@@ -349,19 +380,17 @@
 
           <!-- Catalog 설정 (CATALOG_EXT 모드일 때 사용) -->
           <div id="sectionCatalog" class="auto-section hidden">
-            <div class="section-title">Custom Business Catalog 정보</div>
+            <div class="section-title" data-i18n="businessCatalog">
+              Custom Business Catalog 정보
+            </div>
             <div class="form-row">
               <div class="input-group flex-1">
                 <label for="autoCatalogIdExt">Catalog ID</label>
-                <input type="text" id="autoCatalogIdExt" placeholder="예: ZBC_MYAPP_001" />
+                <input type="text" id="autoCatalogIdExt" placeholder="ZBC_MYAPP_001" />
               </div>
               <div class="input-group flex-1">
-                <label for="autoCatalogDesc">내역 (Description)</label>
-                <input
-                  type="text"
-                  id="autoCatalogDesc"
-                  placeholder="예: Business Catalog for My App"
-                />
+                <label for="autoCatalogDesc" data-i18n="desc">내역 (Description)</label>
+                <input type="text" id="autoCatalogDesc" placeholder="Business Catalog for My App" />
               </div>
             </div>
           </div>
@@ -372,7 +401,7 @@
               class="section-title"
               style="display: flex; justify-content: space-between; align-items: center"
             >
-              <span>Business Role 정보</span>
+              <span data-i18n="roleInfo">Business Role 정보</span>
               <button
                 id="btnAutoTestFill"
                 class="btn btn-outline btn-sm"
@@ -390,36 +419,38 @@
                 >
                   <path d="M9 3h6M10 3v5l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3" />
                 </svg>
-                테스트 값 입력
+                <span data-i18n="fill">테스트 값 입력</span>
               </button>
             </div>
             <div class="form-row">
               <div class="input-group flex-1">
                 <label for="autoRoleId">Business Role ID</label>
-                <input type="text" id="autoRoleId" placeholder="예: BR_MYROLE_001" />
+                <input type="text" id="autoRoleId" placeholder="BR_MYROLE_001" />
               </div>
               <div class="input-group flex-1">
-                <label for="autoRoleDesc">내역 (Description)</label>
-                <input type="text" id="autoRoleDesc" placeholder="예: Custom Business Role" />
+                <label for="autoRoleDesc" data-i18n="desc">내역 (Description)</label>
+                <input type="text" id="autoRoleDesc" placeholder="Custom Business Role" />
               </div>
             </div>
             <div class="form-row mt-8">
               <div class="input-group flex-1">
-                <label for="autoCatalogId">연동할 비즈니스 카탈로그 ID (선택)</label>
-                <input type="text" id="autoCatalogId" placeholder="예: SAP_CORE_BC_EXT_" />
+                <label for="autoCatalogId" data-i18n="catalogId"
+                  >연동할 비즈니스 카탈로그 ID (선택)</label
+                >
+                <input type="text" id="autoCatalogId" placeholder="SAP_CORE_BC_EXT_" />
               </div>
             </div>
             <div class="form-row mt-8">
               <label class="radio-label" style="font-weight: 600; color: var(--text-main)">
                 <input type="checkbox" id="autoRoleWriteUnrestricted" checked />
-                쓰기 권한 무제한 설정 (Access Category Unrestricted)
+                <span data-i18n="write">쓰기 권한 무제한 설정 (Access Category Unrestricted)</span>
               </label>
             </div>
           </div>
 
           <div class="auto-actions">
             <button id="btnStartAutomation" class="btn btn-accent btn-full">
-              현재 Fiori 탭에서 자동화 시작
+              <span data-i18n="run">현재 Fiori 탭에서 자동화 시작</span>
             </button>
           </div>
         </div>
@@ -428,9 +459,10 @@
 
     <!-- Status Bar / Footer -->
     <footer class="app-footer">
-      <span id="statusMessage">SAP Public Cloud Helper</span>
+      <span id="statusMessage">SAP PUBLIC CLOUD HELPER</span>
     </footer>
 
+    <script src="../shared/shortcuts.js"></script>
     <script src="../shared/appShortcutDefaults.js"></script>
     <script src="popup.js"></script>
   </body>

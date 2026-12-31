@@ -17,7 +17,7 @@
 }
 
 body {
-  width: 380px;
+  width: 420px;
   min-height: 520px;
   background-color: var(--bg);
   color: var(--text-main);
@@ -562,7 +562,7 @@ select:focus {
 /* Shortcut Grid & Tiles */
 .shortcut-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
   max-height: 200px;
   overflow-y: auto;
@@ -574,17 +574,15 @@ select:focus {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  cursor: pointer;
   transition:
     transform 0.15s,
     box-shadow 0.15s,
     border-color 0.15s;
   min-height: 40px;
-  padding: 8px 6px;
+  padding: 0 4px;
 }
 
 .shortcut-tile:hover {
@@ -622,4 +620,79 @@ select:focus {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.app-logo {
+  width: 32px;
+  height: 32px;
+}
+.shortcut-tools {
+  align-items: center;
+  margin-bottom: 8px;
+}
+.shortcut-tools input {
+  min-width: 0;
+  flex: 1;
+  padding: 7px;
+  font-size: 12px;
+  background: var(--bg);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.shortcut-tools .btn {
+  max-width: 50%;
+}
+.star,
+.app-link {
+  border: 0;
+  background: transparent;
+  color: var(--text-main);
+  cursor: pointer;
+}
+.star {
+  padding: 4px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+.star[aria-pressed='true'] {
+  color: #c48613;
+}
+.star:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.app-link {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 2px;
+}
+.shortcut-tile-name {
+  overflow-wrap: anywhere;
+}
+.form-row > .flex-1,
+.tenant-info,
+.input-group {
+  min-width: 0;
+}
+.tenant-main-line,
+.tenant-item-actions,
+.radio-group {
+  flex-wrap: wrap;
+}
+.tenant-alias,
+.tenant-url-preview {
+  overflow-wrap: anywhere;
+}
+.card-title,
+.nav-tab,
+.btn,
+.radio-label {
+  overflow-wrap: anywhere;
+}
+.app-footer {
+  overflow-wrap: anywhere;
 }

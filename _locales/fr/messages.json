@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Gérer les locataires SAP S/4HANA Cloud, les raccourcis Fiori et l'automatisation"
+  },
+  "cookies": {
+    "message": "Effacer les cookies SAP"
+  },
+  "settings": {
+    "message": "Paramètres et sauvegarde"
+  },
+  "apps": {
+    "message": "Raccourcis"
+  },
+  "tenants": {
+    "message": "Locataires"
+  },
+  "automation": {
+    "message": "Automatisation"
+  },
+  "target": {
+    "message": "Locataire cible"
+  },
+  "current": {
+    "message": "Onglet Fiori actuel"
+  },
+  "searchApps": {
+    "message": "Rechercher des applications Fiori"
+  },
+  "query": {
+    "message": "Nom de l'application ou mot-clé"
+  },
+  "search": {
+    "message": "Rechercher"
+  },
+  "shortcuts": {
+    "message": "Raccourcis Fiori"
+  },
+  "manage": {
+    "message": "Gérer"
+  },
+  "register": {
+    "message": "Ajouter un locataire"
+  },
+  "syncHint": {
+    "message": "Enregistré dans le stockage de synchronisation Chrome"
+  },
+  "sync": {
+    "message": "Synchroniser"
+  },
+  "number": {
+    "message": "ID du locataire"
+  },
+  "numberHint": {
+    "message": "mon400000 ou 400000"
+  },
+  "alias": {
+    "message": "Alias / Nom du système"
+  },
+  "environment": {
+    "message": "Environnement"
+  },
+  "dev": {
+    "message": "DEV (Développement)"
+  },
+  "cust": {
+    "message": "CUST (personnalisation)"
+  },
+  "test": {
+    "message": "TEST (AQ)"
+  },
+  "prod": {
+    "message": "PROD (Production)"
+  },
+  "addTenant": {
+    "message": "Enregistrer"
+  },
+  "tenantList": {
+    "message": "Locataires enregistrés"
+  },
+  "macro": {
+    "message": "Automatisation Fiori"
+  },
+  "macroHint": {
+    "message": "Exécutez un workflow d’extension de rôle ou de catalogue dans l’onglet Fiori actuel."
+  },
+  "mode": {
+    "message": "Flux de travail"
+  },
+  "role": {
+    "message": "Gérer les rôles professionnels"
+  },
+  "catalog": {
+    "message": "Extensions de catalogue personnalisées"
+  },
+  "deployed": {
+    "message": "Nom de l'application déployée"
+  },
+  "deployName": {
+    "message": "app.name dans ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID de catalogue, séparés par des virgules"
+  },
+  "publishHint": {
+    "message": "Séparez les identifiants par des virgules. Le nom de l'application devient YY1_<NAME>_UI5R et l'extension est publiée automatiquement."
+  },
+  "iam": {
+    "message": "Application IAM"
+  },
+  "desc": {
+    "message": "Descriptif"
+  },
+  "service": {
+    "message": "URL du service OData"
+  },
+  "businessCatalog": {
+    "message": "Catalogue professionnel personnalisé"
+  },
+  "roleInfo": {
+    "message": "Rôle commercial"
+  },
+  "fill": {
+    "message": "Remplir des exemples de valeurs"
+  },
+  "catalogId": {
+    "message": "ID du catalogue professionnel (facultatif)"
+  },
+  "write": {
+    "message": "Accès en écriture illimité"
+  },
+  "run": {
+    "message": "Exécuter dans l'onglet Fiori actuel"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · Paramètres et sauvegarde"
+  },
+  "optionsDesc": {
+    "message": "Gérer les locataires et les raccourcis d'applications"
+  },
+  "backup": {
+    "message": "Sauvegarde et restauration"
+  },
+  "backupHint": {
+    "message": "Partagez des applications ou des locataires séparément, ou sauvegardez les deux. Importez les mises à jour correspondant aux ID de locataire et aux hachages d'application."
+  },
+  "exportAll": {
+    "message": "Exporter tout"
+  },
+  "exportApps": {
+    "message": "Exporter des applications"
+  },
+  "exportTenants": {
+    "message": "Exporter les locataires"
+  },
+  "import": {
+    "message": "Importer du JSON"
+  },
+  "saved": {
+    "message": "Locataires enregistrés"
+  },
+  "clear": {
+    "message": "Supprimer tout"
+  },
+  "env": {
+    "message": "Environnement"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID du locataire"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL de l'API"
+  },
+  "actions": {
+    "message": "Actions"
+  },
+  "manageApps": {
+    "message": "Raccourcis Fiori"
+  },
+  "reset": {
+    "message": "Restaurer les valeurs par défaut"
+  },
+  "appHint": {
+    "message": "Saisissez un hachage d'intention Fiori ou une URL complète."
+  },
+  "appName": {
+    "message": "Nom de l'application"
+  },
+  "hash": {
+    "message": "Hachage d'intention"
+  },
+  "add": {
+    "message": "Ajouter"
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "jump": {
+    "message": "Ouvert"
+  },
+  "copy": {
+    "message": "Copier"
+  },
+  "copied": {
+    "message": "URL copiée."
+  },
+  "empty": {
+    "message": "Ajoutez un locataire à l'aide de son identifiant à six chiffres."
+  },
+  "invalid": {
+    "message": "Enter a six-digit ID, e.g. mon400000."
+  },
+  "removeConfirm": {
+    "message": "Supprimer $arg1$ ?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Locataire sauvé $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Supprimé."
+  },
+  "testData": {
+    "message": "Test d'automatisation"
+  },
+  "filled": {
+    "message": "Exemples de valeurs insérées."
+  },
+  "noTab": {
+    "message": "Aucun onglet actif trouvé."
+  },
+  "launchFirst": {
+    "message": "Ouvrez d'abord un onglet Fiori."
+  },
+  "selectTenant": {
+    "message": "Ouvrez un onglet Fiori ou choisissez un locataire enregistré."
+  },
+  "started": {
+    "message": "L'automatisation Fiori a commencé."
+  },
+  "enterSearch": {
+    "message": "Saisissez un terme de recherche."
+  },
+  "all": {
+    "message": "Tout"
+  },
+  "clearCookies": {
+    "message": "Effacer les cookies SAP ? You may need to sign in again."
+  },
+  "noCookies": {
+    "message": "Aucun cookie SAP trouvé."
+  },
+  "deletedCookies": {
+    "message": "$arg1$ cookies supprimés. Actualisez la page.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Saisissez un nom d'application."
+  },
+  "hashRequired": {
+    "message": "Enter a Fiori URL or intent hash."
+  },
+  "resetConfirm": {
+    "message": "Restore the default shortcuts?"
+  },
+  "clearConfirm": {
+    "message": "Supprimer tous les locataires enregistrés ?"
+  },
+  "imported": {
+    "message": "Importation terminée."
+  },
+  "invalidFile": {
+    "message": "Check the backup file format."
+  },
+  "storageError": {
+    "message": "Impossible d'enregistrer. Vérifiez le stockage de synchronisation Chrome."
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "system": {
+    "message": "Langue du navigateur"
+  },
+  "light": {
+    "message": "Thème lumière"
+  },
+  "dark": {
+    "message": "Thème sombre"
+  },
+  "theme": {
+    "message": "Thème système"
+  },
+  "home": {
+    "message": "Ouvrir la maison Fiori"
+  },
+  "contextSearch": {
+    "message": "Rechercher Fiori pour la sélection"
+  },
+  "contextTenant": {
+    "message": "Ouvrir l'ID du locataire sélectionné"
+  },
+  "pin": {
+    "message": "Ajouter aux favoris"
+  },
+  "unpin": {
+    "message": "Supprimer des favoris"
+  },
+  "filter": {
+    "message": "Filtrer les raccourcis"
+  },
+  "noResults": {
+    "message": "Aucun raccourci correspondant."
+  },
+  "capture": {
+    "message": "Enregistrer l'application actuelle"
+  },
+  "savedApp": {
+    "message": "Raccourci enregistré."
+  },
+  "duplicate": {
+    "message": "Le raccourci existe déjà."
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "confirmImport": {
+    "message": "Merge $arg1$ tenants and $arg2$ apps?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Vues CDS personnalisées"
+  },
+  "app4": {
+    "message": "Erreurs d'exécution ABAP"
+  },
+  "app5": {
+    "message": "Afficher le navigateur"
+  },
+  "app6": {
+    "message": "Gérer la main d'œuvre"
+  },
+  "app7": {
+    "message": "Exporter une collection de logiciels"
+  },
+  "app8": {
+    "message": "Importer une collection"
+  },
+  "app9": {
+    "message": "Modalités de communication"
+  },
+  "app10": {
+    "message": "Systèmes de communication"
+  },
+  "app11": {
+    "message": "Maintenir la communication avec les utilisateurs"
+  },
+  "tab": {
+    "message": "Onglet"
+  },
+  "copyApi": {
+    "message": "Copier l'URL de l'API"
+  },
+  "step1": {
+    "message": "[Tab] Tentative de basculer vers l'onglet '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Changement d'onglet '$arg1$' réussi.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Avertissement lors de la tentative de changement d'onglet : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Le changement d'onglet '$arg1$' a finalement échoué.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rôle] Commencez à définir les éléments « $arg1$ » comme illimités.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rôle] (Essayez $arg1$/$arg2$) La correspondance du texte a trouvé des éléments « illimités » (Clé : $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rôle] [Avertissement] (Tentative $arg1$/$arg2$) Aucun élément avec le texte « illimité » trouvé, revient donc au premier élément (index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rôle] [Avertissement] (Tentative $arg1$/$arg2$) Aucun élément sélectionnable trouvé dans la zone de sélection '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rôle] Nous avons confirmé que l'élément « $arg1$ » était reflété comme « Illimité ». (essayez $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rôle] [Avertissement] La valeur « $arg1$ » n'est pas encore reflétée comme « Illimité ». Réessayez...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rôle] [Avertissement] Échec de la définition de l'élément « $arg1$ » sur « Illimité ». (Abandonnez après jusqu'à $arg2$ tentatives)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Votre travail d’automatisation d’extension de catalogue personnalisé a été effectué avec succès !"
+  },
+  "step13": {
+    "message": "Extension de catalogue personnalisée configurée ! Cliquez sur le bouton [Enregistrer] en bas de l'écran."
+  },
+  "step14": {
+    "message": "L'automatisation, à l'exception de l'enregistrement manuel du rôle utilisateur, a été effectuée avec succès !"
+  },
+  "step15": {
+    "message": "Configuration du rôle professionnel terminée ! Cliquez sur le bouton [Enregistrer] en bas de l'écran."
+  },
+  "step16": {
+    "message": "Une erreur s'est produite : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Il n'y a aucune entrée pour app.name (IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Démarrer le traitement de l'extension de catalogue personnalisée : ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Accédez à l'écran [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] En attente du chargement de l'écran..."
+  },
+  "step21": {
+    "message": "Échec du déplacement : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Le chargement de l'écran expire ou échoue"
+  },
+  "step23": {
+    "message": "[CatalogExt] L'entrée dans l'écran des détails de l'extension du catalogue est terminée."
+  },
+  "step24": {
+    "message": "Je ne trouve pas le bouton « Ajouter »."
+  },
+  "step25": {
+    "message": "[CatalogExt] Cliquez sur le bouton « Ajouter »..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Dans la zone de recherche de rôle, saisissez : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Je n'ai pas trouvé le champ de recherche dans la boîte de dialogue de sélection de rôle."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Avertissement] Tableau des résultats de recherche introuvable."
+  },
+  "step29": {
+    "message": "[CatalogExt] Sélectionnez la ligne du rôle '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Le rôle '$arg1$' est déjà sélectionné.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Avertissement] Le rôle '$arg1$' est introuvable dans les résultats de recherche.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Cliquez sur le bouton « OK » dans la boîte de dialogue [CatalogExt] pour l'ajouter."
+  },
+  "step33": {
+    "message": "Le bouton de la boîte de dialogue « Confirmer » est introuvable."
+  },
+  "step34": {
+    "message": "Cochez la case « Sélectionner tout » dans l'en-tête du tableau [CatalogExt] pour sélectionner tous les rôles."
+  },
+  "step35": {
+    "message": "[Avertissement] La case à cocher « Sélectionner tout » (businesscatalogTable) est introuvable."
+  },
+  "step36": {
+    "message": "[CatalogExt] Cliquez sur le bouton « Publier »."
+  },
+  "step37": {
+    "message": "[CatalogExt] Cliquez sur le bouton « Publier/Confirmer » dans la boîte de dialogue de confirmation de publication."
+  },
+  "step38": {
+    "message": "[CatalogExt] Cliquez sur le bouton « Actualiser »."
+  },
+  "step39": {
+    "message": "[CatalogExt] Le traitement de la publication finale s'est terminé avec succès."
+  },
+  "step40": {
+    "message": "[Avertissement] Impossible de trouver le bouton « Publier »."
+  },
+  "step41": {
+    "message": "[Rôle] Démarrer le traitement du rôle utilisateur : ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rôle] Nous avons détecté que vous avez déjà accédé manuellement à l'écran d'édition détaillé d'un rôle existant."
+  },
+  "step43": {
+    "message": "[Rôle] Ignorez le nouveau processus de création et passez directement à l'étape d'ajout du catalogue."
+  },
+  "step44": {
+    "message": "[Rôle] Accédez à l'écran « Gérer les rôles professionnels »..."
+  },
+  "step45": {
+    "message": "[Rôle] Accédez au bouton « Nouveau » pour créer un nouveau rôle..."
+  },
+  "step46": {
+    "message": "Je ne trouve pas le bouton « Nouveau »."
+  },
+  "step47": {
+    "message": "[Rôle] Cliquez sur le bouton « Nouveau »..."
+  },
+  "step48": {
+    "message": "[Rôle] Saisie de l'ID de rôle utilisateur : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rôle] Saisie des détails du rôle professionnel : $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rôle] Détecter les rôles en double (désactiver les identifiants réservés ou la création). Annulez la boîte de dialogue et mettez fin à l'automatisation plus tôt après la recherche sur l'écran principal."
+  },
+  "step51": {
+    "message": "Cliquez sur le bouton Annuler dans la boîte de dialogue de création de [Rôle]."
+  },
+  "step52": {
+    "message": "[Rôle] Tentative de recherche de l'ID de rôle ($arg1$) dans la barre de filtre de l'écran principal...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rôle] Cliquez sur le bouton Exécuter la recherche."
+  },
+  "step54": {
+    "message": "Cliquez sur le bouton « Créer » dans la boîte de dialogue [Rôle]..."
+  },
+  "step55": {
+    "message": "[Rôle] En attente de chargement de l'écran de vue détaillée..."
+  },
+  "step56": {
+    "message": "[Rôle] Puisque le rôle a déjà été enregistré, cliquez sur le bouton « Modifier » pour passer en mode édition."
+  },
+  "step57": {
+    "message": "[Rôle] Liste des ID de catalogue analysés : [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rôle] Cliquez sur le bouton Ajouter un catalogue."
+  },
+  "step59": {
+    "message": "[Rôle] Réglez le commutateur de la table d'ajout de catalogue sur « Désactivé »."
+  },
+  "step60": {
+    "message": "[Rôle] Saisissez la recherche de ($arg1$) dans la zone de recherche du catalogue...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rôle] Sélectionnez la ligne du catalogue d'entreprise correspondante ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rôle] Cliquez sur le bouton Appliquer le catalogue ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rôle] Boîte de dialogue de dépendance de catalogue détectée. Les dépendances sont appliquées immédiatement sauf si elles sont cochées."
+  },
+  "step64": {
+    "message": "[Rôle] Cliquez sur le bouton Appliquer la dépendance."
+  },
+  "step65": {
+    "message": "[Avertissement] Aucun catalogue d'entreprise correspondant ($arg1$) n'a été trouvé dans le tableau.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rôle] Fermez la boîte de dialogue du catalogue (cliquez sur le bouton Annuler/Fermer)."
+  },
+  "step67": {
+    "message": "[Avertissement] Échec de la navigation dans le contrôle select.WriteAccess pour les paramètres sans restriction."
+  },
+  "step68": {
+    "message": "[Rôle] L'étape de configuration automatique du rôle métier est terminée !"
+  },
+  "step69": {
+    "message": "Erreur : le framework SAP UI5 n'est pas chargé dans la fenêtre principale. Veuillez l'essayer sur l'écran Fiori."
+  }
+}

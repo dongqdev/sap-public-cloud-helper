@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "SAP S/4HANA Cloud 테넌트 관리, Fiori 바로가기 및 자동화"
+  },
+  "cookies": {
+    "message": "SAP 관련 쿠키 삭제"
+  },
+  "settings": {
+    "message": "설정 & 백업"
+  },
+  "apps": {
+    "message": "앱 바로가기"
+  },
+  "tenants": {
+    "message": "테넌트 이동"
+  },
+  "automation": {
+    "message": "Fiori 자동화"
+  },
+  "target": {
+    "message": "대상 테넌트 선택"
+  },
+  "current": {
+    "message": "현재 활성화된 Fiori 탭 (주소 변경)"
+  },
+  "searchApps": {
+    "message": "Fiori 앱 검색"
+  },
+  "query": {
+    "message": "검색할 앱 명칭 입력 (예: 손익센터 관리)"
+  },
+  "search": {
+    "message": "검색"
+  },
+  "shortcuts": {
+    "message": "Fiori 앱 바로가기 목록"
+  },
+  "manage": {
+    "message": "관리"
+  },
+  "register": {
+    "message": "신규 테넌트 등록"
+  },
+  "syncHint": {
+    "message": "chrome.storage.sync에 영구 보존됩니다"
+  },
+  "sync": {
+    "message": "Sync 영구보관"
+  },
+  "number": {
+    "message": "테넌트 ID / 번호"
+  },
+  "numberHint": {
+    "message": "예: my400000 또는 400000"
+  },
+  "alias": {
+    "message": "별칭 / 시스템명"
+  },
+  "environment": {
+    "message": "환경 구분"
+  },
+  "dev": {
+    "message": "DEV (개발)"
+  },
+  "cust": {
+    "message": "CUST (커스터마이징)"
+  },
+  "test": {
+    "message": "TEST (검증/QAS)"
+  },
+  "prod": {
+    "message": "PROD (운영)"
+  },
+  "addTenant": {
+    "message": "등록하기"
+  },
+  "tenantList": {
+    "message": "등록된 SAP 테넌트 목록 (오름차순)"
+  },
+  "macro": {
+    "message": "Fiori IAM / Catalog / Role 매크로"
+  },
+  "macroHint": {
+    "message": "현재 활성화된 S/4HANA Cloud Fiori 탭에서 IAM App 생성, Catalog 연동, Role 활성화를 자동 수행합니다."
+  },
+  "mode": {
+    "message": "자동화 모드 선택"
+  },
+  "role": {
+    "message": "비즈니스 역할 유지보수"
+  },
+  "catalog": {
+    "message": "사용자 정의 카탈로그 확장"
+  },
+  "deployed": {
+    "message": "배포 애플리케이션 명칭 (app.name)"
+  },
+  "deployName": {
+    "message": "ui5-deploy.yaml의 app.name"
+  },
+  "roleIds": {
+    "message": "추가할 비즈니스 카탈로그 역할 ID (쉼표 구분)"
+  },
+  "publishHint": {
+    "message": "카탈로그 ID는 쉼표로 구분하세요. 앱 이름은 YY1_<이름>_UI5R 형식으로 변환되며 자동으로 게시됩니다."
+  },
+  "iam": {
+    "message": "IAM App 정보"
+  },
+  "desc": {
+    "message": "내역 (Description)"
+  },
+  "service": {
+    "message": "OData/서비스 URL"
+  },
+  "businessCatalog": {
+    "message": "Custom Business Catalog 정보"
+  },
+  "roleInfo": {
+    "message": "Business Role 정보"
+  },
+  "fill": {
+    "message": "테스트 값 입력"
+  },
+  "catalogId": {
+    "message": "연동할 비즈니스 카탈로그 ID (선택)"
+  },
+  "write": {
+    "message": "쓰기 권한 무제한 설정 (Access Category Unrestricted)"
+  },
+  "run": {
+    "message": "현재 Fiori 탭에서 자동화 시작"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER 설정"
+  },
+  "optionsDesc": {
+    "message": "테넌트 및 앱 바로가기 관리"
+  },
+  "backup": {
+    "message": "데이터 백업 및 복원 (Export / Import)"
+  },
+  "backupHint": {
+    "message": "앱이나 테넌트만 공유하거나 전체 설정을 백업하세요. 가져올 때 같은 테넌트 ID 또는 해시의 항목은 업데이트됩니다."
+  },
+  "exportAll": {
+    "message": "전체 내보내기"
+  },
+  "exportApps": {
+    "message": "앱만 내보내기"
+  },
+  "exportTenants": {
+    "message": "테넌트만 내보내기"
+  },
+  "import": {
+    "message": "설정 파일 불러오기 (Import JSON)"
+  },
+  "saved": {
+    "message": "등록된 SAP 테넌트 목록"
+  },
+  "clear": {
+    "message": "전체 삭제"
+  },
+  "env": {
+    "message": "환경"
+  },
+  "aliasShort": {
+    "message": "별칭 (Alias)"
+  },
+  "tenantId": {
+    "message": "테넌트 ID"
+  },
+  "url": {
+    "message": "주소 (URL)"
+  },
+  "api": {
+    "message": "‌-api 주소"
+  },
+  "actions": {
+    "message": "작업"
+  },
+  "manageApps": {
+    "message": "Fiori 앱 바로가기 해시 관리"
+  },
+  "reset": {
+    "message": "기본 앱 목록 복원"
+  },
+  "appHint": {
+    "message": "Fiori 앱의 해시 또는 전체 URL을 입력하세요."
+  },
+  "appName": {
+    "message": "앱 명칭"
+  },
+  "hash": {
+    "message": "# 라우팅 해시 주소"
+  },
+  "add": {
+    "message": "추가하기"
+  },
+  "remove": {
+    "message": "삭제"
+  },
+  "jump": {
+    "message": "이동"
+  },
+  "copy": {
+    "message": "복사"
+  },
+  "copied": {
+    "message": "주소를 복사했습니다."
+  },
+  "empty": {
+    "message": "등록된 테넌트가 없습니다. 6자리 번호로 등록하세요."
+  },
+  "invalid": {
+    "message": "올바른 테넌트 ID/번호를 입력해 주세요 (예: my400000 또는 400000)"
+  },
+  "removeConfirm": {
+    "message": "$arg1$을(를) 삭제할까요?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "테넌트 $arg1$을(를) 저장했습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "삭제했습니다."
+  },
+  "testData": {
+    "message": "자동화 테스트"
+  },
+  "filled": {
+    "message": "테스트 데이터가 기입되었습니다."
+  },
+  "noTab": {
+    "message": "활성화된 브라우저 탭을 찾을 수 없습니다."
+  },
+  "launchFirst": {
+    "message": "Fiori 화면을 먼저 열어 주세요."
+  },
+  "selectTenant": {
+    "message": "Fiori 탭을 열거나 등록된 테넌트를 선택하세요."
+  },
+  "started": {
+    "message": "Fiori 자동화가 시작되었습니다."
+  },
+  "enterSearch": {
+    "message": "검색어를 입력해 주세요."
+  },
+  "all": {
+    "message": "모두"
+  },
+  "clearCookies": {
+    "message": "SAP 관련 쿠키를 삭제할까요? 다시 로그인해야 할 수 있습니다."
+  },
+  "noCookies": {
+    "message": "삭제할 SAP 관련 쿠키가 없습니다."
+  },
+  "deletedCookies": {
+    "message": "쿠키 $arg1$개를 삭제했습니다. 페이지를 새로고침하세요.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "앱 이름을 입력해 주세요."
+  },
+  "hashRequired": {
+    "message": "Fiori 앱 주소 또는 해시를 입력해 주세요."
+  },
+  "resetConfirm": {
+    "message": "기본 앱 바로가기 목록으로 복원할까요?"
+  },
+  "clearConfirm": {
+    "message": "등록된 모든 테넌트를 삭제할까요?"
+  },
+  "imported": {
+    "message": "데이터를 가져왔습니다."
+  },
+  "invalidFile": {
+    "message": "백업 파일 형식을 확인해 주세요."
+  },
+  "storageError": {
+    "message": "저장하지 못했습니다. 동기화 용량을 확인하세요."
+  },
+  "language": {
+    "message": "언어"
+  },
+  "system": {
+    "message": "브라우저 언어"
+  },
+  "light": {
+    "message": "밝은 테마"
+  },
+  "dark": {
+    "message": "어두운 테마"
+  },
+  "theme": {
+    "message": "시스템 테마"
+  },
+  "home": {
+    "message": "SAP Fiori 홈 화면으로 이동"
+  },
+  "contextSearch": {
+    "message": "선택한 텍스트로 Fiori 앱 검색"
+  },
+  "contextTenant": {
+    "message": "선택한 6자리 숫자로 테넌트 이동"
+  },
+  "pin": {
+    "message": "즐겨찾기 추가"
+  },
+  "unpin": {
+    "message": "즐겨찾기 해제"
+  },
+  "filter": {
+    "message": "바로가기 검색"
+  },
+  "noResults": {
+    "message": "검색 결과가 없습니다."
+  },
+  "capture": {
+    "message": "현재 앱 저장"
+  },
+  "savedApp": {
+    "message": "바로가기를 저장했습니다."
+  },
+  "duplicate": {
+    "message": "이미 등록된 바로가기입니다."
+  },
+  "edit": {
+    "message": "수정"
+  },
+  "save": {
+    "message": "저장"
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "confirmImport": {
+    "message": "테넌트 $arg1$개, 앱 $arg2$개를 병합할까요?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "사용자 정의 CDS 뷰"
+  },
+  "app4": {
+    "message": "ABAP 런타임 오류"
+  },
+  "app5": {
+    "message": "뷰 브라우저"
+  },
+  "app6": {
+    "message": "인력 관리"
+  },
+  "app7": {
+    "message": "소프트웨어 컬렉션 엑스포트"
+  },
+  "app8": {
+    "message": "컬렉션 임포트"
+  },
+  "app9": {
+    "message": "통신규약"
+  },
+  "app10": {
+    "message": "통신 시스템"
+  },
+  "app11": {
+    "message": "통신 사용자 유지보수"
+  },
+  "tab": {
+    "message": "탭"
+  },
+  "copyApi": {
+    "message": "API 주소 복사"
+  },
+  "step1": {
+    "message": "[Tab] '$arg1$' 탭으로 전환 시도 ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] '$arg1$' 탭 전환 성공.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] 탭 전환 시도 중 경고: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "'$arg1$' 탭 전환에 최종 실패했습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Role] '$arg1$' 항목을 무제한으로 설정을 시작합니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Role] (시도 $arg1$/$arg2$) 텍스트 매칭으로 '무제한' 항목(Key: $arg3$)을 찾았습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Role] [경고] (시도 $arg1$/$arg2$) '무제한' 텍스트를 가진 항목을 찾지 못해 첫 번째 항목(Index 0)으로 대체 지정합니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Role] [경고] (시도 $arg1$/$arg2$) '$arg3$' 셀렉트 박스에서 선택 가능한 항목을 찾지 못했습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Role] '$arg1$' 항목이 '무제한'으로 반영된 것을 확인했습니다. (시도 $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Role] [경고] '$arg1$' 값이 아직 '무제한'으로 반영되지 않았습니다. 재시도합니다...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [경고] '$arg1$' 항목을 '무제한'으로 설정하지 못했습니다. (최대 $arg2$회 시도 후 포기)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "사용자 정의 카탈로그 확장 자동화 작업이 성공적으로 수행되었습니다!"
+  },
+  "step13": {
+    "message": "사용자 정의 카탈로그 확장 설정 완료! 화면 하단 [저장] 버튼을 눌러주세요."
+  },
+  "step14": {
+    "message": "비즈니스 역할 수동 저장을 제외한 자동화 작업이 성공적으로 수행되었습니다!"
+  },
+  "step15": {
+    "message": "비즈니스 역할 설정 완료! 화면 하단 [저장] 버튼을 눌러주세요."
+  },
+  "step16": {
+    "message": "오류 발생: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "app.name(IAM App ID) 입력값이 없습니다."
+  },
+  "step18": {
+    "message": "[CatalogExt] 사용자 정의 카탈로그 확장 처리 시작: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "[CatalogExt] 화면으로 이동합니다..."
+  },
+  "step20": {
+    "message": "[CatalogExt] 화면 로드 대기 중..."
+  },
+  "step21": {
+    "message": "이동 실패: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "화면 로드 타임아웃 또는 실패"
+  },
+  "step23": {
+    "message": "[CatalogExt] 카탈로그 확장 상세 화면 진입 완료."
+  },
+  "step24": {
+    "message": "'추가' 버튼을 찾을 수 없습니다."
+  },
+  "step25": {
+    "message": "[CatalogExt] '추가' 버튼 클릭..."
+  },
+  "step26": {
+    "message": "[CatalogExt] 역할 검색창에 입력: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "역할 선택 다이얼로그의 검색창을 찾지 못했습니다."
+  },
+  "step28": {
+    "message": "[CatalogExt] [경고] 검색 결과 테이블을 찾을 수 없습니다."
+  },
+  "step29": {
+    "message": "[CatalogExt] 역할 '$arg1$' 행을 선택합니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] 역할 '$arg1$'는 이미 선택되어 있습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [경고] 검색 결과에서 역할 '$arg1$'를 찾지 못했습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "[CatalogExt] 다이얼로그 '확인' 버튼을 클릭하여 추가합니다."
+  },
+  "step33": {
+    "message": "다이얼로그 '확인' 버튼을 찾을 수 없습니다."
+  },
+  "step34": {
+    "message": "[CatalogExt] 테이블 헤더의 '모두 선택' 체크박스를 클릭하여 역할을 전체 선택합니다."
+  },
+  "step35": {
+    "message": "[경고] '모두 선택' 체크박스(businesscatalogTable)를 찾지 못했습니다."
+  },
+  "step36": {
+    "message": "[CatalogExt] '게시' 버튼을 클릭합니다."
+  },
+  "step37": {
+    "message": "[CatalogExt] 게시 확인 다이얼로그의 '게시/확인' 버튼을 클릭합니다."
+  },
+  "step38": {
+    "message": "[CatalogExt] '새로 고침' 버튼을 클릭합니다."
+  },
+  "step39": {
+    "message": "[CatalogExt] 최종 게시 처리가 성공적으로 완료되었습니다."
+  },
+  "step40": {
+    "message": "[경고] '게시' 버튼을 찾지 못했습니다."
+  },
+  "step41": {
+    "message": "[Role] 비즈니스 역할 처리 시작: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Role] 이미 기존 역할의 상세 편집 화면에 수동으로 진입해 있는 상태를 감지했습니다."
+  },
+  "step43": {
+    "message": "[Role] 신규 생성 절차를 건너뛰고 카탈로그 추가 단계로 직행합니다."
+  },
+  "step44": {
+    "message": "[Role] 'Maintain Business Roles' 화면으로 이동합니다..."
+  },
+  "step45": {
+    "message": "[Role] 신규 역할 생성을 위해 '신규' 버튼을 탐색합니다..."
+  },
+  "step46": {
+    "message": "'신규' 버튼을 찾을 수 없습니다."
+  },
+  "step47": {
+    "message": "[Role] '신규' 버튼 클릭..."
+  },
+  "step48": {
+    "message": "[Role] 비즈니스 역할 ID 기입 중: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Role] 비즈니스 역할 내역 기입 중: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] 중복 역할 감지 (예약된 ID 또는 생성 비활성화). 다이얼로그를 취소하고 메인 화면에서 검색 후 자동화를 조기 종료합니다."
+  },
+  "step51": {
+    "message": "[Role] 생성 다이얼로그 취소 버튼을 클릭합니다."
+  },
+  "step52": {
+    "message": "[Role] 메인 화면 필터바에서 역할 ID($arg1$) 검색을 시도합니다...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Role] 검색 실행 버튼을 클릭합니다."
+  },
+  "step54": {
+    "message": "[Role] 다이얼로그 '생성' 버튼 클릭..."
+  },
+  "step55": {
+    "message": "[Role] 상세 보기 화면 로드 대기 중..."
+  },
+  "step56": {
+    "message": "[Role] 기존에 저장 완료된 역할 상태이므로 '편집' 버튼을 클릭하여 수정 모드로 진입합니다."
+  },
+  "step57": {
+    "message": "[Role] 파싱된 카탈로그 ID 목록: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Role] 카탈로그 추가 버튼을 클릭합니다."
+  },
+  "step59": {
+    "message": "[Role] 카탈로그 추가 테이블 스위치를 '꺼짐(Off)'으로 설정합니다."
+  },
+  "step60": {
+    "message": "[Role] 카탈로그 검색창에 ($arg1$) 검색 입력...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Role] 일치하는 비즈니스 카탈로그 행($arg1$)을 선택합니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Role] 카탈로그 적용(Apply) 버튼을 클릭합니다 ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Role] 카탈로그 종속성 다이얼로그가 감지되었습니다. 종속성은 체크 제외하고 즉시 적용합니다."
+  },
+  "step64": {
+    "message": "[Role] 종속성 적용 버튼을 클릭합니다."
+  },
+  "step65": {
+    "message": "[경고] 일치하는 비즈니스 카탈로그($arg1$)를 테이블에서 찾지 못했습니다.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Role] 카탈로그 다이얼로그를 닫습니다 (취소/닫기 버튼 클릭)."
+  },
+  "step67": {
+    "message": "[경고] 무제한 설정을 위한 select.WriteAccess 컨트롤을 탐색하지 못했습니다."
+  },
+  "step68": {
+    "message": "[Role] 비즈니스 역할 자동 설정 단계가 완료되었습니다!"
+  },
+  "step69": {
+    "message": "오류: SAP UI5 프레임워크가 메인 윈도우에서 로드되지 않았습니다. Fiori 화면에서 시도해 주세요."
+  }
+}

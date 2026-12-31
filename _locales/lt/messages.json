@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Tvarkykite SAP S/4HANA Cloud nuomininkus, Fiori sparčiuosius klavišus ir automatizavimą"
+  },
+  "cookies": {
+    "message": "Išvalyti SAP slapukus"
+  },
+  "settings": {
+    "message": "Settings and backup"
+  },
+  "apps": {
+    "message": "Shortcuts"
+  },
+  "tenants": {
+    "message": "Tenants"
+  },
+  "automation": {
+    "message": "Automatika"
+  },
+  "target": {
+    "message": "Target tenant"
+  },
+  "current": {
+    "message": "Current Fiori tab"
+  },
+  "searchApps": {
+    "message": "Search Fiori apps"
+  },
+  "query": {
+    "message": "Programos pavadinimas arba raktinis žodis"
+  },
+  "search": {
+    "message": "Ieškoti"
+  },
+  "shortcuts": {
+    "message": "Fiori shortcuts"
+  },
+  "manage": {
+    "message": "Tvarkyti"
+  },
+  "register": {
+    "message": "Add tenant"
+  },
+  "syncHint": {
+    "message": "Išsaugota „Chrome“ sinchronizavimo saugykloje"
+  },
+  "sync": {
+    "message": "Sinchronizuoti"
+  },
+  "number": {
+    "message": "Tenant ID"
+  },
+  "numberHint": {
+    "message": "my400000 or 400000"
+  },
+  "alias": {
+    "message": "Pseudonimas / sistemos pavadinimas"
+  },
+  "environment": {
+    "message": "Aplinka"
+  },
+  "dev": {
+    "message": "DEV (kūrimas)"
+  },
+  "cust": {
+    "message": "CUST (Customizing)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (Production)"
+  },
+  "addTenant": {
+    "message": "Išsaugoti"
+  },
+  "tenantList": {
+    "message": "Išsaugoti nuomininkai"
+  },
+  "macro": {
+    "message": "Fiori automation"
+  },
+  "macroHint": {
+    "message": "Paleiskite vaidmens arba katalogo plėtinio darbo eigą dabartiniame Fiori skirtuke."
+  },
+  "mode": {
+    "message": "Darbo eiga"
+  },
+  "role": {
+    "message": "Išlaikyti verslo vaidmenis"
+  },
+  "catalog": {
+    "message": "Pasirinktiniai katalogo plėtiniai"
+  },
+  "deployed": {
+    "message": "Deployed app name"
+  },
+  "deployName": {
+    "message": "app.name ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Katalogo ID, atskirti kableliais"
+  },
+  "publishHint": {
+    "message": "Atskirkite ID kableliais. Programos pavadinimas tampa YY1_<NAME>_UI5R, o plėtinys paskelbiamas automatiškai."
+  },
+  "iam": {
+    "message": "IAM programa"
+  },
+  "desc": {
+    "message": "Aprašymas"
+  },
+  "service": {
+    "message": "OData paslaugos URL"
+  },
+  "businessCatalog": {
+    "message": "Individualus verslo katalogas"
+  },
+  "roleInfo": {
+    "message": "Verslo vaidmuo"
+  },
+  "fill": {
+    "message": "Užpildykite pavyzdines vertes"
+  },
+  "catalogId": {
+    "message": "Verslo katalogo ID (neprivaloma)"
+  },
+  "write": {
+    "message": "Neribota rašymo prieiga"
+  },
+  "run": {
+    "message": "Vykdykite dabartiniame Fiori skirtuke"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER nustatymai"
+  },
+  "optionsDesc": {
+    "message": "Tvarkykite nuomininkus ir programų nuorodas"
+  },
+  "backup": {
+    "message": "Atsarginė kopija ir atkūrimas"
+  },
+  "backupHint": {
+    "message": "Bendrinkite programas ar nuomininkus atskirai arba sukurkite abiejų atsargines kopijas. Importuokite naujinius, atitinkančius nuomininko ID ir programų maišą."
+  },
+  "exportAll": {
+    "message": "Eksportuoti viską"
+  },
+  "exportApps": {
+    "message": "Eksportuoti programas"
+  },
+  "exportTenants": {
+    "message": "Eksporto nuomininkai"
+  },
+  "import": {
+    "message": "Importuoti JSON"
+  },
+  "saved": {
+    "message": "Išsaugoti nuomininkai"
+  },
+  "clear": {
+    "message": "Ištrinti viską"
+  },
+  "env": {
+    "message": "Aplinka"
+  },
+  "aliasShort": {
+    "message": "Pseudonimas"
+  },
+  "tenantId": {
+    "message": "Nuomininko ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Veiksmai"
+  },
+  "manageApps": {
+    "message": "Fiori spartieji klavišai"
+  },
+  "reset": {
+    "message": "Atkurti numatytuosius nustatymus"
+  },
+  "appHint": {
+    "message": "Įveskite Fiori intent maišą arba visą URL."
+  },
+  "appName": {
+    "message": "Programos pavadinimas"
+  },
+  "hash": {
+    "message": "Intent hash"
+  },
+  "add": {
+    "message": "Pridėti"
+  },
+  "remove": {
+    "message": "Ištrinti"
+  },
+  "jump": {
+    "message": "Atidaryti"
+  },
+  "copy": {
+    "message": "Kopijuoti"
+  },
+  "copied": {
+    "message": "URL nukopijuotas."
+  },
+  "empty": {
+    "message": "Pridėkite nuomininką naudodami šešių skaitmenų ID."
+  },
+  "invalid": {
+    "message": "Įveskite šešių skaitmenų ID, pvz. mano 400 000."
+  },
+  "removeConfirm": {
+    "message": "Ištrinti $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Išsaugotas nuomininkas $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Ištrinta."
+  },
+  "testData": {
+    "message": "Automatikos testas"
+  },
+  "filled": {
+    "message": "Įterptos pavyzdinės reikšmės."
+  },
+  "noTab": {
+    "message": "Aktyvaus skirtuko nerasta."
+  },
+  "launchFirst": {
+    "message": "Pirmiausia atidarykite Fiori skirtuką."
+  },
+  "selectTenant": {
+    "message": "Atidarykite Fiori skirtuką arba pasirinkite išsaugotą nuomininką."
+  },
+  "started": {
+    "message": "Fiori automatizavimas prasidėjo."
+  },
+  "enterSearch": {
+    "message": "Įveskite paieškos terminą."
+  },
+  "all": {
+    "message": "Visi"
+  },
+  "clearCookies": {
+    "message": "Išvalyti SAP slapukus? Gali tekti prisijungti dar kartą."
+  },
+  "noCookies": {
+    "message": "SAP slapukų nerasta."
+  },
+  "deletedCookies": {
+    "message": "Ištrinta $arg1$ slapukai. Atnaujinkite puslapį.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Įveskite programos pavadinimą."
+  },
+  "hashRequired": {
+    "message": "Įveskite Fiori URL arba ketinimo maišą."
+  },
+  "resetConfirm": {
+    "message": "Atkurti numatytuosius sparčiuosius klavišus?"
+  },
+  "clearConfirm": {
+    "message": "Ištrinti visus išsaugotus nuomininkus?"
+  },
+  "imported": {
+    "message": "Importavimas baigtas."
+  },
+  "invalidFile": {
+    "message": "Patikrinkite atsarginės kopijos failo formatą."
+  },
+  "storageError": {
+    "message": "Nepavyko išsaugoti. Patikrinkite „Chrome“ sinchronizavimo saugyklą."
+  },
+  "language": {
+    "message": "Kalba"
+  },
+  "system": {
+    "message": "Naršyklės kalba"
+  },
+  "light": {
+    "message": "Šviesos tema"
+  },
+  "dark": {
+    "message": "Tamsi tema"
+  },
+  "theme": {
+    "message": "Sistemos tema"
+  },
+  "home": {
+    "message": "Atidarykite „Fiori“ namus"
+  },
+  "contextSearch": {
+    "message": "Ieškokite „Fiori“ pasirinkimo"
+  },
+  "contextTenant": {
+    "message": "Atidarykite pasirinktą nuomininko ID"
+  },
+  "pin": {
+    "message": "Pridėti prie mėgstamiausių"
+  },
+  "unpin": {
+    "message": "Pašalinti iš mėgstamiausių"
+  },
+  "filter": {
+    "message": "Filtruoti sparčiuosius klavišus"
+  },
+  "noResults": {
+    "message": "Nėra atitinkančių sparčiųjų klavišų."
+  },
+  "capture": {
+    "message": "Išsaugoti esamą programą"
+  },
+  "savedApp": {
+    "message": "Spartusis klavišas išsaugotas."
+  },
+  "duplicate": {
+    "message": "Spartusis klavišas jau yra."
+  },
+  "edit": {
+    "message": "Redaguoti"
+  },
+  "save": {
+    "message": "Išsaugoti"
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "close": {
+    "message": "Uždaryti"
+  },
+  "confirmImport": {
+    "message": "Sujungti $arg1$ nuomininkus ir $arg2$ programų?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Pasirinktiniai CDS rodiniai"
+  },
+  "app4": {
+    "message": "ABAP vykdymo klaidos"
+  },
+  "app5": {
+    "message": "Peržiūrėti naršyklę"
+  },
+  "app6": {
+    "message": "Valdykite darbo jėgą"
+  },
+  "app7": {
+    "message": "Eksportuoti programinės įrangos kolekciją"
+  },
+  "app8": {
+    "message": "Importuoti kolekciją"
+  },
+  "app9": {
+    "message": "Bendravimo tvarka"
+  },
+  "app10": {
+    "message": "Ryšių sistemos"
+  },
+  "app11": {
+    "message": "Išlaikyti komunikacijos vartotojus"
+  },
+  "tab": {
+    "message": "Skirtukas"
+  },
+  "copyApi": {
+    "message": "Kopijuoti API URL"
+  },
+  "step1": {
+    "message": "[Tab] Bandymas perjungti į skirtuką „$arg1$“ ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Sėkmingai perjungtas skirtukas „$arg1$“.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Įspėjimas bandant perjungti skirtuką: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Galiausiai nepavyko perjungti skirtukų „$arg1$“.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Vaidmuo] Pradėkite nustatyti „$arg1$“ elementus kaip neribotą.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Vaidmuo] (Išbandykite $arg1$/$arg2$) Tekstas, atitinkantis rasta „neribotų“ elementų (raktas: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Vaidmuo] [Įspėjimas] (Bandymas $arg1$/$arg2$) Elemento su tekstu „neribotas“ nerasta, todėl grįžtama prie pirmojo elemento (0 indeksas).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Vaidmuo] [Įspėjimas] (Bandymas $arg1$/$arg2$) Pasirinkimo laukelyje „$arg3$“ nerasta jokių pasirenkamų elementų.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Vaidmuo] Patvirtinome, kad elementas „$arg1$“ rodomas kaip „Neribotas“. (bandyti $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Vaidmuo] [Įspėjimas] Vertė „$arg1$“ dar neatspindi kaip „Neribota“. Bandyti dar kartą...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Vaidmuo] [Įspėjimas] Nepavyko nustatyti elemento „$arg1$“ į „Neribotas“. (Pasiduokite po iki $arg2$ bandymų)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Jūsų pasirinktinio katalogo plėtinio automatizavimo darbas sėkmingai atliktas!"
+  },
+  "step13": {
+    "message": "Pasirinktinis katalogo plėtinys nustatytas! Spustelėkite mygtuką [Išsaugoti] ekrano apačioje."
+  },
+  "step14": {
+    "message": "Automatizavimas, išskyrus rankinį verslo vaidmens išsaugojimą, atliktas sėkmingai!"
+  },
+  "step15": {
+    "message": "Verslo vaidmens nustatymas baigtas! Spustelėkite mygtuką [Išsaugoti] ekrano apačioje."
+  },
+  "step16": {
+    "message": "Įvyko klaida: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Nėra programos.pavadinimo (IAM programos ID) įvesties."
+  },
+  "step18": {
+    "message": "[CatalogExt] Pradėkite apdoroti tinkintą katalogo plėtinį: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Eikite į [CatalogExt] ekraną..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Laukiama, kol ekranas bus įkeltas..."
+  },
+  "step21": {
+    "message": "Perkelti nepavyko: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Ekrano įkėlimo laikas baigiasi arba nepavyksta"
+  },
+  "step23": {
+    "message": "[CatalogExt] Katalogo išplėtimo informacijos ekrano įvedimas baigtas."
+  },
+  "step24": {
+    "message": "Nerandu mygtuko „Pridėti“."
+  },
+  "step25": {
+    "message": "[CatalogExt] Spustelėkite mygtuką „Pridėti“..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Vaidmenų paieškos laukelyje įveskite: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Vaidmenų pasirinkimo dialogo lange nepavyko rasti paieškos laukelio."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Įspėjimas] Paieškos rezultatų lentelė nerasta."
+  },
+  "step29": {
+    "message": "[CatalogExt] Pasirinkite vaidmens eilutę „$arg1$“.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Vaidmuo „$arg1$“ jau pasirinktas.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Įspėjimas] Vaidmuo „$arg1$“ nerastas paieškos rezultatuose.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Spustelėkite mygtuką „Gerai“ dialogo lange [CatalogExt], kad jį pridėtumėte."
+  },
+  "step33": {
+    "message": "Dialogo lango „Patvirtinti“ mygtukas nerastas."
+  },
+  "step34": {
+    "message": "Spustelėkite žymės langelį „Pasirinkti viską“ [CatalogExt] lentelės antraštėje, kad pasirinktumėte visus vaidmenis."
+  },
+  "step35": {
+    "message": "[Įspėjimas] Žymimasis laukelis „Pasirinkti viską“ (businesscatalogTable) nerastas."
+  },
+  "step36": {
+    "message": "[CatalogExt] Spustelėkite mygtuką „Paskelbti“."
+  },
+  "step37": {
+    "message": "[CatalogExt] Paskelbimo patvirtinimo dialogo lange spustelėkite mygtuką „Paskelbti / Patvirtinti“."
+  },
+  "step38": {
+    "message": "[CatalogExt] Spustelėkite mygtuką „Atnaujinti“."
+  },
+  "step39": {
+    "message": "[CatalogExt] Galutinis leidinio apdorojimas sėkmingai baigtas."
+  },
+  "step40": {
+    "message": "[Įspėjimas] Nepavyko rasti mygtuko „Paskelbti“."
+  },
+  "step41": {
+    "message": "[Vaidmuo] Pradėkite apdoroti verslo vaidmenį: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Vaidmuo] Aptikome, kad jau neautomatiniu būdu įvedėte į esamo vaidmens detalaus redagavimo ekraną."
+  },
+  "step43": {
+    "message": "[Vaidmuo] Praleiskite naują kūrimo procesą ir eikite tiesiai į katalogo pridėjimo veiksmą."
+  },
+  "step44": {
+    "message": "[Vaidmuo] Eikite į ekraną „Verslo vaidmenų palaikymas“..."
+  },
+  "step45": {
+    "message": "[Vaidmuo] Eikite į mygtuką „Naujas“, kad sukurtumėte naują vaidmenį..."
+  },
+  "step46": {
+    "message": "Nerandu mygtuko „Naujas“."
+  },
+  "step47": {
+    "message": "[Vaidmuo] Spustelėkite mygtuką „Naujas“..."
+  },
+  "step48": {
+    "message": "[Vaidmuo] Įmonės vaidmens ID įvedimas: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Vaidmuo] Įmonės vaidmens informacijos įvedimas: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Vaidmuo] Aptikti pasikartojančius vaidmenis (išjungti rezervuotus ID arba kūrimą). Atšaukite dialogą ir užbaikite automatizavimą anksti po paieškos pagrindiniame ekrane."
+  },
+  "step51": {
+    "message": "Spustelėkite mygtuką Atšaukti [Role] kūrimo dialogo lange."
+  },
+  "step52": {
+    "message": "[Vaidmuo] Bandoma pagrindinio ekrano filtro juostoje ieškoti vaidmens ID ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Vaidmuo] Spustelėkite mygtuką Vykdyti paiešką."
+  },
+  "step54": {
+    "message": "Dialogo lange [Vaidmuo] spustelėkite mygtuką „Sukurti“..."
+  },
+  "step55": {
+    "message": "[Vaidmuo] Laukiama, kol bus įkeltas išsamus peržiūros ekranas..."
+  },
+  "step56": {
+    "message": "[Vaidmuo] Kadangi vaidmuo jau išsaugotas, spustelėkite mygtuką „Redaguoti“, kad įjungtumėte redagavimo režimą."
+  },
+  "step57": {
+    "message": "[Vaidmuo] Išanalizuotų katalogo ID sąrašas: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Vaidmuo] Spustelėkite mygtuką Pridėti katalogą."
+  },
+  "step59": {
+    "message": "[Vaidmuo] Katalogo papildymo lentelės jungiklį nustatykite į padėtį „Išjungta“."
+  },
+  "step60": {
+    "message": "[Vaidmuo] Katalogo paieškos laukelyje įveskite paieškos užklausą ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Vaidmuo] Pasirinkite atitinkamą verslo katalogo eilutę ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Vaidmuo] Spustelėkite mygtuką Taikyti katalogą ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Vaidmuo] Aptiktas katalogo priklausomybės dialogo langas. Priklausomybės taikomos nedelsiant, nebent pažymėtos."
+  },
+  "step64": {
+    "message": "[Vaidmuo] Spustelėkite mygtuką Taikyti priklausomybę."
+  },
+  "step65": {
+    "message": "[Įspėjimas] Lentelėje nerastas atitinkantis verslo katalogas ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Vaidmuo] Uždarykite katalogo dialogo langą (spustelėkite mygtuką Atšaukti/Uždaryti)."
+  },
+  "step67": {
+    "message": "[Įspėjimas] Nepavyko naršyti pasirinkimo. Neribotų nustatymų „WriteAccess“ valdymas."
+  },
+  "step68": {
+    "message": "[Vaidmuo] Verslo vaidmens automatinio konfigūravimo veiksmas baigtas!"
+  },
+  "step69": {
+    "message": "Klaida: SAP UI5 sistema neįkelta pagrindiniame lange. Išbandykite tai „Fiori“ ekrane."
+  }
+}

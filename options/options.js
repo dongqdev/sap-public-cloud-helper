@@ -1,8 +1,13 @@
 // options/options.js
-// DEFAULT_APP_SHORTCUTS is defined in shared/appShortcutDefaults.js, loaded
-// before this script in options.html.
 
 document.addEventListener('DOMContentLoaded', async () => {
+  const language = await translatePage();
+  const selector = document.getElementById('language');
+  selector.value = language;
+  selector.addEventListener('change', async () => {
+    await chrome.storage.local.set({ language: selector.value });
+    location.reload();
+  });
   const btnExportJson = document.getElementById('btnExportJson');
   const importFileInput = document.getElementById('importFileInput');
   const tenantTableBody = document.getElementById('tenantTableBody');
@@ -17,7 +22,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   const optionsVersion = document.getElementById('optionsVersion');
   if (optionsVersion) {
-    optionsVersion.textContent = 'SAP Public Cloud Helper v' + chrome.runtime.getManifest().version;
+    optionsVersion.textContent = 'SAP PUBLIC CLOUD HELPER v' + chrome.runtime.getManifest().version;
   }
 
   // --- 1. Tenants Logic ---
@@ -40,15 +45,13 @@ document.addEventListener('DOMContentLoaded', async () => {
           const orderB = envOrder[b.env] || 99;
           return orderA - orderB;
         });
-        resolve(list);
+        resolve(favoriteFirst(list));
       });
     });
   }
 
   async function saveTenants(tenants) {
-    return new Promise((resolve) => {
-      chrome.storage.sync.set({ sap_tenants: tenants }, resolve);
-    });
+    return saveData({ sap_tenants: tenants });
   }
 
   async function renderTenantTable() {
@@ -59,26 +62,26 @@ document.addEventListener('DOMContentLoaded', async () => {
       tenantTableBody.innerHTML = `
         <tr>
           <td colspan="6" style="text-align: center; color: #94a3b8; padding: 20px;">
-            등록된 테넌트가 없습니다. 팝업창에서 6자리 번호를 등록해 보세요!
+            ${t('empty')}
           </td>
         </tr>
       `;
       return;
     }
 
-    list.forEach((t, index) => {
+    list.forEach((tenant, index) => {
       const tr = document.createElement('tr');
-      const homeUrl = `https://my${t.num}.s4hana.cloud.sap/ui#Shell-home`;
-      const apiUrl = `https://my${t.num}-api.s4hana.cloud.sap/ui#Shell-home`;
+      const homeUrl = `https://my${tenant.num}.s4hana.cloud.sap/ui#Shell-home`;
+      const apiUrl = `https://my${tenant.num}-api.s4hana.cloud.sap`;
 
       tr.innerHTML = `
-        <td><span class="env-tag ${t.env || 'DEV'}">${t.env || 'DEV'}</span></td>
-        <td><strong>${escapeHtml(t.alias || '')}</strong></td>
-        <td><code>my${t.num}</code></td>
-        <td><a href="${homeUrl}" target="_blank" class="table-link">my${t.num}.s4hana.cloud.sap</a></td>
-        <td><a href="${apiUrl}" target="_blank" class="table-link table-link-secondary">my${t.num}-api.s4hana.cloud.sap</a></td>
+        <td><span class="env-tag ${tenant.env || 'DEV'}">${tenant.env || 'DEV'}</span></td>
+        <td><strong>${tenant.favorite ? '★ ' : ''}${escapeHtml(tenant.alias || '')}</strong></td>
+        <td><code>my${tenant.num}</code></td>
+        <td><a href="${homeUrl}" target="_blank" class="table-link">my${tenant.num}.s4hana.cloud.sap</a></td>
+        <td><a href="${apiUrl}" target="_blank" class="table-link table-link-secondary">my${tenant.num}-api.s4hana.cloud.sap</a></td>
         <td>
-          <button class="btn btn-danger btn-sm btn-del" data-index="${index}">삭제</button>
+          <button class="btn btn-danger btn-sm btn-del" data-index="${index}">${t('remove')}</button>
         </td>
       `;
       tenantTableBody.appendChild(tr);
@@ -94,211 +97,167 @@ document.addEventListener('DOMContentLoaded', async () => {
         const alias = target.alias || 'COMPANY';
         const num = target.num || '';
 
-        if (confirm(`[${env}] ${alias} (my${num}) 를 삭제하시겠습니까?`)) {
+        if (confirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
           tenants.splice(idx, 1);
-          await saveTenants(tenants);
+          if (!(await saveTenants(tenants))) return;
           renderTenantTable();
         }
       });
     });
   }
 
-  // --- 2. App Shortcuts Logic ---
-  async function getAppShortcuts() {
-    return new Promise((resolve) => {
-      chrome.storage.sync.get(['sap_app_shortcuts'], (res) => {
-        if (!res.sap_app_shortcuts || res.sap_app_shortcuts.length === 0) {
-          resolve(DEFAULT_APP_SHORTCUTS);
-        } else {
-          resolve(res.sap_app_shortcuts);
-        }
-      });
-    });
-  }
+  // Edit and share shortcuts without changing tenant settings.
+  let editing = null;
+  const cancelEdit = document.getElementById('cancelEdit');
 
-  async function saveAppShortcuts(shortcuts) {
-    return new Promise((resolve) => {
-      chrome.storage.sync.set({ sap_app_shortcuts: shortcuts }, resolve);
-    });
+  function endEdit() {
+    editing = null;
+    appNameInput.value = '';
+    appHashInput.value = '';
+    cancelEdit.hidden = true;
+    btnAddAppShortcut.textContent = t('add');
   }
+  cancelEdit.addEventListener('click', endEdit);
 
   async function renderAppShortcutTable() {
+    appShortcutTableBody.replaceChildren();
     const list = await getAppShortcuts();
-    appShortcutTableBody.innerHTML = '';
-
-    list.forEach((item, index) => {
+    for (const item of favoriteFirst(list)) {
       const tr = document.createElement('tr');
-      tr.innerHTML = `
-        <td><strong>${escapeHtml(item.name)}</strong></td>
-        <td><code>${escapeHtml(item.hash)}</code></td>
-        <td>
-          <button class="btn btn-danger btn-sm btn-del-app" data-index="${index}">삭제</button>
-        </td>
-      `;
-      appShortcutTableBody.appendChild(tr);
-    });
-
-    appShortcutTableBody.querySelectorAll('.btn-del-app').forEach((btn) => {
-      btn.addEventListener('click', async (e) => {
-        const idx = parseInt(e.target.dataset.index, 10);
-        const list = await getAppShortcuts();
-        const target = list[idx];
-        if (target && confirm(`[${target.name}] 바로가기를 삭제하시겠습니까?`)) {
-          list.splice(idx, 1);
-          await saveAppShortcuts(list);
-          renderAppShortcutTable();
-        }
-      });
-    });
+      tr.insertCell().textContent = (item.favorite ? '★ ' : '') + item.name;
+      tr.insertCell().textContent = item.hash;
+      const actions = tr.insertCell();
+      const edit = document.createElement('button');
+      edit.className = 'btn btn-secondary btn-sm';
+      edit.textContent = t('edit');
+      edit.onclick = () => {
+        editing = item.hash;
+        appNameInput.value = item.name;
+        appHashInput.value = item.hash;
+        cancelEdit.hidden = false;
+        btnAddAppShortcut.textContent = t('save');
+        appNameInput.focus();
+      };
+      const remove = document.createElement('button');
+      remove.className = 'btn btn-danger btn-sm';
+      remove.textContent = t('remove');
+      remove.onclick = async () => {
+        if (!confirm(t('removeConfirm', item.name))) return;
+        const current = await getAppShortcuts();
+        const next = current.filter((app) => app.hash !== item.hash);
+        if (!(await saveData({ sap_app_shortcuts: next }))) return;
+        if (editing === item.hash) endEdit();
+        renderAppShortcutTable();
+      };
+      actions.append(edit, remove);
+      appShortcutTableBody.append(tr);
+    }
   }
 
   btnAddAppShortcut.addEventListener('click', async () => {
     const name = appNameInput.value.trim();
-    let hash = appHashInput.value.trim();
-
-    if (!name) {
-      alert('앱 이름을 입력해 주세요.');
-      appNameInput.focus();
-      return;
-    }
-    if (!hash) {
-      alert('해시 주소를 입력해 주세요 (예: #BusinessUserRole-maintainNew)');
-      appHashInput.focus();
-      return;
-    }
-    if (!hash.startsWith('#')) {
-      hash = '#' + hash;
-    }
-
+    const hash = appIntent(appHashInput.value);
+    if (!name) return alert(t('nameRequired'));
+    if (!hash) return alert(t('hashRequired'));
     const list = await getAppShortcuts();
-    list.push({ name, hash });
-    await saveAppShortcuts(list);
-
-    appNameInput.value = '';
-    appHashInput.value = '';
+    const index = list.findIndex((app) => app.hash === editing);
+    if (list.some((app, i) => app.hash === hash && i !== index)) return alert(t('duplicate'));
+    const item = { name, hash, favorite: !!list[index]?.favorite };
+    if (index < 0) list.push(item);
+    else list[index] = item;
+    if (!(await saveData({ sap_app_shortcuts: list }))) return;
+    endEdit();
     renderAppShortcutTable();
   });
 
   btnResetAppShortcuts.addEventListener('click', async () => {
-    if (confirm('SAP 기본 앱 바로가기 목록으로 복원하시겠습니까?')) {
-      await saveAppShortcuts(DEFAULT_APP_SHORTCUTS);
-      renderAppShortcutTable();
+    if (!confirm(t('resetConfirm'))) return;
+    if (!(await saveData({ sap_app_shortcuts: defaultShortcuts() }))) return;
+    endEdit();
+    renderAppShortcutTable();
+  });
+
+  async function exportData(scope) {
+    const data = {};
+    if (scope !== 'apps') data.sap_tenants = await getTenants();
+    if (scope !== 'tenants') data.sap_app_shortcuts = await getAppShortcuts();
+    const link = document.createElement('a');
+    link.href =
+      'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(data, null, 2));
+    link.download = `fiori-${scope}-${new Date().toISOString().slice(0, 10)}.json`;
+    link.click();
+  }
+
+  btnExportJson.onclick = () => exportData('all');
+  document.getElementById('exportApps').onclick = () => exportData('apps');
+  document.getElementById('exportTenants').onclick = () => exportData('tenants');
+
+  function parseBackup(raw) {
+    const input = Array.isArray(raw) ? { sap_tenants: raw } : raw;
+    const tenants = input.sap_tenants ?? [];
+    const apps = input.sap_app_shortcuts ?? [];
+    if (!Array.isArray(tenants) || !Array.isArray(apps) || !(tenants.length + apps.length)) {
+      throw new Error('Empty or malformed backup');
     }
-  });
-
-  // --- Export & Import ---
-  btnExportJson.addEventListener('click', async () => {
-    const tenants = await getTenants();
-    const shortcuts = await getAppShortcuts();
-    const data = { sap_tenants: tenants, sap_app_shortcuts: shortcuts };
-    const dataStr =
-      'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(data, null, 2));
-    const dlAnchorElem = document.createElement('a');
-    dlAnchorElem.setAttribute('href', dataStr);
-    dlAnchorElem.setAttribute(
-      'download',
-      `sap_cloud_helper_backup_${new Date().toISOString().slice(0, 10)}.json`,
-    );
-    dlAnchorElem.click();
-  });
-
-  importFileInput.addEventListener('change', (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-
-    const reader = new FileReader();
-    reader.onload = async (evt) => {
-      try {
-        const importedData = JSON.parse(evt.target.result);
-
-        let importedTenants = [];
-        let importedShortcuts = [];
-
-        if (Array.isArray(importedData)) {
-          importedTenants = importedData;
-        } else {
-          importedTenants = importedData.sap_tenants || [];
-          importedShortcuts = importedData.sap_app_shortcuts || [];
-        }
-
-        // 1. 테넌트 병합 (6자리 num 중복 방지 및 정보 업데이트)
-        const currentTenants = await getTenants();
-        const mergedTenants = [...currentTenants];
-
-        importedTenants.forEach((item) => {
-          if (!item.num) return;
-          const cleanNum = item.num.toString().replace(/[^0-9]/g, '');
-          if (cleanNum.length !== 6) return;
-
-          // 호환성 처리: 백업에 env가 'PRD'로 되어 있으면 'PROD'로 통일
-          let env = item.env || 'DEV';
-          if (env === 'PRD') env = 'PROD';
-
-          const idx = mergedTenants.findIndex((t) => t.num === cleanNum);
-          if (idx >= 0) {
-            // 중복 시 기존 정보 업데이트
-            mergedTenants[idx] = {
-              num: cleanNum,
-              alias: item.alias || mergedTenants[idx].alias || 'COMPANY',
-              env: env,
-            };
-          } else {
-            // 신규 추가
-            mergedTenants.push({
-              num: cleanNum,
-              alias: item.alias || 'COMPANY',
-              env: env,
-            });
-          }
-        });
-        await saveTenants(mergedTenants);
-
-        // 2. 앱 바로가기 병합 (hash 주소 중복 방지)
-        if (importedShortcuts.length > 0) {
-          const currentShortcuts = await getAppShortcuts();
-          const mergedShortcuts = [...currentShortcuts];
-
-          importedShortcuts.forEach((item) => {
-            if (!item.hash) return;
-            let hash = item.hash.trim();
-            if (!hash.startsWith('#')) {
-              hash = '#' + hash;
-            }
-
-            const idx = mergedShortcuts.findIndex((s) => s.hash === hash);
-            if (idx >= 0) {
-              // 중복 시 명칭 업데이트
-              mergedShortcuts[idx] = {
-                name: item.name || mergedShortcuts[idx].name || '미지정 앱',
-                hash: hash,
-              };
-            } else {
-              // 신규 추가
-              mergedShortcuts.push({
-                name: item.name || '미지정 앱',
-                hash: hash,
-              });
-            }
-          });
-          await saveAppShortcuts(mergedShortcuts);
-        }
-
-        await renderTenantTable();
-        await renderAppShortcutTable();
-        alert(
-          '데이터 병합이 완료되었습니다. (동일 테넌트 번호 및 라우팅 해시는 기존 정보로 스마트 병합되었습니다.)',
-        );
-      } catch (err) {
-        console.error(err);
-        alert('JSON 파싱 오류: 올바른 백업 파일인지 확인해 주세요.');
-      }
+    return {
+      tenants: tenants.map((item) => {
+        const num = String(item.num).replace(/^my/i, '');
+        const env = item.env === 'PRD' ? 'PROD' : item.env || 'DEV';
+        if (!/^\d{6}$/.test(num) || !['DEV', 'CUST', 'TEST', 'PROD'].includes(env))
+          throw new Error('Tenant');
+        return {
+          num,
+          env,
+          alias: item.alias?.trim() || 'COMPANY',
+          favorite: item.favorite === true,
+        };
+      }),
+      apps: apps.map((item) => {
+        const hash = appIntent(item.hash);
+        if (!hash) throw new Error('Intent');
+        return {
+          hash,
+          name: item.name?.trim() || hash.slice(1),
+          favorite: item.favorite === true,
+          defaultName: item.defaultName === true,
+        };
+      }),
     };
-    reader.readAsText(file);
+  }
+
+  importFileInput.addEventListener('change', async () => {
+    const file = importFileInput.files[0];
+    if (!file) return;
+    importFileInput.value = '';
+    let parsed;
+    try {
+      parsed = parseBackup(JSON.parse(await file.text()));
+    } catch {
+      return alert(t('invalidFile'));
+    }
+    const { tenants, apps } = parsed;
+    if (!confirm(t('confirmImport', String(tenants.length), String(apps.length)))) return;
+    const changes = {};
+    if (tenants.length) {
+      const merged = new Map((await getTenants()).map((item) => [item.num, item]));
+      for (const tenant of tenants) merged.set(tenant.num, tenant);
+      changes.sap_tenants = [...merged.values()];
+    }
+    if (apps.length) {
+      const merged = new Map((await getAppShortcuts()).map((item) => [item.hash, item]));
+      for (const app of apps) merged.set(app.hash, app);
+      changes.sap_app_shortcuts = [...merged.values()];
+    }
+    if (!(await saveData(changes))) return;
+    endEdit();
+    await renderTenantTable();
+    await renderAppShortcutTable();
+    alert(t('imported'));
   });
 
   btnClearAll.addEventListener('click', async () => {
-    if (confirm('정말로 모든 등록된 테넌트 목록을 삭제하시겠습니까?')) {
-      await saveTenants([]);
+    if (confirm(t('clearConfirm'))) {
+      if (!(await saveTenants([]))) return;
       renderTenantTable();
     }
   });

@@ -1,12 +1,17 @@
-# SAP Public Cloud Helper (S/4HANA Cloud Assistant)
+# SAP PUBLIC CLOUD HELPER (Smart Automation Pilot Public Cloud Helper)
 
-> An unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension publishing macros, and session cookie cleanup, all from one popup.
+> **Smart Automation Pilot Public Cloud Helper** is an unofficial Chrome extension for developers and consultants working with SAP S/4HANA Cloud (Public Edition). It handles tenant management, Fiori business role and custom catalog extension publishing macros, and session cookie cleanup, all from one popup.
 
 This project is not affiliated with or endorsed by SAP SE.
 
 ---
 
 ## Key Features
+
+- **Dynamic bookmarks**: save the current Fiori app from the popup, then open the same intent on any saved tenant. Record paths and parameters are omitted when capturing a tab.
+- **Favorites and filtering**: star tenants and apps, search shortcuts by name or hash, and edit them in Settings.
+- **Sharing**: export apps, tenants or both as JSON. Import previews the counts and merges by tenant ID or app hash.
+- **Languages**: choose one of 53 Chrome locales under Settings or follow the browser language. The extension UI language is independent of the SAP system language.
 
 ### 1. Multi-tenant management and one-click jump
 

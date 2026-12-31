@@ -35,11 +35,7 @@
     dark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>',
   };
 
-  var LABELS = {
-    system: '테마: 시스템 설정 따름',
-    light: '테마: 라이트 모드',
-    dark: '테마: 다크 모드',
-  };
+  var LABELS = { system: 'theme', light: 'light', dark: 'dark' };
 
   var NEXT = { system: 'light', light: 'dark', dark: 'system' };
 
@@ -49,12 +45,13 @@
 
     function render(mode) {
       btn.innerHTML = ICONS[mode];
-      btn.title = LABELS[mode];
-      btn.setAttribute('aria-label', LABELS[mode]);
+      btn.title = t(LABELS[mode]);
+      btn.setAttribute('aria-label', t(LABELS[mode]));
     }
 
     var current = getStored();
     render(current);
+    btn.addEventListener('translate', () => render(current));
 
     btn.addEventListener('click', function () {
       current = NEXT[current] || 'system';

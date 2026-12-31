@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "SAP S/4HANA Cloudのテナント管理、Fioriのショートカットと自動化"
+  },
+  "cookies": {
+    "message": "SAP の Cookie を削除"
+  },
+  "settings": {
+    "message": "設定とバックアップ"
+  },
+  "apps": {
+    "message": "ショートカット"
+  },
+  "tenants": {
+    "message": "テナント"
+  },
+  "automation": {
+    "message": "自動化"
+  },
+  "target": {
+    "message": "対象テナント"
+  },
+  "current": {
+    "message": "現在の Fiori タブ"
+  },
+  "searchApps": {
+    "message": "Fiori アプリ検索"
+  },
+  "query": {
+    "message": "アプリ名またはキーワード"
+  },
+  "search": {
+    "message": "検索"
+  },
+  "shortcuts": {
+    "message": "Fiori ショートカット"
+  },
+  "manage": {
+    "message": "管理"
+  },
+  "register": {
+    "message": "テナントを追加"
+  },
+  "syncHint": {
+    "message": "Chrome の同期ストレージに保存"
+  },
+  "sync": {
+    "message": "同期"
+  },
+  "number": {
+    "message": "テナント ID"
+  },
+  "numberHint": {
+    "message": "my400000 または 400000"
+  },
+  "alias": {
+    "message": "別名 / システム名"
+  },
+  "environment": {
+    "message": "環境"
+  },
+  "dev": {
+    "message": "DEV（開発）"
+  },
+  "cust": {
+    "message": "CUST（カスタマイズ）"
+  },
+  "test": {
+    "message": "TEST（検証）"
+  },
+  "prod": {
+    "message": "PROD（本番）"
+  },
+  "addTenant": {
+    "message": "保存"
+  },
+  "tenantList": {
+    "message": "登録済みテナント"
+  },
+  "macro": {
+    "message": "Fiori 自動化"
+  },
+  "macroHint": {
+    "message": "現在の Fiori タブでロール管理またはカタログ拡張を実行します。"
+  },
+  "mode": {
+    "message": "処理の選択"
+  },
+  "role": {
+    "message": "ビジネスロールの更新"
+  },
+  "catalog": {
+    "message": "カスタムカタログ拡張"
+  },
+  "deployed": {
+    "message": "デプロイ済みアプリ名"
+  },
+  "deployName": {
+    "message": "ui5-deploy.yaml の app.name"
+  },
+  "roleIds": {
+    "message": "カタログ ID（カンマ区切り）"
+  },
+  "publishHint": {
+    "message": "ID はカンマで区切ります。アプリ名は YY1_<NAME>_UI5R に変換され、拡張は自動公開されます。"
+  },
+  "iam": {
+    "message": "IAM アプリ"
+  },
+  "desc": {
+    "message": "説明"
+  },
+  "service": {
+    "message": "OData サービス URL"
+  },
+  "businessCatalog": {
+    "message": "カスタムビジネスカタログ"
+  },
+  "roleInfo": {
+    "message": "ビジネスロール"
+  },
+  "fill": {
+    "message": "サンプル入力"
+  },
+  "catalogId": {
+    "message": "ビジネスカタログ ID（任意）"
+  },
+  "write": {
+    "message": "書込権限を無制限に設定"
+  },
+  "run": {
+    "message": "現在の Fiori タブで実行"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER 設定"
+  },
+  "optionsDesc": {
+    "message": "テナントとアプリの管理"
+  },
+  "backup": {
+    "message": "バックアップと復元"
+  },
+  "backupHint": {
+    "message": "アプリとテナントを個別に共有または一括保存できます。インポート時に同じ ID またはハッシュの項目を更新します。"
+  },
+  "exportAll": {
+    "message": "すべて出力"
+  },
+  "exportApps": {
+    "message": "アプリを出力"
+  },
+  "exportTenants": {
+    "message": "テナントを出力"
+  },
+  "import": {
+    "message": "JSON を読み込む"
+  },
+  "saved": {
+    "message": "登録済みテナント"
+  },
+  "clear": {
+    "message": "すべて削除"
+  },
+  "env": {
+    "message": "環境"
+  },
+  "aliasShort": {
+    "message": "別名"
+  },
+  "tenantId": {
+    "message": "テナント ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "操作"
+  },
+  "manageApps": {
+    "message": "Fiori ショートカット"
+  },
+  "reset": {
+    "message": "既定に戻す"
+  },
+  "appHint": {
+    "message": "Fiori のハッシュまたは URL を入力してください。"
+  },
+  "appName": {
+    "message": "アプリ名"
+  },
+  "hash": {
+    "message": "ハッシュ"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "jump": {
+    "message": "開く"
+  },
+  "copy": {
+    "message": "コピー"
+  },
+  "copied": {
+    "message": "URL をコピーしました。"
+  },
+  "empty": {
+    "message": "6 桁の ID でテナントを追加してください。"
+  },
+  "invalid": {
+    "message": "6 桁の ID を入力してください（例：my400000）。"
+  },
+  "removeConfirm": {
+    "message": "$arg1$ を削除しますか？",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "テナント $arg1$ を保存しました。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "削除しました。"
+  },
+  "testData": {
+    "message": "自動化テスト"
+  },
+  "filled": {
+    "message": "サンプルを入力しました。"
+  },
+  "noTab": {
+    "message": "アクティブなタブがありません。"
+  },
+  "launchFirst": {
+    "message": "先に Fiori タブを開いてください。"
+  },
+  "selectTenant": {
+    "message": "Fiori タブを開くか、登録済みのテナントを選択してください。"
+  },
+  "started": {
+    "message": "Fiori 自動化を開始しました。"
+  },
+  "enterSearch": {
+    "message": "検索語を入力してください。"
+  },
+  "all": {
+    "message": "すべて"
+  },
+  "clearCookies": {
+    "message": "SAP の Cookie を削除しますか？再ログインが必要な場合があります。"
+  },
+  "noCookies": {
+    "message": "SAP の Cookie がありません。"
+  },
+  "deletedCookies": {
+    "message": "Cookie を $arg1$ 件削除しました。ページを再読み込みしてください。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "アプリ名を入力してください。"
+  },
+  "hashRequired": {
+    "message": "Fiori の URL またはハッシュを入力してください。"
+  },
+  "resetConfirm": {
+    "message": "既定のショートカットに戻しますか？"
+  },
+  "clearConfirm": {
+    "message": "登録済みテナントをすべて削除しますか？"
+  },
+  "imported": {
+    "message": "読み込みが完了しました。"
+  },
+  "invalidFile": {
+    "message": "バックアップファイルの形式を確認してください。"
+  },
+  "storageError": {
+    "message": "保存できません。同期ストレージを確認してください。"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "system": {
+    "message": "ブラウザの言語"
+  },
+  "light": {
+    "message": "ライトテーマ"
+  },
+  "dark": {
+    "message": "ダークテーマ"
+  },
+  "theme": {
+    "message": "システムテーマ"
+  },
+  "home": {
+    "message": "Fiori ホームを開く"
+  },
+  "contextSearch": {
+    "message": "選択した文字で Fiori を検索"
+  },
+  "contextTenant": {
+    "message": "選択したテナント ID を開く"
+  },
+  "pin": {
+    "message": "お気に入りに追加"
+  },
+  "unpin": {
+    "message": "お気に入りから削除"
+  },
+  "filter": {
+    "message": "ショートカットを検索"
+  },
+  "noResults": {
+    "message": "該当するショートカットがありません。"
+  },
+  "capture": {
+    "message": "現在のアプリを保存"
+  },
+  "savedApp": {
+    "message": "ショートカットを保存しました。"
+  },
+  "duplicate": {
+    "message": "登録済みのショートカットです。"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "confirmImport": {
+    "message": "テナント $arg1$ 件とアプリ $arg2$ 件を統合しますか？",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "カスタム CDS ビュー"
+  },
+  "app4": {
+    "message": "ABAP ランタイムエラー"
+  },
+  "app5": {
+    "message": "ビューブラウザ"
+  },
+  "app6": {
+    "message": "従業員管理"
+  },
+  "app7": {
+    "message": "ソフトウェアコレクションのエクスポート"
+  },
+  "app8": {
+    "message": "コレクションのインポート"
+  },
+  "app9": {
+    "message": "通信設定"
+  },
+  "app10": {
+    "message": "通信システム"
+  },
+  "app11": {
+    "message": "通信ユーザの更新"
+  },
+  "tab": {
+    "message": "タブ"
+  },
+  "copyApi": {
+    "message": "API URL をコピー"
+  },
+  "step1": {
+    "message": "[Tab] [$arg1$]タブに切り替えようとしました（$arg2$ / $arg3$）...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] '$arg1$'タブ切り替え成功。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab]タブ切り替え中の警告：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "「$arg1$」タブの切り替えが最終的に失敗しました。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Role] '$arg1$'エントリを無制限に設定を開始します。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Role] (試行 $arg1$/$arg2$) テキストマッチングで「無制限」項目（Key: $arg3$）を見つけました。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Role] [警告] (試行 $arg1$/$arg2$) '無制限' テキストを持つ項目が見つからず、最初の項目 (Index 0) に置き換えます。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Role] [警告] (試行 $arg1$/$arg2$) '$arg3$' 選択ボックスで選択可能な項目が見つかりませんでした。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Role] '$arg1$'項目が '無制限'に反映されていることを確認しました。 （試行$arg2$/$arg3$）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Role] [警告] '$arg1$'の値はまだ '無制限'に反映されていません。再試行します...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [警告] '$arg1$'項目を '無制限'に設定できませんでした。 （最大$arg2$回試行後放棄）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "カスタムカタログ拡張自動化タスクが正常に行われました！"
+  },
+  "step13": {
+    "message": "カスタムカタログ拡張設定完了！画面下部の[保存]ボタンを押してください。"
+  },
+  "step14": {
+    "message": "ビジネスロールの手動保存を除く自動化が正常に行われました！"
+  },
+  "step15": {
+    "message": "ビジネスロール設定完了！画面下部の[保存]ボタンを押してください。"
+  },
+  "step16": {
+    "message": "エラーが発生しました：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "app.name（IAM App ID）入力値がありません。"
+  },
+  "step18": {
+    "message": "[CatalogExt] カスタムカタログ拡張処理の開始: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "[CatalogExt]画面に移動します..."
+  },
+  "step20": {
+    "message": "[CatalogExt]画面の読み込みを待っています..."
+  },
+  "step21": {
+    "message": "移動に失敗しました：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "画面のロードタイムアウトまたは失敗"
+  },
+  "step23": {
+    "message": "[CatalogExt] カタログ拡張詳細画面への入力完了。"
+  },
+  "step24": {
+    "message": "「追加」ボタンが見つかりません。"
+  },
+  "step25": {
+    "message": "[CatalogExt] '追加'ボタンをクリック..."
+  },
+  "step26": {
+    "message": "[CatalogExt]役割検索ボックスに入力：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "役割の選択ダイアログの検索ボックスが見つかりませんでした。"
+  },
+  "step28": {
+    "message": "[CatalogExt] [警告] 検索結果テーブルが見つかりません。"
+  },
+  "step29": {
+    "message": "[CatalogExt] 役割 '$arg1$' 行を選択します。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] ロール '$arg1$' はすでに選択されています。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [警告] 検索結果で役割 '$arg1$' が見つかりませんでした。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "[CatalogExt]ダイアログ「OK」ボタンをクリックして追加します。"
+  },
+  "step33": {
+    "message": "ダイアログ「OK」ボタンが見つかりません。"
+  },
+  "step34": {
+    "message": "[CatalogExt]テーブルヘッダーの[すべて選択]チェックボックスをクリックして役割を完全に選択します。"
+  },
+  "step35": {
+    "message": "[警告] [すべて選択]チェックボックス（businesscatalogTable）が見つかりませんでした。"
+  },
+  "step36": {
+    "message": "[CatalogExt] [公開]ボタンをクリックします。"
+  },
+  "step37": {
+    "message": "[CatalogExt]公開確認ダイアログの[公開/確認]ボタンをクリックします。"
+  },
+  "step38": {
+    "message": "[CatalogExt] [更新]ボタンをクリックします。"
+  },
+  "step39": {
+    "message": "[CatalogExt] 最終公開処理が正常に完了しました。"
+  },
+  "step40": {
+    "message": "[警告]「公開」ボタンが見つかりませんでした。"
+  },
+  "step41": {
+    "message": "[Role]ビジネスロールの処理を開始する：ID = $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Role] すでに既存ロールの詳細編集画面に手動で進入している状態を検出しました。"
+  },
+  "step43": {
+    "message": "[Role] 新規作成手順をスキップし、カタログ追加ステップに直行します。"
+  },
+  "step44": {
+    "message": "[Role] 'Maintain Business Roles'画面に移動します..."
+  },
+  "step45": {
+    "message": "[Role]新しい役割を作成するために「新規」ボタンに移動します..."
+  },
+  "step46": {
+    "message": "「新規」ボタンが見つかりません。"
+  },
+  "step47": {
+    "message": "[Role] 'New'ボタンをクリックしてください..."
+  },
+  "step48": {
+    "message": "[Role]ビジネスロールIDを記入中：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Role]ビジネスロール履歴を記入中：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] 冗長ロールの検出（予約された ID または作成を無効にする）。ダイアログをキャンセルし、メイン画面で検索して自動化を早期に終了します。"
+  },
+  "step51": {
+    "message": "[Role] 作成ダイアログのキャンセルボタンをクリックします。"
+  },
+  "step52": {
+    "message": "[Role]メイン画面のフィルタバーでロールID（$arg1$）を検索します...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Role] 検索実行ボタンをクリックします。"
+  },
+  "step54": {
+    "message": "[Role]ダイアログ「作成」ボタンをクリック..."
+  },
+  "step55": {
+    "message": "[Role]詳細表示画面読み込み中..."
+  },
+  "step56": {
+    "message": "[Role] 既存に保存済みの役割状態なので、[編集]ボタンをクリックして修正モードに入ります。"
+  },
+  "step57": {
+    "message": "[Role]解析されたカタログIDのリスト：[$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Role] カタログ追加ボタンをクリックします。"
+  },
+  "step59": {
+    "message": "［ロール］カタログ追加テーブルスイッチを「オフ」に設定します。"
+  },
+  "step60": {
+    "message": "[Role]カタログ検索ボックスに（$arg1$）検索を入力...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Role] 一致するビジネスカタログ行（$arg1$）を選択します。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Role] カタログの適用 (Apply) ボタンをクリックします ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Role] カタログ依存関係ダイアログが検出されました。依存関係はチェックを除いてすぐに適用されます。"
+  },
+  "step64": {
+    "message": "[Role] 依存関係の適用ボタンをクリックします。"
+  },
+  "step65": {
+    "message": "[警告]テーブルに一致するビジネスカタログ（$arg1$）が見つかりませんでした。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "［ロール］カタログダイアログを閉じます（キャンセル/閉じるボタンをクリック）。"
+  },
+  "step67": {
+    "message": "[警告]無制限の設定のためのselect.WriteAccessコントロールを閲覧できませんでした。"
+  },
+  "step68": {
+    "message": "[ロール] ビジネスロール自動設定フェーズ完了！"
+  },
+  "step69": {
+    "message": "エラー：SAP UI5フレームワークがメインウィンドウからロードされていません。 Fiori画面でお試しください。"
+  }
+}

@@ -10,29 +10,26 @@
 ## 짧은 설명 (Short description, 132자 이내)
 
 ```
-SAP S/4HANA Cloud 테넌트 관리·Fiori 카탈로그 자동화·쿠키 일괄 삭제를 지원하는 비공식 개발자 도구
+SAP S/4HANA Cloud 테넌트 관리, Fiori 바로가기 및 자동화
 ```
 
 ## 상세 설명 (Detailed description)
 
 ```
-SAP Public Cloud Helper는 SAP S/4HANA Cloud (Public Edition) 환경에서 반복되는 관리 작업을
-자동화하는 비공식(Unofficial) 크롬 확장 프로그램입니다. SAP SE와 제휴 관계가 없습니다.
+SAP PUBLIC CLOUD HELPER — Smart Automation Pilot Public Cloud Helper
 
-주요 기능
-- 멀티 테넌트 원클릭 이동: DEV/TEST/PROD 테넌트 번호와 별칭을 저장하고 Launchpad로 바로 이동,
-  -api OData 엔드포인트 클립보드 복사
-- 카탈로그 확장 게시 매크로: IAM 앱 ID 매핑, 비즈니스 카탈로그 역할 다중 등록, 게시(Publish)
-  확인까지 자동 처리
-- 주요 앱 바로가기: 자주 쓰는 Fiori 표준 관리 앱 타일 모음
-- 세션 쿠키 원클릭 리셋: 테넌트 전환 시 관련 도메인 쿠키만 선택적으로 삭제
+SAP S/4HANA Cloud Public Edition을 위한 비공식 Chrome 확장 프로그램입니다. SAP SE와 제휴 관계가 없습니다.
 
-개인정보
-이 확장 프로그램은 자체 서버를 운영하지 않으며 어떠한 데이터도 외부로 전송하지 않습니다.
-저장한 테넌트 정보는 Chrome 계정의 동기화 저장소(storage.sync)에만 남습니다.
-자세한 내용: https://dongqdev.github.io/sap-public-cloud-helper/privacy.html
+테넌트에 이름을 붙이고 즐겨찾기로 등록하세요. 하나의 Fiori 바로가기로 DEV, TEST, PROD에서 같은 앱을 열 수 있습니다.
 
-소스 코드: https://github.com/dongqdev/sap-public-cloud-helper
+현재 탭의 앱을 저장하고 이름이나 해시로 검색하세요. 앱 목록과 테넌트 목록은 JSON으로 따로 공유할 수 있습니다.
+
+Fiori에서 비즈니스 역할 설정과 사용자 정의 카탈로그 확장 게시를 자동화하고 API 주소를 복사할 수 있습니다.
+
+테넌트와 바로가기는 Chrome 동기화 저장소에 보관됩니다. 언어와 테마 설정은 현재 기기에 저장됩니다.
+
+https://github.com/dongqdev/sap-public-cloud-helper
+https://dongqdev.github.io/sap-public-cloud-helper/privacy.html
 ```
 
 ## 단일 목적 설명 (Single purpose, 심사 폼 필수 항목)
@@ -93,7 +90,7 @@ Chrome 웹 스토어 요구 규격은 1280×800(또는 640×400)입니다.
 
 - **이름에 "SAP" 포함**: Chrome 웹 스토어 정책상 타사 상표를 확장 이름에 쓰면 소유권/제휴 오인을
   이유로 반려될 수 있습니다. 상세 설명에 "비공식(Unofficial), SAP SE와 무관"을 명시했지만,
-  이름 자체(`SAP Public Cloud Helper`)는 심사에서 걸릴 가능성이 있습니다. 이름을 유지할지,
+  이름 자체(`SAP PUBLIC CLOUD HELPER`)는 심사에서 걸릴 가능성이 있습니다. 이름을 유지할지,
   `S/4HANA Tenant Helper`처럼 SAP를 빼고 설명문에서만 언급할지는 결정이 필요합니다.
 - **넓은 host_permissions**: `*.sap.com`, `*.ondemand.com`은 실제 사용 범위(쿠키 삭제)에 비해
   넓어 보일 수 있습니다. 심사에서 범위 축소를 요구하면 위 표의 근거를 그대로 제출하면 됩니다.

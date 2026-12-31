@@ -2,7 +2,8 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <title>SAP Public Cloud Helper - 설정 및 데이터 백업</title>
+    <title data-i18n="optionsTitle">SAP PUBLIC CLOUD HELPER 설정</title>
+    <script src="../shared/i18n.js"></script>
     <script src="../shared/theme.js"></script>
     <link rel="stylesheet" href="../shared/theme.css" />
     <link rel="stylesheet" href="options.css" />
@@ -11,11 +12,70 @@
   <body>
     <div class="options-container">
       <header class="options-header">
-        <img src="../icons/icon48.png" alt="SAP Logo" class="logo" />
+        <img src="../icons/icon48.png" alt="" class="logo" />
         <div>
-          <h1>SAP Public Cloud Helper 설정</h1>
-          <p>테넌트 목록 백업(Export/Import) 및 영구 보환 데이터 관리</p>
+          <h1 data-i18n="optionsTitle">SAP PUBLIC CLOUD HELPER 설정</h1>
+          <p data-i18n="optionsDesc">테넌트 및 앱 바로가기 관리</p>
         </div>
+        <label
+          ><span data-i18n="language">언어</span>
+          <select id="language">
+            <option value="" data-i18n="system">브라우저 언어</option>
+            <option value="ca">català</option>
+            <option value="da">dansk</option>
+            <option value="de">Deutsch</option>
+            <option value="et">eesti</option>
+            <option value="en">English</option>
+            <option value="en_AU">English (Australia)</option>
+            <option value="en_GB">English (UK)</option>
+            <option value="es">español</option>
+            <option value="es_419">español (Latinoamérica)</option>
+            <option value="fil">Filipino</option>
+            <option value="fr">français</option>
+            <option value="hr">hrvatski</option>
+            <option value="id">Indonesia</option>
+            <option value="it">italiano</option>
+            <option value="sw">Kiswahili</option>
+            <option value="lv">latviešu</option>
+            <option value="lt">lietuvių</option>
+            <option value="hu">magyar</option>
+            <option value="ms">Melayu</option>
+            <option value="nl">Nederlands</option>
+            <option value="no">norsk bokmål (Norge)</option>
+            <option value="pl">polski</option>
+            <option value="pt_BR">Português (Brasil)</option>
+            <option value="pt_PT">Português (Portugal)</option>
+            <option value="ro">română</option>
+            <option value="sk">slovenčina</option>
+            <option value="sl">slovenščina</option>
+            <option value="fi">suomi</option>
+            <option value="sv">svenska</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="tr">Türkçe</option>
+            <option value="cs">čeština</option>
+            <option value="el">Ελληνικά</option>
+            <option value="bg">български</option>
+            <option value="ru">русский</option>
+            <option value="sr">српски</option>
+            <option value="he">עברית</option>
+            <option value="ar">العربية</option>
+            <option value="fa">فارسی</option>
+            <option value="mr">मराठी</option>
+            <option value="hi">हिन्दी</option>
+            <option value="bn">বাংলা</option>
+            <option value="gu">ગુજરાતી</option>
+            <option value="ta">தமிழ்</option>
+            <option value="te">తెలుగు</option>
+            <option value="kn">ಕನ್ನಡ</option>
+            <option value="ml">മലയാളം</option>
+            <option value="th">ไทย</option>
+            <option value="am">አማርኛ</option>
+            <option value="ja">日本語</option>
+            <option value="zh_CN">简体中文</option>
+            <option value="zh_TW">繁體中文</option>
+            <option value="ko">한국어</option>
+          </select>
+        </label>
         <button id="themeToggleBtn" class="theme-toggle" type="button"></button>
       </header>
 
@@ -34,13 +94,11 @@
             <ellipse cx="12" cy="5" rx="8" ry="3" />
             <path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
           </svg>
-          데이터 백업 및 복원 (Export / Import)
+          <span data-i18n="backup">데이터 백업 및 복원 (Export / Import)</span>
         </h2>
-        <p class="desc">
-          등록하신 테넌트 정보는 <strong>chrome.storage.sync</strong>에 보관되므로
-          <u>브라우저 쿠키 및 방문기록 초기화 시에도 안 날아가고 영구 유지</u>됩니다.<br />
-          추가로 다른 PC에서 동일한 테넌트 설정을 사용하거나 파일로 보관하고 싶을 때 아래의
-          백업/복원 기능을 활용하세요.
+        <p class="desc" data-i18n="backupHint">
+          앱이나 테넌트만 공유하거나 전체 설정을 백업하세요. 가져올 때 같은 테넌트 ID 또는 해시의
+          항목은 업데이트됩니다.
         </p>
 
         <div class="btn-group">
@@ -56,7 +114,13 @@
             >
               <path d="M12 3v12M7 10l5 5 5-5M4 21h16" />
             </svg>
-            테넌트 설정 파일 다운로드 (Export JSON)
+            <span data-i18n="exportAll">전체 내보내기</span>
+          </button>
+          <button id="exportApps" class="btn btn-secondary" data-i18n="exportApps">
+            앱만 내보내기
+          </button>
+          <button id="exportTenants" class="btn btn-secondary" data-i18n="exportTenants">
+            테넌트만 내보내기
           </button>
           <label for="importFileInput" class="btn btn-secondary">
             <svg
@@ -70,7 +134,7 @@
             >
               <path d="M12 21V9M7 14l5-5 5 5M4 3h16" />
             </svg>
-            설정 파일 불러오기 (Import JSON)
+            <span data-i18n="import">설정 파일 불러오기 (Import JSON)</span>
           </label>
           <input type="file" id="importFileInput" accept=".json" style="display: none" />
         </div>
@@ -93,20 +157,22 @@
                 d="M3 21h18M6 21V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v16M9 8h1M9 12h1M9 16h1M15 21v-7h4a1 1 0 0 1 1 1v6"
               />
             </svg>
-            등록된 SAP 테넌트 목록
+            <span data-i18n="saved">등록된 SAP 테넌트 목록</span>
           </h2>
-          <button id="btnClearAll" class="btn btn-danger btn-sm">전체 삭제</button>
+          <button id="btnClearAll" class="btn btn-danger btn-sm" data-i18n="clear">
+            전체 삭제
+          </button>
         </div>
 
         <table class="data-table">
           <thead>
             <tr>
-              <th>환경</th>
-              <th>별칭 (Alias)</th>
-              <th>테넌트 ID</th>
-              <th>주소 (URL)</th>
-              <th>-api 주소</th>
-              <th>작업</th>
+              <th data-i18n="env">환경</th>
+              <th data-i18n="aliasShort">별칭 (Alias)</th>
+              <th data-i18n="tenantId">테넌트 ID</th>
+              <th data-i18n="url">주소 (URL)</th>
+              <th data-i18n="api">-api 주소</th>
+              <th data-i18n="actions">작업</th>
             </tr>
           </thead>
           <tbody id="tenantTableBody">
@@ -130,38 +196,39 @@
             >
               <path d="M4 4h16v6H4zM4 14h16v6H4zM4 4v16M20 4v16" />
             </svg>
-            Fiori 앱 바로가기 해시 관리
+            <span data-i18n="manageApps">Fiori 앱 바로가기 해시 관리</span>
           </h2>
           <button id="btnResetAppShortcuts" class="btn btn-secondary btn-sm">
-            기본 앱 목록 복원
+            <span data-i18n="reset">기본 앱 목록 복원</span>
           </button>
         </div>
-        <p class="desc">
-          S/4HANA Cloud Fiori 앱 주소(<code>/ui#해시</code>) 바로가기를 등록하고 관리합니다.
-        </p>
+        <p class="desc" data-i18n="appHint">Fiori 앱의 해시 또는 전체 URL을 입력하세요.</p>
 
         <div class="form-row mb-16" style="display: flex; gap: 8px; margin-bottom: 16px">
           <input
             type="text"
             id="appNameInput"
-            placeholder="앱 이름 (예: 비즈니스 역할 유지보수)"
+            data-i18n-placeholder="appName"
+            placeholder="앱 명칭"
             style="flex: 1; padding: 8px; border: 1px solid var(--border); border-radius: 6px"
           />
           <input
             type="text"
             id="appHashInput"
-            placeholder="해시 주소 (예: #BusinessUserRole-maintainNew)"
+            data-i18n-title="hash"
+            placeholder="#BusinessUserRole-maintainNew"
             style="flex: 1.5; padding: 8px; border: 1px solid var(--border); border-radius: 6px"
           />
-          <button id="btnAddAppShortcut" class="btn btn-primary">추가하기</button>
+          <button id="btnAddAppShortcut" class="btn btn-primary" data-i18n="add">추가하기</button>
+          <button id="cancelEdit" class="btn btn-secondary" hidden data-i18n="cancel">취소</button>
         </div>
 
         <table class="data-table">
           <thead>
             <tr>
-              <th>앱 명칭</th>
-              <th># 라우팅 해시 주소</th>
-              <th>작업</th>
+              <th data-i18n="appName">앱 명칭</th>
+              <th data-i18n="hash"># 라우팅 해시 주소</th>
+              <th data-i18n="actions">작업</th>
             </tr>
           </thead>
           <tbody id="appShortcutTableBody">
@@ -171,10 +238,11 @@
       </section>
 
       <footer class="options-footer">
-        <span id="optionsVersion">SAP Public Cloud Helper</span>
+        <span id="optionsVersion">SAP PUBLIC CLOUD HELPER</span>
       </footer>
     </div>
 
+    <script src="../shared/shortcuts.js"></script>
     <script src="../shared/appShortcutDefaults.js"></script>
     <script src="options.js"></script>
   </body>

@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Upravljajte najemnike oblaka SAP S/4HANA, bližnjice Fiori in avtomatizacijo"
+  },
+  "cookies": {
+    "message": "Počistite piškotke SAP"
+  },
+  "settings": {
+    "message": "Nastavitve in varnostno kopiranje"
+  },
+  "apps": {
+    "message": "Bližnjice"
+  },
+  "tenants": {
+    "message": "Najemniki"
+  },
+  "automation": {
+    "message": "Avtomatizacija"
+  },
+  "target": {
+    "message": "Ciljni najemnik"
+  },
+  "current": {
+    "message": "Trenutni zavihek Fiori"
+  },
+  "searchApps": {
+    "message": "Poiščite aplikacije Fiori"
+  },
+  "query": {
+    "message": "Ime aplikacije ali ključna beseda"
+  },
+  "search": {
+    "message": "Iskanje"
+  },
+  "shortcuts": {
+    "message": "Fiori bližnjice"
+  },
+  "manage": {
+    "message": "Upravljaj"
+  },
+  "register": {
+    "message": "Dodaj najemnika"
+  },
+  "syncHint": {
+    "message": "Shranjeno v shrambo za sinhronizacijo Chrome"
+  },
+  "sync": {
+    "message": "Sinhronizacija"
+  },
+  "number": {
+    "message": "ID najemnika"
+  },
+  "numberHint": {
+    "message": "mojih 400000 ali 400000"
+  },
+  "alias": {
+    "message": "Vzdevek/ime sistema"
+  },
+  "environment": {
+    "message": "okolje"
+  },
+  "dev": {
+    "message": "DEV (razvoj)"
+  },
+  "cust": {
+    "message": "CUST (prilagajanje)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (proizvodnja)"
+  },
+  "addTenant": {
+    "message": "Shrani"
+  },
+  "tenantList": {
+    "message": "Shranjeni najemniki"
+  },
+  "macro": {
+    "message": "Fiori avtomatizacija"
+  },
+  "macroHint": {
+    "message": "Zaženite delovni tok vloge ali razširitve kataloga na trenutnem zavihku Fiori."
+  },
+  "mode": {
+    "message": "Potek dela"
+  },
+  "role": {
+    "message": "Ohranite poslovne vloge"
+  },
+  "catalog": {
+    "message": "Razširitve kataloga po meri"
+  },
+  "deployed": {
+    "message": "Ime nameščene aplikacije"
+  },
+  "deployName": {
+    "message": "app.name v ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID-ji kataloga, ločeni z vejicami"
+  },
+  "publishHint": {
+    "message": "ID-je ločite z vejicami. Ime aplikacije postane YY1_<NAME>_UI5R in razširitev se samodejno objavi."
+  },
+  "iam": {
+    "message": "Aplikacija IAM"
+  },
+  "desc": {
+    "message": "Opis"
+  },
+  "service": {
+    "message": "URL storitve OData"
+  },
+  "businessCatalog": {
+    "message": "Poslovni katalog po meri"
+  },
+  "roleInfo": {
+    "message": "Poslovna vloga"
+  },
+  "fill": {
+    "message": "Izpolnite vzorčne vrednosti"
+  },
+  "catalogId": {
+    "message": "ID poslovnega kataloga (neobvezno)"
+  },
+  "write": {
+    "message": "Neomejen dostop za pisanje"
+  },
+  "run": {
+    "message": "Zaženi v trenutnem zavihku Fiori"
+  },
+  "optionsTitle": {
+    "message": "Nastavitve SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Upravljajte najemnike in bližnjice do aplikacij"
+  },
+  "backup": {
+    "message": "Varnostno kopiranje in obnovitev"
+  },
+  "backupHint": {
+    "message": "Delite aplikacije ali najemnike ločeno ali varnostno kopirajte oboje. Uvozite posodobitve, ki se ujemajo z ID-ji najemnikov in zgoščenimi vrednostmi aplikacij."
+  },
+  "exportAll": {
+    "message": "Izvozi vse"
+  },
+  "exportApps": {
+    "message": "Izvozi aplikacije"
+  },
+  "exportTenants": {
+    "message": "Izvozni najemniki"
+  },
+  "import": {
+    "message": "Uvoz JSON"
+  },
+  "saved": {
+    "message": "Shranjeni najemniki"
+  },
+  "clear": {
+    "message": "Izbriši vse"
+  },
+  "env": {
+    "message": "okolje"
+  },
+  "aliasShort": {
+    "message": "vzdevek"
+  },
+  "tenantId": {
+    "message": "ID najemnika"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Dejanja"
+  },
+  "manageApps": {
+    "message": "Fiori bližnjice"
+  },
+  "reset": {
+    "message": "Obnovi privzete nastavitve"
+  },
+  "appHint": {
+    "message": "Vnesite zgoščeno vrednost namena Fiori ali celoten URL."
+  },
+  "appName": {
+    "message": "Ime aplikacije"
+  },
+  "hash": {
+    "message": "Razpršitev namena"
+  },
+  "add": {
+    "message": "Dodaj"
+  },
+  "remove": {
+    "message": "Izbriši"
+  },
+  "jump": {
+    "message": "Odpri"
+  },
+  "copy": {
+    "message": "Kopiraj"
+  },
+  "copied": {
+    "message": "URL kopiran."
+  },
+  "empty": {
+    "message": "Dodajte najemnika z njegovim šestmestnim ID-jem."
+  },
+  "invalid": {
+    "message": "Vnesite šestmestni ID, npr. moj 400000."
+  },
+  "removeConfirm": {
+    "message": "Izbrisati $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Shranjen najemnik $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Izbrisano."
+  },
+  "testData": {
+    "message": "Test avtomatizacije"
+  },
+  "filled": {
+    "message": "Vstavljene vzorčne vrednosti."
+  },
+  "noTab": {
+    "message": "Ni aktivnega zavihka."
+  },
+  "launchFirst": {
+    "message": "Najprej odprite zavihek Fiori."
+  },
+  "selectTenant": {
+    "message": "Odprite zavihek Fiori ali izberite shranjenega najemnika."
+  },
+  "started": {
+    "message": "Avtomatizacija Fiori se je začela."
+  },
+  "enterSearch": {
+    "message": "Vnesite iskalni izraz."
+  },
+  "all": {
+    "message": "Vse"
+  },
+  "clearCookies": {
+    "message": "Počistiti piškotke SAP? Morda se boste morali znova prijaviti."
+  },
+  "noCookies": {
+    "message": "Piškotki SAP niso bili najdeni."
+  },
+  "deletedCookies": {
+    "message": "Izbrisanih $arg1$ piškotkov. Osvežite stran.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Vnesite ime aplikacije."
+  },
+  "hashRequired": {
+    "message": "Vnesite URL Fiori ali zgoščeno vrednost namena."
+  },
+  "resetConfirm": {
+    "message": "Obnoviti privzete bližnjice?"
+  },
+  "clearConfirm": {
+    "message": "Želite izbrisati vse shranjene najemnike?"
+  },
+  "imported": {
+    "message": "Uvoz končan."
+  },
+  "invalidFile": {
+    "message": "Preverite obliko datoteke varnostne kopije."
+  },
+  "storageError": {
+    "message": "Ni bilo mogoče shraniti. Preverite shrambo za sinhronizacijo Chrome."
+  },
+  "language": {
+    "message": "Jezik"
+  },
+  "system": {
+    "message": "Jezik brskalnika"
+  },
+  "light": {
+    "message": "Svetla tema"
+  },
+  "dark": {
+    "message": "Temna tema"
+  },
+  "theme": {
+    "message": "Sistemska tema"
+  },
+  "home": {
+    "message": "Odpri Fiori home"
+  },
+  "contextSearch": {
+    "message": "Išči Fiori za izbiro"
+  },
+  "contextTenant": {
+    "message": "Odpri izbrani ID najemnika"
+  },
+  "pin": {
+    "message": "Dodaj med priljubljene"
+  },
+  "unpin": {
+    "message": "Odstrani iz priljubljenih"
+  },
+  "filter": {
+    "message": "Filtriraj bližnjice"
+  },
+  "noResults": {
+    "message": "Ni ustreznih bližnjic."
+  },
+  "capture": {
+    "message": "Shrani trenutno aplikacijo"
+  },
+  "savedApp": {
+    "message": "Bližnjica shranjena."
+  },
+  "duplicate": {
+    "message": "Bližnjica že obstaja."
+  },
+  "edit": {
+    "message": "Uredi"
+  },
+  "save": {
+    "message": "Shrani"
+  },
+  "cancel": {
+    "message": "Prekliči"
+  },
+  "close": {
+    "message": "Zapri"
+  },
+  "confirmImport": {
+    "message": "Združiti $arg1$ najemnikov in $arg2$ aplikacij?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Pogledi CDS po meri"
+  },
+  "app4": {
+    "message": "Napake med izvajanjem ABAP"
+  },
+  "app5": {
+    "message": "Ogled brskalnika"
+  },
+  "app6": {
+    "message": "Upravljanje delovne sile"
+  },
+  "app7": {
+    "message": "Izvozi zbirko programske opreme"
+  },
+  "app8": {
+    "message": "Uvozi zbirko"
+  },
+  "app9": {
+    "message": "Komunikacijski dogovori"
+  },
+  "app10": {
+    "message": "Komunikacijski sistemi"
+  },
+  "app11": {
+    "message": "Ohranite komunikacijo z uporabniki"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopiraj URL API-ja"
+  },
+  "step1": {
+    "message": "[Tab] Poskus preklopa na zavihek '$arg1$' ($arg2$/$arg3$) ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Uspešno zamenjan zavihek '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Opozorilo med poskusom preklopa zavihka: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Preklapljanje med zavihki '$arg1$' na koncu ni uspelo.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Vloga] Začnite nastavljati elemente '$arg1$' kot neomejene.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Vloga] (Poskusite $arg1$/$arg2$) Ujemanje besedila najdenih 'neomejenih' elementov (Ključ: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Vloga] [Opozorilo] (Poskus $arg1$/$arg2$) Najden ni bil noben element z besedilom 'neomejeno', zato se vrne na prvi element (indeks 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Vloga] [Opozorilo] (Poskus $arg1$/$arg2$) V izbirnem polju '$arg3$' ni bilo mogoče izbrati elementov.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Vloga] Potrdili smo, da je bil element '$arg1$' prikazan kot 'Neomejeno'. (poskusite $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Vloga] [Opozorilo] Vrednost '$arg1$' se še ne odraža kot 'Neomejeno'. Poskusi znova ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Vloga] [Opozorilo] Elementa '$arg1$' ni bilo mogoče nastaviti na 'Neomejeno'. (Odnehaj po do $arg2$ poskusih)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Vaše delo avtomatizacije razširitve kataloga po meri je bilo uspešno opravljeno!"
+  },
+  "step13": {
+    "message": "Nastavitev razširitve kataloga po meri! Kliknite gumb [Shrani] na dnu zaslona."
+  },
+  "step14": {
+    "message": "Avtomatizacija, razen ročnega shranjevanja poslovne vloge, je bila uspešno izvedena!"
+  },
+  "step15": {
+    "message": "Nastavitev poslovne vloge je končana! Kliknite gumb [Shrani] na dnu zaslona."
+  },
+  "step16": {
+    "message": "Prišlo je do napake: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Ni vnosa za app.name(ID aplikacije IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Začetek obdelave razširitve kataloga po meri: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Pojdite na zaslon [CatalogExt] ..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Čakanje na nalaganje zaslona ..."
+  },
+  "step21": {
+    "message": "Premik ni uspel: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Nalaganje zaslona poteče ali ne uspe"
+  },
+  "step23": {
+    "message": "[CatalogExt] Vnos na zaslon s podrobnostmi o razširitvi kataloga je končan."
+  },
+  "step24": {
+    "message": "Ne najdem gumba »Dodaj«."
+  },
+  "step25": {
+    "message": "[CatalogExt] Kliknite gumb »Dodaj« ..."
+  },
+  "step26": {
+    "message": "[CatalogExt] V iskalno polje vloge vnesite: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "V pogovornem oknu za izbiro vloge nisem našel iskalnega polja."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Opozorilo] Tabele z rezultati iskanja ni mogoče najti."
+  },
+  "step29": {
+    "message": "[CatalogExt] Izberite vrstico vloge '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Vloga '$arg1$' je že izbrana.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Opozorilo] Vloge '$arg1$' ni mogoče najti v rezultatih iskanja.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Kliknite gumb »V redu« v pogovornem oknu [CatalogExt], da ga dodate."
+  },
+  "step33": {
+    "message": "Pogovornega gumba »Potrdi« ni mogoče najti."
+  },
+  "step34": {
+    "message": "Kliknite potrditveno polje »Izberi vse« v glavi tabele [CatalogExt], da izberete vse vloge."
+  },
+  "step35": {
+    "message": "[Opozorilo] Potrditvenega polja »Izberi vse« (tabela poslovnega kataloga) ni bilo mogoče najti."
+  },
+  "step36": {
+    "message": "[CatalogExt] Kliknite gumb »Objavi«."
+  },
+  "step37": {
+    "message": "[CatalogExt] V pogovornem oknu za potrditev objave kliknite gumb »Objavi/Potrdi«."
+  },
+  "step38": {
+    "message": "[CatalogExt] Kliknite gumb »Osveži«."
+  },
+  "step39": {
+    "message": "[CatalogExt] Končna obdelava objave je bila uspešno zaključena."
+  },
+  "step40": {
+    "message": "[Opozorilo] Ni bilo mogoče najti gumba »Objavi«."
+  },
+  "step41": {
+    "message": "[Vloga] Začetek obdelave poslovne vloge: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Vloga] Zaznali smo, da ste že ročno vnesli zaslon za podrobno urejanje obstoječe vloge."
+  },
+  "step43": {
+    "message": "[Vloga] Preskočite nov postopek ustvarjanja in pojdite naravnost na korak dodajanja kataloga."
+  },
+  "step44": {
+    "message": "[Vloga] Pojdite na zaslon »Vzdrževanje poslovnih vlog« ..."
+  },
+  "step45": {
+    "message": "[Vloga] Pomaknite se do gumba »Novo«, da ustvarite novo vlogo ..."
+  },
+  "step46": {
+    "message": "Ne najdem gumba »Novo«."
+  },
+  "step47": {
+    "message": "[Vloga] Kliknite gumb »Novo« ..."
+  },
+  "step48": {
+    "message": "[Vloga] Vnos ID poslovne vloge: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Vloga] Vnos podrobnosti poslovne vloge: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Vloga] Zaznaj podvojene vloge (onemogoči rezervirane ID-je ali ustvarjanje). Prekličite pogovorno okno in končajte avtomatizacijo predčasno po iskanju na glavnem zaslonu."
+  },
+  "step51": {
+    "message": "Kliknite gumb Prekliči v pogovornem oknu za ustvarjanje [Vloge]."
+  },
+  "step52": {
+    "message": "[Vloga] Poskus iskanja ID-ja vloge ($arg1$) v vrstici s filtri glavnega zaslona ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Vloga] Kliknite gumb Zaženi iskanje."
+  },
+  "step54": {
+    "message": "V pogovornem oknu [Vloga] kliknite gumb »Ustvari« ..."
+  },
+  "step55": {
+    "message": "[Vloga] Čakanje na nalaganje zaslona s podrobnim pogledom ..."
+  },
+  "step56": {
+    "message": "[Vloga] Ker je vloga že shranjena, kliknite gumb »Uredi« za vstop v način urejanja."
+  },
+  "step57": {
+    "message": "[Vloga] Seznam ID-jev razčlenjenega kataloga: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Vloga] Kliknite gumb Dodaj katalog."
+  },
+  "step59": {
+    "message": "[Vloga] Nastavite stikalo tabele dodajanja kataloga na »Izklopljeno«."
+  },
+  "step60": {
+    "message": "[Vloga] V iskalno polje kataloga vnesite iskanje ($arg1$) ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Vloga] Izberite ustrezno vrstico poslovnega kataloga ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Vloga] Kliknite gumb Uporabi katalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Vloga] Zaznano pogovorno okno odvisnosti od kataloga. Odvisnosti se uporabijo takoj, razen če so označene."
+  },
+  "step64": {
+    "message": "[Vloga] Kliknite gumb Uporabi odvisnost."
+  },
+  "step65": {
+    "message": "[Opozorilo] V tabeli ni bilo mogoče najti ustreznega poslovnega kataloga ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Vloga] Zaprite pogovorno okno kataloga (kliknite gumb Prekliči/Zapri)."
+  },
+  "step67": {
+    "message": "[Opozorilo] Krmarjenje po izboru. WriteAccess za neomejene nastavitve ni uspelo."
+  },
+  "step68": {
+    "message": "[Vloga] Korak samodejne konfiguracije poslovne vloge je končan!"
+  },
+  "step69": {
+    "message": "Napaka: ogrodje SAP UI5 ni naloženo v glavnem oknu. Poskusite na zaslonu Fiori."
+  }
+}

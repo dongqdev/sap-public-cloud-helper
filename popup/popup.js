@@ -1,8 +1,7 @@
-// popup.js - SAP Public Cloud Helper Logic
-// DEFAULT_APP_SHORTCUTS is defined in shared/appShortcutDefaults.js, loaded
-// before this script in popup.html.
+// popup.js - SAP PUBLIC CLOUD HELPER Logic
 
 document.addEventListener('DOMContentLoaded', async () => {
+  await translatePage();
   // DOM Elements
   const navTabs = document.querySelectorAll('.nav-tab');
   const tabContents = document.querySelectorAll('.tab-content');
@@ -30,8 +29,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   const btnOptions = document.getElementById('btnOptions');
   const statusMessage = document.getElementById('statusMessage');
 
-  let activeTabObj = null;
-
   // 1. Navigation Tabs Switcher
   navTabs.forEach((tab) => {
     tab.addEventListener('click', () => {
@@ -45,22 +42,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   // 2. Load Active Tab Info & Auto-fill Tenant ID from Current Url
-  chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
-    if (tabs && tabs[0]) {
-      activeTabObj = tabs[0];
-      const url = activeTabObj.url || '';
-
-      // S/4HANA Cloud 테넌트 형식 (예: my400000) 파싱
-      const match = url.match(/my(\d{6})/i);
-      if (match && match[0]) {
-        const parsedTenantId = match[0].toLowerCase(); // my400000
-        if (tenantNumInput) {
-          tenantNumInput.value = parsedTenantId;
-          showStatus(`현재 탭의 테넌트 ID(${parsedTenantId})가 자동 입력되었습니다.`);
-        }
-      }
-    }
-  });
+  const [activeTabObj] = await chrome.tabs.query({ active: true, currentWindow: true });
+  const activeOrigin = fioriOrigin(activeTabObj?.url);
+  const match = activeOrigin.match(/^https:\/\/my(\d{6})(?:-api)?\./i);
+  if (match) tenantNumInput.value = 'my' + match[1];
 
   // 3. SAP Tenants Storage Logic (Using chrome.storage.sync for persistence)
   async function getTenants() {
@@ -82,28 +67,24 @@ document.addEventListener('DOMContentLoaded', async () => {
           const orderB = envOrder[b.env] || 99;
           return orderA - orderB;
         });
-        resolve(list);
+        resolve(favoriteFirst(list));
       });
     });
   }
 
   async function saveTenants(tenants) {
-    return new Promise((resolve) => {
-      chrome.storage.sync.set({ sap_tenants: tenants }, () => {
-        resolve();
-      });
-    });
+    return saveData({ sap_tenants: tenants });
   }
 
   async function renderTenantList() {
     const tenants = await getTenants();
-    tenantCountBadge.textContent = `${tenants.length}개`;
+    tenantCountBadge.textContent = tenants.length;
     tenantListContainer.innerHTML = '';
 
     if (tenants.length === 0) {
       tenantListContainer.innerHTML = `
         <div class="empty-state">
-          등록된 테넌트가 없습니다.<br>위 서식에서 6자리 숫자를 입력해 보세요!
+          ${t('empty')}
         </div>
       `;
       return;
@@ -116,21 +97,21 @@ document.addEventListener('DOMContentLoaded', async () => {
       const alias = tenant.alias || `COMPANY`;
       const env = tenant.env || 'DEV';
       const homeUrl = `https://my${numStr}.s4hana.cloud.sap/ui#Shell-home`;
-      const apiUrl = `https://my${numStr}.s4hana.cloud.sap`;
+      const apiUrl = `https://my${numStr}-api.s4hana.cloud.sap`;
 
       item.innerHTML = `
         <div class="tenant-info">
           <div class="tenant-main-line">
             <span class="env-tag ${env}">${env}</span>
-            <span class="tenant-alias">${escapeHtml(alias)}</span>
+            <span class="tenant-alias">${tenant.favorite ? '★ ' : ''}${escapeHtml(alias)}</span>
             <span class="tenant-num-badge">(my${numStr})</span>
           </div>
           <div class="tenant-url-preview">my${numStr}.s4hana.cloud.sap</div>
         </div>
         <div class="tenant-item-actions">
-          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="S/4HANA Launchpad 이동">이동</button>
-          <button class="btn btn-secondary btn-sm btn-api-copy" data-url="${apiUrl}" title="도메인 주소 복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>복사</button>
-          <button class="btn btn-outline btn-sm btn-del" data-index="${index}" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="삭제"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
+          <button class="btn btn-primary btn-sm btn-jump" data-url="${homeUrl}" title="${t('home')}">${t('jump')}</button>
+          <button class="btn btn-secondary btn-sm btn-api-copy" data-url="${apiUrl}" title="${t('copyApi')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>${t('copy')}</button>
+          <button class="btn btn-outline btn-sm btn-del" data-index="${index}" data-alias="${escapeHtml(alias)}" data-num="${numStr}" data-env="${env}" title="${t('remove')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13" /></svg></button>
         </div>
       `;
       tenantListContainer.appendChild(item);
@@ -147,7 +128,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       btn.addEventListener('click', (e) => {
         const apiUrl = e.currentTarget.dataset.url;
         navigator.clipboard.writeText(apiUrl).then(() => {
-          showStatus('도메인 주소가 클립보드에 복사되었습니다!');
+          showStatus(t('copied'));
         });
       });
     });
@@ -159,13 +140,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         const num = e.currentTarget.dataset.num || '';
         const env = e.currentTarget.dataset.env || 'DEV';
 
-        if (confirm(`[${env}] ${alias} (my${num}) 를 삭제하시겠습니까?`)) {
+        if (confirm(t('removeConfirm', `[${env}] ${alias} (my${num})`))) {
           const list = await getTenants();
           list.splice(idx, 1);
-          await saveTenants(list);
+          if (!(await saveTenants(list))) return;
           await renderTenantList();
           await renderAppShortcutsTab();
-          showStatus(`테넌트 [${alias}]가 삭제되었습니다.`);
+          showStatus(t('removed'));
         }
       });
     });
@@ -174,10 +155,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Add Tenant Action
   btnAddTenant.addEventListener('click', async () => {
     const rawNum = tenantNumInput.value.trim();
-    const cleanNum = rawNum.replace(/[^0-9]/g, '');
+    const cleanNum = rawNum.replace(/^my/i, '');
 
-    if (cleanNum.length !== 6) {
-      alert('올바른 테넌트 ID/번호를 입력해 주세요 (예: my400000 또는 400000)');
+    if (!/^\d{6}$/.test(cleanNum)) {
+      alert(t('invalid'));
       tenantNumInput.focus();
       return;
     }
@@ -188,17 +169,17 @@ document.addEventListener('DOMContentLoaded', async () => {
     const list = await getTenants();
     const existingIdx = list.findIndex((t) => t.num === cleanNum);
     if (existingIdx >= 0) {
-      list[existingIdx] = { num: cleanNum, alias, env };
+      list[existingIdx] = { ...list[existingIdx], num: cleanNum, alias, env };
     } else {
       list.push({ num: cleanNum, alias, env });
     }
 
-    await saveTenants(list);
+    if (!(await saveTenants(list))) return;
     tenantNumInput.value = '';
     tenantAliasInput.value = '';
     await renderTenantList();
     await renderAppShortcutsTab();
-    showStatus(`테넌트 [${alias}] (my${cleanNum})가 등록되었습니다!`);
+    showStatus(t('savedTenant', `${alias} (my${cleanNum})`));
   });
 
   // Enter Key Fast Add
@@ -216,10 +197,10 @@ document.addEventListener('DOMContentLoaded', async () => {
       const autoCatalogId = document.getElementById('autoCatalogId');
 
       if (autoRoleId) autoRoleId.value = 'ZBR_TEST_001';
-      if (autoRoleDesc) autoRoleDesc.value = '자동화 테스트';
+      if (autoRoleDesc) autoRoleDesc.value = t('testData');
       if (autoCatalogId) autoCatalogId.value = 'ZBC_BP_PROD';
 
-      showStatus('테스트 데이터가 기입되었습니다.');
+      showStatus(t('filled'));
     });
   }
 
@@ -242,6 +223,28 @@ document.addEventListener('DOMContentLoaded', async () => {
     });
   });
 
+  // Pass only the active language's automation messages to the page bridge.
+  function automationLabels() {
+    const keys = [
+      'started',
+      'role',
+      'catalog',
+      'close',
+      'automation',
+      'tab',
+      'write',
+      'businessCatalog',
+      'roleInfo',
+    ];
+    const labels = Object.fromEntries(keys.map((key) => [key, t(key)]));
+    for (let i = 1; i <= 69; i++) {
+      const key = 'step' + i;
+      labels[key] =
+        messages?.[key].message || chrome.i18n.getMessage(key, ['$arg1$', '$arg2$', '$arg3$']);
+    }
+    return labels;
+  }
+
   // Start Automation Action
   btnStartAutomation.addEventListener('click', () => {
     const mode = document.querySelector('input[name="autoMode"]:checked').value;
@@ -259,6 +262,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const config = {
       action: 'RUN_FIORI_AUTOMATION',
+      labels: automationLabels(),
       mode: mode,
       deploy_app_name: deployAppName,
       iam_id: isCatalogExt ? deployAppName : document.getElementById('autoIamId').value.trim(),
@@ -276,18 +280,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
       if (!tabs || !tabs[0]) {
-        alert('활성화된 브라우저 탭을 찾을 수 없습니다.');
+        alert(t('noTab'));
         return;
       }
 
       const activeTab = tabs[0];
-      if (
-        !activeTab.url ||
-        (!activeTab.url.includes('s4hana.cloud.sap') && !activeTab.url.includes('oncnd.sap'))
-      ) {
-        alert(
-          '현재 탭이 SAP S/4HANA Cloud 페이지가 아닙니다.\nFiori 화면으로 이동 후 다시 실행하세요.',
-        );
+      if (!fioriOrigin(activeTab.url)) {
+        alert(t('launchFirst'));
         return;
       }
 
@@ -315,7 +314,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     if (chrome.runtime.lastError) {
                       console.error('[SAP Helper] Message retry error:', chrome.runtime.lastError);
                     } else {
-                      showStatus(' Fiori 자동화가 시작되었습니다!');
+                      showStatus(t('started'));
                       setTimeout(() => window.close(), 400);
                     }
                   });
@@ -323,7 +322,7 @@ document.addEventListener('DOMContentLoaded', async () => {
               },
             );
           } else {
-            showStatus(' Fiori 자동화가 시작되었습니다!');
+            showStatus(t('started'));
             setTimeout(() => window.close(), 400);
           }
         });
@@ -334,71 +333,105 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   // 5. App Shortcuts Tab Logic
-  async function getAppShortcuts() {
-    return new Promise((resolve) => {
-      chrome.storage.sync.get(['sap_app_shortcuts'], (res) => {
-        if (!res.sap_app_shortcuts || res.sap_app_shortcuts.length === 0) {
-          resolve(DEFAULT_APP_SHORTCUTS);
-        } else {
-          resolve(res.sap_app_shortcuts);
-        }
-      });
-    });
+  const filter = document.getElementById('filterShortcuts');
+  const pinTenant = document.getElementById('pinTenant');
+  let apps = [];
+  let tenants = [];
+
+  function openApp(hash) {
+    const target = selectTargetTenant.value;
+    if (target === 'CURRENT') {
+      if (!activeOrigin) return alert(t('selectTenant'));
+      chrome.tabs.update(activeTabObj.id, { url: activeOrigin + '/ui' + hash });
+    } else {
+      chrome.tabs.create({ url: `https://my${target}.s4hana.cloud.sap/ui${hash}` });
+    }
+    window.close();
   }
+
+  function updateTenantPin() {
+    const selected = tenants.find((item) => item.num === selectTargetTenant.value);
+    pinTenant.disabled = !selected;
+    setStar(pinTenant, selected?.favorite);
+  }
+
+  selectTargetTenant.addEventListener('change', updateTenantPin);
+  pinTenant.addEventListener('click', async () => {
+    const list = await getTenants();
+    const item = list.find((tenant) => tenant.num === selectTargetTenant.value);
+    if (!item) return;
+    item.favorite = !item.favorite;
+    if (!(await saveTenants(list))) return;
+    await renderTenantList();
+    await renderAppShortcutsTab();
+  });
 
   async function renderAppShortcutsTab() {
-    const tenants = await getTenants();
-    const appList = await getAppShortcuts();
-
-    // Fill Tenant Select Box
-    selectTargetTenant.innerHTML = `<option value="CURRENT">현재 활성화된 Fiori 탭 (주소 변경)</option>`;
-    tenants.forEach((t) => {
-      const opt = document.createElement('option');
-      opt.value = t.num;
-      opt.textContent = `[${t.env || 'DEV'}] ${t.alias || 'COMPANY'} (my${t.num})`;
-      selectTargetTenant.appendChild(opt);
-    });
-
-    // Render Shortcut Tiles Grid
-    appShortcutList.innerHTML = '';
-    appList.forEach((app) => {
-      const item = document.createElement('div');
-      item.className = 'shortcut-tile';
-      item.innerHTML = `
-        <span class="shortcut-tile-name">${escapeHtml(app.name)}</span>
-        <span class="shortcut-tile-hash" title="${escapeHtml(app.hash)}">${escapeHtml(app.hash)}</span>
-      `;
-
-      item.addEventListener('click', () => {
-        const targetVal = selectTargetTenant.value;
-        const targetHash = app.hash.startsWith('#') ? app.hash : '#' + app.hash;
-
-        if (targetVal === 'CURRENT') {
-          if (
-            activeTabObj &&
-            activeTabObj.url &&
-            (activeTabObj.url.includes('s4hana.cloud.sap') ||
-              activeTabObj.url.includes('oncnd.sap'))
-          ) {
-            const baseUrl = activeTabObj.url.split('/ui#')[0];
-            const finalUrl = `${baseUrl}/ui${targetHash}`;
-            chrome.tabs.update(activeTabObj.id, { url: finalUrl });
-            window.close();
-          } else {
-            alert(
-              '현재 탭이 S/4HANA Cloud 페이지가 아닙니다.\n아래 드롭다운에서 등록된 테넌트를 선택하여 이동하세요.',
-            );
-          }
-        } else {
-          const finalUrl = `https://my${targetVal}.s4hana.cloud.sap/ui${targetHash}`;
-          chrome.tabs.create({ url: finalUrl });
-          window.close();
-        }
-      });
-
-      appShortcutList.appendChild(item);
-    });
+    const previous = selectTargetTenant.value;
+    tenants = await getTenants();
+    apps = favoriteFirst(await getAppShortcuts());
+    selectTargetTenant.replaceChildren(new Option(t('current'), 'CURRENT'));
+    for (const tenant of tenants) {
+      const label = `${tenant.favorite ? '★ ' : ''}[${tenant.env}] ${tenant.alias} (my${tenant.num})`;
+      selectTargetTenant.add(new Option(label, tenant.num));
+    }
+    const preferred = !activeOrigin && tenants.find((item) => item.favorite);
+    selectTargetTenant.value = tenants.some((item) => item.num === previous)
+      ? previous
+      : preferred?.num || 'CURRENT';
+    updateTenantPin();
+    renderTiles();
   }
+
+  function renderTiles() {
+    appShortcutList.replaceChildren();
+    const query = filter.value.trim().toLowerCase();
+    for (const app of apps) {
+      if (!`${app.name} ${app.hash}`.toLowerCase().includes(query)) continue;
+      const tile = document.createElement('div');
+      tile.className = 'shortcut-tile';
+      const open = document.createElement('button');
+      open.className = 'app-link';
+      const name = document.createElement('span');
+      name.className = 'shortcut-tile-name';
+      name.textContent = app.name;
+      const hash = document.createElement('span');
+      hash.className = 'shortcut-tile-hash';
+      hash.textContent = app.hash;
+      open.append(name, hash);
+      open.title = app.name;
+      open.addEventListener('click', () => openApp(app.hash));
+      const star = document.createElement('button');
+      star.className = 'star';
+      setStar(star, app.favorite);
+      star.addEventListener('click', async () => {
+        const list = await getAppShortcuts();
+        const item = list.find((entry) => entry.hash === app.hash);
+        if (!item) return;
+        item.favorite = !item.favorite;
+        if (await saveData({ sap_app_shortcuts: list })) await renderAppShortcutsTab();
+      });
+      tile.append(open, star);
+      appShortcutList.append(tile);
+    }
+    if (!appShortcutList.childElementCount) appShortcutList.textContent = t('noResults');
+  }
+
+  filter.addEventListener('input', renderTiles);
+  const capture = document.getElementById('captureApp');
+  const intent = activeOrigin && appIntent(activeTabObj.url);
+  capture.disabled = !intent;
+  capture.addEventListener('click', async () => {
+    const list = await getAppShortcuts();
+    if (list.some((app) => app.hash === intent)) return showStatus(t('duplicate'));
+    const name = prompt(t('appName'), activeTabObj.title || intent.slice(1))?.trim();
+    if (!name) return;
+    list.push({ name, hash: intent, favorite: true });
+    if (!(await saveData({ sap_app_shortcuts: list }))) return;
+    filter.value = '';
+    await renderAppShortcutsTab();
+    showStatus(t('savedApp'));
+  });
 
   if (btnManageShortcuts) {
     btnManageShortcuts.addEventListener('click', () => {
@@ -417,19 +450,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   async function performAppSearch() {
     const query = appSearchQueryInput.value.trim();
     if (!query) {
-      alert('검색어를 입력해 주세요.');
+      alert(t('enterSearch'));
       appSearchQueryInput.focus();
       return;
     }
-
-    const targetVal = selectTargetTenant.value;
 
     const filterObj = {
       dataSource: {
         type: 'Category',
         id: 'All',
-        label: '모두',
-        labelPlural: '모두',
+        label: t('all'),
+        labelPlural: t('all'),
       },
       searchTerm: query,
       rootCondition: {
@@ -440,26 +471,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     };
     const targetHash = `#Action-search&/top=10&filter=${encodeURIComponent(JSON.stringify(filterObj))}`;
 
-    if (targetVal === 'CURRENT') {
-      if (
-        activeTabObj &&
-        activeTabObj.url &&
-        (activeTabObj.url.includes('s4hana.cloud.sap') || activeTabObj.url.includes('oncnd.sap'))
-      ) {
-        const baseUrl = activeTabObj.url.split('/ui#')[0];
-        const finalUrl = `${baseUrl}/ui${targetHash}`;
-        chrome.tabs.update(activeTabObj.id, { url: finalUrl });
-        window.close();
-      } else {
-        alert(
-          '현재 탭이 S/4HANA Cloud 페이지가 아닙니다.\n아래 드롭다운에서 등록된 테넌트를 선택하여 검색을 수행하세요.',
-        );
-      }
-    } else {
-      const finalUrl = `https://my${targetVal}.s4hana.cloud.sap/ui${targetHash}`;
-      chrome.tabs.create({ url: finalUrl });
-      window.close();
-    }
+    openApp(targetHash);
   }
 
   if (btnSearchApp && appSearchQueryInput) {
@@ -473,11 +485,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   if (btnDeleteCookies) {
     btnDeleteCookies.addEventListener('click', () => {
-      if (
-        confirm(
-          'SAP 관련 쿠키를 삭제하시겠습니까?\n삭제 후 세션이 로그아웃되어 재로그인이 필요할 수 있습니다.',
-        )
-      ) {
+      if (confirm(t('clearCookies'))) {
         chrome.cookies.getAll({}, (cookies) => {
           const targetCookies = cookies.filter(
             (cookie) =>
@@ -492,7 +500,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           );
 
           if (targetCookies.length === 0) {
-            showStatus('삭제할 SAP 관련 쿠키가 없습니다.');
+            showStatus(t('noCookies'));
             return;
           }
 
@@ -511,9 +519,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           });
 
           Promise.all(removePromises).then(() => {
-            showStatus(
-              `SAP 관련 쿠키 ${deletedCount}개가 삭제되었습니다. 페이지를 새로고침 해주세요.`,
-            );
+            showStatus(t('deletedCookies', String(deletedCount)));
           });
         });
       }
@@ -531,7 +537,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   // Utility
-  const DEFAULT_STATUS = 'SAP Public Cloud Helper v' + chrome.runtime.getManifest().version;
+  const DEFAULT_STATUS = 'SAP PUBLIC CLOUD HELPER v' + chrome.runtime.getManifest().version;
   if (statusMessage) statusMessage.textContent = DEFAULT_STATUS;
 
   function showStatus(msg) {

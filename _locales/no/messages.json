@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Administrer SAP S/4HANA Cloud-leietakere, Fiori-snarveier og automatisering"
+  },
+  "cookies": {
+    "message": "Slett SAP-informasjonskapsler"
+  },
+  "settings": {
+    "message": "Innstillinger og sikkerhetskopiering"
+  },
+  "apps": {
+    "message": "Snarveier"
+  },
+  "tenants": {
+    "message": "Leietakere"
+  },
+  "automation": {
+    "message": "Automatisering"
+  },
+  "target": {
+    "message": "Mål leietaker"
+  },
+  "current": {
+    "message": "Gjeldende Fiori-fane"
+  },
+  "searchApps": {
+    "message": "Søk i Fiori-apper"
+  },
+  "query": {
+    "message": "Appnavn eller nøkkelord"
+  },
+  "search": {
+    "message": "Søk"
+  },
+  "shortcuts": {
+    "message": "Fiori-snarveier"
+  },
+  "manage": {
+    "message": "Administrer"
+  },
+  "register": {
+    "message": "Legg til leietaker"
+  },
+  "syncHint": {
+    "message": "Lagret i Chrome-synkroniseringslagring"
+  },
+  "sync": {
+    "message": "Synkroniser"
+  },
+  "number": {
+    "message": "Leietaker ID"
+  },
+  "numberHint": {
+    "message": "min 400 000 eller 400 000"
+  },
+  "alias": {
+    "message": "Alias / Systemnavn"
+  },
+  "environment": {
+    "message": "Miljø"
+  },
+  "dev": {
+    "message": "DEV (utvikling)"
+  },
+  "cust": {
+    "message": "CUST (tilpasning)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (Produksjon)"
+  },
+  "addTenant": {
+    "message": "Lagre"
+  },
+  "tenantList": {
+    "message": "Redde leietakere"
+  },
+  "macro": {
+    "message": "Fiori automatisering"
+  },
+  "macroHint": {
+    "message": "Kjør en arbeidsflyt for en rolle eller katalogutvidelse i den gjeldende Fiori-fanen."
+  },
+  "mode": {
+    "message": "Arbeidsflyt"
+  },
+  "role": {
+    "message": "Opprettholde forretningsroller"
+  },
+  "catalog": {
+    "message": "Tilpassede katalogutvidelser"
+  },
+  "deployed": {
+    "message": "Navn på distribuert app"
+  },
+  "deployName": {
+    "message": "app.name i ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Katalog-ID-er, atskilt med komma"
+  },
+  "publishHint": {
+    "message": "Skill ID-er med komma. Appnavnet blir YY1_<NAME>_UI5R og utvidelsen publiseres automatisk."
+  },
+  "iam": {
+    "message": "IAM-appen"
+  },
+  "desc": {
+    "message": "Beskrivelse"
+  },
+  "service": {
+    "message": "URL til OData-tjenesten"
+  },
+  "businessCatalog": {
+    "message": "Tilpasset bedriftskatalog"
+  },
+  "roleInfo": {
+    "message": "Forretningsrolle"
+  },
+  "fill": {
+    "message": "Fyll ut prøveverdier"
+  },
+  "catalogId": {
+    "message": "Bedriftskatalog-ID (valgfritt)"
+  },
+  "write": {
+    "message": "Ubegrenset skrivetilgang"
+  },
+  "run": {
+    "message": "Kjør i gjeldende Fiori-fane"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER-innstillinger"
+  },
+  "optionsDesc": {
+    "message": "Administrer leietakere og app-snarveier"
+  },
+  "backup": {
+    "message": "Sikkerhetskopier og gjenopprett"
+  },
+  "backupHint": {
+    "message": "Del apper eller leietakere separat, eller sikkerhetskopier begge. Importer oppdateringer som samsvarer med leietaker-ID-er og app-hasher."
+  },
+  "exportAll": {
+    "message": "Eksporter alt"
+  },
+  "exportApps": {
+    "message": "Eksporter apper"
+  },
+  "exportTenants": {
+    "message": "Eksport leietakere"
+  },
+  "import": {
+    "message": "Importer JSON"
+  },
+  "saved": {
+    "message": "Redde leietakere"
+  },
+  "clear": {
+    "message": "Slett alle"
+  },
+  "env": {
+    "message": "Miljø"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Leietaker ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Handlinger"
+  },
+  "manageApps": {
+    "message": "Fiori-snarveier"
+  },
+  "reset": {
+    "message": "Gjenopprett standardinnstillinger"
+  },
+  "appHint": {
+    "message": "Skriv inn en Fiori-intensjons-hash eller full URL."
+  },
+  "appName": {
+    "message": "Appnavn"
+  },
+  "hash": {
+    "message": "Intensjonshash"
+  },
+  "add": {
+    "message": "Legg til"
+  },
+  "remove": {
+    "message": "Slett"
+  },
+  "jump": {
+    "message": "Åpne"
+  },
+  "copy": {
+    "message": "Kopier"
+  },
+  "copied": {
+    "message": "URL kopiert."
+  },
+  "empty": {
+    "message": "Legg til en leietaker ved å bruke dens sekssifrede ID."
+  },
+  "invalid": {
+    "message": "Skriv inn en sekssifret ID, f.eks. mine 400 000."
+  },
+  "removeConfirm": {
+    "message": "Slette $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Lagret leietaker $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Slettet."
+  },
+  "testData": {
+    "message": "Automatiseringstest"
+  },
+  "filled": {
+    "message": "Eksempelverdier satt inn."
+  },
+  "noTab": {
+    "message": "Fant ingen aktiv fane."
+  },
+  "launchFirst": {
+    "message": "Åpne en Fiori-fane først."
+  },
+  "selectTenant": {
+    "message": "Åpne en Fiori-fane eller velg en lagret leietaker."
+  },
+  "started": {
+    "message": "Fiori-automatisering startet."
+  },
+  "enterSearch": {
+    "message": "Skriv inn et søkeord."
+  },
+  "all": {
+    "message": "Alle"
+  },
+  "clearCookies": {
+    "message": "Fjerne SAP-informasjonskapsler? Du må kanskje logge på igjen."
+  },
+  "noCookies": {
+    "message": "Ingen SAP-informasjonskapsler funnet."
+  },
+  "deletedCookies": {
+    "message": "Slettet $arg1$ informasjonskapsler. Oppdater siden.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Skriv inn et appnavn."
+  },
+  "hashRequired": {
+    "message": "Skriv inn en Fiori-URL eller intensjonshash."
+  },
+  "resetConfirm": {
+    "message": "Vil du gjenopprette standard snarveier?"
+  },
+  "clearConfirm": {
+    "message": "Vil du slette alle lagrede leietakere?"
+  },
+  "imported": {
+    "message": "Importen er fullført."
+  },
+  "invalidFile": {
+    "message": "Sjekk backupfilformatet."
+  },
+  "storageError": {
+    "message": "Kunne ikke lagre. Sjekk Chrome-synkroniseringslagring."
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "system": {
+    "message": "Nettleserspråk"
+  },
+  "light": {
+    "message": "Lett tema"
+  },
+  "dark": {
+    "message": "Mørkt tema"
+  },
+  "theme": {
+    "message": "Systemtema"
+  },
+  "home": {
+    "message": "Åpne Fiori-hjemmet"
+  },
+  "contextSearch": {
+    "message": "Søk i Fiori for utvalg"
+  },
+  "contextTenant": {
+    "message": "Åpne valgt leietaker-ID"
+  },
+  "pin": {
+    "message": "Legg til i favoritter"
+  },
+  "unpin": {
+    "message": "Fjern fra favoritter"
+  },
+  "filter": {
+    "message": "Filtersnarveier"
+  },
+  "noResults": {
+    "message": "Ingen samsvarende snarveier."
+  },
+  "capture": {
+    "message": "Lagre gjeldende app"
+  },
+  "savedApp": {
+    "message": "Snarveien er lagret."
+  },
+  "duplicate": {
+    "message": "Snarveien finnes allerede."
+  },
+  "edit": {
+    "message": "Rediger"
+  },
+  "save": {
+    "message": "Lagre"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "close": {
+    "message": "Lukk"
+  },
+  "confirmImport": {
+    "message": "Slå sammen $arg1$ leietakere og $arg2$ apper?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Egendefinerte CDS-visninger"
+  },
+  "app4": {
+    "message": "ABAP kjøretidsfeil"
+  },
+  "app5": {
+    "message": "Vis nettleser"
+  },
+  "app6": {
+    "message": "Administrer arbeidsstyrken"
+  },
+  "app7": {
+    "message": "Eksporter programvaresamling"
+  },
+  "app8": {
+    "message": "Importer samling"
+  },
+  "app9": {
+    "message": "Kommunikasjonsordninger"
+  },
+  "app10": {
+    "message": "Kommunikasjonssystemer"
+  },
+  "app11": {
+    "message": "Opprettholde kommunikasjonsbrukere"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopier API URL"
+  },
+  "step1": {
+    "message": "[Tab] Forsøk å bytte til fanen '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Byttet fane '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Advarsel under forsøk på å bytte fane: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Fanebytte '$arg1$' mislyktes til slutt.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rolle] Begynn å angi «$arg1$»-elementer som ubegrensede.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rolle] (Prøv $arg1$/$arg2$) Tekstsamsvar fant «ubegrenset» elementer (nøkkel: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rolle] [Advarsel] (Forsøk $arg1$/$arg2$) Ingen gjenstand med teksten 'ubegrenset' funnet, så faller tilbake til det første elementet (indeks 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rolle] [Advarsel] (Forsøk $arg1$/$arg2$) Ingen valgbare elementer funnet i utvalgsboksen '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rolle] Vi bekreftet at «$arg1$»-elementet ble reflektert som «Ubegrenset». (prøv $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rolle] [Advarsel] Verdien '$arg1$' er ennå ikke reflektert som 'Ubegrenset'. Prøv på nytt...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rolle] [Advarsel] Kunne ikke sette element '$arg1$' til 'Ubegrenset'. (Gi opp etter opptil $arg2$ forsøk)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Din egendefinerte katalogutvidelsesautomatiseringsjobb har blitt utført vellykket!"
+  },
+  "step13": {
+    "message": "Egendefinert katalogutvidelse satt opp! Klikk på [Lagre]-knappen nederst på skjermen."
+  },
+  "step14": {
+    "message": "Automatiseringen, bortsett fra manuell lagring av forretningsrollen, har blitt utført vellykket!"
+  },
+  "step15": {
+    "message": "Oppsett av forretningsrolle fullført! Klikk på [Lagre]-knappen nederst på skjermen."
+  },
+  "step16": {
+    "message": "Det oppsto en feil: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Det er ingen inndata for app.name (IAM-app-ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Begynn å behandle tilpasset katalogutvidelse: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Gå til [CatalogExt]-skjermen..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Venter på at skjermen skal lastes..."
+  },
+  "step21": {
+    "message": "Flytting mislyktes: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Skjerminnlasting blir tidsavbrutt eller mislykkes"
+  },
+  "step23": {
+    "message": "[CatalogExt] Skjermbildet for katalogutvidelse er fullført."
+  },
+  "step24": {
+    "message": "Jeg finner ikke 'Legg til'-knappen."
+  },
+  "step25": {
+    "message": "[CatalogExt] Klikk på 'Legg til'-knappen..."
+  },
+  "step26": {
+    "message": "[CatalogExt] I rollesøkeboksen skriver du inn: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Jeg fant ikke søkeboksen i rollevalgsdialogen."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Advarsel] Søkeresultattabell ble ikke funnet."
+  },
+  "step29": {
+    "message": "[CatalogExt] Velg rollen '$arg1$'-raden.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rollen '$arg1$' er allerede valgt.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Advarsel] Rollen '$arg1$' ble ikke funnet i søkeresultatene.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Klikk på 'OK'-knappen i [CatalogExt]-dialogboksen for å legge den til."
+  },
+  "step33": {
+    "message": "Dialogboksen 'Bekreft'-knappen ble ikke funnet."
+  },
+  "step34": {
+    "message": "Klikk på \"Velg alle\"-avmerkingsboksen i [CatalogExt]-tabelloverskriften for å velge alle roller."
+  },
+  "step35": {
+    "message": "[Advarsel] \"Velg alle\"-avmerkingsboksen (businesscatalogTable) ble ikke funnet."
+  },
+  "step36": {
+    "message": "[CatalogExt] Klikk på 'Publiser'-knappen."
+  },
+  "step37": {
+    "message": "[CatalogExt] Klikk på 'Publiser/Bekreft'-knappen i dialogboksen for bekreftelse av innlegg."
+  },
+  "step38": {
+    "message": "[CatalogExt] Klikk på \"Oppdater\"-knappen."
+  },
+  "step39": {
+    "message": "[CatalogExt] Endelig publiseringsbehandling fullført."
+  },
+  "step40": {
+    "message": "[Advarsel] Fant ikke \"Publiser\"-knappen."
+  },
+  "step41": {
+    "message": "[Rolle] Begynn å behandle forretningsrolle: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rolle] Vi har oppdaget at du allerede manuelt har gått inn i den detaljerte redigeringsskjermen for en eksisterende rolle."
+  },
+  "step43": {
+    "message": "[Rolle] Hopp over den nye opprettelsesprosessen og gå rett til katalogtilføyelsestrinnet."
+  },
+  "step44": {
+    "message": "[Rolle] Gå til \"Oppretthold forretningsroller\"-skjermen..."
+  },
+  "step45": {
+    "message": "[Rolle] Naviger til \"Ny\"-knappen for å opprette en ny rolle..."
+  },
+  "step46": {
+    "message": "Jeg finner ikke \"Ny\"-knappen."
+  },
+  "step47": {
+    "message": "[Rolle] Klikk på \"Ny\"-knappen..."
+  },
+  "step48": {
+    "message": "[Rolle] Angi bedriftsrolle-ID: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rolle] Angi forretningsrolledetaljer: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rolle] Oppdag dupliserte roller (deaktiver reserverte IDer eller opprettelse). Avbryt dialogen og avslutt automatiseringen tidlig etter søk på hovedskjermen."
+  },
+  "step51": {
+    "message": "Klikk på Avbryt-knappen i dialogboksen for opprettelse av [Rolle]."
+  },
+  "step52": {
+    "message": "[Role] Forsøk på å søke etter rolle-ID ($arg1$) i filterlinjen på hovedskjermen...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rolle] Klikk på Kjør søk-knappen."
+  },
+  "step54": {
+    "message": "Klikk på \"Opprett\"-knappen i [Rolle]-dialogen..."
+  },
+  "step55": {
+    "message": "[Rolle] Venter på å laste skjermbildet for detaljert visning..."
+  },
+  "step56": {
+    "message": "[Rolle] Siden rollen allerede er lagret, klikk på \"Rediger\"-knappen for å gå inn i redigeringsmodus."
+  },
+  "step57": {
+    "message": "[Role] Liste over analyserte katalog-ID-er: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rolle] Klikk på Legg til katalog-knappen."
+  },
+  "step59": {
+    "message": "[Rolle] Sett bryteren for katalogtilleggstabellen til \"Av\"."
+  },
+  "step60": {
+    "message": "[Rolle] Skriv inn søk etter ($arg1$) i katalogsøkeboksen...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rolle] Velg den samsvarende bedriftskatalograden ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rolle] Klikk på Bruk katalog-knappen ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rolle] Katalogavhengighetsdialog ble oppdaget. Avhengigheter brukes umiddelbart med mindre det er merket av."
+  },
+  "step64": {
+    "message": "[Rolle] Klikk på Bruk avhengighet-knappen."
+  },
+  "step65": {
+    "message": "[Advarsel] Ingen samsvarende bedriftskatalog ($arg1$) ble funnet i tabellen.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rolle] Lukk katalogdialogen (klikk på Avbryt/Lukk-knappen)."
+  },
+  "step67": {
+    "message": "[Advarsel] Kunne ikke navigere select.WriteAccess-kontroll for ubegrensede innstillinger."
+  },
+  "step68": {
+    "message": "[Rolle] Autokonfigurasjonstrinnet for forretningsrollen er fullført!"
+  },
+  "step69": {
+    "message": "Feil: SAP UI5-rammeverket er ikke lastet inn i hovedvinduet. Prøv det på Fiori-skjermen."
+  }
+}

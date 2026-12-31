@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "SAP S/4HANA የክላውድ ተከራዮችን፣ የFiori አቋራጮችን እና አውቶሜሽን ያስተዳድሩ"
+  },
+  "cookies": {
+    "message": "የ SAP ኩኪዎችን አጽዳ"
+  },
+  "settings": {
+    "message": "ቅንብሮች እና ምትኬ"
+  },
+  "apps": {
+    "message": "አቋራጮች"
+  },
+  "tenants": {
+    "message": "ተከራዮች"
+  },
+  "automation": {
+    "message": "አውቶማቲክ"
+  },
+  "target": {
+    "message": "ዒላማ ተከራይ"
+  },
+  "current": {
+    "message": "የአሁኑ የ Fiori ትር"
+  },
+  "searchApps": {
+    "message": "የ Fiori መተግበሪያዎችን ይፈልጉ"
+  },
+  "query": {
+    "message": "የመተግበሪያ ስም ወይም ቁልፍ ቃል"
+  },
+  "search": {
+    "message": "ፈልግ"
+  },
+  "shortcuts": {
+    "message": "Fiori አቋራጮች"
+  },
+  "manage": {
+    "message": "አስተዳድር"
+  },
+  "register": {
+    "message": "ተከራይ ጨምር"
+  },
+  "syncHint": {
+    "message": "በChrome ማመሳሰል ማከማቻ ውስጥ ተቀምጧል"
+  },
+  "sync": {
+    "message": "አመሳስል"
+  },
+  "number": {
+    "message": "የተከራይ መታወቂያ"
+  },
+  "numberHint": {
+    "message": "my400000 ወይም 400000"
+  },
+  "alias": {
+    "message": "ተለዋጭ ስም / የስርዓት ስም"
+  },
+  "environment": {
+    "message": "አካባቢ"
+  },
+  "dev": {
+    "message": "DEV (ልማት)"
+  },
+  "cust": {
+    "message": "CUST (ማበጀት)"
+  },
+  "test": {
+    "message": "ሙከራ (QA)"
+  },
+  "prod": {
+    "message": "PROD (ምርት)"
+  },
+  "addTenant": {
+    "message": "አስቀምጥ"
+  },
+  "tenantList": {
+    "message": "የተቀመጡ ተከራዮች"
+  },
+  "macro": {
+    "message": "ፊዮሪ አውቶማቲክ"
+  },
+  "macroHint": {
+    "message": "በአሁኑ የFiori ትር ውስጥ የሚና ወይም የካታሎግ ቅጥያ የስራ ፍሰትን ያሂዱ።"
+  },
+  "mode": {
+    "message": "የስራ ፍሰት"
+  },
+  "role": {
+    "message": "የንግድ ሚናዎችን ጠብቅ"
+  },
+  "catalog": {
+    "message": "ብጁ ካታሎግ ቅጥያዎች"
+  },
+  "deployed": {
+    "message": "የመተግበሪያ ስም"
+  },
+  "deployName": {
+    "message": "app.name በ ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ካታሎግ መታወቂያዎች፣ በነጠላ ሰረዞች የተለዩ"
+  },
+  "publishHint": {
+    "message": "የተለዩ መታወቂያዎች በነጠላ ሰረዞች። የመተግበሪያው ስም YY1_<NAME>_UI5R ይሆናል እና ቅጥያው በራስ-ሰር ታትሟል።"
+  },
+  "iam": {
+    "message": "IAM መተግበሪያ"
+  },
+  "desc": {
+    "message": "መግለጫ"
+  },
+  "service": {
+    "message": "የኦዳታ አገልግሎት URL"
+  },
+  "businessCatalog": {
+    "message": "ብጁ የንግድ ካታሎግ"
+  },
+  "roleInfo": {
+    "message": "የንግድ ሚና"
+  },
+  "fill": {
+    "message": "የናሙና ዋጋዎችን ይሙሉ"
+  },
+  "catalogId": {
+    "message": "የንግድ ካታሎግ መታወቂያ (አማራጭ)"
+  },
+  "write": {
+    "message": "ያልተገደበ የጽሑፍ መዳረሻ"
+  },
+  "run": {
+    "message": "በአሁኑ የFiori ትር ውስጥ ያሂዱ"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · ቅንብሮች እና ምትኬ"
+  },
+  "optionsDesc": {
+    "message": "ተከራዮችን እና የመተግበሪያ አቋራጮችን ያስተዳድሩ"
+  },
+  "backup": {
+    "message": "ምትኬ ያስቀምጡ እና ወደነበረበት ይመልሱ"
+  },
+  "backupHint": {
+    "message": "መተግበሪያዎችን ወይም ተከራዮችን ለየብቻ ያጋሩ ወይም ሁለቱንም ምትኬ ያስቀምጡላቸው። የተከራይ መታወቂያዎችን እና የመተግበሪያ hashesን የሚዛመዱ ዝመናዎችን ያስመጡ።"
+  },
+  "exportAll": {
+    "message": "ሁሉንም ወደ ውጭ ላክ"
+  },
+  "exportApps": {
+    "message": "መተግበሪያዎችን ወደ ውጪ ላክ"
+  },
+  "exportTenants": {
+    "message": "ተከራዮችን ወደ ውጭ ላክ"
+  },
+  "import": {
+    "message": "JSON አስመጣ"
+  },
+  "saved": {
+    "message": "የተቀመጡ ተከራዮች"
+  },
+  "clear": {
+    "message": "ሁሉንም ሰርዝ"
+  },
+  "env": {
+    "message": "አካባቢ"
+  },
+  "aliasShort": {
+    "message": "ተለዋጭ ስም"
+  },
+  "tenantId": {
+    "message": "የተከራይ መታወቂያ"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "ድርጊቶች"
+  },
+  "manageApps": {
+    "message": "Fiori አቋራጮች"
+  },
+  "reset": {
+    "message": "ነባሪዎችን ወደነበሩበት ይመልሱ"
+  },
+  "appHint": {
+    "message": "የFiori intent hash ወይም ሙሉ ዩአርኤል ያስገቡ።"
+  },
+  "appName": {
+    "message": "የመተግበሪያ ስም"
+  },
+  "hash": {
+    "message": "ሐሳብ ሃሽ"
+  },
+  "add": {
+    "message": "አክል"
+  },
+  "remove": {
+    "message": "ሰርዝ"
+  },
+  "jump": {
+    "message": "ክፈት"
+  },
+  "copy": {
+    "message": "ቅዳ"
+  },
+  "copied": {
+    "message": "URL ተቀድቷል።"
+  },
+  "empty": {
+    "message": "ባለ ስድስት አሃዝ መታወቂያውን በመጠቀም ተከራይ ይጨምሩ።"
+  },
+  "invalid": {
+    "message": "ባለ ስድስት አሃዝ መታወቂያ አስገባ፣ ለምሳሌ የእኔ 400000."
+  },
+  "removeConfirm": {
+    "message": "$arg1$ ይሰረዝ?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "የዳነ ተከራይ $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "ተሰርዟል።"
+  },
+  "testData": {
+    "message": "ራስ-ሰር ሙከራ"
+  },
+  "filled": {
+    "message": "የናሙና ዋጋዎች ገብተዋል።"
+  },
+  "noTab": {
+    "message": "ምንም ገቢር ትር አልተገኘም።"
+  },
+  "launchFirst": {
+    "message": "መጀመሪያ የFiori ትርን ይክፈቱ።"
+  },
+  "selectTenant": {
+    "message": "የFiori ትርን ይክፈቱ ወይም የዳነ ተከራይ ይምረጡ።"
+  },
+  "started": {
+    "message": "ፊዮሪ አውቶማቲክ ተጀመረ።"
+  },
+  "enterSearch": {
+    "message": "የፍለጋ ቃል ያስገቡ።"
+  },
+  "all": {
+    "message": "ሁሉም"
+  },
+  "clearCookies": {
+    "message": "የSAP ኩኪዎችን ይጽዱ? እንደገና መግባት ሊኖርብህ ይችላል።"
+  },
+  "noCookies": {
+    "message": "ምንም SAP ኩኪዎች አልተገኙም።"
+  },
+  "deletedCookies": {
+    "message": "$arg1$ ኩኪዎች ተሰርዘዋል። ገጹን ያድሱ።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "የመተግበሪያ ስም ያስገቡ።"
+  },
+  "hashRequired": {
+    "message": "የFiori URL ወይም intent hash አስገባ።"
+  },
+  "resetConfirm": {
+    "message": "ነባሪ አቋራጮች ወደነበሩበት ይመለሱ?"
+  },
+  "clearConfirm": {
+    "message": "ሁሉም የተቀመጡ ተከራዮች ይሰረዙ?"
+  },
+  "imported": {
+    "message": "ማስመጣት ተጠናቅቋል።"
+  },
+  "invalidFile": {
+    "message": "የመጠባበቂያ ፋይል ቅርጸቱን ያረጋግጡ።"
+  },
+  "storageError": {
+    "message": "ማስቀመጥ አልተቻለም። የChrome ማመሳሰል ማከማቻን ያረጋግጡ።"
+  },
+  "language": {
+    "message": "ቋንቋ"
+  },
+  "system": {
+    "message": "የአሳሽ ቋንቋ"
+  },
+  "light": {
+    "message": "ፈካ ያለ ጭብጥ"
+  },
+  "dark": {
+    "message": "ጨለማ ጭብጥ"
+  },
+  "theme": {
+    "message": "የስርዓት ጭብጥ"
+  },
+  "home": {
+    "message": "Fiori ቤትን ይክፈቱ"
+  },
+  "contextSearch": {
+    "message": "ለመምረጥ Fioriን ይፈልጉ"
+  },
+  "contextTenant": {
+    "message": "የተመረጠውን የተከራይ መታወቂያ ይክፈቱ"
+  },
+  "pin": {
+    "message": "ወደ ተወዳጆች ያክሉ"
+  },
+  "unpin": {
+    "message": "ከተወዳጅ አስወግድ"
+  },
+  "filter": {
+    "message": "አቋራጮችን አጣራ"
+  },
+  "noResults": {
+    "message": "ምንም ተዛማጅ አቋራጮች የሉም።"
+  },
+  "capture": {
+    "message": "የአሁኑን መተግበሪያ አስቀምጥ"
+  },
+  "savedApp": {
+    "message": "አቋራጭ ተቀምጧል።"
+  },
+  "duplicate": {
+    "message": "አቋራጭ አስቀድሞ አለ።"
+  },
+  "edit": {
+    "message": "አርትዕ"
+  },
+  "save": {
+    "message": "አስቀምጥ"
+  },
+  "cancel": {
+    "message": "ሰርዝ"
+  },
+  "close": {
+    "message": "ዝጋ"
+  },
+  "confirmImport": {
+    "message": "$arg1$ ተከራዮች እና $arg2$ መተግበሪያዎች ይዋሃዳሉ?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "ብጁ የሲዲኤስ እይታዎች"
+  },
+  "app4": {
+    "message": "ABAP የአሂድ ጊዜ ስህተቶች"
+  },
+  "app5": {
+    "message": "አሳሽ ይመልከቱ"
+  },
+  "app6": {
+    "message": "የሰው ኃይል አስተዳደር"
+  },
+  "app7": {
+    "message": "የሶፍትዌር ስብስብ ወደ ውጪ ላክ"
+  },
+  "app8": {
+    "message": "ስብስብ አስመጣ"
+  },
+  "app9": {
+    "message": "የግንኙነት ዝግጅቶች"
+  },
+  "app10": {
+    "message": "የግንኙነት ስርዓቶች"
+  },
+  "app11": {
+    "message": "የግንኙነት ተጠቃሚዎችን ማቆየት።"
+  },
+  "tab": {
+    "message": "ትር"
+  },
+  "copyApi": {
+    "message": "የኤፒአይ URL ቅዳ"
+  },
+  "step1": {
+    "message": "[ታብ] ወደ ትር '$arg1$' ($arg2$/$arg3$) ለመቀየር ሞክር...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[ታብ] ትር '$arg1$' በተሳካ ሁኔታ ቀይሯል።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[ትር] ትርን ለመቀየር በሚሞከርበት ጊዜ ማስጠንቀቂያ፡ $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "የትር መቀየር «$arg1$» በመጨረሻ አልተሳካም።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[ሚና] «$arg1$» ንጥሎችን እንደ ያልተገደበ ማቀናበር ይጀምሩ።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[ሚና] ($arg1$/$arg2$ ይሞክሩ) የጽሑፍ ማዛመድ 'ያልተገደቡ' ንጥሎች ተገኝተዋል (ቁልፍ፡ $arg3$)።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[ሚና] [ማስጠንቀቂያ] (ሙከራ $arg1$/$arg2$) ምንም ጽሑፍ 'ያልተገደበ' አልተገኘም ስለዚህ ወደ መጀመሪያው ንጥል ነገር ይመለሳል (ኢንዴክስ 0)።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[ሚና] [ማስጠንቀቂያ] (ሙከራ $arg1$/$arg2$) በ«$arg3$» ሳጥን ውስጥ ምንም ሊመረጡ የሚችሉ ንጥሎች አልተገኙም።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[ሚና] የ«$arg1$» ንጥሉ እንደ «ያልተገደበ» መንጸባረቁን አረጋግጠናል። ($arg2$/$arg3$ ይሞክሩ)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[ሚና] [ማስጠንቀቂያ] የ«$arg1$» እሴት ገና እንደ «ያልተገደበ» አልተንጸባረቀም። እንደገና ይሞክሩ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[ሚና] [ማስጠንቀቂያ] ንጥል «$arg1$» ወደ «ያልተገደበ» ማዋቀር አልተሳካም። (እስከ $arg2$ ሙከራዎች ድረስ መተው)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "ብጁ ካታሎግ ማራዘሚያ አውቶማቲክ ስራ በተሳካ ሁኔታ ተካሂዷል!"
+  },
+  "step13": {
+    "message": "ብጁ ካታሎግ ቅጥያ ተዘጋጅቷል! በማያ ገጹ ግርጌ ላይ ያለውን [አስቀምጥ] የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step14": {
+    "message": "የቢዝነስ ሚናውን በእጅ ከማዳን በስተቀር አውቶሜሽኑ በተሳካ ሁኔታ ተካሂዷል!"
+  },
+  "step15": {
+    "message": "የንግድ ሚና ማዋቀር ተጠናቅቋል! በማያ ገጹ ግርጌ ላይ ያለውን [አስቀምጥ] የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step16": {
+    "message": "ስህተት ተከስቷል፡ $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "ለapp.name(IAM መተግበሪያ መታወቂያ) ምንም ግቤት የለም።"
+  },
+  "step18": {
+    "message": "[CatalogExt] ብጁ ካታሎግ ቅጥያ ማስኬድ ጀምር፡ ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "ወደ [CatalogExt] ማያ ገጽ ይሂዱ..."
+  },
+  "step20": {
+    "message": "[CatalogExt] ስክሪን እስኪጫን በመጠበቅ ላይ..."
+  },
+  "step21": {
+    "message": "መውሰድ አልተሳካም፦ $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "ስክሪን የሚጫንበት ጊዜ አልቋል ወይም አልተሳካም።"
+  },
+  "step23": {
+    "message": "[CatalogExt] ወደ ካታሎግ ማስፋፊያ ዝርዝሮች ስክሪን ጨርሷል።"
+  },
+  "step24": {
+    "message": "'አክል' የሚለውን ቁልፍ ማግኘት አልቻልኩም።"
+  },
+  "step25": {
+    "message": "[CatalogExt] 'አክል' የሚለውን ቁልፍ ጠቅ ያድርጉ..."
+  },
+  "step26": {
+    "message": "[CatalogExt] በሚና ፍለጋ ሳጥኑ ውስጥ፡ $arg1$ ያስገቡ",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "በሚና ምርጫ ንግግር ውስጥ የፍለጋ ሳጥኑን ማግኘት አልቻልኩም።"
+  },
+  "step28": {
+    "message": "[CatalogExt] [ማስጠንቀቂያ] የፍለጋ ውጤቶች ሰንጠረዥ አልተገኘም።"
+  },
+  "step29": {
+    "message": "[CatalogExt] ሚና «$arg1$» ረድፉን ይምረጡ።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] ሚና «$arg1$» አስቀድሞ ተመርጧል።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [ማስጠንቀቂያ] ሚና «$arg1$» በፍለጋ ውጤቶች ውስጥ አልተገኘም።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "እሱን ለመጨመር በ [CatalogExt] የንግግር ሳጥን ውስጥ 'እሺ' የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step33": {
+    "message": "የንግግር 'አረጋግጥ' ቁልፍ ሊገኝ አልቻለም።"
+  },
+  "step34": {
+    "message": "ሁሉንም ሚናዎች ለመምረጥ በ [CatalogExt] ሰንጠረዥ ራስጌ ውስጥ 'ሁሉንም ምረጥ' የሚለውን ሳጥን ጠቅ ያድርጉ።"
+  },
+  "step35": {
+    "message": "[ማስጠንቀቂያ] 'ሁሉንም ምረጥ' አመልካች ሳጥን (ቢዝነስ ካታሎግ ሠንጠረዥ) አልተገኘም።"
+  },
+  "step36": {
+    "message": "[CatalogExt] 'አትም' የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step37": {
+    "message": "[CatalogExt] በመለጠፍ የማረጋገጫ ንግግር ውስጥ 'አትም/አረጋግጥ' የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step38": {
+    "message": "[CatalogExt] 'አድስ' የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step39": {
+    "message": "[CatalogExt] የመጨረሻ የሕትመት ሂደት በተሳካ ሁኔታ ተጠናቋል።"
+  },
+  "step40": {
+    "message": "[ማስጠንቀቂያ] 'አትም' የሚለውን ቁልፍ ማግኘት አልተቻለም።"
+  },
+  "step41": {
+    "message": "[ሚና] የንግድ ሚናን ማስኬድ ይጀምሩ፡ ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[ሚና] ቀደም ሲል የነበረውን ሚና ዝርዝር የአርትዖት ስክሪን እራስዎ እንዳስገቡ ደርሰንበታል።"
+  },
+  "step43": {
+    "message": "[ሚና] አዲሱን የመፍጠር ሂደት ይዝለሉ እና በቀጥታ ወደ ካታሎግ የመደመር ደረጃ ይሂዱ።"
+  },
+  "step44": {
+    "message": "[ሚና] ወደ «የንግድ ሚናዎች መጠበቅ» ማያ ገጽ ይሂዱ..."
+  },
+  "step45": {
+    "message": "[ሚና] አዲስ ሚና ለመፍጠር ወደ 'አዲስ' ቁልፍ ይሂዱ..."
+  },
+  "step46": {
+    "message": "'አዲስ' የሚለውን ቁልፍ ማግኘት አልቻልኩም።"
+  },
+  "step47": {
+    "message": "[ሚና] 'አዲስ' የሚለውን ቁልፍ ጠቅ ያድርጉ..."
+  },
+  "step48": {
+    "message": "[ሚና] የንግድ ሚና መታወቂያ በማስገባት ላይ፡ $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[ሚና] የንግድ ሚና ዝርዝሮችን በማስገባት ላይ፡ $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[ሚና] የተባዙ ሚናዎችን ፈልግ (የተያዙ መታወቂያዎችን አሰናክል ወይም መፍጠር)። መገናኛውን ሰርዝ እና በዋናው ማያ ገጽ ላይ ከፈለግክ በኋላ አውቶማቲክን ቀድመህ ጨርስ።"
+  },
+  "step51": {
+    "message": "በ [ሚና] የፍጥረት ንግግር ውስጥ ያለውን የሰርዝ ቁልፍን ጠቅ ያድርጉ።"
+  },
+  "step52": {
+    "message": "[ሚና] የሚና መታወቂያ ($arg1$) በዋናው ስክሪን ማጣሪያ አሞሌ ውስጥ ለመፈለግ ይሞክሩ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[ሚና] ፍለጋን አሂድ የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step54": {
+    "message": "በ [ሚና] መገናኛ ውስጥ 'ፍጠር' የሚለውን ቁልፍ ጠቅ ያድርጉ..."
+  },
+  "step55": {
+    "message": "[ሚና] ዝርዝር የእይታ ስክሪን ለመጫን በመጠበቅ ላይ..."
+  },
+  "step56": {
+    "message": "[ሚና] ሚናው አስቀድሞ ስለተቀመጠ፣ የአርትዖት ሁነታን ለማስገባት 'አርትዕ' የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step57": {
+    "message": "[ሚና] የተተነተኑ ካታሎግ መታወቂያዎች ዝርዝር፡ [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[ሚና] ካታሎግ አክል የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step59": {
+    "message": "[ሚና] የካታሎግ መጨመሪያ ሰንጠረዥ መቀየሪያውን ወደ 'ጠፍቷል' ያዘጋጁ።"
+  },
+  "step60": {
+    "message": "[ሚና] ፍለጋን ($arg1$) በካታሎግ መፈለጊያ ሳጥን ውስጥ ያስገቡ...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[ሚና] የሚዛመደውን የንግድ ካታሎግ ረድፍ ይምረጡ ($arg1$)።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[ሚና] ተግብር ካታሎግ አዝራሩን ጠቅ ያድርጉ ($arg1$)።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[ሚና] የካታሎግ ጥገኝነት ንግግር ተገኝቷል። ካልተረጋገጠ በስተቀር ጥገኞች ወዲያውኑ ይተገበራሉ።"
+  },
+  "step64": {
+    "message": "[ሚና] ጥገኝነት ተግብር የሚለውን ቁልፍ ጠቅ ያድርጉ።"
+  },
+  "step65": {
+    "message": "[ማስጠንቀቂያ] ምንም ተዛማጅ የንግድ ካታሎግ ($arg1$) በሠንጠረዡ ውስጥ አልተገኘም።",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[ሚና] የካታሎግ መገናኛውን ዝጋ (ሰርዝ/ዝጋ ቁልፍን ጠቅ ያድርጉ)።"
+  },
+  "step67": {
+    "message": "[ማስጠንቀቂያ] ላልተገደቡ ቅንብሮች የመዳረሻ መቆጣጠሪያን መፃፍ አልተሳካም።"
+  },
+  "step68": {
+    "message": "[ሚና] የንግድ ሚና ራስ-ማዋቀር ደረጃ ተጠናቅቋል!"
+  },
+  "step69": {
+    "message": "ስህተት፡ የ SAP UI5 መዋቅር በዋናው መስኮት ላይ አልተጫነም። እባክህ በFiori ስክሪን ላይ ሞክር።"
+  }
+}

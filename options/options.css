@@ -220,3 +220,32 @@ body {
   color: var(--text-muted);
   margin-top: 30px;
 }
+
+.options-header,
+.btn-group,
+.form-row {
+  flex-wrap: wrap;
+}
+.options-header label {
+  display: grid;
+  gap: 6px;
+}
+#language {
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  color: var(--text-main);
+}
+.table-header {
+  flex-wrap: wrap;
+}
+.data-table td {
+  overflow-wrap: anywhere;
+}
+.data-table td .btn {
+  margin: 2px;
+}
+.btn[hidden] {
+  display: none;
+}

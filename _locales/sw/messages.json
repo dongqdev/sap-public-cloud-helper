@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Dhibiti wapangaji wa Wingu wa SAP S/4HANA, njia za mkato za Fiori na otomatiki"
+  },
+  "cookies": {
+    "message": "Futa vidakuzi vya SAP"
+  },
+  "settings": {
+    "message": "Mipangilio na chelezo"
+  },
+  "apps": {
+    "message": "Njia za mkato"
+  },
+  "tenants": {
+    "message": "Wapangaji"
+  },
+  "automation": {
+    "message": "Otomatiki"
+  },
+  "target": {
+    "message": "Mpangaji anayelengwa"
+  },
+  "current": {
+    "message": "Kichupo cha sasa cha Fiori"
+  },
+  "searchApps": {
+    "message": "Tafuta programu za Fiori"
+  },
+  "query": {
+    "message": "Jina la programu au neno kuu"
+  },
+  "search": {
+    "message": "Tafuta"
+  },
+  "shortcuts": {
+    "message": "Njia za mkato za Fiori"
+  },
+  "manage": {
+    "message": "Dhibiti"
+  },
+  "register": {
+    "message": "Ongeza mpangaji"
+  },
+  "syncHint": {
+    "message": "Imehifadhiwa katika hifadhi ya usawazishaji ya Chrome"
+  },
+  "sync": {
+    "message": "Sawazisha"
+  },
+  "number": {
+    "message": "Kitambulisho cha mpangaji"
+  },
+  "numberHint": {
+    "message": "my400000 au 400000"
+  },
+  "alias": {
+    "message": "Lakabu / Jina la Mfumo"
+  },
+  "environment": {
+    "message": "Mazingira"
+  },
+  "dev": {
+    "message": "DEV (Maendeleo)"
+  },
+  "cust": {
+    "message": "CUST (Kubinafsisha)"
+  },
+  "test": {
+    "message": "JARIBIO (QA)"
+  },
+  "prod": {
+    "message": "PROD (Uzalishaji)"
+  },
+  "addTenant": {
+    "message": "Hifadhi"
+  },
+  "tenantList": {
+    "message": "Wapangaji waliookolewa"
+  },
+  "macro": {
+    "message": "Fiori otomatiki"
+  },
+  "macroHint": {
+    "message": "Tekeleza utendakazi wa jukumu au katalogi katika kichupo cha sasa cha Fiori."
+  },
+  "mode": {
+    "message": "Mtiririko wa kazi"
+  },
+  "role": {
+    "message": "Dumisha Majukumu ya Biashara"
+  },
+  "catalog": {
+    "message": "Viendelezi vya Katalogi Maalum"
+  },
+  "deployed": {
+    "message": "Jina la programu limetumwa"
+  },
+  "deployName": {
+    "message": "app.name katika ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Vitambulisho vya katalogi, vilivyotenganishwa na koma"
+  },
+  "publishHint": {
+    "message": "Tenganisha vitambulisho kwa koma. Jina la programu linakuwa YY1_<NAME>_UI5R na kiendelezi kinachapishwa kiotomatiki."
+  },
+  "iam": {
+    "message": "Programu ya IAM"
+  },
+  "desc": {
+    "message": "Maelezo"
+  },
+  "service": {
+    "message": "URL ya huduma ya OData"
+  },
+  "businessCatalog": {
+    "message": "Katalogi maalum ya biashara"
+  },
+  "roleInfo": {
+    "message": "Jukumu la biashara"
+  },
+  "fill": {
+    "message": "Jaza maadili ya sampuli"
+  },
+  "catalogId": {
+    "message": "Kitambulisho cha katalogi ya biashara (si lazima)"
+  },
+  "write": {
+    "message": "Ufikiaji usio na kikomo wa kuandika"
+  },
+  "run": {
+    "message": "Endesha kwenye kichupo cha sasa cha Fiori"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · Mipangilio na chelezo"
+  },
+  "optionsDesc": {
+    "message": "Dhibiti wapangaji na njia za mkato za programu"
+  },
+  "backup": {
+    "message": "Hifadhi nakala rudufu na urejeshe"
+  },
+  "backupHint": {
+    "message": "Shiriki programu au wapangaji kando, au uhifadhi nakala zote mbili. Ingiza masasisho yanayolingana na vitambulisho vya mpangaji na heshi za programu."
+  },
+  "exportAll": {
+    "message": "Hamisha zote"
+  },
+  "exportApps": {
+    "message": "Hamisha programu"
+  },
+  "exportTenants": {
+    "message": "Hamisha wapangaji"
+  },
+  "import": {
+    "message": "Ingiza JSON"
+  },
+  "saved": {
+    "message": "Wapangaji waliookolewa"
+  },
+  "clear": {
+    "message": "Futa zote"
+  },
+  "env": {
+    "message": "Mazingira"
+  },
+  "aliasShort": {
+    "message": "Lakabu"
+  },
+  "tenantId": {
+    "message": "Kitambulisho cha mpangaji"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL ya API"
+  },
+  "actions": {
+    "message": "Vitendo"
+  },
+  "manageApps": {
+    "message": "Njia za mkato za Fiori"
+  },
+  "reset": {
+    "message": "Rejesha chaguomsingi"
+  },
+  "appHint": {
+    "message": "Weka reli ya dhamira ya Fiori au URL kamili."
+  },
+  "appName": {
+    "message": "Jina la programu"
+  },
+  "hash": {
+    "message": "Hashi ya dhamira"
+  },
+  "add": {
+    "message": "Ongeza"
+  },
+  "remove": {
+    "message": "Futa"
+  },
+  "jump": {
+    "message": "Fungua"
+  },
+  "copy": {
+    "message": "Nakili"
+  },
+  "copied": {
+    "message": "URL imenakiliwa."
+  },
+  "empty": {
+    "message": "Ongeza mpangaji kwa kutumia kitambulisho chake chenye tarakimu sita."
+  },
+  "invalid": {
+    "message": "Weka kitambulisho chenye tarakimu sita, k.m. my400000."
+  },
+  "removeConfirm": {
+    "message": "Ungependa kufuta $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Mpangaji aliyehifadhiwa $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Imefutwa."
+  },
+  "testData": {
+    "message": "Mtihani wa otomatiki"
+  },
+  "filled": {
+    "message": "Thamani za sampuli zimeingizwa."
+  },
+  "noTab": {
+    "message": "Hakuna kichupo kinachotumika kilichopatikana."
+  },
+  "launchFirst": {
+    "message": "Fungua kichupo cha Fiori kwanza."
+  },
+  "selectTenant": {
+    "message": "Fungua kichupo cha Fiori au uchague mpangaji aliyehifadhiwa."
+  },
+  "started": {
+    "message": "Fiori otomatiki imeanza."
+  },
+  "enterSearch": {
+    "message": "Weka neno la utafutaji."
+  },
+  "all": {
+    "message": "Wote"
+  },
+  "clearCookies": {
+    "message": "Ungependa kufuta vidakuzi vya SAP? Huenda ukahitaji kuingia tena."
+  },
+  "noCookies": {
+    "message": "Hakuna vidakuzi vya SAP vilivyopatikana."
+  },
+  "deletedCookies": {
+    "message": "Vidakuzi $arg1$ vimefutwa. Onyesha upya ukurasa.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Weka jina la programu."
+  },
+  "hashRequired": {
+    "message": "Weka URL ya Fiori au heshi ya dhamira."
+  },
+  "resetConfirm": {
+    "message": "Ungependa kurejesha mikato chaguomsingi?"
+  },
+  "clearConfirm": {
+    "message": "Ungependa kufuta wapangaji wote waliohifadhiwa?"
+  },
+  "imported": {
+    "message": "Uingizaji umekamilika."
+  },
+  "invalidFile": {
+    "message": "Angalia umbizo la faili chelezo."
+  },
+  "storageError": {
+    "message": "Haikuweza kuhifadhi. Angalia hifadhi ya usawazishaji ya Chrome."
+  },
+  "language": {
+    "message": "Lugha"
+  },
+  "system": {
+    "message": "Lugha ya kivinjari"
+  },
+  "light": {
+    "message": "Mandhari nyepesi"
+  },
+  "dark": {
+    "message": "Mandhari meusi"
+  },
+  "theme": {
+    "message": "Mandhari ya mfumo"
+  },
+  "home": {
+    "message": "Fungua Fiori nyumbani"
+  },
+  "contextSearch": {
+    "message": "Tafuta Fiori kwa uteuzi"
+  },
+  "contextTenant": {
+    "message": "Fungua kitambulisho cha mpangaji ulichochagua"
+  },
+  "pin": {
+    "message": "Ongeza kwa vipendwa"
+  },
+  "unpin": {
+    "message": "Ondoa kutoka kwa vipendwa"
+  },
+  "filter": {
+    "message": "Vichujio vya njia za mkato"
+  },
+  "noResults": {
+    "message": "Hakuna njia za mkato zinazolingana."
+  },
+  "capture": {
+    "message": "Hifadhi programu ya sasa"
+  },
+  "savedApp": {
+    "message": "Njia ya mkato imehifadhiwa."
+  },
+  "duplicate": {
+    "message": "Njia ya mkato tayari ipo."
+  },
+  "edit": {
+    "message": "Hariri"
+  },
+  "save": {
+    "message": "Hifadhi"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "confirmImport": {
+    "message": "Je, ungependa kuunganisha wapangaji $arg1$ na programu $arg2$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Mionekano Maalum ya CDS"
+  },
+  "app4": {
+    "message": "Hitilafu za Muda wa Kuendesha za ABAP"
+  },
+  "app5": {
+    "message": "Tazama Kivinjari"
+  },
+  "app6": {
+    "message": "Dhibiti Nguvu Kazi"
+  },
+  "app7": {
+    "message": "Hamisha Mkusanyiko wa Programu"
+  },
+  "app8": {
+    "message": "Ingiza Mkusanyiko"
+  },
+  "app9": {
+    "message": "Mipango ya Mawasiliano"
+  },
+  "app10": {
+    "message": "Mifumo ya Mawasiliano"
+  },
+  "app11": {
+    "message": "Dumisha Watumiaji wa Mawasiliano"
+  },
+  "tab": {
+    "message": "Kichupo"
+  },
+  "copyApi": {
+    "message": "Nakili URL ya API"
+  },
+  "step1": {
+    "message": "[Tab] Jaribio la kubadili hadi kichupo cha '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Imefaulu kubadili kichupo cha '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Onyo wakati wa kujaribu kubadilisha kichupo: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Kubadilisha kichupo '$arg1$' hatimaye kumeshindwa.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Jukumu] Anza kuweka vipengee vya ‘$arg1$’ kuwa visivyo na kikomo.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Jukumu] (Jaribu $arg1$/$arg2$) Ulinganishaji wa maandishi umepata vipengee 'visivyo na kikomo' (Ufunguo: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Jukumu] [Onyo] (Jaribio $arg1$/$arg2$) Hakuna kipengee chenye maandishi 'isiyo na kikomo' kilichopatikana, kwa hivyo kinarudi kwenye kipengee cha kwanza (Fahirisi 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Jukumu] [Onyo] (Jaribio $arg1$/$arg2$) Hakuna vipengee vilivyochaguliwa vilivyopatikana katika kisanduku teule '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Jukumu] Tulithibitisha kuwa kipengee cha '$arg1$' kilionyeshwa kama 'Bila kikomo'. (jaribu $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Jukumu] [Onyo] Thamani '$arg1$' bado haijaonyeshwa kama 'Bila kikomo'. Jaribu tena...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Jukumu] [Onyo] Imeshindwa kuweka kipengee '$arg1$' kuwa 'Bila kikomo'. (Kuacha baada ya hadi majaribio $arg2$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Kazi yako ya kiendelezi ya katalogi maalum imetekelezwa kwa mafanikio!"
+  },
+  "step13": {
+    "message": "Kiendelezi cha katalogi maalum kimesanidiwa! Bofya kitufe cha [Hifadhi] kilicho chini ya skrini."
+  },
+  "step14": {
+    "message": "Otomatiki, isipokuwa kuokoa mwenyewe jukumu la biashara, imetekelezwa kwa mafanikio!"
+  },
+  "step15": {
+    "message": "Usanidi wa jukumu la biashara umekamilika! Bofya kitufe cha [Hifadhi] kilicho chini ya skrini."
+  },
+  "step16": {
+    "message": "Hitilafu imetokea: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Hakuna ingizo la app.name(IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Anza kuchakata kiendelezi cha katalogi maalum: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Nenda kwenye skrini ya [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Inasubiri skrini ipakie..."
+  },
+  "step21": {
+    "message": "Imeshindwa kuhamisha: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Muda wa kupakia skrini umeisha au itashindikana"
+  },
+  "step23": {
+    "message": "[CatalogExt] Ingizo la skrini ya maelezo ya upanuzi wa katalogi imekamilika."
+  },
+  "step24": {
+    "message": "Sijapata kitufe cha 'Ongeza'."
+  },
+  "step25": {
+    "message": "[CatalogExt] Bofya kitufe cha 'Ongeza'..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Katika kisanduku cha kutafutia jukumu, weka: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Sikuweza kupata kisanduku cha kutafutia katika kidirisha cha uteuzi wa jukumu."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Onyo] Jedwali la matokeo ya utafutaji halijapatikana."
+  },
+  "step29": {
+    "message": "[CatalogExt] Chagua jukumu la safu mlalo ya '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Jukumu '$arg1$' tayari limechaguliwa.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Onyo] Jukumu '$arg1$' halipatikani katika matokeo ya utafutaji.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Bofya kitufe cha 'Sawa' kwenye kisanduku cha mazungumzo cha [CatalogExt] ili kuiongeza."
+  },
+  "step33": {
+    "message": "Kitufe cha kidirisha cha 'Thibitisha' hakiwezi kupatikana."
+  },
+  "step34": {
+    "message": "Bofya kisanduku cha kuteua cha 'Chagua Zote' kwenye kichwa cha jedwali cha [CatalogExt] ili kuchagua majukumu yote."
+  },
+  "step35": {
+    "message": "[Onyo] Kisanduku cha kuteua cha 'Chagua Zote' (Jedwali la orodha ya biashara) halikupatikana."
+  },
+  "step36": {
+    "message": "[CatalogExt] Bofya kitufe cha 'Chapisha'."
+  },
+  "step37": {
+    "message": "[CatalogExt] Bofya kitufe cha 'Chapisha/Thibitisha' kwenye kidirisha cha uthibitishaji wa uchapishaji."
+  },
+  "step38": {
+    "message": "[CatalogExt] Bofya kitufe cha 'Onyesha upya'."
+  },
+  "step39": {
+    "message": "[CatalogExt] Uchakataji wa mwisho wa uchapishaji umekamilika."
+  },
+  "step40": {
+    "message": "[Onyo] Haikuweza kupata kitufe cha 'Chapisha'."
+  },
+  "step41": {
+    "message": "[Jukumu] Anza kuchakata jukumu la biashara: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Jukumu] Tumegundua kuwa tayari umeingiza mwenyewe skrini ya kina ya uhariri wa jukumu lililopo."
+  },
+  "step43": {
+    "message": "[Jukumu] Ruka mchakato mpya wa kuunda na uende moja kwa moja kwenye hatua ya kuongeza katalogi."
+  },
+  "step44": {
+    "message": "[Jukumu] Nenda kwenye skrini ya ‘Dumisha Majukumu ya Biashara’..."
+  },
+  "step45": {
+    "message": "[Jukumu] Nenda kwenye kitufe cha 'Mpya' ili kuunda jukumu jipya..."
+  },
+  "step46": {
+    "message": "Sijapata kitufe cha 'Mpya'."
+  },
+  "step47": {
+    "message": "[Jukumu] Bofya kitufe cha ‘Mpya’..."
+  },
+  "step48": {
+    "message": "[Jukumu] Kuweka kitambulisho cha jukumu la biashara: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Jukumu] Kuweka maelezo ya jukumu la biashara: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Jukumu] Tambua majukumu yanayorudiwa (lemaza vitambulisho vilivyohifadhiwa au kuunda). Ghairi kidirisha na umalize otomatiki mapema baada ya kutafuta kwenye skrini kuu."
+  },
+  "step51": {
+    "message": "Bofya kitufe cha Ghairi katika kidirisha cha kuunda [Jukumu]."
+  },
+  "step52": {
+    "message": "[Jukumu] Jaribio la kutafuta kitambulisho cha jukumu ($arg1$) katika upau wa kichujio kikuu...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Jukumu] Bofya kitufe cha Run Search."
+  },
+  "step54": {
+    "message": "Bofya kitufe cha 'Unda' kwenye kidirisha cha [Jukumu]..."
+  },
+  "step55": {
+    "message": "[Jukumu] Inasubiri kupakia skrini ya kina ya kutazama..."
+  },
+  "step56": {
+    "message": "[Jukumu] Kwa kuwa jukumu tayari limehifadhiwa, bofya kitufe cha 'Hariri' ili kuingiza hali ya kuhariri."
+  },
+  "step57": {
+    "message": "[Jukumu] Orodha ya vitambulisho vya katalogi vilivyochanganuliwa: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Jukumu] Bofya kitufe cha Ongeza Katalogi."
+  },
+  "step59": {
+    "message": "[Jukumu] Weka swichi ya jedwali la kuongeza orodha iwe 'Zima'."
+  },
+  "step60": {
+    "message": "[Jukumu] Weka utafutaji wa ($arg1$) katika kisanduku cha kutafutia cha katalogi...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Jukumu] Chagua safu mlalo ya katalogi ya biashara inayolingana ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Jukumu] Bofya kitufe cha Tekeleza Katalogi ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Jukumu] Kidirisha cha utegemezi cha Katalogi kimetambuliwa. Vitegemezi vinatumika mara moja isipokuwa kuangaliwa."
+  },
+  "step64": {
+    "message": "[Jukumu] Bofya kitufe cha Tekeleza Utegemezi."
+  },
+  "step65": {
+    "message": "[Onyo] Hakuna katalogi ya biashara inayolingana ($arg1$) iliyopatikana kwenye jedwali.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Jukumu] Funga kidirisha cha katalogi (bofya kitufe cha Ghairi/Funga)."
+  },
+  "step67": {
+    "message": "[Onyo] Imeshindwa kusogeza chagua. Andika Udhibiti wa ufikiaji kwa mipangilio isiyo na kikomo."
+  },
+  "step68": {
+    "message": "[Jukumu] Hatua ya usanidi otomatiki wa jukumu la biashara imekamilika!"
+  },
+  "step69": {
+    "message": "Hitilafu: Mfumo wa SAP UI5 haujapakiwa kwenye dirisha kuu. Tafadhali ijaribu kwenye skrini ya Fiori."
+  }
+}

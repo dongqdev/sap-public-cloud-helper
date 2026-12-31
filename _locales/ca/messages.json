@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Gestioneu els inquilins de SAP S/4HANA Cloud, les dreceres de Fiori i l'automatització"
+  },
+  "cookies": {
+    "message": "Esborra les galetes SAP"
+  },
+  "settings": {
+    "message": "Configuració i còpia de seguretat"
+  },
+  "apps": {
+    "message": "Dreceres"
+  },
+  "tenants": {
+    "message": "Llogaters"
+  },
+  "automation": {
+    "message": "Automatització"
+  },
+  "target": {
+    "message": "Llogater objectiu"
+  },
+  "current": {
+    "message": "Pestanya actual de Fiori"
+  },
+  "searchApps": {
+    "message": "Cerca aplicacions Fiori"
+  },
+  "query": {
+    "message": "Nom o paraula clau de l'aplicació"
+  },
+  "search": {
+    "message": "Cerca"
+  },
+  "shortcuts": {
+    "message": "Dreceres de Fiori"
+  },
+  "manage": {
+    "message": "Gestionar"
+  },
+  "register": {
+    "message": "Afegeix llogater"
+  },
+  "syncHint": {
+    "message": "Desat a l'emmagatzematge de sincronització de Chrome"
+  },
+  "sync": {
+    "message": "Sincronització"
+  },
+  "number": {
+    "message": "ID de llogater"
+  },
+  "numberHint": {
+    "message": "my400000 o 400000"
+  },
+  "alias": {
+    "message": "Àlies / Nom del sistema"
+  },
+  "environment": {
+    "message": "Medi ambient"
+  },
+  "dev": {
+    "message": "DEV (desenvolupament)"
+  },
+  "cust": {
+    "message": "CUST (Personalització)"
+  },
+  "test": {
+    "message": "PROVA (QA)"
+  },
+  "prod": {
+    "message": "PROD (Producció)"
+  },
+  "addTenant": {
+    "message": "Desa"
+  },
+  "tenantList": {
+    "message": "Llogaters salvats"
+  },
+  "macro": {
+    "message": "Automatització Fiori"
+  },
+  "macroHint": {
+    "message": "Executeu un flux de treball d'extensió de rol o catàleg a la pestanya Fiori actual."
+  },
+  "mode": {
+    "message": "Flux de treball"
+  },
+  "role": {
+    "message": "Mantenir els rols empresarials"
+  },
+  "catalog": {
+    "message": "Extensions de catàleg personalitzades"
+  },
+  "deployed": {
+    "message": "Nom de l'aplicació desplegada"
+  },
+  "deployName": {
+    "message": "app.name a ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Identificadors de catàleg, separats per comes"
+  },
+  "publishHint": {
+    "message": "Separeu els identificadors amb comes. El nom de l'aplicació es converteix en YY1_<NAME>_UI5R i l'extensió es publica automàticament."
+  },
+  "iam": {
+    "message": "Aplicació IAM"
+  },
+  "desc": {
+    "message": "Descripció"
+  },
+  "service": {
+    "message": "URL del servei OData"
+  },
+  "businessCatalog": {
+    "message": "Catàleg comercial personalitzat"
+  },
+  "roleInfo": {
+    "message": "Rol empresarial"
+  },
+  "fill": {
+    "message": "Ompliu els valors de mostra"
+  },
+  "catalogId": {
+    "message": "Identificador del catàleg empresarial (opcional)"
+  },
+  "write": {
+    "message": "Accés d'escriptura sense restriccions"
+  },
+  "run": {
+    "message": "Executeu a la pestanya actual de Fiori"
+  },
+  "optionsTitle": {
+    "message": "Configuració de SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Gestioneu els inquilins i les dreceres d'aplicacions"
+  },
+  "backup": {
+    "message": "Còpia de seguretat i restauració"
+  },
+  "backupHint": {
+    "message": "Compartiu aplicacions o inquilins per separat, o feu una còpia de seguretat de tots dos. Importa les actualitzacions que coincideixin amb els ID d'inquilí i els hash d'aplicacions."
+  },
+  "exportAll": {
+    "message": "Exportar-ho tot"
+  },
+  "exportApps": {
+    "message": "Exporta aplicacions"
+  },
+  "exportTenants": {
+    "message": "Llogaters d'exportació"
+  },
+  "import": {
+    "message": "Importa JSON"
+  },
+  "saved": {
+    "message": "Llogaters salvats"
+  },
+  "clear": {
+    "message": "Suprimeix-ho tot"
+  },
+  "env": {
+    "message": "Medi ambient"
+  },
+  "aliasShort": {
+    "message": "Àlies"
+  },
+  "tenantId": {
+    "message": "ID de llogater"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL de l'API"
+  },
+  "actions": {
+    "message": "Accions"
+  },
+  "manageApps": {
+    "message": "Dreceres de Fiori"
+  },
+  "reset": {
+    "message": "Restaura els valors predeterminats"
+  },
+  "appHint": {
+    "message": "Introduïu un hash d'intent de Fiori o un URL complet."
+  },
+  "appName": {
+    "message": "Nom de l'aplicació"
+  },
+  "hash": {
+    "message": "Hash d'intenció"
+  },
+  "add": {
+    "message": "Afegeix"
+  },
+  "remove": {
+    "message": "Suprimeix"
+  },
+  "jump": {
+    "message": "Obert"
+  },
+  "copy": {
+    "message": "Còpia"
+  },
+  "copied": {
+    "message": "URL copiat."
+  },
+  "empty": {
+    "message": "Afegiu un inquilí amb el seu identificador de sis dígits."
+  },
+  "invalid": {
+    "message": "Introduïu un identificador de sis dígits, p. els meus 400000."
+  },
+  "removeConfirm": {
+    "message": "Suprimir $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Llogater salvat $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "S'ha suprimit."
+  },
+  "testData": {
+    "message": "Prova d'automatització"
+  },
+  "filled": {
+    "message": "Valors de mostra inserits."
+  },
+  "noTab": {
+    "message": "No s'ha trobat cap pestanya activa."
+  },
+  "launchFirst": {
+    "message": "Obriu primer una pestanya Fiori."
+  },
+  "selectTenant": {
+    "message": "Obriu una pestanya Fiori o trieu un inquilí desat."
+  },
+  "started": {
+    "message": "Va començar l'automatització Fiori."
+  },
+  "enterSearch": {
+    "message": "Introduïu un terme de cerca."
+  },
+  "all": {
+    "message": "Tots"
+  },
+  "clearCookies": {
+    "message": "Vols esborrar les galetes de SAP? És possible que hàgiu de tornar a iniciar la sessió."
+  },
+  "noCookies": {
+    "message": "No s'han trobat galetes SAP."
+  },
+  "deletedCookies": {
+    "message": "S'han suprimit $arg1$ galetes. Actualitza la pàgina.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Introduïu un nom d'aplicació."
+  },
+  "hashRequired": {
+    "message": "Introduïu un URL de Fiori o un hash d'intenció."
+  },
+  "resetConfirm": {
+    "message": "Voleu restaurar les dreceres predeterminades?"
+  },
+  "clearConfirm": {
+    "message": "Vols suprimir tots els inquilins desats?"
+  },
+  "imported": {
+    "message": "Importació completada."
+  },
+  "invalidFile": {
+    "message": "Comproveu el format del fitxer de còpia de seguretat."
+  },
+  "storageError": {
+    "message": "No s'ha pogut desar. Comproveu l'emmagatzematge de sincronització de Chrome."
+  },
+  "language": {
+    "message": "Llengua"
+  },
+  "system": {
+    "message": "Idioma del navegador"
+  },
+  "light": {
+    "message": "Tema lleuger"
+  },
+  "dark": {
+    "message": "Tema fosc"
+  },
+  "theme": {
+    "message": "Tema del sistema"
+  },
+  "home": {
+    "message": "Obre casa Fiori"
+  },
+  "contextSearch": {
+    "message": "Cerqueu Fiori per seleccionar-lo"
+  },
+  "contextTenant": {
+    "message": "Obre l'identificador de l'inquilí seleccionat"
+  },
+  "pin": {
+    "message": "Afegeix als preferits"
+  },
+  "unpin": {
+    "message": "Elimina dels preferits"
+  },
+  "filter": {
+    "message": "Filtra les dreceres"
+  },
+  "noResults": {
+    "message": "No hi ha dreceres coincidents."
+  },
+  "capture": {
+    "message": "Desa l'aplicació actual"
+  },
+  "savedApp": {
+    "message": "S'ha desat la drecera."
+  },
+  "duplicate": {
+    "message": "La drecera ja existeix."
+  },
+  "edit": {
+    "message": "Edita"
+  },
+  "save": {
+    "message": "Desa"
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "close": {
+    "message": "Tancar"
+  },
+  "confirmImport": {
+    "message": "Combinar $arg1$ inquilins i $arg2$ aplicacions?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Visualitzacions de CDS personalitzades"
+  },
+  "app4": {
+    "message": "Errors d'execució ABAP"
+  },
+  "app5": {
+    "message": "Visualitza el navegador"
+  },
+  "app6": {
+    "message": "Gestionar la força de treball"
+  },
+  "app7": {
+    "message": "Col·lecció de programari d'exportació"
+  },
+  "app8": {
+    "message": "Col·lecció d'importació"
+  },
+  "app9": {
+    "message": "Disposicions de comunicació"
+  },
+  "app10": {
+    "message": "Sistemes de comunicació"
+  },
+  "app11": {
+    "message": "Mantenir els usuaris de comunicació"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Copia l'URL de l'API"
+  },
+  "step1": {
+    "message": "[Tab] Intenteu canviar a la pestanya \"$arg1$\" ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] S'ha canviat correctament la pestanya \"$arg1$\".",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Advertiment mentre s'intenta canviar de pestanya: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "El canvi de pestanya \"$arg1$\" finalment ha fallat.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rol] Comenceu a configurar els elements \"$arg1$\" com a il·limitats.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rol] (Proveu $arg1$/$arg2$) S'han trobat elements \"il·limitats\" que coincideixen de text (clau: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rol] [Advertència] (Intent $arg1$/$arg2$) No s'ha trobat cap element amb el text \"il·limitat\", de manera que torna al primer element (índex 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rol] [Advertència] (Intent $arg1$/$arg2$) No s'han trobat elements seleccionables al quadre de selecció \"$arg3$\".",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rol] Vam confirmar que l'element \"$arg1$\" es reflectia com a \"Il·limitat\". (prova $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rol] [Advertència] El valor \"$arg1$\" encara no es reflecteix com a \"Il·limitat\". Torna-ho a provar...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rol] [Advertència] No s'ha pogut establir l'element \"$arg1$\" com a \"Il·limitat\". (Renunciar després de fins a $arg2$ intents)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "La vostra tasca d'automatització d'extensió de catàleg personalitzada s'ha realitzat correctament!"
+  },
+  "step13": {
+    "message": "Configuració de l'extensió de catàleg personalitzada! Feu clic al botó [Desa] a la part inferior de la pantalla."
+  },
+  "step14": {
+    "message": "L'automatització, excepte desar manualment la funció empresarial, s'ha realitzat amb èxit!"
+  },
+  "step15": {
+    "message": "S'ha completat la configuració del rol empresarial! Feu clic al botó [Desa] a la part inferior de la pantalla."
+  },
+  "step16": {
+    "message": "S'ha produït un error: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "No hi ha cap entrada per a app.name (ID d'aplicació IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Comença a processar l'extensió de catàleg personalitzada: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Aneu a la pantalla [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] S'està esperant que la pantalla es carregui..."
+  },
+  "step21": {
+    "message": "Ha fallat el moviment: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "La càrrega de la pantalla s'espera o falla"
+  },
+  "step23": {
+    "message": "[CatalogExt] S'ha completat l'entrada a la pantalla de detalls d'expansió del catàleg."
+  },
+  "step24": {
+    "message": "No trobo el botó \"Afegeix\"."
+  },
+  "step25": {
+    "message": "[CatalogExt] Feu clic al botó \"Afegeix\"..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Al quadre de cerca de rols, introduïu: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "No he pogut trobar el quadre de cerca al diàleg de selecció de rol."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Avís] No s'ha trobat la taula de resultats de la cerca."
+  },
+  "step29": {
+    "message": "[CatalogExt] Seleccioneu la fila de rol \"$arg1$\".",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] El rol '$arg1$' ja està seleccionat.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Advertència] No s'ha trobat la funció '$arg1$' als resultats de la cerca.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Feu clic al botó \"D'acord\" al quadre de diàleg [CatalogExt] per afegir-lo."
+  },
+  "step33": {
+    "message": "No es pot trobar el botó de diàleg \"Confirmar\"."
+  },
+  "step34": {
+    "message": "Feu clic a la casella de selecció \"Selecciona-ho tot\" a la capçalera de la taula [CatalogExt] per seleccionar tots els rols."
+  },
+  "step35": {
+    "message": "[Avís] No s'ha trobat la casella de selecció \"Selecciona-ho tot\" (businesscatalogTable)."
+  },
+  "step36": {
+    "message": "[CatalogExt] Feu clic al botó \"Publica\"."
+  },
+  "step37": {
+    "message": "[CatalogExt] Feu clic al botó \"Publica/Confirma\" al diàleg de confirmació de publicació."
+  },
+  "step38": {
+    "message": "[CatalogExt] Feu clic al botó \"Actualitza\"."
+  },
+  "step39": {
+    "message": "[CatalogExt] El procés de publicació final s'ha completat correctament."
+  },
+  "step40": {
+    "message": "[Avís] No s'ha pogut trobar el botó \"Publica\"."
+  },
+  "step41": {
+    "message": "[Rol] Comença a processar la funció empresarial: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rol] Hem detectat que ja heu introduït manualment la pantalla d'edició detallada d'una funció existent."
+  },
+  "step43": {
+    "message": "[Rol] Ometeu el procés de creació nou i aneu directament al pas d'addició del catàleg."
+  },
+  "step44": {
+    "message": "[Rol] Aneu a la pantalla \"Mantenir els rols empresarials\"..."
+  },
+  "step45": {
+    "message": "[Rol] Navegueu fins al botó \"Nou\" per crear un rol nou..."
+  },
+  "step46": {
+    "message": "No trobo el botó \"Nou\"."
+  },
+  "step47": {
+    "message": "[Rol] Feu clic al botó \"Nou\"..."
+  },
+  "step48": {
+    "message": "[Rol] S'està introduint l'identificador de la funció empresarial: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rol] S'està introduint els detalls de la funció empresarial: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rol] Detectar rols duplicats (desactivar els ID reservats o la creació). Cancel·leu el diàleg i finalitzeu l'automatització aviat després de cercar a la pantalla principal."
+  },
+  "step51": {
+    "message": "Feu clic al botó Cancel·la al diàleg de creació de [Rol]."
+  },
+  "step52": {
+    "message": "[Rol] Intenteu cercar l'identificador de funció ($arg1$) a la barra de filtres de la pantalla principal...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rol] Feu clic al botó Executar cerca."
+  },
+  "step54": {
+    "message": "Feu clic al botó \"Crea\" al diàleg [Rol]..."
+  },
+  "step55": {
+    "message": "[Rol] S'està esperant per carregar la pantalla de visualització detallada..."
+  },
+  "step56": {
+    "message": "[Rol] Com que el rol ja s'ha desat, feu clic al botó \"Edita\" per entrar al mode d'edició."
+  },
+  "step57": {
+    "message": "[Rol] Llista d'identificadors de catàleg analitzats: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rol] Feu clic al botó Afegeix un catàleg."
+  },
+  "step59": {
+    "message": "[Rol] Estableix l'interruptor de la taula d'addició de catàleg a \"Desactivat\"."
+  },
+  "step60": {
+    "message": "[Rol] Introduïu la cerca de ($arg1$) al quadre de cerca del catàleg...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rol] Seleccioneu la fila del catàleg empresarial que coincideixi ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rol] Feu clic al botó Aplica el catàleg ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rol] S'ha detectat un diàleg de dependència del catàleg. Les dependències s'apliquen immediatament tret que es marquen."
+  },
+  "step64": {
+    "message": "[Rol] Feu clic al botó Aplica la dependència."
+  },
+  "step65": {
+    "message": "[Avís] No s'ha trobat cap catàleg d'empresa coincident ($arg1$) a la taula.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rol] Tanqueu el diàleg del catàleg (feu clic al botó Cancel·la/Tanca)."
+  },
+  "step67": {
+    "message": "[Avís] No s'ha pogut navegar per select.WriteAccess control per a la configuració sense restriccions."
+  },
+  "step68": {
+    "message": "[Rol] El pas de configuració automàtica de la funció empresarial s'ha completat."
+  },
+  "step69": {
+    "message": "Error: el framework SAP UI5 no es carrega a la finestra principal. Si us plau, proveu-ho a la pantalla de Fiori."
+  }
+}

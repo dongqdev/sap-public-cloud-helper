@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "SAP Public Cloud Helper",
-  "version": "1.0.4",
-  "description": "SAP S/4HANA Cloud (Public Edition) 개발자 & 사용자를 위한 테넌트 영구 관리 및 Fiori 자동화 헬퍼 확장 프로그램",
+  "name": "SAP PUBLIC CLOUD HELPER",
+  "version": "1.1.0",
+  "default_locale": "en",
+  "description": "__MSG_description__",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -15,7 +16,7 @@
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     },
-    "default_title": "SAP Public Cloud Helper"
+    "default_title": "SAP PUBLIC CLOUD HELPER"
   },
   "permissions": [
     "storage",

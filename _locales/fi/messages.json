@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Hallitse SAP S/4HANA Cloud -vuokralaisia, Fiori-pikakuvakkeita ja automaatiota"
+  },
+  "cookies": {
+    "message": "Tyhjennä SAP-evästeet"
+  },
+  "settings": {
+    "message": "Asetukset ja varmuuskopiointi"
+  },
+  "apps": {
+    "message": "Pikanäppäimet"
+  },
+  "tenants": {
+    "message": "Vuokralaiset"
+  },
+  "automation": {
+    "message": "Automaatio"
+  },
+  "target": {
+    "message": "Kohdevuokralainen"
+  },
+  "current": {
+    "message": "Nykyinen Fiori-välilehti"
+  },
+  "searchApps": {
+    "message": "Hae Fiori-sovelluksia"
+  },
+  "query": {
+    "message": "Sovelluksen nimi tai avainsana"
+  },
+  "search": {
+    "message": "Etsi"
+  },
+  "shortcuts": {
+    "message": "Fiorin pikakuvakkeet"
+  },
+  "manage": {
+    "message": "Hallitse"
+  },
+  "register": {
+    "message": "Lisää vuokralainen"
+  },
+  "syncHint": {
+    "message": "Tallennettu Chromen synkronointimuistiin"
+  },
+  "sync": {
+    "message": "Synkronoi"
+  },
+  "number": {
+    "message": "Vuokralaisen tunnus"
+  },
+  "numberHint": {
+    "message": "minun 400 000 tai 400 000"
+  },
+  "alias": {
+    "message": "Alias / Järjestelmän nimi"
+  },
+  "environment": {
+    "message": "Ympäristö"
+  },
+  "dev": {
+    "message": "DEV (kehitys)"
+  },
+  "cust": {
+    "message": "CUST (mukauttaminen)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (tuotanto)"
+  },
+  "addTenant": {
+    "message": "Tallenna"
+  },
+  "tenantList": {
+    "message": "Pelastetut vuokralaiset"
+  },
+  "macro": {
+    "message": "Fiori automaatio"
+  },
+  "macroHint": {
+    "message": "Suorita rooli- tai luettelolaajennuksen työnkulku nykyisellä Fiori-välilehdellä."
+  },
+  "mode": {
+    "message": "Työnkulku"
+  },
+  "role": {
+    "message": "Ylläpidä liiketoimintarooleja"
+  },
+  "catalog": {
+    "message": "Mukautetut katalogilaajennukset"
+  },
+  "deployed": {
+    "message": "Otetun sovelluksen nimi"
+  },
+  "deployName": {
+    "message": "app.name tiedostossa ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Luettelotunnukset pilkuilla erotettuina"
+  },
+  "publishHint": {
+    "message": "Erottele tunnukset pilkuilla. Sovelluksen nimeksi tulee YY1_<NAME>_UI5R ja laajennus julkaistaan ​​automaattisesti."
+  },
+  "iam": {
+    "message": "IAM-sovellus"
+  },
+  "desc": {
+    "message": "Kuvaus"
+  },
+  "service": {
+    "message": "OData-palvelun URL-osoite"
+  },
+  "businessCatalog": {
+    "message": "Mukautettu yritysluettelo"
+  },
+  "roleInfo": {
+    "message": "Liiketoiminnan rooli"
+  },
+  "fill": {
+    "message": "Täytä näytearvot"
+  },
+  "catalogId": {
+    "message": "Yritysluettelon tunnus (valinnainen)"
+  },
+  "write": {
+    "message": "Rajoittamaton kirjoitusoikeus"
+  },
+  "run": {
+    "message": "Suorita nykyisessä Fiori-välilehdessä"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER -asetukset"
+  },
+  "optionsDesc": {
+    "message": "Hallinnoi vuokralaisia ja sovellusten pikakuvakkeita"
+  },
+  "backup": {
+    "message": "Varmuuskopioi ja palauta"
+  },
+  "backupHint": {
+    "message": "Jaa sovellukset tai vuokralaiset erikseen tai varmuuskopioi molemmat. Tuo päivitykset, jotka vastaavat vuokraajan tunnuksia ja sovellushajautustietoja."
+  },
+  "exportAll": {
+    "message": "Vie kaikki"
+  },
+  "exportApps": {
+    "message": "Vie sovelluksia"
+  },
+  "exportTenants": {
+    "message": "Vientivuokralaiset"
+  },
+  "import": {
+    "message": "Tuo JSON"
+  },
+  "saved": {
+    "message": "Pelastetut vuokralaiset"
+  },
+  "clear": {
+    "message": "Poista kaikki"
+  },
+  "env": {
+    "message": "Ympäristö"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Vuokralaisen tunnus"
+  },
+  "url": {
+    "message": "URL-osoite"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Toiminnot"
+  },
+  "manageApps": {
+    "message": "Fiorin pikakuvakkeet"
+  },
+  "reset": {
+    "message": "Palauta oletusasetukset"
+  },
+  "appHint": {
+    "message": "Anna Fiorin intent hash tai täydellinen URL-osoite."
+  },
+  "appName": {
+    "message": "Sovelluksen nimi"
+  },
+  "hash": {
+    "message": "Tarkoitus hash"
+  },
+  "add": {
+    "message": "Lisää"
+  },
+  "remove": {
+    "message": "Poista"
+  },
+  "jump": {
+    "message": "Avaa"
+  },
+  "copy": {
+    "message": "Kopioi"
+  },
+  "copied": {
+    "message": "URL-osoite kopioitu."
+  },
+  "empty": {
+    "message": "Lisää vuokralainen käyttämällä sen kuusinumeroista tunnusta."
+  },
+  "invalid": {
+    "message": "Syötä kuusinumeroinen tunnus, esim. minun 400 000."
+  },
+  "removeConfirm": {
+    "message": "Poistetaanko $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Pelastettu vuokralainen $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Poistettu."
+  },
+  "testData": {
+    "message": "Automaatiotesti"
+  },
+  "filled": {
+    "message": "Esimerkkiarvot lisätty."
+  },
+  "noTab": {
+    "message": "Aktiivista välilehteä ei löytynyt."
+  },
+  "launchFirst": {
+    "message": "Avaa ensin Fiori-välilehti."
+  },
+  "selectTenant": {
+    "message": "Avaa Fiori-välilehti tai valitse tallennettu vuokralainen."
+  },
+  "started": {
+    "message": "Fiori-automaatio käynnistyi."
+  },
+  "enterSearch": {
+    "message": "Kirjoita hakutermi."
+  },
+  "all": {
+    "message": "Kaikki"
+  },
+  "clearCookies": {
+    "message": "Poistetaanko SAP-evästeet? Sinun on ehkä kirjauduttava sisään uudelleen."
+  },
+  "noCookies": {
+    "message": "SAP-evästeitä ei löytynyt."
+  },
+  "deletedCookies": {
+    "message": "Poistettu $arg1$ evästettä. Päivitä sivu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Anna sovelluksen nimi."
+  },
+  "hashRequired": {
+    "message": "Anna Fiorin URL-osoite tai tarkoitushajautus."
+  },
+  "resetConfirm": {
+    "message": "Palautetaanko oletuspikakuvakkeet?"
+  },
+  "clearConfirm": {
+    "message": "Poistetaanko kaikki tallennetut vuokralaiset?"
+  },
+  "imported": {
+    "message": "Tuonti valmis."
+  },
+  "invalidFile": {
+    "message": "Tarkista varmuuskopion tiedostomuoto."
+  },
+  "storageError": {
+    "message": "Ei voitu tallentaa. Tarkista Chromen synkronointitila."
+  },
+  "language": {
+    "message": "Kieli"
+  },
+  "system": {
+    "message": "Selaimen kieli"
+  },
+  "light": {
+    "message": "Kevyt teema"
+  },
+  "dark": {
+    "message": "Tumma teema"
+  },
+  "theme": {
+    "message": "Järjestelmän teema"
+  },
+  "home": {
+    "message": "Avaa Fiorin koti"
+  },
+  "contextSearch": {
+    "message": "Hae Fiorista valintaa"
+  },
+  "contextTenant": {
+    "message": "Avaa valittu vuokralaisen tunnus"
+  },
+  "pin": {
+    "message": "Lisää suosikkeihin"
+  },
+  "unpin": {
+    "message": "Poista suosikeista"
+  },
+  "filter": {
+    "message": "Suodata pikakuvakkeet"
+  },
+  "noResults": {
+    "message": "Ei vastaavia pikanäppäimiä."
+  },
+  "capture": {
+    "message": "Tallenna nykyinen sovellus"
+  },
+  "savedApp": {
+    "message": "Pikakuvake tallennettu."
+  },
+  "duplicate": {
+    "message": "Pikakuvake on jo olemassa."
+  },
+  "edit": {
+    "message": "Muokkaa"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "close": {
+    "message": "Sulje"
+  },
+  "confirmImport": {
+    "message": "Yhdistetäänkö $arg1$ vuokralaista ja $arg2$ sovellusta?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Mukautetut CDS-näkymät"
+  },
+  "app4": {
+    "message": "ABAP Runtime Errors"
+  },
+  "app5": {
+    "message": "Näytä selain"
+  },
+  "app6": {
+    "message": "Hallitse työvoimaa"
+  },
+  "app7": {
+    "message": "Vie ohjelmistokokoelma"
+  },
+  "app8": {
+    "message": "Tuo kokoelma"
+  },
+  "app9": {
+    "message": "Viestintäjärjestelyt"
+  },
+  "app10": {
+    "message": "Viestintäjärjestelmät"
+  },
+  "app11": {
+    "message": "Ylläpidä viestintäkäyttäjiä"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopioi API URL-osoite"
+  },
+  "step1": {
+    "message": "[Tab] Yritä vaihtaa välilehdelle '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Välilehti '$arg1$' vaihdettiin.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Välilehti] Varoitus yritettäessä vaihtaa välilehteä: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Välilehden vaihto '$arg1$' epäonnistui lopulta.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rooli] Ala asettaa \"$arg1$\" kohdetta rajoittamattomaksi.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rooli] (Kokeile $arg1$/$arg2$) Tekstiä vastaava teksti löysi \"rajattomasti\" kohteita (avain: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rooli] [Varoitus] (Yritys $arg1$/$arg2$) Kohdetta, jossa on teksti \"unlimited\", ei löytynyt, joten palaa ensimmäiseen kohteeseen (indeksi 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rooli] [Varoitus] (Yritys $arg1$/$arg2$) Valittavissa olevia kohteita ei löytynyt valintaruudusta $arg3$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rooli] Vahvistimme, että kohde \"$arg1$\" näkyy muodossa \"Unlimited\". (kokeile $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rooli] [Varoitus] Arvo '$arg1$' ei vielä näy \"Unlimited\"-arvona. Yritä uudelleen...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rooli] [Varoitus] Kohteen '$arg1$' asettaminen arvoksi 'Unlimited' epäonnistui. (Anna periksi enintään $arg2$ yrityksen jälkeen)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Mukautetun katalogilaajennuksen automatisointityösi on suoritettu onnistuneesti!"
+  },
+  "step13": {
+    "message": "Mukautettu luettelolaajennus määritetty! Napsauta [Tallenna]-painiketta näytön alareunassa."
+  },
+  "step14": {
+    "message": "Automaatio, paitsi yritysroolin manuaalinen tallennus, on suoritettu onnistuneesti!"
+  },
+  "step15": {
+    "message": "Liiketoiminnan roolin määritys valmis! Napsauta [Tallenna]-painiketta näytön alareunassa."
+  },
+  "step16": {
+    "message": "Tapahtui virhe: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Kohdalle app.name (IAM App ID) ei ole syötettä."
+  },
+  "step18": {
+    "message": "[CatalogExt] Aloita mukautetun luettelolaajennuksen käsittely: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Siirry [CatalogExt]-näyttöön..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Odotetaan näytön latautumista..."
+  },
+  "step21": {
+    "message": "Siirto epäonnistui: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Näytön lataus aikakatkaistaan tai epäonnistuu"
+  },
+  "step23": {
+    "message": "[CatalogExt] Pääsy luettelon laajennustietojen näyttöön on valmis."
+  },
+  "step24": {
+    "message": "En löydä Lisää-painiketta."
+  },
+  "step25": {
+    "message": "[CatalogExt] Napsauta Lisää-painiketta..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Kirjoita roolihakukenttään: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "En löytänyt hakukenttää roolin valintaikkunasta."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Varoitus] Hakutulostaulukkoa ei löytynyt."
+  },
+  "step29": {
+    "message": "[CatalogExt] Valitse roolin rivi '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rooli '$arg1$' on jo valittu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Varoitus] Roolia '$arg1$' ei löytynyt hakutuloksista.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Lisää se napsauttamalla OK-painiketta [CatalogExt]-valintaikkunassa."
+  },
+  "step33": {
+    "message": "Valintaikkunan Vahvista-painiketta ei löydy."
+  },
+  "step34": {
+    "message": "Napsauta \"Valitse kaikki\" -valintaruutua [CatalogExt]-taulukon otsikossa valitaksesi kaikki roolit."
+  },
+  "step35": {
+    "message": "[Varoitus] \"Valitse kaikki\" -valintaruutua (businesscatalogTable) ei löytynyt."
+  },
+  "step36": {
+    "message": "[CatalogExt] Napsauta Julkaise-painiketta."
+  },
+  "step37": {
+    "message": "[CatalogExt] Napsauta 'Julkaise/Vahvista'-painiketta lähetyksen vahvistusikkunassa."
+  },
+  "step38": {
+    "message": "[CatalogExt] Napsauta Päivitä-painiketta."
+  },
+  "step39": {
+    "message": "[CatalogExt] Lopullinen julkaisukäsittely suoritettu onnistuneesti."
+  },
+  "step40": {
+    "message": "[Varoitus] Julkaise-painiketta ei löytynyt."
+  },
+  "step41": {
+    "message": "[Rooli] Aloita yritysroolin käsittely: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rooli] Olemme havainneet, että olet jo siirtynyt manuaalisesti olemassa olevan roolin yksityiskohtaiseen muokkausruutuun."
+  },
+  "step43": {
+    "message": "[Rooli] Ohita uusi luontiprosessi ja siirry suoraan luettelon lisäämisvaiheeseen."
+  },
+  "step44": {
+    "message": "[Rooli] Siirry Ylläpidä yritysrooleja -näyttöön..."
+  },
+  "step45": {
+    "message": "[Rooli] Luo uusi rooli siirtymällä Uusi-painikkeeseen..."
+  },
+  "step46": {
+    "message": "En löydä \"Uusi\"-painiketta."
+  },
+  "step47": {
+    "message": "[Rooli] Napsauta Uusi-painiketta..."
+  },
+  "step48": {
+    "message": "[Rooli] Yritysroolin tunnuksen syöttäminen: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rooli] Yritysroolin tietojen syöttäminen: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rooli] Tunnista päällekkäiset roolit (poista varatut tunnukset tai luominen käytöstä). Peruuta valintaikkuna ja lopeta automaatio aikaisin päänäytöltä haun jälkeen."
+  },
+  "step51": {
+    "message": "Napsauta Peruuta-painiketta [Rooli]-luontivalintaikkunassa."
+  },
+  "step52": {
+    "message": "[Rooli] Yritetään etsiä roolitunnusta ($arg1$) päänäytön suodatinpalkista...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rooli] Napsauta Suorita haku -painiketta."
+  },
+  "step54": {
+    "message": "Napsauta Luo-painiketta [Rooli]-valintaikkunassa..."
+  },
+  "step55": {
+    "message": "[Rooli] Odotetaan yksityiskohtaisen näkymän lataamista..."
+  },
+  "step56": {
+    "message": "[Rooli] Koska rooli on jo tallennettu, siirry muokkaustilaan napsauttamalla Muokkaa-painiketta."
+  },
+  "step57": {
+    "message": "[Rooli] Luettelo jäsennetyistä luettelotunnuksista: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rooli] Napsauta Lisää katalogi -painiketta."
+  },
+  "step59": {
+    "message": "[Rooli] Aseta luettelon lisäystaulukon kytkin asentoon \"Pois\"."
+  },
+  "step60": {
+    "message": "[Rooli] Kirjoita hakusana ($arg1$) luettelon hakukenttään...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rooli] Valitse vastaava yritysluettelorivi ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rooli] Napsauta Apply Catalog -painiketta ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rooli] Katalogin riippuvuusikkuna havaittu. Riippuvuudet otetaan käyttöön välittömästi, ellei niitä ole valittu."
+  },
+  "step64": {
+    "message": "[Rooli] Napsauta Käytä riippuvuutta -painiketta."
+  },
+  "step65": {
+    "message": "[Varoitus] Taulukosta ei löytynyt vastaavaa yritysluetteloa ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rooli] Sulje luetteloikkuna (napsauta Peruuta/Sulje-painiketta)."
+  },
+  "step67": {
+    "message": "[Varoitus] Navigointi valikossa epäonnistui. Rajoittamattomien asetusten WriteAccess-hallinta."
+  },
+  "step68": {
+    "message": "[Rooli] Liiketoiminnan roolin automaattinen määritysvaihe on valmis!"
+  },
+  "step69": {
+    "message": "Virhe: SAP UI5 -kehystä ei ole ladattu pääikkunaan. Kokeile sitä Fiorin näytöllä."
+  }
+}

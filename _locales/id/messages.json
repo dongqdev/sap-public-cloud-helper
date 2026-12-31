@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Kelola penyewa Cloud SAP S/4HANA, pintasan Fiori, dan otomatisasi"
+  },
+  "cookies": {
+    "message": "Clear SAP cookies"
+  },
+  "settings": {
+    "message": "Settings and backup"
+  },
+  "apps": {
+    "message": "Jalan pintas"
+  },
+  "tenants": {
+    "message": "Tenants"
+  },
+  "automation": {
+    "message": "Otomatisasi"
+  },
+  "target": {
+    "message": "Penyewa sasaran"
+  },
+  "current": {
+    "message": "Current Fiori tab"
+  },
+  "searchApps": {
+    "message": "Search Fiori apps"
+  },
+  "query": {
+    "message": "App name or keyword"
+  },
+  "search": {
+    "message": "Cari"
+  },
+  "shortcuts": {
+    "message": "Fiori shortcuts"
+  },
+  "manage": {
+    "message": "Kelola"
+  },
+  "register": {
+    "message": "Add tenant"
+  },
+  "syncHint": {
+    "message": "Disimpan di penyimpanan sinkronisasi Chrome"
+  },
+  "sync": {
+    "message": "Sinkronisasi"
+  },
+  "number": {
+    "message": "Tenant ID"
+  },
+  "numberHint": {
+    "message": "my400000 or 400000"
+  },
+  "alias": {
+    "message": "Alias / System name"
+  },
+  "environment": {
+    "message": "Lingkungan Hidup"
+  },
+  "dev": {
+    "message": "DEV (Development)"
+  },
+  "cust": {
+    "message": "CUST (Customizing)"
+  },
+  "test": {
+    "message": "UJI (QA)"
+  },
+  "prod": {
+    "message": "PROD (Production)"
+  },
+  "addTenant": {
+    "message": "Simpan"
+  },
+  "tenantList": {
+    "message": "Saved tenants"
+  },
+  "macro": {
+    "message": "Fiori automation"
+  },
+  "macroHint": {
+    "message": "Jalankan alur kerja ekstensi peran atau katalog di tab Fiori saat ini."
+  },
+  "mode": {
+    "message": "Alur kerja"
+  },
+  "role": {
+    "message": "Maintain Business Roles"
+  },
+  "catalog": {
+    "message": "Ekstensi Katalog Khusus"
+  },
+  "deployed": {
+    "message": "Deployed app name"
+  },
+  "deployName": {
+    "message": "app.name di ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID katalog, dipisahkan dengan koma"
+  },
+  "publishHint": {
+    "message": "Pisahkan ID dengan koma. Nama aplikasi menjadi YY1_<NAME>_UI5R dan ekstensi dipublikasikan secara otomatis."
+  },
+  "iam": {
+    "message": "IAM app"
+  },
+  "desc": {
+    "message": "Deskripsi"
+  },
+  "service": {
+    "message": "OData service URL"
+  },
+  "businessCatalog": {
+    "message": "Custom business catalog"
+  },
+  "roleInfo": {
+    "message": "Business role"
+  },
+  "fill": {
+    "message": "Fill sample values"
+  },
+  "catalogId": {
+    "message": "ID katalog bisnis (opsional)"
+  },
+  "write": {
+    "message": "Akses tulis tidak dibatasi"
+  },
+  "run": {
+    "message": "Run in current Fiori tab"
+  },
+  "optionsTitle": {
+    "message": "Pengaturan SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Kelola penyewa dan pintasan aplikasi"
+  },
+  "backup": {
+    "message": "Backup and restore"
+  },
+  "backupHint": {
+    "message": "Bagikan aplikasi atau penyewa secara terpisah, atau buat cadangan keduanya. Impor pembaruan yang cocok dengan ID penyewa dan hash aplikasi."
+  },
+  "exportAll": {
+    "message": "Export all"
+  },
+  "exportApps": {
+    "message": "Ekspor aplikasi"
+  },
+  "exportTenants": {
+    "message": "Export tenants"
+  },
+  "import": {
+    "message": "Import JSON"
+  },
+  "saved": {
+    "message": "Saved tenants"
+  },
+  "clear": {
+    "message": "Hapus semua"
+  },
+  "env": {
+    "message": "Lingkungan Hidup"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID Penyewa"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL API"
+  },
+  "actions": {
+    "message": "Tindakan"
+  },
+  "manageApps": {
+    "message": "Jalan pintas Fiori"
+  },
+  "reset": {
+    "message": "Kembalikan default"
+  },
+  "appHint": {
+    "message": "Masukkan hash maksud Fiori atau URL lengkap."
+  },
+  "appName": {
+    "message": "App name"
+  },
+  "hash": {
+    "message": "Hash maksud"
+  },
+  "add": {
+    "message": "Tambahkan"
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "jump": {
+    "message": "Buka"
+  },
+  "copy": {
+    "message": "Salin"
+  },
+  "copied": {
+    "message": "URL disalin."
+  },
+  "empty": {
+    "message": "Tambahkan penyewa menggunakan ID enam digitnya."
+  },
+  "invalid": {
+    "message": "Masukkan ID enam digit, mis. my400000."
+  },
+  "removeConfirm": {
+    "message": "Hapus $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Penyewa yang disimpan $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Dihapus."
+  },
+  "testData": {
+    "message": "Tes otomatisasi"
+  },
+  "filled": {
+    "message": "Nilai sampel dimasukkan."
+  },
+  "noTab": {
+    "message": "Tidak ditemukan tab aktif."
+  },
+  "launchFirst": {
+    "message": "Buka tab Fiori terlebih dahulu."
+  },
+  "selectTenant": {
+    "message": "Buka tab Fiori atau pilih penyewa yang disimpan."
+  },
+  "started": {
+    "message": "Otomatisasi Fiori dimulai."
+  },
+  "enterSearch": {
+    "message": "Masukkan istilah pencarian."
+  },
+  "all": {
+    "message": "Semua"
+  },
+  "clearCookies": {
+    "message": "Hapus cookie SAP? Anda mungkin perlu masuk lagi."
+  },
+  "noCookies": {
+    "message": "Tidak ada cookie SAP yang ditemukan."
+  },
+  "deletedCookies": {
+    "message": "Menghapus $arg1$ cookie. Segarkan halaman.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Masukkan nama aplikasi."
+  },
+  "hashRequired": {
+    "message": "Masukkan URL Fiori atau hash maksud."
+  },
+  "resetConfirm": {
+    "message": "Kembalikan pintasan default?"
+  },
+  "clearConfirm": {
+    "message": "Hapus semua penyewa yang disimpan?"
+  },
+  "imported": {
+    "message": "Impor selesai."
+  },
+  "invalidFile": {
+    "message": "Periksa format file cadangan."
+  },
+  "storageError": {
+    "message": "Tidak dapat menyimpan. Periksa penyimpanan sinkronisasi Chrome."
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "system": {
+    "message": "Bahasa peramban"
+  },
+  "light": {
+    "message": "Tema ringan"
+  },
+  "dark": {
+    "message": "Tema gelap"
+  },
+  "theme": {
+    "message": "Tema sistem"
+  },
+  "home": {
+    "message": "Buka rumah Fiori"
+  },
+  "contextSearch": {
+    "message": "Cari Fiori untuk seleksi"
+  },
+  "contextTenant": {
+    "message": "Buka ID penyewa yang dipilih"
+  },
+  "pin": {
+    "message": "Tambahkan ke favorit"
+  },
+  "unpin": {
+    "message": "Hapus dari favorit"
+  },
+  "filter": {
+    "message": "Filter pintasan"
+  },
+  "noResults": {
+    "message": "Tidak ada pintasan yang cocok."
+  },
+  "capture": {
+    "message": "Simpan aplikasi saat ini"
+  },
+  "savedApp": {
+    "message": "Pintasan disimpan."
+  },
+  "duplicate": {
+    "message": "Pintasan sudah ada."
+  },
+  "edit": {
+    "message": "Sunting"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "cancel": {
+    "message": "Batalkan"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "confirmImport": {
+    "message": "Gabungkan $arg1$ penyewa dan $arg2$ aplikasi?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Tampilan CD Khusus"
+  },
+  "app4": {
+    "message": "Kesalahan Waktu Proses ABAP"
+  },
+  "app5": {
+    "message": "Lihat Peramban"
+  },
+  "app6": {
+    "message": "Kelola Tenaga Kerja"
+  },
+  "app7": {
+    "message": "Ekspor Koleksi Perangkat Lunak"
+  },
+  "app8": {
+    "message": "Impor Koleksi"
+  },
+  "app9": {
+    "message": "Pengaturan Komunikasi"
+  },
+  "app10": {
+    "message": "Sistem Komunikasi"
+  },
+  "app11": {
+    "message": "Menjaga Komunikasi Pengguna"
+  },
+  "tab": {
+    "message": "tab"
+  },
+  "copyApi": {
+    "message": "Salin URL API"
+  },
+  "step1": {
+    "message": "[Tab] Mencoba beralih ke tab '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Berhasil berpindah tab '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Peringatan saat mencoba berpindah tab: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Peralihan tab '$arg1$' akhirnya gagal.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Peran] Mulai atur item '$arg1$' sebagai tidak terbatas.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Peran] (Coba $arg1$/$arg2$) Pencocokan teks ditemukan item 'tidak terbatas' (Kunci: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Peran] [Peringatan] (Percobaan $arg1$/$arg2$) Tidak ditemukan item dengan teks 'tidak terbatas', jadi kembali ke item pertama (Indeks 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Peran] [Peringatan] (Percobaan $arg1$/$arg2$) Tidak ditemukan item yang dapat dipilih di kotak pilihan '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Peran] Kami mengonfirmasi bahwa item '$arg1$' tercermin sebagai 'Tidak Terbatas'. (coba $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Peran] [Peringatan] Nilai '$arg1$' belum tercermin sebagai 'Tidak Terbatas'. Coba lagi...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Peran] [Peringatan] Gagal menyetel item '$arg1$' ke 'Tidak Terbatas'. (Menyerah setelah maksimal $arg2$ upaya)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Pekerjaan otomatisasi ekstensi katalog khusus Anda telah berhasil dilakukan!"
+  },
+  "step13": {
+    "message": "Ekstensi katalog khusus telah disiapkan! Klik tombol [Simpan] di bagian bawah layar."
+  },
+  "step14": {
+    "message": "Otomatisasi, kecuali menyimpan peran bisnis secara manual, telah berhasil dilakukan!"
+  },
+  "step15": {
+    "message": "Penyiapan peran bisnis selesai! Klik tombol [Simpan] di bagian bawah layar."
+  },
+  "step16": {
+    "message": "Terjadi kesalahan: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Tidak ada masukan untuk nama aplikasi (ID Aplikasi IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Mulai memproses ekstensi katalog khusus: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Buka layar [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Menunggu layar dimuat..."
+  },
+  "step21": {
+    "message": "Pemindahan gagal: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Waktu muat layar habis atau gagal"
+  },
+  "step23": {
+    "message": "[CatalogExt] Masuk ke layar detail perluasan katalog selesai."
+  },
+  "step24": {
+    "message": "Saya tidak dapat menemukan tombol 'Tambah'."
+  },
+  "step25": {
+    "message": "[CatalogExt] Klik tombol 'Tambah'..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Di kotak pencarian peran, masukkan: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Saya tidak dapat menemukan kotak pencarian di dialog pemilihan peran."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Peringatan] Tabel hasil pencarian tidak ditemukan."
+  },
+  "step29": {
+    "message": "[CatalogExt] Pilih baris peran '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Peran '$arg1$' sudah dipilih.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Peringatan] Peran '$arg1$' tidak ditemukan dalam hasil pencarian.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Klik tombol 'OK' di kotak dialog [CatalogExt] untuk menambahkannya."
+  },
+  "step33": {
+    "message": "Tombol dialog 'Konfirmasi' tidak dapat ditemukan."
+  },
+  "step34": {
+    "message": "Klik kotak centang 'Pilih Semua' di header tabel [CatalogExt] untuk memilih semua peran."
+  },
+  "step35": {
+    "message": "[Peringatan] Kotak centang 'Pilih Semua' (businesscatalogTable) tidak ditemukan."
+  },
+  "step36": {
+    "message": "[CatalogExt] Klik tombol 'Terbitkan'."
+  },
+  "step37": {
+    "message": "[CatalogExt] Klik tombol 'Terbitkan/Konfirmasi' di dialog konfirmasi postingan."
+  },
+  "step38": {
+    "message": "[CatalogExt] Klik tombol 'Segarkan'."
+  },
+  "step39": {
+    "message": "[CatalogExt] Pemrosesan publikasi akhir berhasil diselesaikan."
+  },
+  "step40": {
+    "message": "[Peringatan] Tidak dapat menemukan tombol 'Terbitkan'."
+  },
+  "step41": {
+    "message": "[Peran] Mulai memproses peran bisnis: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Peran] Kami mendeteksi bahwa Anda telah memasuki layar pengeditan detail peran yang ada secara manual."
+  },
+  "step43": {
+    "message": "[Peran] Lewati proses pembuatan baru dan langsung ke langkah penambahan katalog."
+  },
+  "step44": {
+    "message": "[Peran] Buka layar 'Pertahankan Peran Bisnis'..."
+  },
+  "step45": {
+    "message": "[Peran] Navigasikan ke tombol 'Baru' untuk membuat peran baru..."
+  },
+  "step46": {
+    "message": "Saya tidak dapat menemukan tombol 'Baru'."
+  },
+  "step47": {
+    "message": "[Peran] Klik tombol 'Baru'..."
+  },
+  "step48": {
+    "message": "[Peran] Memasukkan ID peran bisnis: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Peran] Memasukkan detail peran bisnis: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Peran] Mendeteksi peran duplikat (menonaktifkan ID atau pembuatan yang dicadangkan). Batalkan dialog dan akhiri otomatisasi lebih awal setelah pencarian di layar utama."
+  },
+  "step51": {
+    "message": "Klik tombol Batal dalam dialog pembuatan [Peran]."
+  },
+  "step52": {
+    "message": "[Peran] Mencoba mencari ID peran ($arg1$) di bilah filter layar utama...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Peran] Klik tombol Jalankan Pencarian."
+  },
+  "step54": {
+    "message": "Klik tombol 'Buat' di dialog [Peran]..."
+  },
+  "step55": {
+    "message": "[Peran] Menunggu untuk memuat layar tampilan detail..."
+  },
+  "step56": {
+    "message": "[Peran] Karena peran telah disimpan, klik tombol 'Edit' untuk masuk ke mode edit."
+  },
+  "step57": {
+    "message": "[Peran] Daftar ID katalog yang diurai: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Peran] Klik tombol Tambahkan Katalog."
+  },
+  "step59": {
+    "message": "[Peran] Setel sakelar tabel penambahan katalog ke 'Mati'."
+  },
+  "step60": {
+    "message": "[Peran] Masukkan pencarian ($arg1$) di kotak pencarian katalog...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Peran] Pilih baris katalog bisnis yang cocok ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Peran] Klik tombol Terapkan Katalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Peran] Dialog ketergantungan katalog terdeteksi. Ketergantungan diterapkan segera kecuali dicentang."
+  },
+  "step64": {
+    "message": "[Peran] Klik tombol Terapkan Ketergantungan."
+  },
+  "step65": {
+    "message": "[Peringatan] Tidak ditemukan katalog bisnis yang cocok ($arg1$) di tabel.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Peran] Tutup dialog katalog (klik tombol Batal/Tutup)."
+  },
+  "step67": {
+    "message": "[Peringatan] Gagal menavigasi kontrol select.WriteAccess untuk pengaturan tidak terbatas."
+  },
+  "step68": {
+    "message": "[Peran] Langkah konfigurasi otomatis peran bisnis selesai!"
+  },
+  "step69": {
+    "message": "Kesalahan: Kerangka kerja SAP UI5 tidak dimuat di jendela utama. Silakan mencobanya di layar Fiori."
+  }
+}

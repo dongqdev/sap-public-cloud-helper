@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Pamahalaan ang SAP S/4HANA Cloud tenant, Fiori shortcut at automation"
+  },
+  "cookies": {
+    "message": "I-clear ang SAP cookies"
+  },
+  "settings": {
+    "message": "Mga setting at backup"
+  },
+  "apps": {
+    "message": "Mga shortcut"
+  },
+  "tenants": {
+    "message": "Mga nangungupahan"
+  },
+  "automation": {
+    "message": "Automation"
+  },
+  "target": {
+    "message": "Target na nangungupahan"
+  },
+  "current": {
+    "message": "Kasalukuyang tab na Fiori"
+  },
+  "searchApps": {
+    "message": "Maghanap ng mga Fiori app"
+  },
+  "query": {
+    "message": "Pangalan ng app o keyword"
+  },
+  "search": {
+    "message": "Maghanap"
+  },
+  "shortcuts": {
+    "message": "Mga shortcut sa Fiori"
+  },
+  "manage": {
+    "message": "Pamahalaan"
+  },
+  "register": {
+    "message": "Magdagdag ng nangungupahan"
+  },
+  "syncHint": {
+    "message": "Naka-save sa storage ng pag-sync ng Chrome"
+  },
+  "sync": {
+    "message": "I-sync"
+  },
+  "number": {
+    "message": "ID ng nangungupahan"
+  },
+  "numberHint": {
+    "message": "my400000 o 400000"
+  },
+  "alias": {
+    "message": "Alias / Pangalan ng system"
+  },
+  "environment": {
+    "message": "Kapaligiran"
+  },
+  "dev": {
+    "message": "DEV (Development)"
+  },
+  "cust": {
+    "message": "CUST (Pag-customize)"
+  },
+  "test": {
+    "message": "PAGSUBOK (QA)"
+  },
+  "prod": {
+    "message": "PROD (Produksyon)"
+  },
+  "addTenant": {
+    "message": "I-save"
+  },
+  "tenantList": {
+    "message": "Naka-save na mga nangungupahan"
+  },
+  "macro": {
+    "message": "Fiori automation"
+  },
+  "macroHint": {
+    "message": "Magpatakbo ng isang tungkulin o daloy ng trabaho ng extension ng catalog sa kasalukuyang tab na Fiori."
+  },
+  "mode": {
+    "message": "Daloy ng trabaho"
+  },
+  "role": {
+    "message": "Panatilihin ang Mga Tungkulin sa Negosyo"
+  },
+  "catalog": {
+    "message": "Mga Custom na Extension ng Catalog"
+  },
+  "deployed": {
+    "message": "Na-deploy na pangalan ng app"
+  },
+  "deployName": {
+    "message": "app.name sa ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Mga Catalog ID, na pinaghihiwalay ng mga kuwit"
+  },
+  "publishHint": {
+    "message": "Paghiwalayin ang mga ID gamit ang mga kuwit. Ang pangalan ng app ay nagiging YY1_<NAME>_UI5R at awtomatikong na-publish ang extension."
+  },
+  "iam": {
+    "message": "IAM app"
+  },
+  "desc": {
+    "message": "Paglalarawan"
+  },
+  "service": {
+    "message": "URL ng serbisyo ng OData"
+  },
+  "businessCatalog": {
+    "message": "Custom na katalogo ng negosyo"
+  },
+  "roleInfo": {
+    "message": "Papel sa negosyo"
+  },
+  "fill": {
+    "message": "Punan ang mga sample na halaga"
+  },
+  "catalogId": {
+    "message": "Business catalog ID (opsyonal)"
+  },
+  "write": {
+    "message": "Walang limitasyong access sa pagsulat"
+  },
+  "run": {
+    "message": "Patakbuhin sa kasalukuyang tab na Fiori"
+  },
+  "optionsTitle": {
+    "message": "Mga setting ng SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Pamahalaan ang mga nangungupahan at mga shortcut ng app"
+  },
+  "backup": {
+    "message": "I-backup at i-restore"
+  },
+  "backupHint": {
+    "message": "Magbahagi ng mga app o nangungupahan nang hiwalay, o i-back up ang pareho. Mag-import ng mga update na tumutugma sa mga tenant ID at app hashes."
+  },
+  "exportAll": {
+    "message": "I-export lahat"
+  },
+  "exportApps": {
+    "message": "I-export ang mga app"
+  },
+  "exportTenants": {
+    "message": "I-export ang mga nangungupahan"
+  },
+  "import": {
+    "message": "Mag-import ng JSON"
+  },
+  "saved": {
+    "message": "Naka-save na mga nangungupahan"
+  },
+  "clear": {
+    "message": "Tanggalin lahat"
+  },
+  "env": {
+    "message": "Kapaligiran"
+  },
+  "aliasShort": {
+    "message": "alyas"
+  },
+  "tenantId": {
+    "message": "ID ng nangungupahan"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL ng API"
+  },
+  "actions": {
+    "message": "Mga aksyon"
+  },
+  "manageApps": {
+    "message": "Mga shortcut sa Fiori"
+  },
+  "reset": {
+    "message": "Ibalik ang mga default"
+  },
+  "appHint": {
+    "message": "Maglagay ng Fiori intent hash o buong URL."
+  },
+  "appName": {
+    "message": "Pangalan ng app"
+  },
+  "hash": {
+    "message": "Hash ng layunin"
+  },
+  "add": {
+    "message": "Idagdag"
+  },
+  "remove": {
+    "message": "Tanggalin"
+  },
+  "jump": {
+    "message": "Bukas"
+  },
+  "copy": {
+    "message": "Kopyahin"
+  },
+  "copied": {
+    "message": "Nakopya ang URL."
+  },
+  "empty": {
+    "message": "Magdagdag ng nangungupahan gamit ang anim na digit na ID nito."
+  },
+  "invalid": {
+    "message": "Maglagay ng anim na digit na ID, hal. my400000."
+  },
+  "removeConfirm": {
+    "message": "Tanggalin ang $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Nai-save na nangungupahan $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Tinanggal."
+  },
+  "testData": {
+    "message": "Pagsusulit sa automation"
+  },
+  "filled": {
+    "message": "Inilagay ang mga sample na value."
+  },
+  "noTab": {
+    "message": "Walang nakitang aktibong tab."
+  },
+  "launchFirst": {
+    "message": "Magbukas muna ng tab na Fiori."
+  },
+  "selectTenant": {
+    "message": "Magbukas ng tab na Fiori o pumili ng naka-save na nangungupahan."
+  },
+  "started": {
+    "message": "Nagsimula ang Fiori automation."
+  },
+  "enterSearch": {
+    "message": "Maglagay ng termino para sa paghahanap."
+  },
+  "all": {
+    "message": "Lahat"
+  },
+  "clearCookies": {
+    "message": "I-clear ang SAP cookies? Maaaring kailanganin mong mag-sign in muli."
+  },
+  "noCookies": {
+    "message": "Walang nakitang SAP cookies."
+  },
+  "deletedCookies": {
+    "message": "Tinanggal ang $arg1$ cookies. I-refresh ang page.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Maglagay ng pangalan ng app."
+  },
+  "hashRequired": {
+    "message": "Maglagay ng Fiori URL o intent hash."
+  },
+  "resetConfirm": {
+    "message": "Ibalik ang mga default na shortcut?"
+  },
+  "clearConfirm": {
+    "message": "Tanggalin ang lahat ng naka-save na nangungupahan?"
+  },
+  "imported": {
+    "message": "Kumpleto na ang pag-import."
+  },
+  "invalidFile": {
+    "message": "Suriin ang format ng backup na file."
+  },
+  "storageError": {
+    "message": "Hindi makapag-save. Suriin ang storage ng pag-sync ng Chrome."
+  },
+  "language": {
+    "message": "Wika"
+  },
+  "system": {
+    "message": "Wika ng browser"
+  },
+  "light": {
+    "message": "Banayad na tema"
+  },
+  "dark": {
+    "message": "Madilim na tema"
+  },
+  "theme": {
+    "message": "Tema ng system"
+  },
+  "home": {
+    "message": "Buksan ang bahay ni Fiori"
+  },
+  "contextSearch": {
+    "message": "Hanapin ang Fiori para sa pagpili"
+  },
+  "contextTenant": {
+    "message": "Buksan ang napiling tenant ID"
+  },
+  "pin": {
+    "message": "Idagdag sa mga paborito"
+  },
+  "unpin": {
+    "message": "Alisin sa mga paborito"
+  },
+  "filter": {
+    "message": "I-filter ang mga shortcut"
+  },
+  "noResults": {
+    "message": "Walang katugmang mga shortcut."
+  },
+  "capture": {
+    "message": "I-save ang kasalukuyang app"
+  },
+  "savedApp": {
+    "message": "Na-save ang shortcut."
+  },
+  "duplicate": {
+    "message": "Umiiral na ang shortcut."
+  },
+  "edit": {
+    "message": "I-edit"
+  },
+  "save": {
+    "message": "I-save"
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "close": {
+    "message": "Isara"
+  },
+  "confirmImport": {
+    "message": "Pagsamahin ang $arg1$ na nangungupahan at $arg2$ na app?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Mga Custom na CDS View"
+  },
+  "app4": {
+    "message": "ABAP Runtime Error"
+  },
+  "app5": {
+    "message": "Tingnan ang Browser"
+  },
+  "app6": {
+    "message": "Pamahalaan ang Workforce"
+  },
+  "app7": {
+    "message": "I-export ang Koleksyon ng Software"
+  },
+  "app8": {
+    "message": "Mag-import ng Koleksyon"
+  },
+  "app9": {
+    "message": "Mga Kaayusan sa Komunikasyon"
+  },
+  "app10": {
+    "message": "Sistema ng Komunikasyon"
+  },
+  "app11": {
+    "message": "Panatilihin ang mga Gumagamit ng Komunikasyon"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopyahin ang URL ng API"
+  },
+  "step1": {
+    "message": "[Tab] Subukang lumipat sa tab na '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Matagumpay na napalitan ang tab na '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Babala habang sinusubukang lumipat ng tab: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Sa wakas, nabigo ang paglipat ng tab na '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Role] Simulan ang pagtatakda ng '$arg1$' na mga item bilang walang limitasyon.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Tungkulin] (Subukan $arg1$/$arg2$) May nakitang 'walang limitasyon' na mga item ang katugmang teksto (Key: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Tungkulin] [Babala] (Tangkaing $arg1$/$arg2$) Walang nakitang item na may text na 'unlimited', kaya bumabalik sa unang item (Index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Tungkulin] [Babala] (Tangkaing $arg1$/$arg2$) Walang makikitang mga mapipiling item sa piling kahon na '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Tungkulin] Kinumpirma namin na ang item na '$arg1$' ay ipinakita bilang 'Walang limitasyon'. (subukan $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Tungkulin] [Babala] Ang halaga na '$arg1$' ay hindi pa ipinapakita bilang 'Walang limitasyon'. Subukan muli...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [Babala] Nabigong itakda ang item na '$arg1$' sa 'Unlimited'. (Sumuko pagkatapos ng hanggang $arg2$ na pagsubok)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Ang iyong custom na catalog extension automation job ay matagumpay na naisagawa!"
+  },
+  "step13": {
+    "message": "Naka-set up ang custom na extension ng catalog! I-click ang button na [I-save] sa ibaba ng screen."
+  },
+  "step14": {
+    "message": "Ang automation, maliban sa manu-manong pag-save ng tungkulin sa negosyo, ay matagumpay na naisagawa!"
+  },
+  "step15": {
+    "message": "Kumpleto na ang setup ng tungkulin sa negosyo! I-click ang button na [I-save] sa ibaba ng screen."
+  },
+  "step16": {
+    "message": "May naganap na error: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Walang input para sa app.name(IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Simulan ang pagproseso ng custom na extension ng catalog: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Pumunta sa screen ng [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Naghihintay na mag-load ang screen..."
+  },
+  "step21": {
+    "message": "Nabigo ang paglipat: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Naubos o nabigo ang pag-load ng screen"
+  },
+  "step23": {
+    "message": "[CatalogExt] Nakumpleto ang screen ng mga detalye ng pagpapalawak ng catalog."
+  },
+  "step24": {
+    "message": "Hindi ko mahanap ang 'Add' button."
+  },
+  "step25": {
+    "message": "[CatalogExt] I-click ang button na ‘Add’..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Sa box para sa paghahanap ng tungkulin, ilagay ang: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Hindi ko mahanap ang box para sa paghahanap sa dialog ng pagpili ng tungkulin."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Babala] Hindi nakita ang talahanayan ng mga resulta ng paghahanap."
+  },
+  "step29": {
+    "message": "[CatalogExt] Piliin ang hilera ng papel na '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Ang papel na '$arg1$' ay napili na.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Babala] Ang papel na '$arg1$' ay hindi nakita sa mga resulta ng paghahanap.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "I-click ang button na ‘OK’ sa dialog box ng [CatalogExt] para idagdag ito."
+  },
+  "step33": {
+    "message": "Ang dialog na 'Kumpirmahin' na pindutan ay hindi mahanap."
+  },
+  "step34": {
+    "message": "I-click ang checkbox na ‘Piliin Lahat’ sa header ng talahanayan ng [CatalogExt] upang piliin ang lahat ng mga tungkulin."
+  },
+  "step35": {
+    "message": "[Babala] Ang checkbox na 'Piliin Lahat' (businesscatalogTable) ay hindi nahanap."
+  },
+  "step36": {
+    "message": "[CatalogExt] I-click ang button na ‘I-publish."
+  },
+  "step37": {
+    "message": "[CatalogExt] I-click ang button na ‘I-publish/Kumpirmahin’ sa dialog ng kumpirmasyon sa pag-post."
+  },
+  "step38": {
+    "message": "[CatalogExt] I-click ang button na ‘I-refresh’."
+  },
+  "step39": {
+    "message": "[CatalogExt] Matagumpay na nakumpleto ang panghuling pagpoproseso ng publikasyon."
+  },
+  "step40": {
+    "message": "[Babala] Hindi mahanap ang button na 'I-publish'."
+  },
+  "step41": {
+    "message": "[Role] Simulan ang pagproseso ng tungkulin sa negosyo: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Tungkulin] Natukoy namin na manu-mano mo nang naipasok ang detalyadong screen sa pag-edit ng isang kasalukuyang tungkulin."
+  },
+  "step43": {
+    "message": "[Tungkulin] Laktawan ang bagong proseso ng paglikha at dumiretso sa hakbang sa pagdaragdag ng catalog."
+  },
+  "step44": {
+    "message": "[Tungkulin] Pumunta sa screen na ‘Panatilihin ang Mga Tungkulin sa Negosyo’..."
+  },
+  "step45": {
+    "message": "[Tungkulin] Mag-navigate sa button na 'Bago' para gumawa ng bagong tungkulin..."
+  },
+  "step46": {
+    "message": "Hindi ko mahanap ang 'Bago' na buton."
+  },
+  "step47": {
+    "message": "[Tungkulin] I-click ang button na ‘Bago’..."
+  },
+  "step48": {
+    "message": "[Role] Paglalagay ng business role ID: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Tungkulin] Paglalagay ng mga detalye ng tungkulin sa negosyo: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] I-detect ang mga duplicate na tungkulin (i-disable ang mga nakareserbang ID o paggawa). Kanselahin ang dialog at tapusin ang automation nang maaga pagkatapos maghanap sa pangunahing screen."
+  },
+  "step51": {
+    "message": "I-click ang button na Kanselahin sa dialog ng paggawa ng [Role]."
+  },
+  "step52": {
+    "message": "[Role] Subukang maghanap ng role ID ($arg1$) sa pangunahing screen filter bar...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Tungkulin] I-click ang button na Patakbuhin ang Paghahanap."
+  },
+  "step54": {
+    "message": "I-click ang button na ‘Gumawa’ sa dialog ng [Role]..."
+  },
+  "step55": {
+    "message": "[Tungkulin] Naghihintay na i-load ang detalyadong view ng screen..."
+  },
+  "step56": {
+    "message": "[Tungkulin] Dahil na-save na ang tungkulin, i-click ang pindutang ‘I-edit’ upang makapasok sa mode ng pag-edit."
+  },
+  "step57": {
+    "message": "[Tungkulin] Listahan ng mga na-parse na catalog ID: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Tungkulin] I-click ang button na Magdagdag ng Catalog."
+  },
+  "step59": {
+    "message": "[Tungkulin] Itakda ang switch ng talahanayan ng karagdagan ng catalog sa 'Off'."
+  },
+  "step60": {
+    "message": "[Tungkulin] Ilagay ang paghahanap para sa ($arg1$) sa box para sa paghahanap ng catalog...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Tungkulin] Piliin ang tumutugmang hanay ng catalog ng negosyo ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Tungkulin] I-click ang button na Ilapat ang Catalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Tungkulin] Natukoy ang dialog ng dependency ng Catalog. Ang mga dependency ay inilalapat kaagad maliban kung nasuri."
+  },
+  "step64": {
+    "message": "[Role] I-click ang button na Ilapat ang Dependency."
+  },
+  "step65": {
+    "message": "[Babala] Walang katugmang katalogo ng negosyo ($arg1$) ang nakita sa talahanayan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Tungkulin] Isara ang dialog ng catalog (i-click ang button na Kanselahin/Isara)."
+  },
+  "step67": {
+    "message": "[Babala] Nabigong mag-navigate sa select.WriteAccess control para sa mga hindi pinaghihigpitang setting."
+  },
+  "step68": {
+    "message": "[Role] Kumpleto na ang hakbang sa auto-configuration ng tungkulin sa negosyo!"
+  },
+  "step69": {
+    "message": "Error: SAP UI5 framework ay hindi na-load sa pangunahing window. Pakisubukan ito sa screen ng Fiori."
+  }
+}

@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "管理 SAP S/4HANA Cloud 租戶、Fiori 捷徑和自動化"
+  },
+  "cookies": {
+    "message": "清除 SAP cookie"
+  },
+  "settings": {
+    "message": "設定和備份"
+  },
+  "apps": {
+    "message": "快速方式"
+  },
+  "tenants": {
+    "message": "租戶"
+  },
+  "automation": {
+    "message": "自動化"
+  },
+  "target": {
+    "message": "目標租戶"
+  },
+  "current": {
+    "message": "目前 Fiori 選項卡"
+  },
+  "searchApps": {
+    "message": "搜尋 Fiori 應用程式"
+  },
+  "query": {
+    "message": "應用程式名稱或關鍵字"
+  },
+  "search": {
+    "message": "搜尋"
+  },
+  "shortcuts": {
+    "message": "菲奧裡快捷方式"
+  },
+  "manage": {
+    "message": "管理"
+  },
+  "register": {
+    "message": "新增租戶"
+  },
+  "syncHint": {
+    "message": "儲存在 Chrome 同步儲存中"
+  },
+  "sync": {
+    "message": "同步"
+  },
+  "number": {
+    "message": "租戶ID"
+  },
+  "numberHint": {
+    "message": "my400000 或 400000"
+  },
+  "alias": {
+    "message": "別名/系統名稱"
+  },
+  "environment": {
+    "message": "環境"
+  },
+  "dev": {
+    "message": "DEV（開發）"
+  },
+  "cust": {
+    "message": "CUST（客製化）"
+  },
+  "test": {
+    "message": "測試（品質保證）"
+  },
+  "prod": {
+    "message": "產品（生產）"
+  },
+  "addTenant": {
+    "message": "儲存"
+  },
+  "tenantList": {
+    "message": "保存的租戶"
+  },
+  "macro": {
+    "message": "菲奧裡自動化"
+  },
+  "macroHint": {
+    "message": "在目前 Fiori 標籤中執行角色或目錄擴充工作流程。"
+  },
+  "mode": {
+    "message": "工作流程"
+  },
+  "role": {
+    "message": "維護業務角色"
+  },
+  "catalog": {
+    "message": "自訂目錄擴展"
+  },
+  "deployed": {
+    "message": "部署的应用程序名称"
+  },
+  "deployName": {
+    "message": "ui5-deploy.yaml 中的 app.name"
+  },
+  "roleIds": {
+    "message": "目錄 ID，以逗號分隔"
+  },
+  "publishHint": {
+    "message": "用逗號分隔 ID。應用程式名稱變成 YY1_<NAME>_UI5R 且擴充功能會自動發布。"
+  },
+  "iam": {
+    "message": "IAM應用程式"
+  },
+  "desc": {
+    "message": "描述"
+  },
+  "service": {
+    "message": "OData 服務 URL"
+  },
+  "businessCatalog": {
+    "message": "客製化業務目錄"
+  },
+  "roleInfo": {
+    "message": "業務角色"
+  },
+  "fill": {
+    "message": "填入樣本值"
+  },
+  "catalogId": {
+    "message": "业务目录 ID（可选）"
+  },
+  "write": {
+    "message": "無限制的寫入訪問"
+  },
+  "run": {
+    "message": "在当前 Fiori 选项卡中运行"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER · 設定和備份"
+  },
+  "optionsDesc": {
+    "message": "管理租用戶和應用程式快捷方式"
+  },
+  "backup": {
+    "message": "備份和復原"
+  },
+  "backupHint": {
+    "message": "單獨共享應用程式或租戶，或同時備份兩者。匯入與租用戶 ID 和應用程式雜湊相符的更新。"
+  },
+  "exportAll": {
+    "message": "全部導出"
+  },
+  "exportApps": {
+    "message": "導出應用程式"
+  },
+  "exportTenants": {
+    "message": "出口租戶"
+  },
+  "import": {
+    "message": "導入 JSON"
+  },
+  "saved": {
+    "message": "保存的租戶"
+  },
+  "clear": {
+    "message": "全部刪除"
+  },
+  "env": {
+    "message": "環境"
+  },
+  "aliasShort": {
+    "message": "別名"
+  },
+  "tenantId": {
+    "message": "租戶ID"
+  },
+  "url": {
+    "message": "網址"
+  },
+  "api": {
+    "message": "API網址"
+  },
+  "actions": {
+    "message": "行動"
+  },
+  "manageApps": {
+    "message": "菲奧裡快捷方式"
+  },
+  "reset": {
+    "message": "恢復預設設定"
+  },
+  "appHint": {
+    "message": "输入 Fiori 意图哈希或完整 URL。"
+  },
+  "appName": {
+    "message": "應用程式名稱"
+  },
+  "hash": {
+    "message": "意图哈希"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "remove": {
+    "message": "刪除"
+  },
+  "jump": {
+    "message": "打開"
+  },
+  "copy": {
+    "message": "複製"
+  },
+  "copied": {
+    "message": "網址已複製。"
+  },
+  "empty": {
+    "message": "Add a tenant using its six-digit ID."
+  },
+  "invalid": {
+    "message": "Enter a six-digit ID, e.g.我的400000。"
+  },
+  "removeConfirm": {
+    "message": "Delete $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Saved tenant $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "已刪除。"
+  },
+  "testData": {
+    "message": "Automation test"
+  },
+  "filled": {
+    "message": "已插入样本值。"
+  },
+  "noTab": {
+    "message": "No active tab found."
+  },
+  "launchFirst": {
+    "message": "Open a Fiori tab first."
+  },
+  "selectTenant": {
+    "message": "Open a Fiori tab or choose a saved tenant."
+  },
+  "started": {
+    "message": "Fiori automation started."
+  },
+  "enterSearch": {
+    "message": "輸入搜尋詞。"
+  },
+  "all": {
+    "message": "全部"
+  },
+  "clearCookies": {
+    "message": "清除 SAP cookie？您可能需要重新登入。"
+  },
+  "noCookies": {
+    "message": "No SAP cookies found."
+  },
+  "deletedCookies": {
+    "message": "Deleted $arg1$ cookies.刷新頁面。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Enter an app name."
+  },
+  "hashRequired": {
+    "message": "Enter a Fiori URL or intent hash."
+  },
+  "resetConfirm": {
+    "message": "Restore the default shortcuts?"
+  },
+  "clearConfirm": {
+    "message": "Delete all saved tenants?"
+  },
+  "imported": {
+    "message": "導入完成。"
+  },
+  "invalidFile": {
+    "message": "Check the backup file format."
+  },
+  "storageError": {
+    "message": "無法保存。 Check Chrome sync storage."
+  },
+  "language": {
+    "message": "語言"
+  },
+  "system": {
+    "message": "瀏覽器語言"
+  },
+  "light": {
+    "message": "淺色主題"
+  },
+  "dark": {
+    "message": "深色主題"
+  },
+  "theme": {
+    "message": "系統主題"
+  },
+  "home": {
+    "message": "Open Fiori home"
+  },
+  "contextSearch": {
+    "message": "Search Fiori for selection"
+  },
+  "contextTenant": {
+    "message": "開啟選定的租戶 ID"
+  },
+  "pin": {
+    "message": "加入收藏夾"
+  },
+  "unpin": {
+    "message": "從收藏夾中刪除"
+  },
+  "filter": {
+    "message": "Filter shortcuts"
+  },
+  "noResults": {
+    "message": "沒有符合的快捷方式。"
+  },
+  "capture": {
+    "message": "保存当前应用程序"
+  },
+  "savedApp": {
+    "message": "快捷方式已保存。"
+  },
+  "duplicate": {
+    "message": "快捷方式已經存在。"
+  },
+  "edit": {
+    "message": "編輯"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "confirmImport": {
+    "message": "Merge $arg1$ tenants and $arg2$ apps?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "自訂 CDS 視圖"
+  },
+  "app4": {
+    "message": "ABAP 运行时错误"
+  },
+  "app5": {
+    "message": "查看瀏覽器"
+  },
+  "app6": {
+    "message": "管理勞動力"
+  },
+  "app7": {
+    "message": "Export Software Collection"
+  },
+  "app8": {
+    "message": "進口代收"
+  },
+  "app9": {
+    "message": "Communication Arrangements"
+  },
+  "app10": {
+    "message": "通訊系統"
+  },
+  "app11": {
+    "message": "Maintain Communication Users"
+  },
+  "tab": {
+    "message": "選項卡"
+  },
+  "copyApi": {
+    "message": "Copy API URL"
+  },
+  "step1": {
+    "message": "[Tab] 嘗試切換到選項卡「$arg1$」($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[選項卡] 已成功切換選項卡「$arg1$」。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] 嘗試切換選項卡時出現警告：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "選項卡切換“$arg1$”最終失敗。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[作用] 開始將‘$arg1$’項目設定為無限。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[作用]（嘗試 $arg1$/$arg2$）文字匹配找到「無限」項（鍵：$arg3$）。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[作用] [警告]（嘗試 $arg1$/$arg2$）未找到有「unlimited」文字的項目，因此退回到第一項（索引 0）。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[作用] [警告]（嘗試 $arg1$/$arg2$）在選擇框「$arg3$」中找不到可選擇的項目。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[作用] 我們確認「$arg1$」項目反映為「無限制」。 （試試$arg2$/$arg3$）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[作用] [警告] 值「$arg1$」尚未反映為「無限制」。重試...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[作用] [警告] 無法將項目「$arg1$」設定為「無限制」。 （最多嘗試 $arg2$ 次後放棄）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "您的自訂目錄擴充自動化作業已成功執行！"
+  },
+  "step13": {
+    "message": "自訂目錄擴充已設定！點選螢幕底部的[儲存]按鈕。"
+  },
+  "step14": {
+    "message": "除了手動儲存業務角色外，自動化已成功執行！"
+  },
+  "step15": {
+    "message": "業務角色設定完成！點選螢幕底部的[儲存]按鈕。"
+  },
+  "step16": {
+    "message": "發生錯誤：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "app.name(IAM 應用程式 ID) 沒有輸入。"
+  },
+  "step18": {
+    "message": "[CatalogExt] 開始處理自訂目錄擴充：ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "前往 [CatalogExt] 畫面..."
+  },
+  "step20": {
+    "message": "[CatalogExt] 正在等待螢幕載入..."
+  },
+  "step21": {
+    "message": "移動失敗：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "螢幕載入逾時或失敗"
+  },
+  "step23": {
+    "message": "[CatalogExt] 已完成目錄擴充詳細資料畫面的輸入。"
+  },
+  "step24": {
+    "message": "我找不到“新增”按鈕。"
+  },
+  "step25": {
+    "message": "[CatalogExt] 點選「新增」按鈕..."
+  },
+  "step26": {
+    "message": "[CatalogExt] 在角色搜尋框中輸入：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "我在角色選擇對話框中找不到搜尋框。"
+  },
+  "step28": {
+    "message": "[CatalogExt] [警告] 找不到搜尋結果表。"
+  },
+  "step29": {
+    "message": "[CatalogExt] 選擇角色「$arg1$」行。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] 角色「$arg1$」已選擇。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [警告] 在搜尋結果中找不到角色「$arg1$」。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "按一下[CatalogExt]對話方塊中的「確定」按鈕進行新增。"
+  },
+  "step33": {
+    "message": "找不到對話框“確認”按鈕。"
+  },
+  "step34": {
+    "message": "按一下 [CatalogExt] 表標題中的「全選」複選框以選取所有角色。"
+  },
+  "step35": {
+    "message": "[警告] 未找到「全選」複選框（businesscatalogTable）。"
+  },
+  "step36": {
+    "message": "[CatalogExt] 點選「發布」按鈕。"
+  },
+  "step37": {
+    "message": "[CatalogExt] 點選發布確認對話方塊中的「發布/確認」按鈕。"
+  },
+  "step38": {
+    "message": "[CatalogExt] 點選「刷新」按鈕。"
+  },
+  "step39": {
+    "message": "[CatalogExt] 最終發布處理已成功完成。"
+  },
+  "step40": {
+    "message": "[警告] 找不到「發布」按鈕。"
+  },
+  "step41": {
+    "message": "【角色】開始處理業務角色：ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "【角色】我們偵測到您已經手動進入了現有角色的詳細編輯介面。"
+  },
+  "step43": {
+    "message": "【作用】跳過新建過程，直接進入目錄新增步驟。"
+  },
+  "step44": {
+    "message": "[角色] 前往「維護業務角色」畫面..."
+  },
+  "step45": {
+    "message": "[角色] 導覽至「新建」按鈕以建立新角色..."
+  },
+  "step46": {
+    "message": "我找不到“新建”按鈕。"
+  },
+  "step47": {
+    "message": "[角色] 點選「新建」按鈕..."
+  },
+  "step48": {
+    "message": "[角色] 輸入業務角色 ID：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[角色] 輸入業務角色詳細資料：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[角色] 偵測重複角色（停用保留 ID 或建立）。在主畫面上搜尋後儘早取消對話框並結束自動化。"
+  },
+  "step51": {
+    "message": "按一下[角色]以建立對話方塊中的取消按鈕。"
+  },
+  "step52": {
+    "message": "[角色] 嘗試在主畫面篩選列中搜尋角色 ID ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[作用] 點選執行搜尋按鈕。"
+  },
+  "step54": {
+    "message": "點選[角色]對話方塊中的「建立」按鈕..."
+  },
+  "step55": {
+    "message": "[作用] 等待載入詳細視圖畫面..."
+  },
+  "step56": {
+    "message": "【角色】由於角色已經儲存，點選「編輯」按鈕即可進入編輯模式。"
+  },
+  "step57": {
+    "message": "[作用] 已解析的目錄 ID 列表：[$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[角色] 點選新增目錄按鈕。"
+  },
+  "step59": {
+    "message": "【作用】將目錄新增表開關設定為‘關閉’。"
+  },
+  "step60": {
+    "message": "[角色] 在目錄搜尋框中輸入搜尋 ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[角色] 選擇相符的業務目錄行 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[角色] 點選應用目錄按鈕 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[作用] 偵測到目錄依賴性對話框。除非選中，否則將立即套用依賴項。"
+  },
+  "step64": {
+    "message": "[角色] 點選「套用依賴關係」按鈕。"
+  },
+  "step65": {
+    "message": "[警告] 在表中找不到符合的業務目錄 ($arg1$)。",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[作用] 關閉目錄對話框（按一下取消/關閉按鈕）。"
+  },
+  "step67": {
+    "message": "[警告] 無法導覽 select.WriteAccess 控制項以取得不受限制的設定。"
+  },
+  "step68": {
+    "message": "【角色】業務角色自動設定步驟完成！"
+  },
+  "step69": {
+    "message": "錯誤：SAP UI5 框架未載入到主視窗。請在 Fiori 螢幕上嘗試。"
+  }
+}

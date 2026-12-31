@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Az SAP S/4HANA Cloud bérlők, a Fiori parancsikonok és az automatizálás kezelése"
+  },
+  "cookies": {
+    "message": "Törölje az SAP cookie-kat"
+  },
+  "settings": {
+    "message": "Beállítások és biztonsági mentés"
+  },
+  "apps": {
+    "message": "Parancsikonok"
+  },
+  "tenants": {
+    "message": "Bérlők"
+  },
+  "automation": {
+    "message": "Automatizálás"
+  },
+  "target": {
+    "message": "Célbérlő"
+  },
+  "current": {
+    "message": "Aktuális Fiori lap"
+  },
+  "searchApps": {
+    "message": "Keressen a Fiori alkalmazásokban"
+  },
+  "query": {
+    "message": "Alkalmazás neve vagy kulcsszó"
+  },
+  "search": {
+    "message": "Keresés"
+  },
+  "shortcuts": {
+    "message": "Fiori parancsikonok"
+  },
+  "manage": {
+    "message": "Kezelése"
+  },
+  "register": {
+    "message": "Bérlő hozzáadása"
+  },
+  "syncHint": {
+    "message": "A Chrome szinkronizálási tárhelyére mentve"
+  },
+  "sync": {
+    "message": "Szinkronizálás"
+  },
+  "number": {
+    "message": "Bérlői azonosító"
+  },
+  "numberHint": {
+    "message": "én 400 000 vagy 400 000"
+  },
+  "alias": {
+    "message": "Alias / Rendszernév"
+  },
+  "environment": {
+    "message": "Környezet"
+  },
+  "dev": {
+    "message": "DEV (fejlesztés)"
+  },
+  "cust": {
+    "message": "CUST (Testreszabás)"
+  },
+  "test": {
+    "message": "TESZT (QA)"
+  },
+  "prod": {
+    "message": "TERMÉK (termelés)"
+  },
+  "addTenant": {
+    "message": "Mentés"
+  },
+  "tenantList": {
+    "message": "Megmentett bérlők"
+  },
+  "macro": {
+    "message": "Fiori automatizálás"
+  },
+  "macroHint": {
+    "message": "Futtasson egy szerepkört vagy katalógusbővítmény munkafolyamatot az aktuális Fiori lapon."
+  },
+  "mode": {
+    "message": "Munkafolyamat"
+  },
+  "role": {
+    "message": "Fenntartani az üzleti szerepeket"
+  },
+  "catalog": {
+    "message": "Egyéni katalógusbővítmények"
+  },
+  "deployed": {
+    "message": "A telepített alkalmazás neve"
+  },
+  "deployName": {
+    "message": "app.name az ui5-deploy.yaml fájlban"
+  },
+  "roleIds": {
+    "message": "Katalógusazonosítók, vesszővel elválasztva"
+  },
+  "publishHint": {
+    "message": "Az azonosítókat vesszővel válassza el. Az alkalmazás neve YY1_<NAME>_UI5R lesz, és a bővítmény automatikusan közzétételre kerül."
+  },
+  "iam": {
+    "message": "IAM alkalmazás"
+  },
+  "desc": {
+    "message": "Leírás"
+  },
+  "service": {
+    "message": "OData szolgáltatás URL-je"
+  },
+  "businessCatalog": {
+    "message": "Egyedi üzleti katalógus"
+  },
+  "roleInfo": {
+    "message": "Üzleti szerepkör"
+  },
+  "fill": {
+    "message": "Töltse ki a mintaértékeket"
+  },
+  "catalogId": {
+    "message": "Üzleti katalógusazonosító (nem kötelező)"
+  },
+  "write": {
+    "message": "Korlátlan írási hozzáférés"
+  },
+  "run": {
+    "message": "Futtassa az aktuális Fiori lapon"
+  },
+  "optionsTitle": {
+    "message": "Az SAP PUBLIC CLOUD HELPER beállításai"
+  },
+  "optionsDesc": {
+    "message": "Bérlők és alkalmazások parancsikonjainak kezelése"
+  },
+  "backup": {
+    "message": "Biztonsági mentés és visszaállítás"
+  },
+  "backupHint": {
+    "message": "Ossza meg az alkalmazásokat vagy a bérlőket külön, vagy készítsen biztonsági másolatot mindkettőről. Importálja a bérlői azonosítóknak és alkalmazáskivonatoknak megfelelő frissítéseket."
+  },
+  "exportAll": {
+    "message": "Az összes exportálása"
+  },
+  "exportApps": {
+    "message": "Alkalmazások exportálása"
+  },
+  "exportTenants": {
+    "message": "Export bérlők"
+  },
+  "import": {
+    "message": "JSON importálása"
+  },
+  "saved": {
+    "message": "Megmentett bérlők"
+  },
+  "clear": {
+    "message": "Az összes törlése"
+  },
+  "env": {
+    "message": "Környezet"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Bérlői azonosító"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Akciók"
+  },
+  "manageApps": {
+    "message": "Fiori parancsikonok"
+  },
+  "reset": {
+    "message": "Alapértékek visszaállítása"
+  },
+  "appHint": {
+    "message": "Adjon meg egy Fiori intent hash-t vagy teljes URL-t."
+  },
+  "appName": {
+    "message": "Alkalmazás neve"
+  },
+  "hash": {
+    "message": "Szándékos hash"
+  },
+  "add": {
+    "message": "Hozzáadás"
+  },
+  "remove": {
+    "message": "Törölje"
+  },
+  "jump": {
+    "message": "Nyissa meg"
+  },
+  "copy": {
+    "message": "Másolás"
+  },
+  "copied": {
+    "message": "URL másolva."
+  },
+  "empty": {
+    "message": "Adjon hozzá bérlőt a hatjegyű azonosítójával."
+  },
+  "invalid": {
+    "message": "Adjon meg egy hatjegyű azonosítót, pl. én 400000."
+  },
+  "removeConfirm": {
+    "message": "Törli az $arg1$-öt?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Mentett bérlő $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Törölve."
+  },
+  "testData": {
+    "message": "Automatizálási teszt"
+  },
+  "filled": {
+    "message": "Mintaértékek beszúrva."
+  },
+  "noTab": {
+    "message": "Nem található aktív lap."
+  },
+  "launchFirst": {
+    "message": "Először nyisson meg egy Fiori lapot."
+  },
+  "selectTenant": {
+    "message": "Nyisson meg egy Fiori lapot, vagy válasszon egy mentett bérlőt."
+  },
+  "started": {
+    "message": "A Fiori automatizálás elindult."
+  },
+  "enterSearch": {
+    "message": "Írjon be egy keresett kifejezést."
+  },
+  "all": {
+    "message": "Mind"
+  },
+  "clearCookies": {
+    "message": "Törli az SAP cookie-kat? Lehet, hogy újra be kell jelentkeznie."
+  },
+  "noCookies": {
+    "message": "Nem található SAP cookie."
+  },
+  "deletedCookies": {
+    "message": "$arg1$ cookie törölve. Frissítse az oldalt.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Adja meg az alkalmazás nevét."
+  },
+  "hashRequired": {
+    "message": "Adjon meg egy Fiori URL-t vagy szándékos hash-t."
+  },
+  "resetConfirm": {
+    "message": "Visszaállítja az alapértelmezett parancsikonokat?"
+  },
+  "clearConfirm": {
+    "message": "Törli az összes mentett bérlőt?"
+  },
+  "imported": {
+    "message": "Az importálás befejeződött."
+  },
+  "invalidFile": {
+    "message": "Ellenőrizze a biztonsági másolat fájlformátumát."
+  },
+  "storageError": {
+    "message": "Nem sikerült menteni. Ellenőrizze a Chrome szinkronizálási tárhelyét."
+  },
+  "language": {
+    "message": "Nyelv"
+  },
+  "system": {
+    "message": "Böngésző nyelve"
+  },
+  "light": {
+    "message": "Világos téma"
+  },
+  "dark": {
+    "message": "Sötét téma"
+  },
+  "theme": {
+    "message": "Rendszer téma"
+  },
+  "home": {
+    "message": "Nyissa meg a Fiori otthont"
+  },
+  "contextSearch": {
+    "message": "Keressen a Fioriban a kiválasztáshoz"
+  },
+  "contextTenant": {
+    "message": "Nyissa meg a kiválasztott bérlői azonosítót"
+  },
+  "pin": {
+    "message": "Hozzáadás a kedvencekhez"
+  },
+  "unpin": {
+    "message": "Eltávolítás a kedvencek közül"
+  },
+  "filter": {
+    "message": "Parancsikonok szűrése"
+  },
+  "noResults": {
+    "message": "Nincsenek megfelelő billentyűparancsok."
+  },
+  "capture": {
+    "message": "Az aktuális alkalmazás mentése"
+  },
+  "savedApp": {
+    "message": "Parancsikon mentve."
+  },
+  "duplicate": {
+    "message": "A parancsikon már létezik."
+  },
+  "edit": {
+    "message": "Szerkesztés"
+  },
+  "save": {
+    "message": "Mentés"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "close": {
+    "message": "Bezárás"
+  },
+  "confirmImport": {
+    "message": "Egyesít $arg1$ bérlőt és $arg2$ alkalmazást?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Egyéni CDS nézetek"
+  },
+  "app4": {
+    "message": "ABAP futásidejű hibák"
+  },
+  "app5": {
+    "message": "Böngésző megtekintése"
+  },
+  "app6": {
+    "message": "Munkaerő kezelése"
+  },
+  "app7": {
+    "message": "Export szoftvergyűjtemény"
+  },
+  "app8": {
+    "message": "Gyűjtemény importálása"
+  },
+  "app9": {
+    "message": "Kommunikációs megállapodások"
+  },
+  "app10": {
+    "message": "Kommunikációs rendszerek"
+  },
+  "app11": {
+    "message": "Kommunikációs felhasználók fenntartása"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "API URL másolása"
+  },
+  "step1": {
+    "message": "[Tab] Kísérlet váltani a(z) „$arg1$” lapra ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Sikeresen váltott '$arg1$' lapra.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Figyelmeztetés lapváltási kísérlet közben: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "A lapváltás „$arg1$” végül meghiúsult.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Szerep] Kezdje el korlátlanként beállítani a(z) „$arg1$” elemet.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Szerep] (Próbálkozzon: $arg1$/$arg2$) A megfelelő szöveg „korlátlan számú” elemet talált (kulcs: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Szerep] [Figyelmeztetés] (Kísérlet: $arg1$/$arg2$) Nem található „korlátlan” szövegű elem, ezért visszaugrik az első elemre (0. index).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Szerep] [Figyelmeztetés] (Kísérlet: $arg1$/$arg2$) Nem található kiválasztható elem a '$arg3$' jelölőmezőben.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Szerep] Megerősítettük, hogy a „$arg1$” elem „Korlátlan”-ként jelenik meg. (próbálkozás: $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Szerep] [Figyelmeztetés] Az '$arg1$' érték még nem 'korlátlan'ként jelenik meg. Próbáld újra...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Szerep] [Figyelmeztetés] Nem sikerült a '$arg1$' elemet 'Korlátlan' értékre állítani. (Add fel legfeljebb $arg2$ próbálkozás után)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Az egyéni katalógusbővítmény automatizálási feladatát sikeresen végrehajtottuk!"
+  },
+  "step13": {
+    "message": "Egyedi katalógusbővítmény beállítása! Kattintson a [Mentés] gombra a képernyő alján."
+  },
+  "step14": {
+    "message": "Az automatizálás, kivéve az üzleti szerep kézi mentését, sikeresen megtörtént!"
+  },
+  "step15": {
+    "message": "Az üzleti szerepkör beállítása kész! Kattintson a [Mentés] gombra a képernyő alján."
+  },
+  "step16": {
+    "message": "Hiba történt: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Nincs bemenet az app.name (IAM App ID) számára."
+  },
+  "step18": {
+    "message": "[CatalogExt] Kezdje el az egyéni katalógusbővítmény feldolgozását: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Lépjen a [CatalogExt] képernyőre..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Várakozás a képernyő betöltésére..."
+  },
+  "step21": {
+    "message": "Sikertelen áthelyezés: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "A képernyő betöltési időtúllépése vagy sikertelensége"
+  },
+  "step23": {
+    "message": "[KatalógusExt] A katalógusbővítés részleteinek képernyőjének bevitele befejeződött."
+  },
+  "step24": {
+    "message": "Nem találom a \"Hozzáadás\" gombot."
+  },
+  "step25": {
+    "message": "[CatalogExt] Kattintson a „Hozzáadás” gombra..."
+  },
+  "step26": {
+    "message": "[CatalogExt] A szerepkereső mezőbe írja be: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Nem találtam a keresőmezőt a szerepválasztási párbeszédpanelen."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Warning] A keresési eredmények táblázata nem található."
+  },
+  "step29": {
+    "message": "[CatalogExt] Válassza ki a „$arg1$” szerepsort.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] A „$arg1$” szerep már ki van választva.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Figyelmeztetés] A „$arg1$” szerep nem található a keresési eredmények között.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Kattintson az „OK” gombra a [CatalogExt] párbeszédpanelen a hozzáadáshoz."
+  },
+  "step33": {
+    "message": "A párbeszédpanel „Megerősítés” gombja nem található."
+  },
+  "step34": {
+    "message": "Kattintson az „Összes kijelölése” jelölőnégyzetre a [CatalogExt] táblázat fejlécében az összes szerep kiválasztásához."
+  },
+  "step35": {
+    "message": "[Figyelmeztetés] A „Minden kijelölése” jelölőnégyzet (businesscatalogTable) nem található."
+  },
+  "step36": {
+    "message": "[CatalogExt] Kattintson a „Közzététel” gombra."
+  },
+  "step37": {
+    "message": "[CatalogExt] Kattintson a „Közzététel/Megerősítés” gombra a közzététel megerősítését kérő párbeszédpanelen."
+  },
+  "step38": {
+    "message": "[CatalogExt] Kattintson a „Frissítés” gombra."
+  },
+  "step39": {
+    "message": "[CatalogExt] A végleges publikáció feldolgozása sikeresen befejeződött."
+  },
+  "step40": {
+    "message": "[Figyelmeztetés] Nem található a „Közzététel” gomb."
+  },
+  "step41": {
+    "message": "[Szerep] Az üzleti szerepkör feldolgozásának megkezdése: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Szerep] Azt észleltük, hogy már manuálisan belépett egy meglévő szerepkör részletes szerkesztési képernyőjébe."
+  },
+  "step43": {
+    "message": "[Szerep] Hagyja ki az új létrehozási folyamatot, és folytassa közvetlenül a katalógus hozzáadásának lépésével."
+  },
+  "step44": {
+    "message": "[Szerep] Lépjen az „Üzleti szerepkörök fenntartása” képernyőre..."
+  },
+  "step45": {
+    "message": "[Szerep] Navigáljon az „Új” gombra új szerepkör létrehozásához..."
+  },
+  "step46": {
+    "message": "Nem találom az \"Új\" gombot."
+  },
+  "step47": {
+    "message": "[Szerep] Kattintson az „Új” gombra..."
+  },
+  "step48": {
+    "message": "[Szerep] Az üzleti szerepkör azonosítójának megadása: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Szerep] Az üzleti szerepkör részleteinek megadása: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Szerep] Ismétlődő szerepkörök észlelése (lefoglalt azonosítók vagy létrehozás letiltása). Törölje a párbeszédpanelt és fejezze be az automatizálást a főképernyőn történő keresés után."
+  },
+  "step51": {
+    "message": "Kattintson a Mégse gombra a [Szerep] létrehozása párbeszédpanelen."
+  },
+  "step52": {
+    "message": "[Szerep] Kísérlet a szerepazonosítóra ($arg1$) keresni a főképernyő szűrősávjában...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Szerep] Kattintson a Keresés futtatása gombra."
+  },
+  "step54": {
+    "message": "Kattintson a „Létrehozás” gombra a [Szerep] párbeszédpanelen..."
+  },
+  "step55": {
+    "message": "[Szerep] Várakozás a részletes nézet képernyő betöltésére..."
+  },
+  "step56": {
+    "message": "[Szerep] Mivel a szerepkör már el lett mentve, kattintson a „Szerkesztés” gombra, hogy belépjen a szerkesztési módba."
+  },
+  "step57": {
+    "message": "[Szerep] Az elemzett katalógusazonosítók listája: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Szerep] Kattintson a Katalógus hozzáadása gombra."
+  },
+  "step59": {
+    "message": "[Szerep] Állítsa a katalógus-kiegészítési táblázat kapcsolóját „Ki” állásba."
+  },
+  "step60": {
+    "message": "[Szerep] Írja be a keresett kifejezést ($arg1$) a katalógus keresőmezőjébe...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Szerep] Válassza ki a megfelelő üzleti katalógus sort ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Szerep] Kattintson a Katalógus alkalmazása gombra ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Szerep] Katalógusfüggőségi párbeszédpanel észlelve. A függőségek azonnal alkalmazásra kerülnek, hacsak nincs bejelölve."
+  },
+  "step64": {
+    "message": "[Szerep] Kattintson a Függőség alkalmazása gombra."
+  },
+  "step65": {
+    "message": "[Figyelmeztetés] A táblázatban nem található megfelelő üzleti katalógus ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Szerep] Zárja be a katalógus párbeszédpanelt (kattintson a Mégse/Bezárás gombra)."
+  },
+  "step67": {
+    "message": "[Figyelmeztetés] Nem sikerült navigálni."
+  },
+  "step68": {
+    "message": "[Szerep] Az üzleti szerepkör automatikus konfigurálása befejeződött!"
+  },
+  "step69": {
+    "message": "Hiba: Az SAP UI5 keretrendszer nincs betöltve a főablakban. Kérjük, próbálja ki a Fiori képernyőn."
+  }
+}

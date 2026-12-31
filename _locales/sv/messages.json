@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Hantera SAP S/4HANA Cloud-hyresgäster, Fiori-genvägar och automatisering"
+  },
+  "cookies": {
+    "message": "Rensa SAP-cookies"
+  },
+  "settings": {
+    "message": "Inställningar och säkerhetskopiering"
+  },
+  "apps": {
+    "message": "Genvägar"
+  },
+  "tenants": {
+    "message": "Hyresgäster"
+  },
+  "automation": {
+    "message": "Automation"
+  },
+  "target": {
+    "message": "Mål hyresgäst"
+  },
+  "current": {
+    "message": "Aktuell Fiori-flik"
+  },
+  "searchApps": {
+    "message": "Sök i Fiori-appar"
+  },
+  "query": {
+    "message": "Appens namn eller nyckelord"
+  },
+  "search": {
+    "message": "Sök"
+  },
+  "shortcuts": {
+    "message": "Fiori genvägar"
+  },
+  "manage": {
+    "message": "Hantera"
+  },
+  "register": {
+    "message": "Lägg till hyresgäst"
+  },
+  "syncHint": {
+    "message": "Sparad i Chrome sync-lagring"
+  },
+  "sync": {
+    "message": "Synkronisera"
+  },
+  "number": {
+    "message": "Hyresgäst ID"
+  },
+  "numberHint": {
+    "message": "min400000 eller 400000"
+  },
+  "alias": {
+    "message": "Alias / Systemnamn"
+  },
+  "environment": {
+    "message": "Miljö"
+  },
+  "dev": {
+    "message": "DEV (utveckling)"
+  },
+  "cust": {
+    "message": "CUST (anpassar)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (produktion)"
+  },
+  "addTenant": {
+    "message": "Spara"
+  },
+  "tenantList": {
+    "message": "Rädda hyresgäster"
+  },
+  "macro": {
+    "message": "Fiori automation"
+  },
+  "macroHint": {
+    "message": "Kör ett arbetsflöde för roll- eller katalogtillägg på den aktuella Fiori-fliken."
+  },
+  "mode": {
+    "message": "Arbetsflöde"
+  },
+  "role": {
+    "message": "Upprätthålla affärsroller"
+  },
+  "catalog": {
+    "message": "Anpassade katalogtillägg"
+  },
+  "deployed": {
+    "message": "Namn på implementerad app"
+  },
+  "deployName": {
+    "message": "app.name i ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Katalog-ID:n, separerade med kommatecken"
+  },
+  "publishHint": {
+    "message": "Separera ID:n med kommatecken. Appens namn blir YY1_<NAME>_UI5R och tillägget publiceras automatiskt."
+  },
+  "iam": {
+    "message": "IAM-appen"
+  },
+  "desc": {
+    "message": "Beskrivning"
+  },
+  "service": {
+    "message": "OData-tjänstens URL"
+  },
+  "businessCatalog": {
+    "message": "Anpassad företagskatalog"
+  },
+  "roleInfo": {
+    "message": "Affärsroll"
+  },
+  "fill": {
+    "message": "Fyll i exempelvärden"
+  },
+  "catalogId": {
+    "message": "Företagskatalog-ID (valfritt)"
+  },
+  "write": {
+    "message": "Obegränsad skrivåtkomst"
+  },
+  "run": {
+    "message": "Kör i nuvarande Fiori-flik"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER-inställningar"
+  },
+  "optionsDesc": {
+    "message": "Hantera hyresgäster och appgenvägar"
+  },
+  "backup": {
+    "message": "Säkerhetskopiera och återställa"
+  },
+  "backupHint": {
+    "message": "Dela appar eller hyresgäster separat, eller säkerhetskopiera båda. Importera uppdateringar som matchar klient-ID:n och app-hashar."
+  },
+  "exportAll": {
+    "message": "Exportera allt"
+  },
+  "exportApps": {
+    "message": "Exportera appar"
+  },
+  "exportTenants": {
+    "message": "Export hyresgäster"
+  },
+  "import": {
+    "message": "Importera JSON"
+  },
+  "saved": {
+    "message": "Rädda hyresgäster"
+  },
+  "clear": {
+    "message": "Ta bort alla"
+  },
+  "env": {
+    "message": "Miljö"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Hyresgäst ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Åtgärder"
+  },
+  "manageApps": {
+    "message": "Fiori genvägar"
+  },
+  "reset": {
+    "message": "Återställ standardinställningar"
+  },
+  "appHint": {
+    "message": "Ange en Fiori-avsiktshash eller fullständig URL."
+  },
+  "appName": {
+    "message": "Appens namn"
+  },
+  "hash": {
+    "message": "Avsiktshash"
+  },
+  "add": {
+    "message": "Lägg till"
+  },
+  "remove": {
+    "message": "Ta bort"
+  },
+  "jump": {
+    "message": "Öppna"
+  },
+  "copy": {
+    "message": "Kopiera"
+  },
+  "copied": {
+    "message": "URL kopierad."
+  },
+  "empty": {
+    "message": "Lägg till en hyresgäst med dess sexsiffriga ID."
+  },
+  "invalid": {
+    "message": "Ange ett sexsiffrigt ID, t.ex. mina 400 000."
+  },
+  "removeConfirm": {
+    "message": "Ta bort $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Sparad hyresgäst $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Raderad."
+  },
+  "testData": {
+    "message": "Automationstest"
+  },
+  "filled": {
+    "message": "Exempelvärden infogade."
+  },
+  "noTab": {
+    "message": "Ingen aktiv flik hittades."
+  },
+  "launchFirst": {
+    "message": "Öppna en Fiori-flik först."
+  },
+  "selectTenant": {
+    "message": "Öppna en Fiori-flik eller välj en sparad hyresgäst."
+  },
+  "started": {
+    "message": "Fiori-automatisering startade."
+  },
+  "enterSearch": {
+    "message": "Ange en sökterm."
+  },
+  "all": {
+    "message": "Alla"
+  },
+  "clearCookies": {
+    "message": "Rensa SAP-cookies? Du kan behöva logga in igen."
+  },
+  "noCookies": {
+    "message": "Inga SAP-cookies hittades."
+  },
+  "deletedCookies": {
+    "message": "Raderade $arg1$ cookies. Uppdatera sidan.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Ange ett appnamn."
+  },
+  "hashRequired": {
+    "message": "Ange en Fiori-URL eller avsiktshash."
+  },
+  "resetConfirm": {
+    "message": "Återställa standardgenvägarna?"
+  },
+  "clearConfirm": {
+    "message": "Ta bort alla sparade hyresgäster?"
+  },
+  "imported": {
+    "message": "Importen slutförd."
+  },
+  "invalidFile": {
+    "message": "Kontrollera backupfilformatet."
+  },
+  "storageError": {
+    "message": "Kunde inte spara. Kontrollera Chrome sync-lagring."
+  },
+  "language": {
+    "message": "Språk"
+  },
+  "system": {
+    "message": "Webbläsarens språk"
+  },
+  "light": {
+    "message": "Lätt tema"
+  },
+  "dark": {
+    "message": "Mörkt tema"
+  },
+  "theme": {
+    "message": "Systemtema"
+  },
+  "home": {
+    "message": "Öppna Fiori hem"
+  },
+  "contextSearch": {
+    "message": "Sök i Fiori för urval"
+  },
+  "contextTenant": {
+    "message": "Öppna valt hyresgäst-ID"
+  },
+  "pin": {
+    "message": "Lägg till i favoriter"
+  },
+  "unpin": {
+    "message": "Ta bort från favoriter"
+  },
+  "filter": {
+    "message": "Filtrera genvägar"
+  },
+  "noResults": {
+    "message": "Inga matchande genvägar."
+  },
+  "capture": {
+    "message": "Spara aktuell app"
+  },
+  "savedApp": {
+    "message": "Genvägen sparad."
+  },
+  "duplicate": {
+    "message": "Genväg finns redan."
+  },
+  "edit": {
+    "message": "Redigera"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "close": {
+    "message": "Stäng"
+  },
+  "confirmImport": {
+    "message": "Slå ihop $arg1$ hyresgäster och $arg2$ appar?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Anpassade CDS-vyer"
+  },
+  "app4": {
+    "message": "ABAP Runtime Errors"
+  },
+  "app5": {
+    "message": "Visa webbläsare"
+  },
+  "app6": {
+    "message": "Hantera arbetsstyrkan"
+  },
+  "app7": {
+    "message": "Exportera programvara samling"
+  },
+  "app8": {
+    "message": "Importera samling"
+  },
+  "app9": {
+    "message": "Kommunikationsarrangemang"
+  },
+  "app10": {
+    "message": "Kommunikationssystem"
+  },
+  "app11": {
+    "message": "Underhåll kommunikationsanvändare"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopiera API URL"
+  },
+  "step1": {
+    "message": "[Tab] Försök att byta till fliken '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Flik '$arg1$' har bytts.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Varning när du försöker byta flik: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Flikbyte '$arg1$' misslyckades till slut.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Roll] Börja ställa in \"$arg1$\" objekt som obegränsade.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Roll] (Testa $arg1$/$arg2$) Textmatchning hittade \"obegränsade\" objekt (nyckel: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Roll] [Varning] (Försök $arg1$/$arg2$) Inget objekt med texten 'obegränsad' hittades, så faller tillbaka till det första objektet (index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Roll] [Varning] (Försök $arg1$/$arg2$) Inga valbara objekt hittades i urvalsrutan '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Roll] Vi bekräftade att objektet '$arg1$' återspeglades som 'Obegränsat'. (försök $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Roll] [Varning] Värdet '$arg1$' återspeglas ännu inte som 'Obegränsat'. Försök igen...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Roll] [Varning] Det gick inte att ställa in objektet '$arg1$' till 'Obegränsat'. (Ge upp efter upp till $arg2$ försök)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Ditt anpassade katalogtilläggsautomatiseringsjobb har utförts framgångsrikt!"
+  },
+  "step13": {
+    "message": "Anpassad katalogtillägg konfigurerad! Klicka på knappen [Spara] längst ner på skärmen."
+  },
+  "step14": {
+    "message": "Automatiseringen, förutom att manuellt spara affärsrollen, har utförts framgångsrikt!"
+  },
+  "step15": {
+    "message": "Konfigurationen av affärsrollen är klar! Klicka på knappen [Spara] längst ner på skärmen."
+  },
+  "step16": {
+    "message": "Ett fel inträffade: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Det finns ingen inmatning för app.name (IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Börja bearbeta anpassat katalogtillägg: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Gå till skärmen [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Väntar på att skärmen ska laddas..."
+  },
+  "step21": {
+    "message": "Flytten misslyckades: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Skärmladdningen går ut eller misslyckas"
+  },
+  "step23": {
+    "message": "[CatalogExt] Skärmen för information om katalogexpansion är klar."
+  },
+  "step24": {
+    "message": "Jag kan inte hitta knappen \"Lägg till\"."
+  },
+  "step25": {
+    "message": "[CatalogExt] Klicka på knappen \"Lägg till\"..."
+  },
+  "step26": {
+    "message": "[CatalogExt] I rollsökningsrutan anger du: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Jag kunde inte hitta sökrutan i rollvalsdialogrutan."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Varning] Sökresultattabellen hittades inte."
+  },
+  "step29": {
+    "message": "[CatalogExt] Välj rollen '$arg1$'-raden.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rollen '$arg1$' är redan vald.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Varning] Rollen '$arg1$' hittades inte i sökresultaten.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Klicka på knappen \"OK\" i dialogrutan [CatalogExt] för att lägga till den."
+  },
+  "step33": {
+    "message": "Dialogrutan 'Bekräfta' kan inte hittas."
+  },
+  "step34": {
+    "message": "Klicka på kryssrutan \"Välj alla\" i tabellhuvudet [CatalogExt] för att välja alla roller."
+  },
+  "step35": {
+    "message": "[Varning] Kryssrutan 'Välj alla' (businesscatalogTable) hittades inte."
+  },
+  "step36": {
+    "message": "[CatalogExt] Klicka på knappen \"Publicera\"."
+  },
+  "step37": {
+    "message": "[CatalogExt] Klicka på knappen \"Publicera/Bekräfta\" i dialogrutan för bekräftelse av inlägg."
+  },
+  "step38": {
+    "message": "[CatalogExt] Klicka på knappen \"Uppdatera\"."
+  },
+  "step39": {
+    "message": "[CatalogExt] Den slutliga publiceringsbearbetningen har slutförts."
+  },
+  "step40": {
+    "message": "[Varning] Kunde inte hitta knappen \"Publicera\"."
+  },
+  "step41": {
+    "message": "[Roll] Börja bearbeta affärsroll: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Roll] Vi har upptäckt att du redan manuellt har gått in i den detaljerade redigeringsskärmen för en befintlig roll."
+  },
+  "step43": {
+    "message": "[Roll] Hoppa över den nya skapandeprocessen och gå direkt till katalogtilläggssteget."
+  },
+  "step44": {
+    "message": "[Roll] Gå till skärmen \"Behåll affärsroller\"..."
+  },
+  "step45": {
+    "message": "[Roll] Navigera till knappen \"Ny\" för att skapa en ny roll..."
+  },
+  "step46": {
+    "message": "Jag kan inte hitta knappen \"Ny\"."
+  },
+  "step47": {
+    "message": "[Roll] Klicka på knappen \"Ny\"..."
+  },
+  "step48": {
+    "message": "[Roll] Ange företagsroll-ID: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Roll] Ange information om affärsroll: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Roll] Upptäck dubbletter av roller (inaktivera reserverade ID:n eller skapande). Avbryt dialogrutan och avsluta automatiseringen tidigt efter sökning på huvudskärmen."
+  },
+  "step51": {
+    "message": "Klicka på knappen Avbryt i dialogrutan för att skapa [Roll]."
+  },
+  "step52": {
+    "message": "[Roll] Försök att söka efter roll-ID ($arg1$) i huvudskärmens filterfält...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Roll] Klicka på knappen Kör sökning."
+  },
+  "step54": {
+    "message": "Klicka på knappen \"Skapa\" i dialogrutan [Roll]..."
+  },
+  "step55": {
+    "message": "[Roll] Väntar på att ladda detaljvyskärmen..."
+  },
+  "step56": {
+    "message": "[Roll] Eftersom rollen redan har sparats, klicka på knappen \"Redigera\" för att gå in i redigeringsläget."
+  },
+  "step57": {
+    "message": "[Roll] Lista över analyserade katalog-ID: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Roll] Klicka på knappen Lägg till katalog."
+  },
+  "step59": {
+    "message": "[Roll] Ställ omkopplaren för katalogtilläggstabellen till \"Av\"."
+  },
+  "step60": {
+    "message": "[Roll] Ange sökning efter ($arg1$) i katalogsökrutan...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Roll] Välj den matchande företagskatalograden ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Roll] Klicka på knappen Apply Catalog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Roll] Dialogrutan för katalogberoende har upptäckts. Beroenden tillämpas omedelbart om de inte är markerade."
+  },
+  "step64": {
+    "message": "[Roll] Klicka på knappen Använd beroende."
+  },
+  "step65": {
+    "message": "[Varning] Ingen matchande företagskatalog ($arg1$) hittades i tabellen.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Roll] Stäng katalogdialogrutan (klicka på knappen Avbryt/Stäng)."
+  },
+  "step67": {
+    "message": "[Varning] Det gick inte att navigera select.WriteAccess-kontroll för obegränsade inställningar."
+  },
+  "step68": {
+    "message": "[Roll] Steget för automatisk konfiguration av affärsroller är klart!"
+  },
+  "step69": {
+    "message": "Fel: SAP UI5-ramverket laddas inte i huvudfönstret. Prova det på Fiori-skärmen."
+  }
+}

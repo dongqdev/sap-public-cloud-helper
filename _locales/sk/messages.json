@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Spravujte SAP S/4HANA Cloud nájomníkov, skratky Fiori a automatizáciu"
+  },
+  "cookies": {
+    "message": "Vymazať súbory cookie SAP"
+  },
+  "settings": {
+    "message": "Nastavenia a zálohovanie"
+  },
+  "apps": {
+    "message": "Skratky"
+  },
+  "tenants": {
+    "message": "Nájomníci"
+  },
+  "automation": {
+    "message": "automatizácia"
+  },
+  "target": {
+    "message": "Cieľový nájomca"
+  },
+  "current": {
+    "message": "Aktuálna karta Fiori"
+  },
+  "searchApps": {
+    "message": "Vyhľadajte aplikácie Fiori"
+  },
+  "query": {
+    "message": "Názov aplikácie alebo kľúčové slovo"
+  },
+  "search": {
+    "message": "Hľadať"
+  },
+  "shortcuts": {
+    "message": "Fiori skratky"
+  },
+  "manage": {
+    "message": "Spravovať"
+  },
+  "register": {
+    "message": "Pridať nájomníka"
+  },
+  "syncHint": {
+    "message": "Uložené v úložisku synchronizácie prehliadača Chrome"
+  },
+  "sync": {
+    "message": "Synchronizovať"
+  },
+  "number": {
+    "message": "ID nájomcu"
+  },
+  "numberHint": {
+    "message": "my400000 alebo 400000"
+  },
+  "alias": {
+    "message": "Alias / Názov systému"
+  },
+  "environment": {
+    "message": "Životné prostredie"
+  },
+  "dev": {
+    "message": "DEV (vývoj)"
+  },
+  "cust": {
+    "message": "CUST (Prispôsobenie)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (výroba)"
+  },
+  "addTenant": {
+    "message": "Uložiť"
+  },
+  "tenantList": {
+    "message": "Zachránení nájomníci"
+  },
+  "macro": {
+    "message": "Automatizácia Fiori"
+  },
+  "macroHint": {
+    "message": "Spustite pracovný postup rozšírenia roly alebo katalógu na aktuálnej karte Fiori."
+  },
+  "mode": {
+    "message": "Pracovný postup"
+  },
+  "role": {
+    "message": "Udržiavanie obchodných rolí"
+  },
+  "catalog": {
+    "message": "Rozšírenia vlastného katalógu"
+  },
+  "deployed": {
+    "message": "Názov nasadenej aplikácie"
+  },
+  "deployName": {
+    "message": "app.name v ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "ID katalógu oddelené čiarkami"
+  },
+  "publishHint": {
+    "message": "ID oddeľte čiarkami. Názov aplikácie sa zmení na YY1_<NAME>_UI5R a rozšírenie sa zverejní automaticky."
+  },
+  "iam": {
+    "message": "aplikácia IAM"
+  },
+  "desc": {
+    "message": "Popis"
+  },
+  "service": {
+    "message": "URL služby OData"
+  },
+  "businessCatalog": {
+    "message": "Obchodný katalóg na mieru"
+  },
+  "roleInfo": {
+    "message": "Obchodná rola"
+  },
+  "fill": {
+    "message": "Vyplňte vzorové hodnoty"
+  },
+  "catalogId": {
+    "message": "ID obchodného katalógu (voliteľné)"
+  },
+  "write": {
+    "message": "Neobmedzený prístup k zápisu"
+  },
+  "run": {
+    "message": "Spustiť na aktuálnej karte Fiori"
+  },
+  "optionsTitle": {
+    "message": "Nastavenia SAP PUBLIC CLOUD HELPER"
+  },
+  "optionsDesc": {
+    "message": "Spravujte nájomníkov a skratky aplikácií"
+  },
+  "backup": {
+    "message": "Zálohovanie a obnovenie"
+  },
+  "backupHint": {
+    "message": "Zdieľajte aplikácie alebo nájomníkov samostatne alebo zálohujte oboje. Importujte aktualizácie, ktoré sa zhodujú s ID nájomníkov a hodnotami hash aplikácií."
+  },
+  "exportAll": {
+    "message": "Exportovať všetko"
+  },
+  "exportApps": {
+    "message": "Exportujte aplikácie"
+  },
+  "exportTenants": {
+    "message": "Exportní nájomníci"
+  },
+  "import": {
+    "message": "Importujte JSON"
+  },
+  "saved": {
+    "message": "Zachránení nájomníci"
+  },
+  "clear": {
+    "message": "Odstrániť všetky"
+  },
+  "env": {
+    "message": "Životné prostredie"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "ID nájomcu"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "URL rozhrania API"
+  },
+  "actions": {
+    "message": "Akcie"
+  },
+  "manageApps": {
+    "message": "Fiori skratky"
+  },
+  "reset": {
+    "message": "Obnoviť predvolené nastavenia"
+  },
+  "appHint": {
+    "message": "Zadajte hash zámeru Fiori alebo úplnú webovú adresu."
+  },
+  "appName": {
+    "message": "Názov aplikácie"
+  },
+  "hash": {
+    "message": "Hash zámeru"
+  },
+  "add": {
+    "message": "Pridať"
+  },
+  "remove": {
+    "message": "Odstrániť"
+  },
+  "jump": {
+    "message": "Otvorte"
+  },
+  "copy": {
+    "message": "Kopírovať"
+  },
+  "copied": {
+    "message": "Adresa URL bola skopírovaná."
+  },
+  "empty": {
+    "message": "Pridajte nájomníka pomocou jeho šesťmiestneho ID."
+  },
+  "invalid": {
+    "message": "Zadajte šesťmiestne ID, napr. mojich 400 000."
+  },
+  "removeConfirm": {
+    "message": "Odstrániť $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Zachránený nájomca $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Odstránené."
+  },
+  "testData": {
+    "message": "Test automatizácie"
+  },
+  "filled": {
+    "message": "Boli vložené vzorové hodnoty."
+  },
+  "noTab": {
+    "message": "Nenašla sa žiadna aktívna karta."
+  },
+  "launchFirst": {
+    "message": "Najprv otvorte kartu Fiori."
+  },
+  "selectTenant": {
+    "message": "Otvorte kartu Fiori alebo vyberte uloženého nájomníka."
+  },
+  "started": {
+    "message": "Spustila sa automatizácia Fiori."
+  },
+  "enterSearch": {
+    "message": "Zadajte hľadaný výraz."
+  },
+  "all": {
+    "message": "Všetky"
+  },
+  "clearCookies": {
+    "message": "Vymazať súbory cookie SAP? Možno sa budete musieť znova prihlásiť."
+  },
+  "noCookies": {
+    "message": "Nenašli sa žiadne súbory cookie SAP."
+  },
+  "deletedCookies": {
+    "message": "Odstránených $arg1$ cookies. Obnovte stránku.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Zadajte názov aplikácie."
+  },
+  "hashRequired": {
+    "message": "Zadajte webovú adresu Fiori alebo hodnotu hash zámeru."
+  },
+  "resetConfirm": {
+    "message": "Obnoviť predvolené skratky?"
+  },
+  "clearConfirm": {
+    "message": "Odstrániť všetkých uložených nájomníkov?"
+  },
+  "imported": {
+    "message": "Import dokončený."
+  },
+  "invalidFile": {
+    "message": "Skontrolujte formát záložného súboru."
+  },
+  "storageError": {
+    "message": "Nepodarilo sa uložiť. Skontrolujte úložisko synchronizácie prehliadača Chrome."
+  },
+  "language": {
+    "message": "Jazyk"
+  },
+  "system": {
+    "message": "Jazyk prehliadača"
+  },
+  "light": {
+    "message": "Svetlá téma"
+  },
+  "dark": {
+    "message": "Tmavá téma"
+  },
+  "theme": {
+    "message": "Systémová téma"
+  },
+  "home": {
+    "message": "Otvorte domov Fiori"
+  },
+  "contextSearch": {
+    "message": "Vyhľadajte výber vo Fiori"
+  },
+  "contextTenant": {
+    "message": "Otvorte vybraté ID nájomníka"
+  },
+  "pin": {
+    "message": "Pridať k obľúbeným"
+  },
+  "unpin": {
+    "message": "Odstrániť z obľúbených"
+  },
+  "filter": {
+    "message": "Filtrovať skratky"
+  },
+  "noResults": {
+    "message": "Žiadne zodpovedajúce skratky."
+  },
+  "capture": {
+    "message": "Uložiť aktuálnu aplikáciu"
+  },
+  "savedApp": {
+    "message": "Skratka bola uložená."
+  },
+  "duplicate": {
+    "message": "Skratka už existuje."
+  },
+  "edit": {
+    "message": "Upraviť"
+  },
+  "save": {
+    "message": "Uložiť"
+  },
+  "cancel": {
+    "message": "Zrušiť"
+  },
+  "close": {
+    "message": "Zavrieť"
+  },
+  "confirmImport": {
+    "message": "Zlúčiť $arg1$ nájomníkov a $arg2$ aplikácií?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Vlastné zobrazenia CDS"
+  },
+  "app4": {
+    "message": "Chyby ABAP Runtime"
+  },
+  "app5": {
+    "message": "Zobraziť prehliadač"
+  },
+  "app6": {
+    "message": "Riadiť pracovnú silu"
+  },
+  "app7": {
+    "message": "Export kolekcie softvéru"
+  },
+  "app8": {
+    "message": "Importovať kolekciu"
+  },
+  "app9": {
+    "message": "Komunikačné opatrenia"
+  },
+  "app10": {
+    "message": "Komunikačné systémy"
+  },
+  "app11": {
+    "message": "Udržujte používateľov komunikácie"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopírovať adresu URL rozhrania API"
+  },
+  "step1": {
+    "message": "[Tab] Pokus o prepnutie na kartu '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Karta '$arg1$' bola úspešne prepnutá.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Upozornenie pri pokuse o prepnutie karty: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Prepínanie kariet '$arg1$' nakoniec zlyhalo.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Role] Začnite nastavovať položky „$arg1$“ ako neobmedzené.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Role] (Skúste $arg1$/$arg2$) Zhoda textu našla „neobmedzené“ položky (Kľúč: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rola] [Upozornenie] (Pokus $arg1$/$arg2$) Nenašla sa žiadna položka s textom „neobmedzené“, takže sa vrátime k prvej položke (Index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rola] [Upozornenie] (Pokus $arg1$/$arg2$) V poli výberu '$arg3$' sa nenašli žiadne voliteľné položky.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Úloha] Potvrdili sme, že položka '$arg1$' bola označená ako 'Neobmedzené'. (skúste $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Role] [Upozornenie] Hodnota '$arg1$' sa zatiaľ neodráža ako 'Neobmedzené'. Skúsiť znova...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Role] [Upozornenie] Nepodarilo sa nastaviť položku '$arg1$' na 'Unlimited'. (Vzdajte sa až po $arg2$ pokusoch)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Vaša úloha automatizácie rozšírenia vlastného katalógu bola úspešne vykonaná!"
+  },
+  "step13": {
+    "message": "Vlastné rozšírenie katalógu bolo nastavené! Kliknite na tlačidlo [Uložiť] v spodnej časti obrazovky."
+  },
+  "step14": {
+    "message": "Automatizácia, okrem manuálneho uloženia obchodnej roly, bola úspešne vykonaná!"
+  },
+  "step15": {
+    "message": "Nastavenie obchodnej role je dokončené! Kliknite na tlačidlo [Uložiť] v spodnej časti obrazovky."
+  },
+  "step16": {
+    "message": "Vyskytla sa chyba: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Neexistuje žiadny vstup pre názov aplikácie (ID aplikácie IAM)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Začať spracovávať rozšírenie vlastného katalógu: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Prejdite na obrazovku [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Čaká sa na načítanie obrazovky..."
+  },
+  "step21": {
+    "message": "Presun zlyhal: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Načítanie obrazovky vyprší alebo zlyhá"
+  },
+  "step23": {
+    "message": "[CatalogExt] Vstup na obrazovku podrobností rozšírenia katalógu je dokončený."
+  },
+  "step24": {
+    "message": "Nemôžem nájsť tlačidlo „Pridať“."
+  },
+  "step25": {
+    "message": "[CatalogExt] Kliknite na tlačidlo „Pridať“..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Do vyhľadávacieho poľa roly zadajte: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "V dialógovom okne výberu roly sa mi nepodarilo nájsť vyhľadávacie pole."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Upozornenie] Tabuľka výsledkov vyhľadávania sa nenašla."
+  },
+  "step29": {
+    "message": "[CatalogExt] Vyberte riadok roly '$arg1$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rola '$arg1$' je už vybratá.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Varovanie] Rola '$arg1$' sa nenašla vo výsledkoch vyhľadávania.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Kliknite na tlačidlo „OK“ v dialógovom okne [CatalogExt] a pridajte ho."
+  },
+  "step33": {
+    "message": "Dialógové tlačidlo „Potvrdiť“ sa nepodarilo nájsť."
+  },
+  "step34": {
+    "message": "Kliknutím na začiarkavacie políčko „Vybrať všetko“ v hlavičke tabuľky [CatalogExt] vyberte všetky roly."
+  },
+  "step35": {
+    "message": "[Upozornenie] Začiarkavacie políčko „Vybrať všetko“ (tabuľka obchodného katalógu) sa nenašlo."
+  },
+  "step36": {
+    "message": "[CatalogExt] Kliknite na tlačidlo „Publikovať“."
+  },
+  "step37": {
+    "message": "[CatalogExt] Kliknite na tlačidlo „Publikovať/Potvrdiť“ v dialógovom okne s potvrdením odoslania."
+  },
+  "step38": {
+    "message": "[CatalogExt] Kliknite na tlačidlo „Obnoviť“."
+  },
+  "step39": {
+    "message": "[CatalogExt] Konečné spracovanie publikácie bolo úspešne dokončené."
+  },
+  "step40": {
+    "message": "[Upozornenie] Nepodarilo sa nájsť tlačidlo 'Publikovať'."
+  },
+  "step41": {
+    "message": "[Rola] Začať spracovávať obchodnú rolu: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Role] Zistili sme, že ste už manuálne vstúpili na obrazovku podrobných úprav existujúcej roly."
+  },
+  "step43": {
+    "message": "[Role] Preskočte proces vytvárania nového a prejdite priamo na krok pridania katalógu."
+  },
+  "step44": {
+    "message": "[Role] Prejdite na obrazovku „Maintain Business Roles“..."
+  },
+  "step45": {
+    "message": "[Role] Prejdite na tlačidlo „Nová“ a vytvorte novú rolu..."
+  },
+  "step46": {
+    "message": "Nemôžem nájsť tlačidlo „Nový“."
+  },
+  "step47": {
+    "message": "[Rola] Kliknite na tlačidlo „Nový“..."
+  },
+  "step48": {
+    "message": "[Role] Zadáva sa ID obchodnej roly: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Role] Zadávanie podrobností obchodnej roly: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Role] Zistiť duplicitné roly (zakázať rezervované ID alebo vytvorenie). Zrušte dialógové okno a ukončite automatizáciu skôr po vyhľadávaní na hlavnej obrazovke."
+  },
+  "step51": {
+    "message": "Kliknite na tlačidlo Zrušiť v dialógovom okne vytvorenia [Role]."
+  },
+  "step52": {
+    "message": "[Role] Pokus o vyhľadanie ID roly ($arg1$) na paneli filtra hlavnej obrazovky...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Role] Kliknite na tlačidlo Spustiť vyhľadávanie."
+  },
+  "step54": {
+    "message": "Kliknite na tlačidlo „Vytvoriť“ v dialógovom okne [Role]..."
+  },
+  "step55": {
+    "message": "[Role] Čaká sa na načítanie obrazovky podrobného zobrazenia..."
+  },
+  "step56": {
+    "message": "[Role] Keďže rola už bola uložená, kliknutím na tlačidlo „Upraviť“ prejdite do režimu úprav."
+  },
+  "step57": {
+    "message": "[Role] Zoznam analyzovaných katalógových ID: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Role] Kliknite na tlačidlo Pridať katalóg."
+  },
+  "step59": {
+    "message": "[Role] Nastavte prepínač tabuľky pridávania katalógu do polohy „Off“."
+  },
+  "step60": {
+    "message": "[Role] Zadajte vyhľadávanie ($arg1$) do vyhľadávacieho poľa katalógu...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Role] Vyberte zodpovedajúci riadok obchodného katalógu ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Role] Kliknite na tlačidlo Použiť katalóg ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Role] Bolo zistené dialógové okno závislosti katalógu. Závislosti sa aplikujú okamžite, pokiaľ nie sú začiarknuté."
+  },
+  "step64": {
+    "message": "[Role] Kliknite na tlačidlo Apply Dependency."
+  },
+  "step65": {
+    "message": "[Upozornenie] V tabuľke sa nenašiel žiadny zodpovedajúci obchodný katalóg ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Role] Zatvorte dialógové okno katalógu (kliknite na tlačidlo Zrušiť/Zatvoriť)."
+  },
+  "step67": {
+    "message": "[Upozornenie] Nepodarilo sa navigovať výberom. Ovládanie prístupu k zápisu pre neobmedzené nastavenia."
+  },
+  "step68": {
+    "message": "[Role] Krok automatickej konfigurácie obchodnej roly je dokončený!"
+  },
+  "step69": {
+    "message": "Chyba: Rámec SAP UI5 nie je načítaný v hlavnom okne. Skúste to na obrazovke Fiori."
+  }
+}

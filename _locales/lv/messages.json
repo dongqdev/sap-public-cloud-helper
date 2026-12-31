@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Pārvaldiet SAP S/4HANA mākoņa nomniekus, Fiori saīsnes un automatizāciju"
+  },
+  "cookies": {
+    "message": "Notīrīt SAP sīkfailus"
+  },
+  "settings": {
+    "message": "Iestatījumi un dublēšana"
+  },
+  "apps": {
+    "message": "Īsceļi"
+  },
+  "tenants": {
+    "message": "Īrnieki"
+  },
+  "automation": {
+    "message": "Automatizācija"
+  },
+  "target": {
+    "message": "Mērķa īrnieks"
+  },
+  "current": {
+    "message": "Pašreizējā Fiori cilne"
+  },
+  "searchApps": {
+    "message": "Meklēt Fiori lietotnēs"
+  },
+  "query": {
+    "message": "Lietotnes nosaukums vai atslēgvārds"
+  },
+  "search": {
+    "message": "Meklēt"
+  },
+  "shortcuts": {
+    "message": "Fiori īsceļi"
+  },
+  "manage": {
+    "message": "Pārvaldīt"
+  },
+  "register": {
+    "message": "Pievienot īrnieku"
+  },
+  "syncHint": {
+    "message": "Saglabāts Chrome sinhronizācijas krātuvē"
+  },
+  "sync": {
+    "message": "Sinhronizēt"
+  },
+  "number": {
+    "message": "Īrnieka ID"
+  },
+  "numberHint": {
+    "message": "mans 400 000 vai 400 000"
+  },
+  "alias": {
+    "message": "Aizstājvārds/sistēmas nosaukums"
+  },
+  "environment": {
+    "message": "Vide"
+  },
+  "dev": {
+    "message": "DEV (izstrāde)"
+  },
+  "cust": {
+    "message": "CUST (pielāgošana)"
+  },
+  "test": {
+    "message": "TESTS (QA)"
+  },
+  "prod": {
+    "message": "PROD (ražošana)"
+  },
+  "addTenant": {
+    "message": "Saglabāt"
+  },
+  "tenantList": {
+    "message": "Izglābti īrnieki"
+  },
+  "macro": {
+    "message": "Fiori automatizācija"
+  },
+  "macroHint": {
+    "message": "Palaidiet lomu vai kataloga paplašinājuma darbplūsmu pašreizējā Fiori cilnē."
+  },
+  "mode": {
+    "message": "Darbplūsma"
+  },
+  "role": {
+    "message": "Uzturēt biznesa lomas"
+  },
+  "catalog": {
+    "message": "Pielāgoti kataloga paplašinājumi"
+  },
+  "deployed": {
+    "message": "Izvietotās lietotnes nosaukums"
+  },
+  "deployName": {
+    "message": "app.name failā ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Kataloga ID, atdalīti ar komatiem"
+  },
+  "publishHint": {
+    "message": "Atdaliet ID ar komatiem. Lietotnes nosaukums kļūst par YY1_<NAME>_UI5R, un paplašinājums tiek publicēts automātiski."
+  },
+  "iam": {
+    "message": "IAM lietotne"
+  },
+  "desc": {
+    "message": "Apraksts"
+  },
+  "service": {
+    "message": "OData pakalpojuma URL"
+  },
+  "businessCatalog": {
+    "message": "Pielāgots biznesa katalogs"
+  },
+  "roleInfo": {
+    "message": "Biznesa loma"
+  },
+  "fill": {
+    "message": "Aizpildiet parauga vērtības"
+  },
+  "catalogId": {
+    "message": "Uzņēmuma kataloga ID (neobligāti)"
+  },
+  "write": {
+    "message": "Neierobežota rakstīšanas piekļuve"
+  },
+  "run": {
+    "message": "Palaist pašreizējā Fiori cilnē"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER iestatījumi"
+  },
+  "optionsDesc": {
+    "message": "Pārvaldiet nomniekus un lietotņu saīsnes"
+  },
+  "backup": {
+    "message": "Dublēšana un atjaunošana"
+  },
+  "backupHint": {
+    "message": "Kopīgojiet lietotnes vai nomniekus atsevišķi vai dublējiet abus. Importējiet atjauninājumus, kas atbilst nomnieka ID un lietotņu jaucējkodiem."
+  },
+  "exportAll": {
+    "message": "Eksportēt visu"
+  },
+  "exportApps": {
+    "message": "Eksportēt lietotnes"
+  },
+  "exportTenants": {
+    "message": "Eksporta nomnieki"
+  },
+  "import": {
+    "message": "Importēt JSON"
+  },
+  "saved": {
+    "message": "Izglābti īrnieki"
+  },
+  "clear": {
+    "message": "Dzēst visu"
+  },
+  "env": {
+    "message": "Vide"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Īrnieka ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Darbības"
+  },
+  "manageApps": {
+    "message": "Fiori īsceļi"
+  },
+  "reset": {
+    "message": "Atjaunot noklusējuma iestatījumus"
+  },
+  "appHint": {
+    "message": "Ievadiet Fiori nolūka jaucējkodu vai pilnu URL."
+  },
+  "appName": {
+    "message": "Lietotnes nosaukums"
+  },
+  "hash": {
+    "message": "Intent hash"
+  },
+  "add": {
+    "message": "Pievienot"
+  },
+  "remove": {
+    "message": "Dzēst"
+  },
+  "jump": {
+    "message": "Atvērt"
+  },
+  "copy": {
+    "message": "Kopēt"
+  },
+  "copied": {
+    "message": "URL nokopēts."
+  },
+  "empty": {
+    "message": "Pievienojiet nomnieku, izmantojot tā sešciparu ID."
+  },
+  "invalid": {
+    "message": "Ievadiet sešciparu ID, piem. mans 400 000."
+  },
+  "removeConfirm": {
+    "message": "Vai dzēst $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Saglabāts īrnieks $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Izdzēsts."
+  },
+  "testData": {
+    "message": "Automatizācijas pārbaude"
+  },
+  "filled": {
+    "message": "Ievietotas paraugvērtības."
+  },
+  "noTab": {
+    "message": "Nav atrasta neviena aktīva cilne."
+  },
+  "launchFirst": {
+    "message": "Vispirms atveriet cilni Fiori."
+  },
+  "selectTenant": {
+    "message": "Atveriet cilni Fiori vai izvēlieties saglabātu nomnieku."
+  },
+  "started": {
+    "message": "Sākās Fiori automatizācija."
+  },
+  "enterSearch": {
+    "message": "Ievadiet meklēšanas vienumu."
+  },
+  "all": {
+    "message": "Visi"
+  },
+  "clearCookies": {
+    "message": "Vai dzēst SAP sīkfailus? Iespējams, jums būs jāpierakstās vēlreiz."
+  },
+  "noCookies": {
+    "message": "Nav atrasts neviens SAP sīkfails."
+  },
+  "deletedCookies": {
+    "message": "Izdzēsti $arg1$ sīkfaili. Atsvaidziniet lapu.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Ievadiet lietotnes nosaukumu."
+  },
+  "hashRequired": {
+    "message": "Ievadiet Fiori URL vai nolūka jaucējkodu."
+  },
+  "resetConfirm": {
+    "message": "Vai atjaunot noklusējuma saīsnes?"
+  },
+  "clearConfirm": {
+    "message": "Vai dzēst visus saglabātos īrniekus?"
+  },
+  "imported": {
+    "message": "Importēšana ir pabeigta."
+  },
+  "invalidFile": {
+    "message": "Pārbaudiet dublējuma faila formātu."
+  },
+  "storageError": {
+    "message": "Nevarēja saglabāt. Pārbaudiet Chrome sinhronizācijas krātuvi."
+  },
+  "language": {
+    "message": "Valoda"
+  },
+  "system": {
+    "message": "Pārlūka valoda"
+  },
+  "light": {
+    "message": "Viegla tēma"
+  },
+  "dark": {
+    "message": "Tumša tēma"
+  },
+  "theme": {
+    "message": "Sistēmas tēma"
+  },
+  "home": {
+    "message": "Atveriet Fiori mājas lapu"
+  },
+  "contextSearch": {
+    "message": "Atlasi meklējiet Fiori"
+  },
+  "contextTenant": {
+    "message": "Atveriet atlasīto nomnieka ID"
+  },
+  "pin": {
+    "message": "Pievienot izlasei"
+  },
+  "unpin": {
+    "message": "Noņemt no izlases"
+  },
+  "filter": {
+    "message": "Filtru saīsnes"
+  },
+  "noResults": {
+    "message": "Nav atbilstošu īsinājumtaustiņu."
+  },
+  "capture": {
+    "message": "Saglabājiet pašreizējo lietotni"
+  },
+  "savedApp": {
+    "message": "Saīsne saglabāta."
+  },
+  "duplicate": {
+    "message": "Īsceļš jau pastāv."
+  },
+  "edit": {
+    "message": "Rediģēt"
+  },
+  "save": {
+    "message": "Saglabāt"
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "close": {
+    "message": "Aizvērt"
+  },
+  "confirmImport": {
+    "message": "Vai apvienot $arg1$ nomniekus un $arg2$ lietotnes?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Pielāgoti CDS skati"
+  },
+  "app4": {
+    "message": "ABAP izpildlaika kļūdas"
+  },
+  "app5": {
+    "message": "Skatīt pārlūkprogrammu"
+  },
+  "app6": {
+    "message": "Pārvaldīt darbaspēku"
+  },
+  "app7": {
+    "message": "Eksportēt programmatūras kolekciju"
+  },
+  "app8": {
+    "message": "Importēt kolekciju"
+  },
+  "app9": {
+    "message": "Komunikācijas kārtība"
+  },
+  "app10": {
+    "message": "Sakaru sistēmas"
+  },
+  "app11": {
+    "message": "Uzturēt komunikācijas lietotājus"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopēt API URL"
+  },
+  "step1": {
+    "message": "[Tab] Mēģinājums pārslēgties uz cilni “$arg1$” ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Cilne] Veiksmīgi pārslēgta cilne “$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Cilne] Brīdinājums, mēģinot pārslēgt cilni: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Cilņu pārslēgšana “$arg1$” galu galā neizdevās.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Loma] Sāciet iestatīt “$arg1$” vienumus kā neierobežotus.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Loma] (Izmēģiniet $arg1$/$arg2$) Teksts, kas atbilst atbilstošām prasībām, atrada \"neierobežotu\" vienumu skaitu (atslēga: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Loma] [Brīdinājums] (Mēģinājums $arg1$/$arg2$) Netika atrasts neviens vienums ar tekstu “unlimited”, tāpēc atgriežas pie pirmā vienuma (0. rādītājs).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Loma] [Brīdinājums] (Mēģinājums $arg1$/$arg2$) Atlases lodziņā \"$arg3$\" netika atrasts neviens atlasāms vienums.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Loma] Mēs apstiprinājām, ka vienums “$arg1$” tika atspoguļots kā “Neierobežots”. (mēģiniet $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Loma] [Brīdinājums] Vērtība “$arg1$” vēl nav atspoguļota kā “Unlimited”. Mēģināt vēlreiz...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Loma] [Brīdinājums] Neizdevās iestatīt vienumu “$arg1$” uz “Unlimited”. (Atteikties pēc līdz pat $arg2$ mēģinājumiem)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Jūsu pielāgotā kataloga paplašinājuma automatizācijas darbs ir veiksmīgi veikts!"
+  },
+  "step13": {
+    "message": "Ir iestatīts pielāgots kataloga paplašinājums! Noklikšķiniet uz pogas [Saglabāt] ekrāna apakšā."
+  },
+  "step14": {
+    "message": "Automatizācija, izņemot manuālu biznesa lomas saglabāšanu, ir veiksmīgi veikta!"
+  },
+  "step15": {
+    "message": "Uzņēmējdarbības lomu iestatīšana ir pabeigta! Noklikšķiniet uz pogas [Saglabāt] ekrāna apakšā."
+  },
+  "step16": {
+    "message": "Radās kļūda: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Nav ievades vienumam app.name (IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Sāciet apstrādāt pielāgotā kataloga paplašinājumu: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Dodieties uz [CatalogExt] ekrānu..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Gaida ekrāna ielādi..."
+  },
+  "step21": {
+    "message": "Pārvietošana neizdevās: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Ekrāna ielādes noildze vai tā neizdodas"
+  },
+  "step23": {
+    "message": "[CatalogExt] Kataloga paplašināšanas informācijas ekrāna ievade ir pabeigta."
+  },
+  "step24": {
+    "message": "Es nevaru atrast pogu \"Pievienot\"."
+  },
+  "step25": {
+    "message": "[CatalogExt] Noklikšķiniet uz pogas \"Pievienot\"..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Lomu meklēšanas lodziņā ievadiet: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Es nevarēju atrast meklēšanas lodziņu lomu atlases dialoglodziņā."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Brīdinājums] Meklēšanas rezultātu tabula nav atrasta."
+  },
+  "step29": {
+    "message": "[CatalogExt] Atlasiet lomu rindu “$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Loma “$arg1$” jau ir atlasīta.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Brīdinājums] Meklēšanas rezultātos nav atrasta loma “$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Noklikšķiniet uz pogas “OK” dialoglodziņā [CatalogExt], lai to pievienotu."
+  },
+  "step33": {
+    "message": "Dialoga poga “Apstiprināt” nav atrodama."
+  },
+  "step34": {
+    "message": "Tabulas [CatalogExt] galvenē noklikšķiniet uz izvēles rūtiņas Atlasīt visu, lai atlasītu visas lomas."
+  },
+  "step35": {
+    "message": "[Brīdinājums] Netika atrasta izvēles rūtiņa “Atlasīt visu” (businesscatalogTable)."
+  },
+  "step36": {
+    "message": "[CatalogExt] Noklikšķiniet uz pogas “Publicēt”."
+  },
+  "step37": {
+    "message": "[CatalogExt] Publicēšanas apstiprināšanas dialoglodziņā noklikšķiniet uz pogas Publicēt/Apstiprināt."
+  },
+  "step38": {
+    "message": "[CatalogExt] Noklikšķiniet uz pogas Atsvaidzināt."
+  },
+  "step39": {
+    "message": "[CatalogExt] Galīgā publikācijas apstrāde ir veiksmīgi pabeigta."
+  },
+  "step40": {
+    "message": "[Brīdinājums] Nevarēja atrast pogu “Publicēt”."
+  },
+  "step41": {
+    "message": "[Loma] Sāciet apstrādāt uzņēmuma lomu: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Loma] Esam konstatējuši, ka esat jau manuāli ievadījis esošās lomas detalizētās rediģēšanas ekrānu."
+  },
+  "step43": {
+    "message": "[Loma] Izlaidiet jaunā izveides procesu un pārejiet tieši uz kataloga pievienošanas darbību."
+  },
+  "step44": {
+    "message": "[Loma] Dodieties uz ekrānu “Uzturēt uzņēmējdarbības lomas”..."
+  },
+  "step45": {
+    "message": "[Loma] Pārejiet uz pogu Jauns, lai izveidotu jaunu lomu..."
+  },
+  "step46": {
+    "message": "Es nevaru atrast pogu \"Jauns\"."
+  },
+  "step47": {
+    "message": "[Loma] Noklikšķiniet uz pogas Jauns..."
+  },
+  "step48": {
+    "message": "[Loma] Uzņēmuma lomas ID ievadīšana: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Loma] Uzņēmuma lomas informācijas ievadīšana: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Loma] Noteikt dublētās lomas (atspējot rezervētos ID vai izveidi). Atceliet dialogu un pabeidziet automatizāciju agri pēc meklēšanas galvenajā ekrānā."
+  },
+  "step51": {
+    "message": "Noklikšķiniet uz pogas Atcelt [Lomas] izveides dialoglodziņā."
+  },
+  "step52": {
+    "message": "[Loma] Mēģinājums meklēt lomas ID ($arg1$) galvenā ekrāna filtra joslā...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Loma] Noklikšķiniet uz pogas Palaist meklēšanu."
+  },
+  "step54": {
+    "message": "Dialoglodziņā [Loma] noklikšķiniet uz pogas Izveidot..."
+  },
+  "step55": {
+    "message": "[Loma] Gaida detalizētā skata ekrāna ielādi..."
+  },
+  "step56": {
+    "message": "[Loma] Tā kā loma jau ir saglabāta, noklikšķiniet uz pogas Rediģēt, lai pārietu uz rediģēšanas režīmu."
+  },
+  "step57": {
+    "message": "[Loma] Parsēto katalogu ID saraksts: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Loma] Noklikšķiniet uz pogas Pievienot katalogu."
+  },
+  "step59": {
+    "message": "[Loma] Iestatiet kataloga pievienošanas tabulas slēdzi stāvoklī “Izslēgts”."
+  },
+  "step60": {
+    "message": "[Loma] Kataloga meklēšanas lodziņā ievadiet meklēšanu ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Loma] Atlasiet atbilstošo uzņēmumu kataloga rindu ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Loma] Noklikšķiniet uz pogas Lietot katalogu ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Loma] Konstatēts kataloga atkarības dialoglodziņš. Atkarības tiek piemērotas nekavējoties, ja vien tās nav atzīmētas."
+  },
+  "step64": {
+    "message": "[Loma] Noklikšķiniet uz pogas Apply Dependency."
+  },
+  "step65": {
+    "message": "[Brīdinājums] Tabulā netika atrasts atbilstošs uzņēmumu katalogs ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Loma] Aizveriet kataloga dialoglodziņu (noklikšķiniet uz pogas Atcelt/aizvērt)."
+  },
+  "step67": {
+    "message": "[Brīdinājums] Neizdevās pārvietoties uz atlasi. WriteAccess kontrole neierobežotiem iestatījumiem."
+  },
+  "step68": {
+    "message": "[Loma] Uzņēmējdarbības lomas automātiskās konfigurācijas darbība ir pabeigta!"
+  },
+  "step69": {
+    "message": "Kļūda: SAP UI5 ietvars nav ielādēts galvenajā logā. Lūdzu, izmēģiniet to Fiori ekrānā."
+  }
+}

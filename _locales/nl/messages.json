@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Beheer SAP S/4HANA Cloud-tenants, Fiori-snelkoppelingen en automatisering"
+  },
+  "cookies": {
+    "message": "Wis SAP-cookies"
+  },
+  "settings": {
+    "message": "Instellingen en back-up"
+  },
+  "apps": {
+    "message": "Snelkoppelingen"
+  },
+  "tenants": {
+    "message": "Huurders"
+  },
+  "automation": {
+    "message": "Automatisering"
+  },
+  "target": {
+    "message": "Doelhuurder"
+  },
+  "current": {
+    "message": "Huidig Fiori-tabblad"
+  },
+  "searchApps": {
+    "message": "Zoek in Fiori-apps"
+  },
+  "query": {
+    "message": "App-naam of trefwoord"
+  },
+  "search": {
+    "message": "Zoeken"
+  },
+  "shortcuts": {
+    "message": "Fiori-snelkoppelingen"
+  },
+  "manage": {
+    "message": "Beheer"
+  },
+  "register": {
+    "message": "Huurder toevoegen"
+  },
+  "syncHint": {
+    "message": "Opgeslagen in Chrome-synchronisatieopslag"
+  },
+  "sync": {
+    "message": "Synchroniseren"
+  },
+  "number": {
+    "message": "Huurder-ID"
+  },
+  "numberHint": {
+    "message": "mijn400000 of 400000"
+  },
+  "alias": {
+    "message": "Alias / Systeemnaam"
+  },
+  "environment": {
+    "message": "Milieu"
+  },
+  "dev": {
+    "message": "DEV (ontwikkeling)"
+  },
+  "cust": {
+    "message": "AANGEPASTE (Aanpassen)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (productie)"
+  },
+  "addTenant": {
+    "message": "Opslaan"
+  },
+  "tenantList": {
+    "message": "Opgeslagen huurders"
+  },
+  "macro": {
+    "message": "Fiori-automatisering"
+  },
+  "macroHint": {
+    "message": "Voer een workflow voor rol- of catalogusextensies uit op het huidige Fiori-tabblad."
+  },
+  "mode": {
+    "message": "Werkstroom"
+  },
+  "role": {
+    "message": "Behoud zakelijke rollen"
+  },
+  "catalog": {
+    "message": "Aangepaste catalogusextensies"
+  },
+  "deployed": {
+    "message": "Naam van geïmplementeerde app"
+  },
+  "deployName": {
+    "message": "app.naam in ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Catalogus-ID's, gescheiden door komma's"
+  },
+  "publishHint": {
+    "message": "Scheid ID's met komma's. De app-naam wordt YY1_<NAME>_UI5R en de extensie wordt automatisch gepubliceerd."
+  },
+  "iam": {
+    "message": "IAM-app"
+  },
+  "desc": {
+    "message": "Beschrijving"
+  },
+  "service": {
+    "message": "OData-service-URL"
+  },
+  "businessCatalog": {
+    "message": "Aangepaste bedrijfscatalogus"
+  },
+  "roleInfo": {
+    "message": "Zakelijke rol"
+  },
+  "fill": {
+    "message": "Vul voorbeeldwaarden in"
+  },
+  "catalogId": {
+    "message": "Bedrijfscatalogus-ID (optioneel)"
+  },
+  "write": {
+    "message": "Onbeperkte schrijftoegang"
+  },
+  "run": {
+    "message": "Uitvoeren in het huidige Fiori-tabblad"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPER-instellingen"
+  },
+  "optionsDesc": {
+    "message": "Beheer tenants en app-snelkoppelingen"
+  },
+  "backup": {
+    "message": "Back-up en herstel"
+  },
+  "backupHint": {
+    "message": "Deel apps of tenants afzonderlijk, of maak een back-up van beide. Importeer updates die overeenkomen met tenant-ID's en app-hashes."
+  },
+  "exportAll": {
+    "message": "Alles exporteren"
+  },
+  "exportApps": {
+    "message": "Apps exporteren"
+  },
+  "exportTenants": {
+    "message": "Huurders exporteren"
+  },
+  "import": {
+    "message": "JSON importeren"
+  },
+  "saved": {
+    "message": "Opgeslagen huurders"
+  },
+  "clear": {
+    "message": "Alles verwijderen"
+  },
+  "env": {
+    "message": "Milieu"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Huurder-ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API-URL"
+  },
+  "actions": {
+    "message": "Acties"
+  },
+  "manageApps": {
+    "message": "Fiori-snelkoppelingen"
+  },
+  "reset": {
+    "message": "Standaardwaarden herstellen"
+  },
+  "appHint": {
+    "message": "Voer een Fiori-intentie-hash of volledige URL in."
+  },
+  "appName": {
+    "message": "App-naam"
+  },
+  "hash": {
+    "message": "Intentie hasj"
+  },
+  "add": {
+    "message": "Toevoegen"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "jump": {
+    "message": "Openen"
+  },
+  "copy": {
+    "message": "Kopieer"
+  },
+  "copied": {
+    "message": "URL gekopieerd."
+  },
+  "empty": {
+    "message": "Voeg een tenant toe met behulp van de zescijferige ID."
+  },
+  "invalid": {
+    "message": "Voer een zescijferige ID in, b.v. mijn400000."
+  },
+  "removeConfirm": {
+    "message": "$arg1$ verwijderen?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Opgeslagen huurder $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Verwijderd."
+  },
+  "testData": {
+    "message": "Automatiseringstest"
+  },
+  "filled": {
+    "message": "Voorbeeldwaarden ingevoegd."
+  },
+  "noTab": {
+    "message": "Geen actief tabblad gevonden."
+  },
+  "launchFirst": {
+    "message": "Open eerst een Fiori-tabblad."
+  },
+  "selectTenant": {
+    "message": "Open een Fiori-tabblad of kies een opgeslagen huurder."
+  },
+  "started": {
+    "message": "De Fiori-automatisering is gestart."
+  },
+  "enterSearch": {
+    "message": "Voer een zoekterm in."
+  },
+  "all": {
+    "message": "Allemaal"
+  },
+  "clearCookies": {
+    "message": "SAP-cookies wissen? Mogelijk moet u zich opnieuw aanmelden."
+  },
+  "noCookies": {
+    "message": "Geen SAP-cookies gevonden."
+  },
+  "deletedCookies": {
+    "message": "$arg1$ cookies verwijderd. Vernieuw de pagina.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Voer een app-naam in."
+  },
+  "hashRequired": {
+    "message": "Voer een Fiori-URL of intentie-hash in."
+  },
+  "resetConfirm": {
+    "message": "De standaardsnelkoppelingen herstellen?"
+  },
+  "clearConfirm": {
+    "message": "Alle opgeslagen tenants verwijderen?"
+  },
+  "imported": {
+    "message": "Importeren voltooid."
+  },
+  "invalidFile": {
+    "message": "Controleer het back-upbestandsformaat."
+  },
+  "storageError": {
+    "message": "Kan niet opslaan. Controleer Chrome-synchronisatieopslag."
+  },
+  "language": {
+    "message": "Taal"
+  },
+  "system": {
+    "message": "Browsertaal"
+  },
+  "light": {
+    "message": "Licht thema"
+  },
+  "dark": {
+    "message": "Donker thema"
+  },
+  "theme": {
+    "message": "Systeem thema"
+  },
+  "home": {
+    "message": "Open Fiori-huis"
+  },
+  "contextSearch": {
+    "message": "Zoek in Fiori naar selectie"
+  },
+  "contextTenant": {
+    "message": "Open de geselecteerde tenant-ID"
+  },
+  "pin": {
+    "message": "Toevoegen aan favorieten"
+  },
+  "unpin": {
+    "message": "Verwijderen uit favorieten"
+  },
+  "filter": {
+    "message": "Snelkoppelingen filteren"
+  },
+  "noResults": {
+    "message": "Geen overeenkomende snelkoppelingen."
+  },
+  "capture": {
+    "message": "Bewaar huidige app"
+  },
+  "savedApp": {
+    "message": "Snelkoppeling opgeslagen."
+  },
+  "duplicate": {
+    "message": "Er bestaat al een snelkoppeling."
+  },
+  "edit": {
+    "message": "Bewerken"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "cancel": {
+    "message": "Annuleer"
+  },
+  "close": {
+    "message": "Sluiten"
+  },
+  "confirmImport": {
+    "message": "$arg1$ tenants en $arg2$ apps samenvoegen?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Aangepaste CDS-weergaven"
+  },
+  "app4": {
+    "message": "ABAP Runtime-fouten"
+  },
+  "app5": {
+    "message": "Browser bekijken"
+  },
+  "app6": {
+    "message": "Beheer personeel"
+  },
+  "app7": {
+    "message": "Softwareverzameling exporteren"
+  },
+  "app8": {
+    "message": "Verzameling importeren"
+  },
+  "app9": {
+    "message": "Communicatieregelingen"
+  },
+  "app10": {
+    "message": "Communicatiesystemen"
+  },
+  "app11": {
+    "message": "Onderhoud communicatiegebruikers"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopieer API-URL"
+  },
+  "step1": {
+    "message": "[Tab] Probeer over te schakelen naar tabblad '$arg1$' ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Er is met succes van tabblad '$arg1$' gewisseld.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Waarschuwing tijdens poging om van tabblad te wisselen: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Het schakelen tussen tabbladen '$arg1$' is uiteindelijk mislukt.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Rol] Begin met het instellen van ‘$arg1$’ items als onbeperkt.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Rol] (Probeer $arg1$/$arg2$) Tekstmatching heeft 'onbeperkte' items gevonden (sleutel: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Rol] [Waarschuwing] (Poging $arg1$/$arg2$) Geen item met tekst 'onbeperkt' gevonden, valt dus terug op het eerste item (Index 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Rol] [Waarschuwing] (Poging $arg1$/$arg2$) Geen selecteerbare items gevonden in selectievak '$arg3$'.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Rol] We hebben bevestigd dat het item '$arg1$' werd weergegeven als 'Onbeperkt'. (probeer $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Rol] [Waarschuwing] De waarde '$arg1$' wordt nog niet weergegeven als 'Onbeperkt'. Opnieuw proberen...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Rol] [Waarschuwing] Kan item '$arg1$' niet instellen op 'Onbeperkt'. (Opgeven na maximaal $arg2$ pogingen)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Uw automatiseringstaak voor aangepaste catalogusextensies is met succes uitgevoerd!"
+  },
+  "step13": {
+    "message": "Aangepaste catalogusextensie ingesteld! Klik op de knop [Opslaan] onderaan het scherm."
+  },
+  "step14": {
+    "message": "De automatisering, behalve het handmatig opslaan van de bedrijfsrol, is succesvol uitgevoerd!"
+  },
+  "step15": {
+    "message": "Installatie van bedrijfsrol voltooid! Klik op de knop [Opslaan] onderaan het scherm."
+  },
+  "step16": {
+    "message": "Er is een fout opgetreden: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Er is geen invoer voor app.name(IAM App ID)."
+  },
+  "step18": {
+    "message": "[CatalogExt] Begin met het verwerken van aangepaste catalogusextensie: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Ga naar het scherm [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Wachten tot het scherm is geladen..."
+  },
+  "step21": {
+    "message": "Verplaatsen mislukt: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Er treedt een time-out op bij het laden van het scherm of het mislukt"
+  },
+  "step23": {
+    "message": "[CatalogExt] Toegang tot het scherm met details over de catalogusuitbreiding is voltooid."
+  },
+  "step24": {
+    "message": "Ik kan de knop 'Toevoegen' niet vinden."
+  },
+  "step25": {
+    "message": "[CatalogExt] Klik op de knop 'Toevoegen'..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Voer in het rolzoekvak het volgende in: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Ik kon het zoekvak niet vinden in het rolselectiedialoogvenster."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Waarschuwing] Tabel met zoekresultaten niet gevonden."
+  },
+  "step29": {
+    "message": "[CatalogExt] Selecteer de rol '$arg1$' rij.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Rol '$arg1$' is al geselecteerd.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Waarschuwing] Rol '$arg1$' niet gevonden in zoekresultaten.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Klik op de knop ‘OK’ in het dialoogvenster [CatalogExt] om deze toe te voegen."
+  },
+  "step33": {
+    "message": "De dialoogknop 'Bevestigen' kan niet worden gevonden."
+  },
+  "step34": {
+    "message": "Klik op het selectievakje ‘Alles selecteren’ in de tabelkop [CatalogExt] om alle rollen te selecteren."
+  },
+  "step35": {
+    "message": "[Waarschuwing] Het selectievakje 'Alles selecteren' (businesscatalogTable) is niet gevonden."
+  },
+  "step36": {
+    "message": "[CatalogExt] Klik op de knop ‘Publiceren’."
+  },
+  "step37": {
+    "message": "[CatalogExt] Klik op de knop ‘Publiceren/Bevestigen’ in het bevestigingsvenster voor het plaatsen van een bericht."
+  },
+  "step38": {
+    "message": "[CatalogExt] Klik op de knop ‘Vernieuwen’."
+  },
+  "step39": {
+    "message": "[CatalogExt] Definitieve publicatieverwerking is met succes voltooid."
+  },
+  "step40": {
+    "message": "[Waarschuwing] Kan de knop 'Publiceren' niet vinden."
+  },
+  "step41": {
+    "message": "[Role] Begin met het verwerken van bedrijfsrol: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Rol] We hebben vastgesteld dat u al handmatig het gedetailleerde bewerkingsscherm van een bestaande rol hebt geopend."
+  },
+  "step43": {
+    "message": "[Rol] Sla het nieuwe creatieproces over en ga direct naar de stap voor het toevoegen van de catalogus."
+  },
+  "step44": {
+    "message": "[Rol] Ga naar het scherm ‘Bedrijfsrollen onderhouden’..."
+  },
+  "step45": {
+    "message": "[Rol] Navigeer naar de knop ‘Nieuw’ om een nieuwe rol aan te maken..."
+  },
+  "step46": {
+    "message": "Ik kan de knop 'Nieuw' niet vinden."
+  },
+  "step47": {
+    "message": "[Rol] Klik op de knop ‘Nieuw’..."
+  },
+  "step48": {
+    "message": "[Rol] Bedrijfsrol-ID invoeren: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Rol] Gegevens van de bedrijfsrol invoeren: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Rol] Detecteer dubbele rollen (schakel gereserveerde ID's of creatie uit). Annuleer het dialoogvenster en beëindig de automatisering voortijdig na het zoeken op het hoofdscherm."
+  },
+  "step51": {
+    "message": "Klik op de knop Annuleren in het dialoogvenster voor het maken van [Rol]."
+  },
+  "step52": {
+    "message": "[Rol] Probeer te zoeken naar rol-ID ($arg1$) in de filterbalk van het hoofdscherm...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Rol] Klik op de knop Zoekopdracht uitvoeren."
+  },
+  "step54": {
+    "message": "Klik op de knop ‘Aanmaken’ in het dialoogvenster [Rol]..."
+  },
+  "step55": {
+    "message": "[Rol] Wachten op het laden van het gedetailleerde weergavescherm..."
+  },
+  "step56": {
+    "message": "[Rol] Omdat de rol al is opgeslagen, klikt u op de knop ‘Bewerken’ om naar de bewerkingsmodus te gaan."
+  },
+  "step57": {
+    "message": "[Rol] Lijst met geparseerde catalogus-ID's: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Rol] Klik op de knop Catalogus toevoegen."
+  },
+  "step59": {
+    "message": "[Rol] Zet de schakelaar voor de catalogustoevoegingstabel op ‘Uit’."
+  },
+  "step60": {
+    "message": "[Rol] Voer de zoekopdracht in naar ($arg1$) in het zoekvak van de catalogus...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Rol] Selecteer de overeenkomende bedrijfscatalogusrij ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Rol] Klik op de knop Catalogus toepassen ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Rol] Dialoogvenster voor catalogusafhankelijkheid gedetecteerd. Afhankelijkheden worden onmiddellijk toegepast, tenzij aangevinkt."
+  },
+  "step64": {
+    "message": "[Rol] Klik op de knop Afhankelijkheid toepassen."
+  },
+  "step65": {
+    "message": "[Waarschuwing] Er is geen overeenkomende bedrijfscatalogus ($arg1$) gevonden in de tabel.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Rol] Sluit het catalogusdialoogvenster (klik op de knop Annuleren/Sluiten)."
+  },
+  "step67": {
+    "message": "[Waarschuwing] Kan niet navigeren door select.WriteAccess-controle voor onbeperkte instellingen."
+  },
+  "step68": {
+    "message": "[Rol] De stap voor automatische configuratie van de bedrijfsrol is voltooid!"
+  },
+  "step69": {
+    "message": "Fout: SAP UI5-framework is niet geladen in het hoofdvenster. Probeer het alstublieft op het Fiori-scherm."
+  }
+}

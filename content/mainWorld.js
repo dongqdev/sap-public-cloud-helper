@@ -1,8 +1,14 @@
-// content/mainWorld.js - SAP Public Cloud Helper Main World Script (SAP UI5 Control API & CSP bypass)
+// content/mainWorld.js - SAP PUBLIC CLOUD HELPER Main World Script (SAP UI5 Control API & CSP bypass)
 
 (() => {
-  console.log('[SAP Public Cloud Helper] Main World Script Injected & Executed.');
+  console.log('[SAP PUBLIC CLOUD HELPER] Main World Script Injected & Executed.');
 
+  function message(key, ...args) {
+    const template = labels[key] || key;
+    return template.replace(/\$arg(\d+)\$/g, (_, n) => args[n - 1]);
+  }
+
+  let labels = {};
   class FioriUi5AutomationEngine {
     constructor(cfg) {
       this.config = cfg;
@@ -163,7 +169,7 @@
     }
 
     // SAP UI5 IconTabBar용 탭 전환 및 재시도 헬퍼 함수
-    async switchTab(tabCtrl, tabName = '탭', retries = 3) {
+    async switchTab(tabCtrl, tabName = labels.tab, retries = 3) {
       if (!tabCtrl) return false;
       const parentBar = tabCtrl.getParent ? tabCtrl.getParent() : null;
       if (!parentBar || typeof parentBar.setSelectedKey !== 'function') {
@@ -178,7 +184,7 @@
 
       for (let i = 1; i <= retries; i++) {
         try {
-          this.log(`[Tab] '${tabName}' 탭으로 전환 시도 (${i}/${retries})...`);
+          this.log(message('step1', tabName, i, retries));
 
           parentBar.setSelectedKey(key);
           parentBar.fireSelect({
@@ -190,16 +196,16 @@
           await this.delay(150);
 
           if (parentBar.getSelectedKey() === key) {
-            this.log(`[Tab] '${tabName}' 탭 전환 성공.`, 'success');
+            this.log(message('step2', tabName), 'success');
             return true;
           }
         } catch (e) {
-          this.log(`[Tab] 탭 전환 시도 중 경고: ${e.message}`, 'warning');
+          this.log(message('step3', e.message), 'warning');
         }
         await this.delay(800);
       }
 
-      throw new Error(`'${tabName}' 탭 전환에 최종 실패했습니다.`);
+      throw new Error(message('step4', tabName));
     }
 
     // 현재 선택된 항목의 텍스트가 '무제한'인지 확인하는 헬퍼 함수
@@ -210,7 +216,7 @@
         (selected && typeof selected.getText === 'function' ? selected.getText() : '') || '';
       const upperText = text.toUpperCase();
       return (
-        text.includes('무제한') ||
+        /무제한|無制限|无限制|無限制/.test(text) ||
         upperText.includes('UNRESTRICTED') ||
         upperText.includes('UNLIMITED')
       );
@@ -218,10 +224,10 @@
 
     // 셀렉트박스 권한 항목을 지능적으로 무제한으로 매핑 및 대기하는 헬퍼 함수
     // 비즈니스 카탈로그 등록 직후에는 값이 설정되어도 UI5 바인딩이 되돌리는 경우가 있어, 실제 반영을 확인할 때까지 최대 5회 재시도
-    async setSelectToUnrestricted(selectCtrl, fieldName = '액세스 권한', maxAttempts = 5) {
+    async setSelectToUnrestricted(selectCtrl, fieldName = labels.write, maxAttempts = 5) {
       if (!selectCtrl) return;
 
-      this.log(`[Role] '${fieldName}' 항목을 무제한으로 설정을 시작합니다.`);
+      this.log(message('step5', fieldName));
 
       for (let attempt = 1; attempt <= maxAttempts; attempt++) {
         // 셀렉트 박스가 활성화된 직후에도 items(Value Help) 목록은 비동기로 늦게 채워질 수 있어 최대 3초간 폴링 대기
@@ -238,7 +244,7 @@
           const text = (typeof item.getText === 'function' ? item.getText() : '') || '';
           const upperText = text.toUpperCase();
           return (
-            text.includes('무제한') ||
+            /무제한|無制限|无限制|無限制/.test(text) ||
             upperText.includes('UNRESTRICTED') ||
             upperText.includes('UNLIMITED')
           );
@@ -246,7 +252,12 @@
 
         if (unrestrictedItem && typeof selectCtrl.setSelectedItem === 'function') {
           this.log(
-            `[Role] (시도 ${attempt}/${maxAttempts}) 텍스트 매칭으로 '무제한' 항목(Key: ${typeof unrestrictedItem.getKey === 'function' ? unrestrictedItem.getKey() : '?'})을 찾았습니다.`,
+            message(
+              'step6',
+              attempt,
+              maxAttempts,
+              typeof unrestrictedItem.getKey === 'function' ? unrestrictedItem.getKey() : '?',
+            ),
           );
           selectCtrl.setSelectedItem(unrestrictedItem);
           if (
@@ -258,64 +269,46 @@
           selectCtrl.fireChange({ selectedItem: unrestrictedItem });
         } else if (items.length > 0 && typeof selectCtrl.setSelectedItem === 'function') {
           // 2) Fallback: 텍스트 매칭 실패 시에만 첫 번째 항목으로 대체 (기존 값과 동일할 수 있어 최후의 수단)
-          this.log(
-            `[Role] [경고] (시도 ${attempt}/${maxAttempts}) '무제한' 텍스트를 가진 항목을 찾지 못해 첫 번째 항목(Index 0)으로 대체 지정합니다.`,
-            'warning',
-          );
+          this.log(message('step7', attempt, maxAttempts), 'warning');
           selectCtrl.setSelectedItem(items[0]);
           selectCtrl.fireChange({ selectedItem: items[0] });
         } else {
-          this.log(
-            `[Role] [경고] (시도 ${attempt}/${maxAttempts}) '${fieldName}' 셀렉트 박스에서 선택 가능한 항목을 찾지 못했습니다.`,
-            'warning',
-          );
+          this.log(message('step8', attempt, maxAttempts, fieldName), 'warning');
         }
 
         await this.waitForUi5();
         await this.delay(200);
 
         if (this.isUnrestrictedSelected(selectCtrl)) {
-          this.log(
-            `[Role] '${fieldName}' 항목이 '무제한'으로 반영된 것을 확인했습니다. (시도 ${attempt}/${maxAttempts})`,
-            'success',
-          );
+          this.log(message('step9', fieldName, attempt, maxAttempts), 'success');
           return;
         }
 
         if (attempt < maxAttempts) {
-          this.log(
-            `[Role] [경고] '${fieldName}' 값이 아직 '무제한'으로 반영되지 않았습니다. 재시도합니다...`,
-            'warning',
-          );
+          this.log(message('step10', fieldName), 'warning');
           await this.delay(400);
         }
       }
 
-      this.log(
-        `[Role] [경고] '${fieldName}' 항목을 '무제한'으로 설정하지 못했습니다. (최대 ${maxAttempts}회 시도 후 포기)`,
-        'warning',
-      );
+      this.log(message('step11', fieldName, maxAttempts), 'warning');
     }
 
     async start() {
       try {
         if (this.config.mode === 'CATALOG_EXT') {
           await this.processCatalogExtension();
-          this.log('사용자 정의 카탈로그 확장 자동화 작업이 성공적으로 수행되었습니다!', 'success');
-          this.toast('사용자 정의 카탈로그 확장 설정 완료! 화면 하단 [저장] 버튼을 눌러주세요.');
+          this.log(message('step12'), 'success');
+          this.toast(message('step13'));
         } else {
           if (this.config.role_id) {
             await this.processBusinessRole();
           }
-          this.log(
-            '비즈니스 역할 수동 저장을 제외한 자동화 작업이 성공적으로 수행되었습니다!',
-            'success',
-          );
-          this.toast('비즈니스 역할 설정 완료! 화면 하단 [저장] 버튼을 눌러주세요.');
+          this.log(message('step14'), 'success');
+          this.toast(message('step15'));
         }
       } catch (err) {
-        this.log(`오류 발생: ${err.message}`, 'error');
-        console.error('[SAP Helper Automation Error]', err);
+        this.log(message('step16', err.message), 'error');
+        console.error('[SAP PUBLIC CLOUD HELPER Automation Error]', err);
       }
     }
 
@@ -323,7 +316,7 @@
     async processCatalogExtension() {
       const rawId = this.config.iam_id || '';
       if (!rawId) {
-        throw new Error('app.name(IAM App ID) 입력값이 없습니다.');
+        throw new Error(message('step17'));
       }
 
       let iamId = rawId.trim().toUpperCase();
@@ -334,7 +327,7 @@
         iamId = iamId + '_UI5R';
       }
 
-      this.log(`[CatalogExt] 사용자 정의 카탈로그 확장 처리 시작: ID=${iamId}`);
+      this.log(message('step18', iamId));
 
       // 1. 화면 해시 이동
       const targetHash = `#CustomCatalogExtension-maintain&/aps_iam_app_bcat_ddl/${iamId}`;
@@ -343,30 +336,30 @@
           `CustomCatalogExtension-maintain&/aps_iam_app_bcat_ddl/${iamId}`,
         )
       ) {
-        this.log(`[CatalogExt] 화면으로 이동합니다...`);
+        this.log(message('step19'));
         window.location.hash = targetHash;
         await this.delay(1000);
       }
       await this.waitForUi5();
 
       // 2. 화면 로드 대기 검증 (Title 컨트롤 유무로 판별)
-      this.log(`[CatalogExt] 화면 로드 대기 중...`);
+      this.log(message('step20'));
       const titleCtrl = await this.waitForControl('details--businesscatalogtitle', 10000);
       if (!titleCtrl) {
         const errorCtrl = this.findControl('objectNotFound--page-text');
         if (errorCtrl && typeof errorCtrl.getText === 'function') {
-          throw new Error(`이동 실패: ${errorCtrl.getText()}`);
+          throw new Error(message('step21', errorCtrl.getText()));
         }
-        throw new Error('화면 로드 타임아웃 또는 실패');
+        throw new Error(message('step22'));
       }
-      this.log(`[CatalogExt] 카탈로그 확장 상세 화면 진입 완료.`, 'success');
+      this.log(message('step23'), 'success');
 
       // 3. '추가' 버튼 클릭
       const addBtn = await this.waitForControl('details--buttonAddCatalogRole');
       if (!addBtn) {
-        throw new Error("'추가' 버튼을 찾을 수 없습니다.");
+        throw new Error(message('step24'));
       }
-      this.log(`[CatalogExt] '추가' 버튼 클릭...`);
+      this.log(message('step25'));
       addBtn.firePress();
       await this.waitForUi5();
       await this.delay(200);
@@ -381,10 +374,10 @@
         : ['SAP_CORE_BC_EXT_CBO', 'SAP_CORE_BC_EXT_UI'];
 
       for (const roleId of targetRoles) {
-        this.log(`[CatalogExt] 역할 검색창에 입력: ${roleId}`);
+        this.log(message('step26', roleId));
         const searchField = await this.waitForControl('selectCatalogRolesDialog-searchField');
         if (!searchField) {
-          throw new Error('역할 선택 다이얼로그의 검색창을 찾지 못했습니다.');
+          throw new Error(message('step27'));
         }
 
         searchField.setValue(roleId);
@@ -395,7 +388,7 @@
         // 테이블 아이템을 뒤져 100% 텍스트 일치 행 선택
         const table = this.findControl('selectCatalogRolesDialog-table');
         if (!table) {
-          this.log(`[CatalogExt] [경고] 검색 결과 테이블을 찾을 수 없습니다.`, 'error');
+          this.log(message('step28'), 'error');
           continue;
         }
 
@@ -420,12 +413,12 @@
           if (isExactMatch) {
             const isSelected = item.getSelected ? item.getSelected() : false;
             if (!isSelected) {
-              this.log(`[CatalogExt] 역할 '${roleId}' 행을 선택합니다.`);
+              this.log(message('step29', roleId));
               table.setSelectedItem(item, true);
               table.fireSelectionChange({ listItem: item, selected: true, listItems: [item] });
               await this.delay(100);
             } else {
-              this.log(`[CatalogExt] 역할 '${roleId}'는 이미 선택되어 있습니다.`);
+              this.log(message('step30', roleId));
             }
             checked = true;
             break;
@@ -433,31 +426,26 @@
         }
 
         if (!checked) {
-          this.log(
-            `[CatalogExt] [경고] 검색 결과에서 역할 '${roleId}'를 찾지 못했습니다.`,
-            'error',
-          );
+          this.log(message('step31', roleId), 'error');
         }
       }
 
       // 최종 "확인" 버튼 클릭하여 다이얼로그 설정 반영
       const okBtn = await this.waitForControl('selectCatalogRolesDialog-ok');
       if (okBtn) {
-        this.log("[CatalogExt] 다이얼로그 '확인' 버튼을 클릭하여 추가합니다.");
+        this.log(message('step32'));
         okBtn.firePress();
         await this.waitForUi5();
         await this.delay(300);
       } else {
-        throw new Error("다이얼로그 '확인' 버튼을 찾을 수 없습니다.");
+        throw new Error(message('step33'));
       }
 
       // 5. 최종 '게시 (Publish)' 진행
       // 메인 테이블의 '모두 선택' 체크박스 클릭
       const detailsTable = this.findControl('details--businesscatalogTable');
       if (detailsTable) {
-        this.log(
-          "[CatalogExt] 테이블 헤더의 '모두 선택' 체크박스를 클릭하여 역할을 전체 선택합니다.",
-        );
+        this.log(message('step34'));
         if (typeof detailsTable.selectAll === 'function') {
           detailsTable.selectAll();
           detailsTable.fireSelectionChange({ selectAll: true });
@@ -470,13 +458,13 @@
         }
         await this.delay(100);
       } else {
-        this.log("[경고] '모두 선택' 체크박스(businesscatalogTable)를 찾지 못했습니다.", 'error');
+        this.log(message('step35'), 'error');
       }
 
       // '게시' 버튼 활성화 대기 및 클릭
       const publishBtn = await this.waitForControl('buttonActiveCatalogRol');
       if (publishBtn) {
-        this.log("[CatalogExt] '게시' 버튼을 클릭합니다.");
+        this.log(message('step36'));
         publishBtn.firePress();
         await this.waitForUi5();
         await this.delay(300);
@@ -492,10 +480,10 @@
               const hasGetText = btn.getText && typeof btn.getText === 'function';
               const txt = hasGetText ? (btn.getText() || '').toUpperCase() : '';
               if (
-                txt.includes('확인') ||
+                /확인|確認|确认|確定|确定/.test(txt) ||
                 txt.includes('OK') ||
                 txt.includes('YES') ||
-                txt.includes('예')
+                /예|はい|^是$/.test(txt)
               ) {
                 confirmPublishBtn = btn;
                 break;
@@ -508,7 +496,7 @@
         }
 
         if (confirmPublishBtn) {
-          this.log("[CatalogExt] 게시 확인 다이얼로그의 '게시/확인' 버튼을 클릭합니다.");
+          this.log(message('step37'));
           confirmPublishBtn.firePress();
           await this.waitForUi5();
           await this.delay(500);
@@ -517,14 +505,14 @@
         // 최종 새로 고침 버튼 클릭
         const refreshBtn = this.findControl('buttonDetailsRefresh');
         if (refreshBtn) {
-          this.log("[CatalogExt] '새로 고침' 버튼을 클릭합니다.");
+          this.log(message('step38'));
           refreshBtn.firePress();
           await this.waitForUi5();
           await this.delay(200);
         }
-        this.log('[CatalogExt] 최종 게시 처리가 성공적으로 완료되었습니다.', 'success');
+        this.log(message('step39'), 'success');
       } else {
-        this.log("[경고] '게시' 버튼을 찾지 못했습니다.", 'error');
+        this.log(message('step40'), 'error');
       }
     }
 
@@ -534,7 +522,7 @@
       const roleTitle = this.config.role_desc || roleId;
       const catalogId = this.config.catalog_id;
 
-      this.log(`[Role] 비즈니스 역할 처리 시작: ID=${roleId}`);
+      this.log(message('step41', roleId));
 
       // 현재 사용자가 직접 역할을 클릭해 들어가서 '편집' 버튼까지 누른 상세 편집 화면인지 판정
       const isAlreadyInDetails =
@@ -543,28 +531,26 @@
         this.findControl('iconTabFilter.BusinessCatalog');
 
       if (isAlreadyInDetails) {
-        this.log(
-          '[Role] 이미 기존 역할의 상세 편집 화면에 수동으로 진입해 있는 상태를 감지했습니다.',
-        );
-        this.log('[Role] 신규 생성 절차를 건너뛰고 카탈로그 추가 단계로 직행합니다.');
+        this.log(message('step42'));
+        this.log(message('step43'));
       } else {
         // 1. 화면 해시 이동
         const targetHash = '#BusinessUserRole-maintainNew';
         if (!window.location.hash.includes('BusinessUserRole-maintainNew')) {
-          this.log(`[Role] 'Maintain Business Roles' 화면으로 이동합니다...`);
+          this.log(message('step44'));
           window.location.hash = targetHash;
           await this.delay(1000);
         }
         await this.waitForUi5();
 
         // 2. '신규' 버튼 탐색 및 클릭
-        this.log("[Role] 신규 역할 생성을 위해 '신규' 버튼을 탐색합니다...");
+        this.log(message('step45'));
         const createBtn = await this.waitForControl('btnFooterMainAction');
         if (!createBtn) {
-          throw new Error("'신규' 버튼을 찾을 수 없습니다.");
+          throw new Error(message('step46'));
         }
 
-        this.log("[Role] '신규' 버튼 클릭...");
+        this.log(message('step47'));
         createBtn.firePress();
         await this.waitForUi5();
         await this.delay(300);
@@ -574,11 +560,11 @@
         const roleDescInput = await this.waitForControl('RoleDescInput');
 
         if (roleIdInput && roleDescInput) {
-          this.log(`[Role] 비즈니스 역할 ID 기입 중: ${roleId}`);
+          this.log(message('step48', roleId));
           roleIdInput.setValue(roleId);
           roleIdInput.fireChange({ value: roleId, newValue: roleId });
 
-          this.log(`[Role] 비즈니스 역할 내역 기입 중: ${roleTitle}`);
+          this.log(message('step49', roleTitle));
           roleDescInput.setValue(roleTitle);
           roleDescInput.fireChange({ value: roleTitle, newValue: roleTitle });
 
@@ -596,20 +582,17 @@
           }
 
           if (isDuplicate) {
-            this.log(
-              '[Role] 중복 역할 감지 (예약된 ID 또는 생성 비활성화). 다이얼로그를 취소하고 메인 화면에서 검색 후 자동화를 조기 종료합니다.',
-              'error',
-            );
+            this.log(message('step50'), 'error');
             const cancelBtn = this.findControl('newBusinessRoleDialogCancelBtn');
             if (cancelBtn) {
-              this.log('[Role] 생성 다이얼로그 취소 버튼을 클릭합니다.');
+              this.log(message('step51'));
               cancelBtn.firePress();
               await this.waitForUi5();
               await this.delay(100);
             }
 
             // 메인 화면 검색창에 역할 ID 입력 및 검색 실행
-            this.log(`[Role] 메인 화면 필터바에서 역할 ID(${roleId}) 검색을 시도합니다...`);
+            this.log(message('step52', roleId));
             const filterSearchInput = this.findControl('FilterBar-btnBasicSearch');
             if (filterSearchInput) {
               filterSearchInput.setValue(roleId);
@@ -621,7 +604,7 @@
 
               const goBtn = this.findControl('FilterBar-btnGo');
               if (goBtn) {
-                this.log('[Role] 검색 실행 버튼을 클릭합니다.');
+                this.log(message('step53'));
                 goBtn.firePress();
                 await this.waitForUi5();
                 await this.delay(500);
@@ -633,12 +616,12 @@
           // '생성' 버튼 클릭
           const dialogCreateBtn = await this.waitForControl('newBusinessRoleDialogCreateBtn');
           if (dialogCreateBtn) {
-            this.log("[Role] 다이얼로그 '생성' 버튼 클릭...");
+            this.log(message('step54'));
             dialogCreateBtn.firePress();
             await this.waitForUi5();
 
             // 상세화면 로드 대기 (아이콘 탭 필터 감지)
-            this.log('[Role] 상세 보기 화면 로드 대기 중...');
+            this.log(message('step55'));
             await this.waitForControl('iconTabFilter.BusinessCatalog', 10000);
             await this.waitForUi5();
             await this.delay(200);
@@ -652,9 +635,7 @@
         const isEnabled = typeof editBtn.getEnabled === 'function' ? editBtn.getEnabled() : true;
         const isVisible = typeof editBtn.getVisible === 'function' ? editBtn.getVisible() : true;
         if (isVisible && isEnabled) {
-          this.log(
-            "[Role] 기존에 저장 완료된 역할 상태이므로 '편집' 버튼을 클릭하여 수정 모드로 진입합니다.",
-          );
+          this.log(message('step56'));
           editBtn.firePress();
           await this.waitForUi5();
           await this.delay(500);
@@ -667,16 +648,16 @@
           .split(',')
           .map((s) => s.trim())
           .filter(Boolean);
-        this.log(`[Role] 파싱된 카탈로그 ID 목록: [${catalogIds.join(', ')}]`);
+        this.log(message('step57', catalogIds.join(', ')));
 
         const catalogTab = await this.waitForControl('iconTabFilter.BusinessCatalog');
         if (catalogTab) {
-          await this.switchTab(catalogTab, '비즈니스 카탈로그');
+          await this.switchTab(catalogTab, labels.businessCatalog);
         }
 
         const addBtn = await this.waitForControl('button.BusinessCatalogAssignmentTableAdd');
         if (addBtn) {
-          this.log('[Role] 카탈로그 추가 버튼을 클릭합니다.');
+          this.log(message('step58'));
           addBtn.firePress();
           await this.waitForUi5();
           await this.delay(200);
@@ -684,7 +665,7 @@
           // 다이어로그 내의 테이블 스위치 끄기 조작 (sap.m.Switch)
           const tableSwitch = await this.waitForControl('switch.AddBusinessCatalogAssignmentTable');
           if (tableSwitch) {
-            this.log("[Role] 카탈로그 추가 테이블 스위치를 '꺼짐(Off)'으로 설정합니다.");
+            this.log(message('step59'));
             if (typeof tableSwitch.setState === 'function') {
               tableSwitch.setState(false);
             }
@@ -701,7 +682,7 @@
               'searchField.AddBusinessCatalogAssignmentTable',
             );
             if (searchInput) {
-              this.log(`[Role] 카탈로그 검색창에 (${targetCatalogId}) 검색 입력...`);
+              this.log(message('step60', targetCatalogId));
               searchInput.setValue(targetCatalogId);
               searchInput.fireSearch({ query: targetCatalogId });
               await this.waitForUi5();
@@ -748,9 +729,7 @@
                 }
 
                 if (targetCheck) {
-                  this.log(
-                    `[Role] 일치하는 비즈니스 카탈로그 행(${targetCatalogId})을 선택합니다.`,
-                  );
+                  this.log(message('step61', targetCatalogId));
                   if (typeof targetCheck.setSelected === 'function') {
                     targetCheck.setSelected(true);
                   }
@@ -787,7 +766,7 @@
                         const ctrl = registry.get ? registry.get(key) : registry[key];
                         if (ctrl && ctrl.getText && typeof ctrl.getText === 'function') {
                           const txt = ctrl.getText().toUpperCase();
-                          if (txt.includes('적용') || txt.includes('APPLY')) {
+                          if (/적용|適用|应用|應用/.test(txt) || txt.includes('APPLY')) {
                             applyBtn = ctrl;
                             break;
                           }
@@ -797,7 +776,7 @@
                   }
 
                   if (applyBtn) {
-                    this.log(`[Role] 카탈로그 적용(Apply) 버튼을 클릭합니다 (${targetCatalogId}).`);
+                    this.log(message('step62', targetCatalogId));
                     applyBtn.firePress();
                     await this.waitForUi5();
                     await this.delay(500);
@@ -820,9 +799,7 @@
                   }
 
                   if (dependencyDlg) {
-                    this.log(
-                      '[Role] 카탈로그 종속성 다이얼로그가 감지되었습니다. 종속성은 체크 제외하고 즉시 적용합니다.',
-                    );
+                    this.log(message('step63'));
 
                     // 최종 '적용' 또는 '확인' 버튼 클릭하여 종속성 다이얼로그 즉시 닫기
                     let applyDepBtn = null;
@@ -830,8 +807,8 @@
                     for (const btn of buttons) {
                       const txt = btn.getText ? (btn.getText() || '').toUpperCase() : '';
                       if (
-                        txt.includes('적용') ||
-                        txt.includes('확인') ||
+                        /적용|適用|应用|應用/.test(txt) ||
+                        /확인|確認|确认|確定|确定/.test(txt) ||
                         txt.includes('OK') ||
                         txt.includes('APPLY')
                       ) {
@@ -843,17 +820,14 @@
                     }
 
                     if (applyDepBtn) {
-                      this.log('[Role] 종속성 적용 버튼을 클릭합니다.');
+                      this.log(message('step64'));
                       applyDepBtn.firePress();
                       await this.waitForUi5();
                       await this.delay(300);
                     }
                   }
                 } else {
-                  this.log(
-                    `[경고] 일치하는 비즈니스 카탈로그(${targetCatalogId})를 테이블에서 찾지 못했습니다.`,
-                    'warning',
-                  );
+                  this.log(message('step65', targetCatalogId), 'warning');
                 }
               }
             }
@@ -862,7 +836,7 @@
           // 모든 카탈로그와 종속성 추가 완료 후, 최종적으로 다이얼로그를 닫아줌 (취소 클릭)
           const cancelBtn = this.findControl('button.AddBusinessCatalogAssignmentDialogCancel');
           if (cancelBtn) {
-            this.log('[Role] 카탈로그 다이얼로그를 닫습니다 (취소/닫기 버튼 클릭).');
+            this.log(message('step66'));
             cancelBtn.firePress();
             await this.waitForUi5();
             await this.delay(200);
@@ -874,22 +848,19 @@
       if (this.config.role_unrestricted) {
         const generalTab = await this.waitForControl('icontabfilter.brov');
         if (generalTab) {
-          await this.switchTab(generalTab, '일반 역할 세부사항');
+          await this.switchTab(generalTab, labels.roleInfo);
         }
 
         // 셀렉트 박스 컨트롤이 완전히 렌더링될 때까지 최대 5초 대기 (getEnabled() 상태는 요구하지 않음 - disabled 상태에서도 프로그램적 선택 API는 정상 동작)
         var oSelect = await this.waitForControl('select.WriteAccess', 5000, false);
         if (oSelect) {
-          await this.setSelectToUnrestricted(oSelect, '쓰기 액세스 권한(WriteAccess)');
+          await this.setSelectToUnrestricted(oSelect, labels.write);
         } else {
-          this.log(
-            '[경고] 무제한 설정을 위한 select.WriteAccess 컨트롤을 탐색하지 못했습니다.',
-            'warning',
-          );
+          this.log(message('step67'), 'warning');
         }
       }
 
-      this.log('[Role] 비즈니스 역할 자동 설정 단계가 완료되었습니다!', 'success');
+      this.log(message('step68'), 'success');
     }
   }
 
@@ -898,16 +869,17 @@
   if (bridgeEl && bridgeEl.dataset.config) {
     try {
       const config = JSON.parse(bridgeEl.dataset.config);
+      labels = config.labels || {};
       bridgeEl.remove(); // Config Bridge Clean-up
 
       // 자동화 시작 전 SAP UI5 체크
       if (typeof sap === 'undefined' || !sap.ui || !sap.ui.getCore) {
-        console.error('[SAP Helper] SAP UI5 Core unavailable in Main World');
+        console.error('[SAP PUBLIC CLOUD HELPER] SAP UI5 Core unavailable in Main World');
         window.dispatchEvent(
           new CustomEvent('sap-automation-event', {
             detail: {
               action: 'log',
-              msg: '오류: SAP UI5 프레임워크가 메인 윈도우에서 로드되지 않았습니다. Fiori 화면에서 시도해 주세요.',
+              msg: message('step69'),
               type: 'error',
             },
           }),
@@ -917,7 +889,7 @@
         engine.start();
       }
     } catch (e) {
-      console.error('[SAP Helper] Config parse error in Main World:', e);
+      console.error('[SAP PUBLIC CLOUD HELPER] Config parse error in Main World:', e);
     }
   }
 
@@ -955,7 +927,7 @@
             name: user.getFullName() || user.getId() || '',
             id: user.getId() || '',
           };
-          console.log('[SAP Helper] Fetched user info:', userInfo);
+          console.log('[SAP PUBLIC CLOUD HELPER] Fetched user info:', userInfo);
         }
       } catch (e) {
         // 아직 로딩 중일 수 있으므로 실패 시 null 유지
@@ -994,9 +966,7 @@
         // 내부 클릭 헬퍼 함수 정의
         function clickTarget(aboutDom) {
           if (!aboutDom) return;
-          const innerTarget = aboutDom.shadowRoot
-            ? aboutDom.shadowRoot.querySelector('li')
-            : null;
+          const innerTarget = aboutDom.shadowRoot ? aboutDom.shadowRoot.querySelector('li') : null;
           if (innerTarget) {
             innerTarget.click();
           } else {
@@ -1016,18 +986,22 @@
           document.querySelector('[id*="userActionsMenuHeaderButton"]');
 
         if (!profileDom) {
-          console.log('[SAP Helper] 프로필 버튼 DOM을 찾을 수 없습니다.');
+          console.log('[SAP PUBLIC CLOUD HELPER] 프로필 버튼 DOM을 찾을 수 없습니다.');
           return;
         }
 
-        const existingAbout = document.querySelector('[text="정보"]');
+        const existingAbout = document.querySelector(
+          '[text="정보"],[text="About"],[text="情報"],[text="关于"],[text="關於"]',
+        );
         if (existingAbout) {
           clickTarget(existingAbout);
           return;
         }
 
         const observer = new MutationObserver((mutations, obs) => {
-          const aboutDom = document.querySelector('[text="정보"]');
+          const aboutDom = document.querySelector(
+            '[text="정보"],[text="About"],[text="情報"],[text="关于"],[text="關於"]',
+          );
           if (aboutDom) {
             obs.disconnect();
             requestAnimationFrame(() => {

@@ -1,7 +1,7 @@
-// content/content.js - SAP Public Cloud Helper Content Script (Isolated World)
+// content/content.js - SAP PUBLIC CLOUD HELPER Content Script (Isolated World)
 
 (() => {
-  console.log('[SAP Public Cloud Helper] Content Script Loaded.');
+  console.log('[SAP PUBLIC CLOUD HELPER] Content Script Loaded.');
 
   // Toast Notification
   function showToast(msg) {
@@ -32,7 +32,7 @@
       <div class="auto-card">
         <div class="auto-card-header">
           <span class="auto-card-title">SAP Fiori Automation Widget</span>
-          <button id="btnCloseAutoWidget" class="auto-close-btn" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          <button id="btnCloseAutoWidget" class="auto-close-btn" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         </div>
         <div id="autoLogArea" class="auto-log-area"></div>
       </div>
@@ -90,10 +90,13 @@
   // 자동화 기동 함수
   function startAutomation(config) {
     createProgressOverlay();
-    log('Fiori UI5 자동화 매크로가 시작되었습니다!');
-    log(
-      `선택 모드: ${config.mode === 'CATALOG_EXT' ? '사용자 정의 카탈로그 확장' : '비즈니스 역할 유지보수'}`,
-    );
+    const labels = config.labels || {};
+    overlay
+      .querySelector('#btnCloseAutoWidget')
+      .setAttribute('aria-label', labels.close || 'Close');
+    overlay.querySelector('.auto-card-title').textContent = labels.automation || 'Fiori automation';
+    log(labels.started || 'Fiori automation started');
+    log(config.mode === 'CATALOG_EXT' ? labels.catalog : labels.role);
 
     injectMainWorldAutomation(config);
   }

@@ -1,0 +1,769 @@
+{
+  "description": {
+    "message": "Hallake SAP S/4HANA pilve rentnikke, Fiori otseteid ja automatiseerimist"
+  },
+  "cookies": {
+    "message": "Kustuta SAP-küpsised"
+  },
+  "settings": {
+    "message": "Seaded ja varundamine"
+  },
+  "apps": {
+    "message": "Otseteed"
+  },
+  "tenants": {
+    "message": "Üürnikud"
+  },
+  "automation": {
+    "message": "Automatiseerimine"
+  },
+  "target": {
+    "message": "Sihtüürnik"
+  },
+  "current": {
+    "message": "Praegune Fiori vahekaart"
+  },
+  "searchApps": {
+    "message": "Otsige Fiori rakendusi"
+  },
+  "query": {
+    "message": "Rakenduse nimi või märksõna"
+  },
+  "search": {
+    "message": "Otsi"
+  },
+  "shortcuts": {
+    "message": "Fiori otseteed"
+  },
+  "manage": {
+    "message": "Halda"
+  },
+  "register": {
+    "message": "Lisa üürnik"
+  },
+  "syncHint": {
+    "message": "Salvestatud Chrome'i sünkroonimismällu"
+  },
+  "sync": {
+    "message": "Sünkroonimine"
+  },
+  "number": {
+    "message": "Üürniku ID"
+  },
+  "numberHint": {
+    "message": "minu 400 000 või 400 000"
+  },
+  "alias": {
+    "message": "Alias / süsteemi nimi"
+  },
+  "environment": {
+    "message": "Keskkond"
+  },
+  "dev": {
+    "message": "DEV (arendus)"
+  },
+  "cust": {
+    "message": "CUST (kohandamine)"
+  },
+  "test": {
+    "message": "TEST (QA)"
+  },
+  "prod": {
+    "message": "PROD (tootmine)"
+  },
+  "addTenant": {
+    "message": "Salvesta"
+  },
+  "tenantList": {
+    "message": "Päästetud üürnikud"
+  },
+  "macro": {
+    "message": "Fiori automaatika"
+  },
+  "macroHint": {
+    "message": "Käivitage praegusel Fiori vahekaardil rolli või kataloogilaienduse töövoog."
+  },
+  "mode": {
+    "message": "Töövoog"
+  },
+  "role": {
+    "message": "Säilitage ärirollid"
+  },
+  "catalog": {
+    "message": "Kohandatud kataloogilaiendid"
+  },
+  "deployed": {
+    "message": "Juurutatud rakenduse nimi"
+  },
+  "deployName": {
+    "message": "app.name failis ui5-deploy.yaml"
+  },
+  "roleIds": {
+    "message": "Kataloogi ID-d, eraldatud komadega"
+  },
+  "publishHint": {
+    "message": "Eraldage ID-d komadega. Rakenduse nimeks saab YY1_<NAME>_UI5R ja laiendus avaldatakse automaatselt."
+  },
+  "iam": {
+    "message": "IAM-i rakendus"
+  },
+  "desc": {
+    "message": "Kirjeldus"
+  },
+  "service": {
+    "message": "OData teenuse URL"
+  },
+  "businessCatalog": {
+    "message": "Kohandatud ärikataloog"
+  },
+  "roleInfo": {
+    "message": "Äriline roll"
+  },
+  "fill": {
+    "message": "Täitke näidisväärtused"
+  },
+  "catalogId": {
+    "message": "Ettevõtte kataloogi ID (valikuline)"
+  },
+  "write": {
+    "message": "Piiramatu kirjutamisõigus"
+  },
+  "run": {
+    "message": "Käivita praegusel Fiori vahekaardil"
+  },
+  "optionsTitle": {
+    "message": "SAP PUBLIC CLOUD HELPERi seaded"
+  },
+  "optionsDesc": {
+    "message": "Hallake üürnikke ja rakenduste otseteid"
+  },
+  "backup": {
+    "message": "Varundamine ja taastamine"
+  },
+  "backupHint": {
+    "message": "Jagage rakendusi või rentnikke eraldi või varundage mõlemad. Importige üürniku ID-dele ja rakenduste räsidele vastavad värskendused."
+  },
+  "exportAll": {
+    "message": "Ekspordi kõik"
+  },
+  "exportApps": {
+    "message": "Ekspordi rakendusi"
+  },
+  "exportTenants": {
+    "message": "Ekspordi üürnikud"
+  },
+  "import": {
+    "message": "Importige JSON"
+  },
+  "saved": {
+    "message": "Päästetud üürnikud"
+  },
+  "clear": {
+    "message": "Kustuta kõik"
+  },
+  "env": {
+    "message": "Keskkond"
+  },
+  "aliasShort": {
+    "message": "Alias"
+  },
+  "tenantId": {
+    "message": "Üürniku ID"
+  },
+  "url": {
+    "message": "URL"
+  },
+  "api": {
+    "message": "API URL"
+  },
+  "actions": {
+    "message": "Tegevused"
+  },
+  "manageApps": {
+    "message": "Fiori otseteed"
+  },
+  "reset": {
+    "message": "Taasta vaikesätted"
+  },
+  "appHint": {
+    "message": "Sisestage Fiori intent hash või täielik URL."
+  },
+  "appName": {
+    "message": "Rakenduse nimi"
+  },
+  "hash": {
+    "message": "Kavatsusräsi"
+  },
+  "add": {
+    "message": "Lisa"
+  },
+  "remove": {
+    "message": "Kustuta"
+  },
+  "jump": {
+    "message": "Avatud"
+  },
+  "copy": {
+    "message": "Kopeeri"
+  },
+  "copied": {
+    "message": "URL on kopeeritud."
+  },
+  "empty": {
+    "message": "Lisage üürnik, kasutades selle kuuekohalist ID-d."
+  },
+  "invalid": {
+    "message": "Sisesta kuuekohaline ID, nt. minu 400 000."
+  },
+  "removeConfirm": {
+    "message": "Kas kustutada $arg1$?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedTenant": {
+    "message": "Päästetud üürnik $arg1$.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "removed": {
+    "message": "Kustutatud."
+  },
+  "testData": {
+    "message": "Automatiseerimise test"
+  },
+  "filled": {
+    "message": "Näidisväärtused on sisestatud."
+  },
+  "noTab": {
+    "message": "Ühtegi aktiivset vahekaarti ei leitud."
+  },
+  "launchFirst": {
+    "message": "Avage esmalt vahekaart Fiori."
+  },
+  "selectTenant": {
+    "message": "Avage vahekaart Fiori või valige salvestatud rentnik."
+  },
+  "started": {
+    "message": "Fiori automatiseerimine algas."
+  },
+  "enterSearch": {
+    "message": "Sisestage otsingutermin."
+  },
+  "all": {
+    "message": "Kõik"
+  },
+  "clearCookies": {
+    "message": "Kas kustutada SAP-küpsised? Võimalik, et peate uuesti sisse logima."
+  },
+  "noCookies": {
+    "message": "SAP-küpsiseid ei leitud."
+  },
+  "deletedCookies": {
+    "message": "Kustutatud $arg1$ küpsist. Värskenda lehte.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "nameRequired": {
+    "message": "Sisestage rakenduse nimi."
+  },
+  "hashRequired": {
+    "message": "Sisestage Fiori URL või kavatsusräsi."
+  },
+  "resetConfirm": {
+    "message": "Kas taastada vaikeotseteed?"
+  },
+  "clearConfirm": {
+    "message": "Kas kustutada kõik salvestatud üürnikud?"
+  },
+  "imported": {
+    "message": "Import on lõpetatud."
+  },
+  "invalidFile": {
+    "message": "Kontrollige varukoopia failivormingut."
+  },
+  "storageError": {
+    "message": "Ei saanud salvestada. Kontrollige Chrome'i sünkroonimissalvestusruumi."
+  },
+  "language": {
+    "message": "Keel"
+  },
+  "system": {
+    "message": "Brauseri keel"
+  },
+  "light": {
+    "message": "Kerge teema"
+  },
+  "dark": {
+    "message": "Tume teema"
+  },
+  "theme": {
+    "message": "Süsteemi teema"
+  },
+  "home": {
+    "message": "Avage Fiori kodu"
+  },
+  "contextSearch": {
+    "message": "Otsige valikut Fiorist"
+  },
+  "contextTenant": {
+    "message": "Avage valitud üürniku ID"
+  },
+  "pin": {
+    "message": "Lisa lemmikute hulka"
+  },
+  "unpin": {
+    "message": "Eemalda lemmikutest"
+  },
+  "filter": {
+    "message": "Filtreeri otseteid"
+  },
+  "noResults": {
+    "message": "Sobivaid otseteid pole."
+  },
+  "capture": {
+    "message": "Salvesta praegune rakendus"
+  },
+  "savedApp": {
+    "message": "Otsetee on salvestatud."
+  },
+  "duplicate": {
+    "message": "Otsetee on juba olemas."
+  },
+  "edit": {
+    "message": "Muuda"
+  },
+  "save": {
+    "message": "Salvesta"
+  },
+  "cancel": {
+    "message": "Tühista"
+  },
+  "close": {
+    "message": "Sule"
+  },
+  "confirmImport": {
+    "message": "Kas ühendada $arg1$ üürnikku ja $arg2$ rakendust?",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "app3": {
+    "message": "Kohandatud CDS-vaated"
+  },
+  "app4": {
+    "message": "ABAP käitusaegsed vead"
+  },
+  "app5": {
+    "message": "Vaata brauserit"
+  },
+  "app6": {
+    "message": "Tööjõu haldamine"
+  },
+  "app7": {
+    "message": "Ekspordi tarkvarakogu"
+  },
+  "app8": {
+    "message": "Impordi kollektsioon"
+  },
+  "app9": {
+    "message": "Suhtluskorraldus"
+  },
+  "app10": {
+    "message": "Sidesüsteemid"
+  },
+  "app11": {
+    "message": "Säilitage suhtluskasutajad"
+  },
+  "tab": {
+    "message": "Tab"
+  },
+  "copyApi": {
+    "message": "Kopeeri API URL"
+  },
+  "step1": {
+    "message": "[Tab] Proovige lülituda vahelehele „$arg1$” ($arg2$/$arg3$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step2": {
+    "message": "[Tab] Vahekaardi '$arg1$' vahetamine õnnestus.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step3": {
+    "message": "[Tab] Hoiatus vahelehe vahetamise katsel: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step4": {
+    "message": "Vahekaardi „$arg1$” vahetamine ebaõnnestus.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step5": {
+    "message": "[Roll] Alustage üksuse „$arg1$” määramist piiramatuks.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step6": {
+    "message": "[Roll] (Proovige $arg1$/$arg2$) Tekstile vastav tekst leidis \"piiramatult\" üksusi (võti: $arg3$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step7": {
+    "message": "[Roll] [Hoiatus] (katse $arg1$/$arg2$) Ühtegi üksust tekstiga 'unlimited' ei leitud, seega läheb tagasi esimesele üksusele (indeks 0).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step8": {
+    "message": "[Roll] [Hoiatus] (katse $arg1$/$arg2$) Valikukastis '$arg3$' ei leitud valitavaid üksusi.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step9": {
+    "message": "[Roll] Kinnitasime, et üksus „$arg1$” kajastus kui „Unlimited”. (proovige $arg2$/$arg3$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "step10": {
+    "message": "[Roll] [Hoiatus] Väärtus „$arg1$” ei ole veel kajastatud kui „Unlimited”. Proovi uuesti...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step11": {
+    "message": "[Roll] [Hoiatus] Üksuse '$arg1$' olekuks 'Piiramatu' määramine nurjus. (Loobuge pärast kuni $arg2$ katset)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "step12": {
+    "message": "Teie kohandatud kataloogilaienduse automatiseerimistöö on edukalt sooritatud!"
+  },
+  "step13": {
+    "message": "Kohandatud kataloogilaiendi seadistamine! Klõpsake ekraani allosas nuppu [Salvesta]."
+  },
+  "step14": {
+    "message": "Automatiseerimine, välja arvatud ärirolli käsitsi salvestamine, on edukalt teostatud!"
+  },
+  "step15": {
+    "message": "Ärirolli seadistamine on lõpetatud! Klõpsake ekraani allosas nuppu [Salvesta]."
+  },
+  "step16": {
+    "message": "Ilmnes viga: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step17": {
+    "message": "Rakenduse app.name (IAM-i rakenduse ID) jaoks pole sisendit."
+  },
+  "step18": {
+    "message": "[CatalogExt] Alustage kohandatud kataloogilaiendi töötlemist: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step19": {
+    "message": "Minge ekraanile [CatalogExt]..."
+  },
+  "step20": {
+    "message": "[CatalogExt] Ekraani laadimise ootel..."
+  },
+  "step21": {
+    "message": "Teisaldamine ebaõnnestus: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step22": {
+    "message": "Ekraani laadimine aegub või ebaõnnestub"
+  },
+  "step23": {
+    "message": "[CatalogExt] Kataloogi laiendamise üksikasjade kuva sisestamine on lõpetatud."
+  },
+  "step24": {
+    "message": "Ma ei leia nuppu \"Lisa\"."
+  },
+  "step25": {
+    "message": "[CatalogExt] Klõpsake nuppu \"Lisa\"..."
+  },
+  "step26": {
+    "message": "[CatalogExt] Sisestage rolliotsingukasti: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step27": {
+    "message": "Ma ei leidnud rollivaliku dialoogist otsingukasti."
+  },
+  "step28": {
+    "message": "[CatalogExt] [Hoiatus] Otsingutulemuste tabelit ei leitud."
+  },
+  "step29": {
+    "message": "[CatalogExt] Valige rollirida „$arg1$”.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step30": {
+    "message": "[CatalogExt] Roll '$arg1$' on juba valitud.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step31": {
+    "message": "[CatalogExt] [Hoiatus] Rolli '$arg1$' ei leitud otsingutulemustest.",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step32": {
+    "message": "Selle lisamiseks klõpsake dialoogiboksis [CatalogExt] nuppu OK."
+  },
+  "step33": {
+    "message": "Dialoogi nuppu \"Kinnita\" ei leitud."
+  },
+  "step34": {
+    "message": "Kõigi rollide valimiseks klõpsake tabeli [CatalogExt] päises märkeruutu „Vali kõik”."
+  },
+  "step35": {
+    "message": "[Hoiatus] Märkeruutu \"Vali kõik\" (businesscatalogTable) ei leitud."
+  },
+  "step36": {
+    "message": "[CatalogExt] Klõpsake nuppu „Avalda”."
+  },
+  "step37": {
+    "message": "[CatalogExt] Klõpsake postitamise kinnitusdialoogis nuppu „Avalda/kinnita”."
+  },
+  "step38": {
+    "message": "[CatalogExt] Klõpsake nuppu Värskenda."
+  },
+  "step39": {
+    "message": "[CatalogExt] Väljaande lõplik töötlemine on edukalt lõpule viidud."
+  },
+  "step40": {
+    "message": "[Hoiatus] Nuppu „Avalda” ei leitud."
+  },
+  "step41": {
+    "message": "[Roll] Alustage ettevõtte rolli töötlemist: ID=$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step42": {
+    "message": "[Roll] Tuvastasime, et olete juba käsitsi sisenenud olemasoleva rolli üksikasjalikule redigeerimiskuvale."
+  },
+  "step43": {
+    "message": "[Roll] Jätke uus loomisprotsess vahele ja minge otse kataloogi lisamise sammu juurde."
+  },
+  "step44": {
+    "message": "[Roll] Minge ekraanile „Ärirollide säilitamine”..."
+  },
+  "step45": {
+    "message": "[Roll] Uue rolli loomiseks liikuge nupule \"Uus\"..."
+  },
+  "step46": {
+    "message": "Ma ei leia nuppu \"Uus\"."
+  },
+  "step47": {
+    "message": "[Roll] Klõpsake nuppu \"Uus\"..."
+  },
+  "step48": {
+    "message": "[Roll] Ettevõtte rolli ID sisestamine: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step49": {
+    "message": "[Roll] Ettevõtte rolli üksikasjade sisestamine: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step50": {
+    "message": "[Roll] Tuvastage dubleerivad rollid (keelake reserveeritud ID-d või loomine). Tühistage dialoog ja lõpetage automatiseerimine varakult pärast põhiekraanilt otsimist."
+  },
+  "step51": {
+    "message": "Klõpsake [Rolle] loomise dialoogis nuppu Loobu."
+  },
+  "step52": {
+    "message": "[Roll] Proovige otsida põhiekraani filtriribalt rolli ID-d ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step53": {
+    "message": "[Roll] Klõpsake nuppu Käivita otsing."
+  },
+  "step54": {
+    "message": "Klõpsake dialoogiaknas [Roll] nuppu Loo..."
+  },
+  "step55": {
+    "message": "[Roll] Detailvaatekuva laadimise ootel..."
+  },
+  "step56": {
+    "message": "[Roll] Kuna roll on juba salvestatud, klõpsake redigeerimisrežiimi sisenemiseks nuppu \"Muuda\"."
+  },
+  "step57": {
+    "message": "[Roll] Sõelutud kataloogi ID-de loend: [$arg1$]",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step58": {
+    "message": "[Roll] Klõpsake nuppu Lisa kataloog."
+  },
+  "step59": {
+    "message": "[Roll] Lülitage kataloogi lisamise tabeli lüliti asendisse \"Väljas\"."
+  },
+  "step60": {
+    "message": "[Roll] Sisestage kataloogi otsingukasti otsing ($arg1$)...",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step61": {
+    "message": "[Roll] Valige sobiv ärikataloogi rida ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step62": {
+    "message": "[Roll] Klõpsake nuppu Rakenda kataloog ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step63": {
+    "message": "[Roll] Tuvastati kataloogi sõltuvuse dialoog. Sõltuvused rakendatakse kohe, kui pole märgitud."
+  },
+  "step64": {
+    "message": "[Roll] Klõpsake nuppu Rakenda sõltuvus."
+  },
+  "step65": {
+    "message": "[Hoiatus] Tabelist ei leitud sobivat ettevõtete kataloogi ($arg1$).",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "step66": {
+    "message": "[Roll] Sulgege kataloogi dialoog (klõpsake nuppu Tühista/Sule)."
+  },
+  "step67": {
+    "message": "[Hoiatus] Valiku navigeerimine nurjus. Piiramatute seadete kirjutamisjuurdepääsu juhtimine."
+  },
+  "step68": {
+    "message": "[Roll] Ärirolli automaatse konfigureerimise etapp on lõpetatud!"
+  },
+  "step69": {
+    "message": "Viga: SAP UI5 raamistikku ei laadita peaaknas. Proovige seda Fiori ekraanil."
+  }
+}
