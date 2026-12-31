@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Ντοσιέ"
+  },
+  "companies": {
+    "message": "Εταιρείες"
+  },
+  "companyName": {
+    "message": "Επωνυμία εταιρείας"
+  },
+  "registerCompany": {
+    "message": "Εγγραφή"
+  },
+  "back": {
+    "message": "Πίσω"
+  },
+  "duplicateTenant": {
+    "message": "Η ταυτότητα μισθωτή επαναλαμβάνεται ή έχει ήδη καταχωρηθεί."
   }
 }

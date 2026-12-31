@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Priečinok"
+  },
+  "companies": {
+    "message": "Spoločnosti"
+  },
+  "companyName": {
+    "message": "Názov spoločnosti"
+  },
+  "registerCompany": {
+    "message": "Zaregistrujte sa"
+  },
+  "back": {
+    "message": "Späť"
+  },
+  "duplicateTenant": {
+    "message": "ID nájomcu sa opakuje alebo je už zaregistrované."
   }
 }

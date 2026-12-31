@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Folder"
+  },
+  "companies": {
+    "message": "Mga kumpanya"
+  },
+  "companyName": {
+    "message": "Pangalan ng kumpanya"
+  },
+  "registerCompany": {
+    "message": "Magrehistro"
+  },
+  "back": {
+    "message": "Bumalik"
+  },
+  "duplicateTenant": {
+    "message": "Ang isang tenant ID ay paulit-ulit o nakarehistro na."
   }
 }

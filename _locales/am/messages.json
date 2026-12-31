@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "አቃፊ"
+  },
+  "companies": {
+    "message": "ኩባንያዎች"
+  },
+  "companyName": {
+    "message": "የኩባንያው ስም"
+  },
+  "registerCompany": {
+    "message": "ይመዝገቡ"
+  },
+  "back": {
+    "message": "ተመለስ"
+  },
+  "duplicateTenant": {
+    "message": "የተከራይ መታወቂያ ተደግሟል ወይም አስቀድሞ ተመዝግቧል።"
   }
 }

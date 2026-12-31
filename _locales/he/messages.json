@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "תיקיה"
+  },
+  "companies": {
+    "message": "חברות"
+  },
+  "companyName": {
+    "message": "שם החברה"
+  },
+  "registerCompany": {
+    "message": "הרשמה"
+  },
+  "back": {
+    "message": "חזרה"
+  },
+  "duplicateTenant": {
+    "message": "זיהוי דייר חוזר על עצמו או כבר רשום."
   }
 }

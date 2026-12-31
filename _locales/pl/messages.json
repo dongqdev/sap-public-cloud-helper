@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Falcówka"
+  },
+  "companies": {
+    "message": "Firmy"
+  },
+  "companyName": {
+    "message": "Nazwa firmy"
+  },
+  "registerCompany": {
+    "message": "Zarejestruj się"
+  },
+  "back": {
+    "message": "Powrót"
+  },
+  "duplicateTenant": {
+    "message": "Identyfikator dzierżawy jest powtarzany lub jest już zarejestrowany."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Folder"
+  },
+  "companies": {
+    "message": "Virksomheder"
+  },
+  "companyName": {
+    "message": "Firmanavn"
+  },
+  "registerCompany": {
+    "message": "Tilmeld dig"
+  },
+  "back": {
+    "message": "Tilbage"
+  },
+  "duplicateTenant": {
+    "message": "Et lejer-id er gentaget eller allerede registreret."
   }
 }

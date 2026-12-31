@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "ফোল্ডার"
+  },
+  "companies": {
+    "message": "কোম্পানিগুলো"
+  },
+  "companyName": {
+    "message": "কোম্পানির নাম"
+  },
+  "registerCompany": {
+    "message": "নিবন্ধন করুন"
+  },
+  "back": {
+    "message": "ব্যাক"
+  },
+  "duplicateTenant": {
+    "message": "একটি ভাড়াটে আইডি পুনরাবৃত্তি বা ইতিমধ্যে নিবন্ধিত হয়."
   }
 }

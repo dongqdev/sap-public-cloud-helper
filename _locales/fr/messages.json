@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Dossier"
+  },
+  "companies": {
+    "message": "Entreprises"
+  },
+  "companyName": {
+    "message": "Nom de l'entreprise"
+  },
+  "registerCompany": {
+    "message": "S'inscrire"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "duplicateTenant": {
+    "message": "Un identifiant de locataire est répété ou déjà enregistré."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "फोल्डर"
+  },
+  "companies": {
+    "message": "कंपन्या"
+  },
+  "companyName": {
+    "message": "कंपनीचे नाव"
+  },
+  "registerCompany": {
+    "message": "नोंदणी करा"
+  },
+  "back": {
+    "message": "मागे"
+  },
+  "duplicateTenant": {
+    "message": "भाडेकरू आयडी पुनरावृत्ती किंवा आधीच नोंदणीकृत आहे."
   }
 }

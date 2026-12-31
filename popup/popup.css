@@ -408,7 +408,7 @@ select:focus {
 /* Tenant List UI */
 .tenant-list-header {
   display: flex;
-  justify-content: space-between;
+  gap: 8px;
   align-items: center;
   margin-bottom: 8px;
   padding: 0 2px;
@@ -420,12 +420,65 @@ select:focus {
   color: var(--text-muted);
 }
 
+#companyTitle {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#openCompanyForm {
+  margin-inline-start: auto;
+}
+
+.company-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 14px 0 10px;
+}
+
+.company-fields .input-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.company-row {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  cursor: pointer;
+  text-align: start;
+}
+
+.company-row:hover,
+.company-row:focus-visible {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.company-row .tenant-alias {
+  flex: 1;
+  min-width: 0;
+}
+
+.company-row::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  margin-inline: 6px 2px;
+  border-block-start: 2px solid var(--text-muted);
+  border-inline-end: 2px solid var(--text-muted);
+  transform: rotate(45deg);
+}
+
 .tenant-list {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: 230px;
-  overflow-y: auto;
 }
 
 .tenant-item {

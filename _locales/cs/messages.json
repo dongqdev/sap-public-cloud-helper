@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Složka"
+  },
+  "companies": {
+    "message": "Společnosti"
+  },
+  "companyName": {
+    "message": "Název společnosti"
+  },
+  "registerCompany": {
+    "message": "Zaregistrujte se"
+  },
+  "back": {
+    "message": "Zpět"
+  },
+  "duplicateTenant": {
+    "message": "ID nájemce je opakované nebo již registrované."
   }
 }

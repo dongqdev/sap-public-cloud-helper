@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Carpeta"
+  },
+  "companies": {
+    "message": "Empreses"
+  },
+  "companyName": {
+    "message": "Nom de l'empresa"
+  },
+  "registerCompany": {
+    "message": "Registra't"
+  },
+  "back": {
+    "message": "Enrere"
+  },
+  "duplicateTenant": {
+    "message": "Un identificador de llogater es repeteix o ja està registrat."
   }
 }

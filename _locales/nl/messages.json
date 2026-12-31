@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Map"
+  },
+  "companies": {
+    "message": "Bedrijven"
+  },
+  "companyName": {
+    "message": "Bedrijfsnaam"
+  },
+  "registerCompany": {
+    "message": "Registreren"
+  },
+  "back": {
+    "message": "Terug"
+  },
+  "duplicateTenant": {
+    "message": "Een tenant-ID is herhaald of al geregistreerd."
   }
 }

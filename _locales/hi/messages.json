@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "फ़ोल्डर"
+  },
+  "companies": {
+    "message": "कंपनियाँ"
+  },
+  "companyName": {
+    "message": "कंपनी का नाम"
+  },
+  "registerCompany": {
+    "message": "रजिस्टर करें"
+  },
+  "back": {
+    "message": "वापस"
+  },
+  "duplicateTenant": {
+    "message": "एक किरायेदार आईडी दोहराया गया है या पहले से ही पंजीकृत है।"
   }
 }

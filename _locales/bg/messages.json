@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Папка"
+  },
+  "companies": {
+    "message": "Фирми"
+  },
+  "companyName": {
+    "message": "Име на фирмата"
+  },
+  "registerCompany": {
+    "message": "Регистрирайте се"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "duplicateTenant": {
+    "message": "ID на наемател се повтаря или вече е регистриран."
   }
 }

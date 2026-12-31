@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "ഫോൾഡർ"
+  },
+  "companies": {
+    "message": "കമ്പനികൾ"
+  },
+  "companyName": {
+    "message": "കമ്പനിയുടെ പേര്"
+  },
+  "registerCompany": {
+    "message": "രജിസ്റ്റർ ചെയ്യുക"
+  },
+  "back": {
+    "message": "തിരികെ"
+  },
+  "duplicateTenant": {
+    "message": "ഒരു വാടകക്കാരൻ ഐഡി ആവർത്തിക്കുന്നു അല്ലെങ്കിൽ ഇതിനകം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "கோப்புறை"
+  },
+  "companies": {
+    "message": "நிறுவனங்கள்"
+  },
+  "companyName": {
+    "message": "நிறுவனத்தின் பெயர்"
+  },
+  "registerCompany": {
+    "message": "பதிவு செய்யுங்கள்"
+  },
+  "back": {
+    "message": "மீண்டும்"
+  },
+  "duplicateTenant": {
+    "message": "ஒரு குத்தகைதாரர் ஐடி மீண்டும் மீண்டும் அல்லது ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Pliant"
+  },
+  "companies": {
+    "message": "Companii"
+  },
+  "companyName": {
+    "message": "Numele companiei"
+  },
+  "registerCompany": {
+    "message": "Înregistrează-te"
+  },
+  "back": {
+    "message": "Înapoi"
+  },
+  "duplicateTenant": {
+    "message": "Un ID de chiriaș este repetat sau deja înregistrat."
   }
 }

@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "مجلد"
+  },
+  "companies": {
+    "message": "الشركات"
+  },
+  "companyName": {
+    "message": "اسم الشركة"
+  },
+  "registerCompany": {
+    "message": "سجل"
+  },
+  "back": {
+    "message": "العودة"
+  },
+  "duplicateTenant": {
+    "message": "معرف المستأجر متكرر أو مسجل بالفعل."
   }
 }

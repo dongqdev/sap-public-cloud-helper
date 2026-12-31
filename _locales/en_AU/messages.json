@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Folder"
+  },
+  "companies": {
+    "message": "Companies"
+  },
+  "companyName": {
+    "message": "Company name"
+  },
+  "registerCompany": {
+    "message": "Register"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "duplicateTenant": {
+    "message": "A tenant ID is repeated or already registered."
   }
 }

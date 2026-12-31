@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Cartella"
+  },
+  "companies": {
+    "message": "Aziende"
+  },
+  "companyName": {
+    "message": "Nome dell'azienda"
+  },
+  "registerCompany": {
+    "message": "Registrati"
+  },
+  "back": {
+    "message": "Indietro"
+  },
+  "duplicateTenant": {
+    "message": "Un ID tenant è ripetuto o già registrato."
   }
 }

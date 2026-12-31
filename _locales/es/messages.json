@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Carpeta"
+  },
+  "companies": {
+    "message": "Empresas"
+  },
+  "companyName": {
+    "message": "Nombre de la empresa"
+  },
+  "registerCompany": {
+    "message": "Regístrate"
+  },
+  "back": {
+    "message": "Atrás"
+  },
+  "duplicateTenant": {
+    "message": "Un ID de inquilino está repetido o ya está registrado."
   }
 }

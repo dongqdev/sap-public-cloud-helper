@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Папка"
+  },
+  "companies": {
+    "message": "Компании"
+  },
+  "companyName": {
+    "message": "Название компании"
+  },
+  "registerCompany": {
+    "message": "Зарегистрироваться"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "duplicateTenant": {
+    "message": "Идентификатор арендатора повторяется или уже зарегистрирован."
   }
 }

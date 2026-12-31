@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "文件夹"
+  },
+  "companies": {
+    "message": "公司列表"
+  },
+  "companyName": {
+    "message": "公司名称"
+  },
+  "registerCompany": {
+    "message": "注册"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "duplicateTenant": {
+    "message": "租户编号重复或已注册。"
   }
 }

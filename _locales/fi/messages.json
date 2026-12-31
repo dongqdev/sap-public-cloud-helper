@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Kansio"
+  },
+  "companies": {
+    "message": "Yritykset"
+  },
+  "companyName": {
+    "message": "Yrityksen nimi"
+  },
+  "registerCompany": {
+    "message": "Rekisteröidy"
+  },
+  "back": {
+    "message": "Takaisin"
+  },
+  "duplicateTenant": {
+    "message": "Vuokralaisen tunnus toistuu tai on jo rekisteröity."
   }
 }

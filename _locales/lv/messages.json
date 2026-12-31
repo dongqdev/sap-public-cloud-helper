@@ -785,5 +785,20 @@
   },
   "group": {
     "message": "Mape"
+  },
+  "companies": {
+    "message": "Uzņēmumi"
+  },
+  "companyName": {
+    "message": "Uzņēmuma nosaukums"
+  },
+  "registerCompany": {
+    "message": "Reģistrēties"
+  },
+  "back": {
+    "message": "Atpakaļ"
+  },
+  "duplicateTenant": {
+    "message": "Īrnieka ID ir atkārtots vai jau reģistrēts."
   }
 }
