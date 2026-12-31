@@ -563,17 +563,13 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
     const hasMatches = [...sections.values()].some((items) => items.length);
     for (const [group, items] of sections) {
-      if (!items.length && (!groups.length || (query && !hasMatches))) continue;
+      if (group && query && !hasMatches) continue;
       const grid = document.createElement('div');
       grid.className = 'shortcut-grid';
       for (const app of items) grid.append(createTile(app));
-      if (!groups.length) {
-        appShortcutList.append(grid);
-        continue;
-      }
       const section = document.createElement('details');
       allowDrop(section, group);
-      if (!items.length && (query || !group)) section.classList.add('drag-only');
+      if (group && query && !items.length) section.classList.add('drag-only');
       const heading = document.createElement('summary');
       heading.textContent = group || t('ungrouped');
       const count = document.createElement('span');
@@ -591,7 +587,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       section.append(heading, grid);
       appShortcutList.append(section);
     }
-    if (!appShortcutList.childElementCount) appShortcutList.textContent = t('noResults');
+    if (query && !hasMatches) appShortcutList.prepend(t('noResults'));
   }
 
   function createTile(app) {
@@ -650,7 +646,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     remove.className = 'shortcut-remove';
     remove.title = t('remove') + ' · ' + app.name;
     remove.setAttribute('aria-label', remove.title);
-    remove.textContent = '×';
+    remove.innerHTML =
+      '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8m0-8-8 8"/></svg>';
     remove.onclick = async () => {
       if (!confirm(t('removeConfirm', app.name))) return;
       const current = await getAppShortcuts();
