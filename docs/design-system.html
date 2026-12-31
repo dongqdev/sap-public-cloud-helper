@@ -115,7 +115,7 @@
       </section>
       <section>
         <h2>버튼과 키보드 포커스</h2>
-        <div class="row">
+        <div class="tenant-item-actions">
           <button class="btn btn-primary btn-sm">이동</button
           ><button
             class="btn btn-sm btn-copy-icon"
@@ -134,7 +134,24 @@
               <rect x="9" y="9" width="11" height="11" rx="2" />
               <path d="M5 15V5a2 2 0 0 1 2-2h10" />
             </svg></button
-          ><button class="btn btn-primary">저장</button
+          ><button class="btn btn-sm btn-delete-icon" title="삭제" aria-label="삭제">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 7h16M9 7V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="row">
+          <button class="btn btn-primary">저장</button
           ><button class="btn btn-secondary">취소</button
           ><button class="btn btn-danger">삭제</button
           ><button class="btn btn-primary" disabled>저장 불가</button>

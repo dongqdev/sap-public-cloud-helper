@@ -357,11 +357,6 @@ body {
 .tenant-item {
   padding: 11px 0;
 }
-.tenant-item .btn-del {
-  background: transparent;
-  border-color: transparent;
-  padding-inline: 5px;
-}
 .tenant-url-preview {
   font-size: var(--type-caption);
 }
