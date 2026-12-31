@@ -1,3 +1,8 @@
+const toolIcons = {
+  open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4 10 14M10 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5" /></svg>',
+  copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 0 1 2-2h10" /></svg>',
+};
+
 // Query only public release metadata. All user input and tenant matching stay on device.
 async function publicMetadata(kind) {
   const key = 'tools-v1-' + kind;
@@ -73,6 +78,22 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
     btn.onclick = handler;
     return btn;
   }
+  function iconButton(btn, icon, title) {
+    btn.className = 'btn btn-sm tool-icon ' + (icon === 'copy' ? 'btn-copy-icon' : 'btn-primary');
+    btn.title = title;
+    btn.setAttribute('aria-label', title);
+    btn.innerHTML = toolIcons[icon];
+    return btn;
+  }
+  function copyButton(value, label) {
+    return iconButton(
+      action('', () => copy(value)),
+      'copy',
+      t('copy') + ' · ' + label,
+    );
+  }
+  iconButton(el('copyIntent'), 'copy', t('copy') + ' · ' + intent);
+  iconButton(el('copyShare'), 'copy', t('copyLink'));
   async function copy(value) {
     try {
       await navigator.clipboard.writeText(value);
@@ -95,10 +116,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
       const card = make('div', '', 'tool-block');
       const head = make('div', '', 'tool-heading');
       const text = catalog ? [status, name, description].join(' · ') : name;
-      head.append(
-        make('code', name),
-        action(t('copy'), () => copy(text)),
-      );
+      head.append(make('code', name), copyButton(text, catalog ? name + ' · ' + status : name));
       card.append(head);
       if (catalog) {
         head.insertBefore(make('small', 'App ID · ' + status), head.lastChild);
@@ -120,8 +138,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
           },
           'btn-quiet',
         );
-        browser.title = t('app5') + ' · ' + name;
-        browser.setAttribute('aria-label', browser.title);
+        iconButton(browser, 'open', t('openView') + ' · ' + t('app5') + ' · ' + name);
         head.append(browser);
       }
       el('toolResults').append(card);
@@ -205,7 +222,7 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
             el('catalogQuery').value = app.id;
             choose('catalogTool');
           }),
-          action(t('copy'), () => copy(app.id)),
+          copyButton(app.id, app.id),
         );
         box.append(row);
       }
@@ -247,7 +264,11 @@ function setupTools({ activeOrigin, intent, getTenants, tenantCompany, showStatu
         row.append(
           current === tenant
             ? make('span', t('activeTenant'), 'status-active')
-            : action(t('jump'), () => chrome.tabs.create({ url }), 'btn-quiet'),
+            : iconButton(
+                action('', () => chrome.tabs.create({ url })),
+                'open',
+                t('jump') + ' · ' + env + ' · ' + label,
+              ),
         );
         list.append(row);
         share.add(new Option(env + ' · ' + label, url, false, tenant === current));

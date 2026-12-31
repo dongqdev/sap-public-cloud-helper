@@ -162,3 +162,19 @@
   padding: 5px 8px;
   font-size: var(--type-caption);
 }
+
+#tabTools .tool-icon {
+  width: var(--control-sm);
+  min-height: var(--control-sm);
+  padding: 0;
+}
+#tabTools .tool-icon svg {
+  width: 16px;
+  height: 16px;
+}
+@media (pointer: coarse) {
+  #tabTools .tool-icon {
+    width: var(--control-lg);
+    min-height: var(--control-lg);
+  }
+}
