@@ -330,7 +330,7 @@ h2 {
   font-weight: 550;
 }
 #appGroupList .btn-danger {
-  font-size: 11px;
+  font-size: 12px;
   padding: 4px 6px;
 }
 .table-wrap {
@@ -538,4 +538,13 @@ h2 {
   .tenant-fields label:first-child {
     grid-column: 1 / -1;
   }
+}
+
+.preview-list button:focus-visible {
+  outline: 2px dashed var(--text-main);
+  outline-offset: 5px;
+  border-radius: var(--radius-md);
+}
+.data-table tbody tr:focus-within {
+  background-color: var(--frame);
 }

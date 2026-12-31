@@ -160,7 +160,7 @@ input::placeholder {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font: 700 11px/1.55 var(--font-mono);
+  font: 700 12px/1.45 var(--font-mono);
   padding: 1px 6px;
   border-radius: 4px;
   background: var(--surface-3);
@@ -198,8 +198,8 @@ input::placeholder {
 /* Shared light direction and contact shadows for controls and inset fields. */
 :root {
   --rim: rgb(255 255 255 / 0.68);
-  --shade: color-mix(in srgb, var(--text-main) 16%, transparent);
-  --bevel: linear-gradient(to bottom, rgb(255 255 255 / 0.14), transparent 52%, rgb(0 0 0 / 0.06));
+  --shade: color-mix(in srgb, var(--text-main) 13%, transparent);
+  --bevel: linear-gradient(to bottom, rgb(255 255 255 / 0.08), transparent 52%, rgb(0 0 0 / 0.06));
   --raised:
     inset 0 1px var(--rim), inset 0 -1px var(--shade), 0 1px 1px var(--shade),
     0 3px 6px -3px var(--shade);
@@ -211,7 +211,7 @@ input::placeholder {
 }
 :root:not([data-palette='hc'])
   :is(
-    .btn,
+    .btn:not(.btn-danger),
     .sample,
     .nav-tab.active,
     .tool-switch [aria-pressed='true'],
@@ -234,4 +234,10 @@ input::placeholder {
   ) {
   transform: translateY(1px);
   box-shadow: var(--recessed);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root :is(button, .app-glyph) {
+    transition: none;
+  }
 }
