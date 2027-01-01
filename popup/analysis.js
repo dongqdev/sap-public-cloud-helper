@@ -1,5 +1,5 @@
 import { evidence, review } from '../ai/reviewer.js';
-import { translate, predict } from '../ai/inference.js';
+import { translate, predict, modelLanguages } from '../ai/inference.js';
 
 const $ = (id) => document.getElementById('ai' + id);
 const ids = { ledger: 'F2217', customer: 'F0711', supplier: 'F0712' };
@@ -36,7 +36,7 @@ async function ready() {
     return (
       typeof LanguageModel !== 'undefined' &&
       typeof Translator !== 'undefined' &&
-      (await LanguageModel.availability()) === 'available' &&
+      (await LanguageModel.availability(modelLanguages)) === 'available' &&
       (await Translator.availability({ sourceLanguage: 'ko', targetLanguage: 'en' })) ===
         'available'
     );
@@ -68,6 +68,7 @@ $('Tab').addEventListener('click', async () => {
       const example = node('button', t('aiExample' + i));
       example.lang = 'ko';
       example.onclick = () => {
+        $('Status').textContent = '';
         $('Text').value = example.textContent;
         $('Text').focus();
       };
@@ -75,9 +76,49 @@ $('Tab').addEventListener('click', async () => {
     }
   }
 });
+// Answer Korean tenant identity questions without sending them to the FI parser.
+function isCompanyQuestion(q) {
+  const text = q.replace(/[\s?？.!]+/g, '');
+  return /^(?:현재|지금|내가|제가|접속한|접속된|접속중인|로그인한|이|테넌트의)*(?:회사명|회사이름|회사별칭|회사)(?:이|가|은|는|을|를)?(?:뭐예요|뭐에요|뭔가요|뭐야|어디예요|어디야|무엇인가요|알려줘|알려주세요|확인)?$/.test(
+    text,
+  );
+}
+
+async function companyAnswer() {
+  const number = origin.match(/^https:\/\/my(\d{6})\.s4hana\.cloud\.sap$/i)?.[1];
+  if (!number) return '이 주소에서는 등록된 테넌트를 확인할 수 없습니다.';
+  const { sap_tenants: entries = [] } = await chrome.storage.sync.get('sap_tenants');
+  const names = new Set(
+    entries
+      .filter((entry) => String(entry.num) === number)
+      .map((entry) => entry.alias?.trim())
+      .filter((name) => name && name !== 'COMPANY'),
+  );
+  if (!names.size)
+    return '현재 테넌트에 등록된 회사 별칭이 없습니다. 테넌트 이동에서 등록해 주세요.';
+  if (names.size > 1) return '등록된 회사 별칭이 여러 개입니다. 테넌트 이동에서 확인해 주세요.';
+  return (
+    'HAKU에 등록된 회사 별칭은 “' + [...names][0] + '”입니다. SAP의 공식 회사명과 다를 수 있습니다.'
+  );
+}
+
+$('Text').addEventListener('input', () => {
+  $('Status').textContent = '';
+});
 $('Preview').onclick = async () => {
   if (busy) return;
   const q = $('Text').value.trim();
+  if (isCompanyQuestion(q)) {
+    lock(true);
+    try {
+      $('Status').textContent = await companyAnswer();
+    } catch {
+      $('Status').textContent = '등록된 회사 별칭을 불러오지 못했습니다.';
+    } finally {
+      lock(false);
+    }
+    return;
+  }
   const ref = new Date().toLocaleDateString('sv-SE');
   const rule = evidence(q, ref);
   if (rule.kind !== 'candidate') {

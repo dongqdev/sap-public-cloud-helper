@@ -23,6 +23,12 @@ async function translate(questions) {
     t.destroy();
   }
 }
+// The translated question, classification prompt and JSON labels are English.
+export const modelLanguages = {
+  expectedInputs: [{ type: 'text', languages: ['en'] }],
+  expectedOutputs: [{ type: 'text', languages: ['en'] }],
+};
+
 async function predict(translations, referenceDate = '2027-01-01') {
   const month = new Date(referenceDate + 'T00:00:00Z');
   const year = month.getUTCFullYear();
@@ -31,6 +37,7 @@ async function predict(translations, referenceDate = '2027-01-01') {
     let out = [];
     try {
       const opts = {
+        ...modelLanguages,
         initialPrompts: [
           {
             role: 'system',
