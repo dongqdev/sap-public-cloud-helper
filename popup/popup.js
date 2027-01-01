@@ -31,10 +31,17 @@ document.addEventListener('DOMContentLoaded', async () => {
   const btnOptions = document.getElementById('btnOptions');
   const statusMessage = document.getElementById('statusMessage');
 
+  const [activeTabObj] = await chrome.tabs.query({ active: true, currentWindow: true });
+  const activeOrigin = fioriOrigin(activeTabObj?.url);
+
   // 1. Navigation Tabs Switcher
   navTabs.forEach((tab) => {
     tab.setAttribute('aria-pressed', String(tab.classList.contains('active')));
     tab.addEventListener('click', () => {
+      if (tab.id === 'aiTab' && !activeOrigin) {
+        hakuNotice(t('aiNoSite'));
+        return;
+      }
       navTabs.forEach((item) => {
         item.classList.toggle('active', item === tab);
         item.setAttribute('aria-pressed', String(item === tab));
@@ -48,8 +55,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   // 2. Load Active Tab Info & Auto-fill Tenant ID from Current Url
-  const [activeTabObj] = await chrome.tabs.query({ active: true, currentWindow: true });
-  const activeOrigin = fioriOrigin(activeTabObj?.url);
   const match = activeOrigin.match(/^https:\/\/my(\d{6})(?:-api)?\./i);
   if (match) document.getElementById('activeTenantId').append(new Option('', 'my' + match[1]));
 

@@ -60,7 +60,8 @@ function describe() {
   view('Plan');
 }
 $('Tab').addEventListener('click', async () => {
-  $('Site').textContent = origin ? new URL(origin).hostname.split('.')[0] : t('aiNoSite');
+  if (!origin) return;
+  $('Site').textContent = new URL(origin).hostname.split('.')[0];
   if (!plan && !busy) $('Model').textContent = (await ready()) ? 'Gemini Nano' : t('aiRules');
   if (!$('Examples').childElementCount) {
     for (let i = 1; i <= 3; i++) {

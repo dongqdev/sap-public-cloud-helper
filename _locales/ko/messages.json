@@ -958,7 +958,7 @@
     "message": "한국어 규칙 · AI 미연결"
   },
   "aiNoSite": {
-    "message": "Fiori 탭에서 열어 주세요."
+    "message": "먼저 SAP 테넌트에 로그인한 뒤 Fiori 탭에서 AI 분석을 열어 주세요."
   },
   "aiClarify": {
     "message": "기간, 원장·공급업체·고객 중 하나, 건수 또는 금액을 명확히 입력해 주세요."

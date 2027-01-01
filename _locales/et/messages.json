@@ -958,7 +958,7 @@
     "message": "Korean rules · AI offline"
   },
   "aiNoSite": {
-    "message": "Open from Fiori."
+    "message": "Sign in to your SAP tenant first, then open AI Analysis from the Fiori tab."
   },
   "aiClarify": {
     "message": "Specify a period, ledger, supplier or customer, and count or amount in Korean."
