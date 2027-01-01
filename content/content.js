@@ -16,9 +16,16 @@
       ['PROD', '#cf2536'],
     ]);
     // Keep the site's icons intact. UI5 may replace them after navigation.
+    // A second installation can also claim the last favicon. Never compete
+    // indefinitely with it (including older builds without a marker).
+    let lastRestore = -Infinity;
     const iconObserver = new MutationObserver(() => {
       const icons = document.head.querySelectorAll('link[rel~="icon" i]');
-      if (icons[icons.length - 1] !== icon) document.head.append(icon);
+      if (icons[icons.length - 1] === icon) return;
+      const now = performance.now();
+      if (now - lastRestore < 1000) return;
+      lastRestore = now;
+      document.head.append(icon);
     });
 
     function updateIcon(env) {
@@ -103,6 +110,13 @@
 
     function update() {
       observer.disconnect();
+      // Prefer an existing environment badge from another installed copy.
+      const existing = document.getElementById(label.id);
+      if (existing && existing !== label) {
+        label.remove();
+        observed = null;
+        return;
+      }
       const target = findSystem();
       if (!target) {
         label.remove();
