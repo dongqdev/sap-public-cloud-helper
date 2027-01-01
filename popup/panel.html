@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HAKU AI</title>
+    <link rel="stylesheet" href="../shared/theme.css" />
+    <link rel="stylesheet" href="panel.css" />
+    <script src="../shared/theme.js"></script>
+    <script src="../shared/i18n.js"></script>
+    <script src="../shared/shortcuts.js"></script>
+  </head>
+  <body>
+    <header>
+      <img src="../icons/helper-48.png" width="34" height="34" alt="" />
+      <div><strong>HAKU AI</strong><small id="aiSite">SAP Fiori</small></div>
+      <button id="aiNew" title="새 대화" aria-label="새 대화">＋</button>
+    </header>
+    <details id="aiSetup">
+      <summary><span id="aiModel">모델 확인 중…</span><span>연결 설정</span></summary>
+      <div id="aiModels" aria-live="polite"></div>
+      <p>
+        설치하면 Chrome이 모델을 다운로드합니다. 수 GB의 여유 공간이 필요할 수 있습니다. 설치 중에는
+        패널을 열어 두세요.
+      </p>
+      <button id="aiCheck">상태 다시 확인</button>
+    </details>
+    <main id="aiThread">
+      <section id="aiWelcome">
+        <span class="star" aria-hidden="true">✦</span>
+        <h1>어떤 데이터를 살펴볼까요?</h1>
+        <p>원장, 고객, 공급업체 항목을 조회하고<br />월별 건수와 금액을 정리해 드려요.</p>
+        <div id="aiExamples"></div>
+      </section>
+      <div role="log" aria-label="대화" id="aiLog"></div>
+    </main>
+    <footer>
+      <div id="aiStatus" role="status"></div>
+      <form id="aiForm">
+        <textarea
+          id="aiText"
+          rows="2"
+          maxlength="300"
+          aria-label="질문"
+          placeholder="SAP 데이터에 대해 질문하세요"
+          required
+        ></textarea>
+        <div class="line">
+          <small>한국어 · Shift + Enter로 줄바꿈</small
+          ><button id="aiSend" class="btn btn-primary" aria-label="보내기">↑</button>
+        </div>
+      </form>
+      <small>대화는 이 패널에서만 유지됩니다.</small>
+    </footer>
+    <script type="module" src="analysis.js"></script>
+  </body>
+</html>

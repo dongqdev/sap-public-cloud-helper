@@ -23,7 +23,9 @@
     },
     "default_title": "HAKU Extension"
   },
+  "side_panel": { "default_path": "popup/panel.html" },
   "permissions": [
+    "sidePanel",
     "storage",
     "activeTab",
     "scripting",

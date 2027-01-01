@@ -12,6 +12,7 @@ async function runAnalysis({ source, origin, plan }) {
   if (
     !Object.hasOwn(fiApps, appId) ||
     !origin ||
+    !original.active ||
     fioriOrigin(original.url) !== origin ||
     !/^[A-Z0-9]{4}$/.test(company) ||
     !/^(19|20)\d\d(-(?:0[1-9]|1[012]))?$/.test(period) ||
@@ -45,7 +46,7 @@ async function runAnalysis({ source, origin, plan }) {
   }
 }
 chrome.runtime.onMessage.addListener((request, sender, reply) => {
-  if (request.action !== 'FI_QUERY' || sender.url !== chrome.runtime.getURL('popup/popup.html'))
+  if (request.action !== 'FI_QUERY' || sender.url !== chrome.runtime.getURL('popup/panel.html'))
     return;
   runAnalysis(request).then(reply, () => reply({ error: 'aiLayout' }));
   return true;

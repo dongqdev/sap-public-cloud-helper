@@ -3,7 +3,7 @@
 document.addEventListener('DOMContentLoaded', async () => {
   await translatePage();
   // DOM Elements
-  const navTabs = document.querySelectorAll('.nav-tab, #aiTab');
+  const navTabs = document.querySelectorAll('.nav-tab');
   const tabContents = document.querySelectorAll('.tab-content');
 
   // Tenant Form Elements
@@ -34,14 +34,20 @@ document.addEventListener('DOMContentLoaded', async () => {
   const [activeTabObj] = await chrome.tabs.query({ active: true, currentWindow: true });
   const activeOrigin = fioriOrigin(activeTabObj?.url);
 
+  document.getElementById('aiTab').onclick = async () => {
+    if (!activeOrigin) return hakuNotice(t('aiNoSite'));
+    try {
+      await chrome.sidePanel.open({ windowId: activeTabObj.windowId });
+      window.close();
+    } catch {
+      hakuNotice('Chrome 사이드 패널을 열지 못했습니다. 확장 프로그램을 새로고침해 주세요.');
+    }
+  };
+
   // 1. Navigation Tabs Switcher
   navTabs.forEach((tab) => {
     tab.setAttribute('aria-pressed', String(tab.classList.contains('active')));
     tab.addEventListener('click', () => {
-      if (tab.id === 'aiTab' && !activeOrigin) {
-        hakuNotice(t('aiNoSite'));
-        return;
-      }
       navTabs.forEach((item) => {
         item.classList.toggle('active', item === tab);
         item.setAttribute('aria-pressed', String(item === tab));
