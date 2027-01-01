@@ -109,6 +109,7 @@
       apply();
       if (colors) colors.value = palette;
       if (appearance) appearance.value = mode;
+      if (!toggle) return;
       toggle.innerHTML = ICONS[mode];
       toggle.title = t(LABELS[mode]);
       toggle.setAttribute('aria-label', toggle.title);
@@ -124,8 +125,8 @@
       }
     }
 
-    toggle.addEventListener('translate', render);
-    toggle.addEventListener('click', () => change(modeKey, NEXT[mode]));
+    toggle?.addEventListener('translate', render);
+    toggle?.addEventListener('click', () => change(modeKey, NEXT[mode]));
     colors?.addEventListener('change', () => change(paletteKey, colors.value));
     appearance?.addEventListener('change', () => change(modeKey, appearance.value));
     window.addEventListener('storage', (event) => {

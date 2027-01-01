@@ -1,0 +1,150 @@
+#aiTab {
+  min-height: 32px;
+  white-space: nowrap;
+  padding: 0 9px;
+  border-radius: 9px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  font: 650 12px var(--font-ui);
+}
+#aiTab:is(:hover, .active) {
+  background: var(--btn-primary-ink);
+  color: var(--btn-primary-bg);
+}
+#aiTab:focus-visible {
+  outline: 2px solid var(--btn-primary-ink);
+  outline-offset: 2px;
+}
+.app-header .brand-description {
+  font-size: 10px;
+}
+#tabAI h2 {
+  font-size: var(--type-section);
+}
+.ai-line,
+#tabAI dl > div,
+#aiExamples button,
+.ai-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+.ai-line .btn-primary {
+  flex: 1;
+}
+.ai-context,
+#aiModel,
+.ai-note,
+#aiStatus,
+#tabAI dt {
+  font-size: var(--type-caption);
+  color: var(--text-muted);
+}
+.ai-context {
+  margin: 4px 0 12px;
+}
+.ai-context label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#aiCode {
+  width: 68px;
+  min-height: 30px;
+  height: 30px;
+  text-transform: uppercase;
+  text-align: center;
+}
+.ai-question {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  color: var(--text-main);
+}
+.ai-question:focus-within {
+  outline: var(--focus-ring);
+}
+#aiText {
+  display: block;
+  resize: none;
+  width: 100%;
+  border: none;
+  outline: 0;
+  background: transparent;
+  color: var(--text-main);
+  padding: 4px 0 0;
+  box-shadow: none;
+  font: 400 14px/1.5 var(--font-ui);
+}
+#aiStatus:not(:empty),
+.ai-note {
+  margin: 10px 0;
+}
+#aiPreview {
+  width: 100%;
+  margin-top: 12px;
+}
+#tabAI h3 {
+  margin: 18px 0 5px;
+  font-size: var(--type-body);
+}
+#aiExamples button,
+#tabAI dl > div,
+.ai-value {
+  width: 100%;
+  min-height: 40px;
+  text-align: start;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+  background: none;
+  font: inherit;
+}
+#aiExamples button::after {
+  content: '↗';
+  color: var(--color-primary);
+}
+#aiExamples button:hover {
+  background: var(--accent-soft);
+}
+#tabAI dd {
+  font-weight: 600;
+  text-align: end;
+}
+#tabAI dl,
+#aiData {
+  margin: 10px 0 16px;
+}
+#aiData {
+  font-variant-numeric: tabular-nums;
+  max-height: 225px;
+  overflow: auto;
+}
+#aiData strong {
+  font-size: 22px;
+}
+.ai-bars {
+  display: flex;
+  gap: 3px;
+  align-items: end;
+  height: 132px;
+}
+.ai-bars div {
+  flex: 1;
+  text-align: center;
+  font-size: 10px;
+}
+.ai-bars i {
+  display: block;
+  margin: 4px auto;
+  background: var(--btn-primary-bg);
+  border-radius: 4px 4px 0 0;
+  width: 80%;
+}
+#tabAI [hidden] {
+  display: none;
+}

@@ -926,5 +926,137 @@
   },
   "recentApps": {
     "message": "최근 사용한 앱"
+  },
+  "aiTitle": {
+    "message": "AI 분석"
+  },
+  "aiCompany": {
+    "message": "회사 코드"
+  },
+  "aiQuestion": {
+    "message": "질문 입력 · 한국어"
+  },
+  "aiPreview": {
+    "message": "조회 조건 확인"
+  },
+  "aiExamples": {
+    "message": "이렇게 물어보세요"
+  },
+  "aiLocal": {
+    "message": "질문은 이 기기에서 처리합니다. SAP 앱의 기본 필터가 적용됩니다."
+  },
+  "aiEdit": {
+    "message": "수정"
+  },
+  "aiRun": {
+    "message": "SAP 조회 및 집계"
+  },
+  "aiReset": {
+    "message": "새 질문"
+  },
+  "aiRules": {
+    "message": "한국어 규칙 · AI 미연결"
+  },
+  "aiNoSite": {
+    "message": "Fiori 탭에서 열어 주세요."
+  },
+  "aiClarify": {
+    "message": "기간, 원장·공급업체·고객 중 하나, 건수 또는 금액을 명확히 입력해 주세요."
+  },
+  "aiThinking": {
+    "message": "질문을 분석하고 있습니다…"
+  },
+  "aiCorrected": {
+    "message": "조건 보정"
+  },
+  "aiModelError": {
+    "message": "내장 AI를 실행할 수 없습니다."
+  },
+  "aiApp": {
+    "message": "조회 앱"
+  },
+  "aiPeriod": {
+    "message": "전기일"
+  },
+  "aiStatusLabel": {
+    "message": "상태"
+  },
+  "aiGroup": {
+    "message": "집계"
+  },
+  "aiChecked": {
+    "message": "필터 적용 건수 / 조회 건수"
+  },
+  "aiCodeError": {
+    "message": "회사 코드 4자리를 입력해 주세요."
+  },
+  "aiWaiting": {
+    "message": "백그라운드 조회 중입니다. 팝업을 열어 두세요."
+  },
+  "aiLayout": {
+    "message": "현재 SAP 앱의 조회 형식을 확인할 수 없습니다."
+  },
+  "aiFilter": {
+    "message": "회사 코드와 조회 조건을 확인해 주세요."
+  },
+  "aiTimeout": {
+    "message": "조회 시간이 초과됐습니다. 로그인과 앱 권한을 확인해 주세요."
+  },
+  "aiVisible": {
+    "message": "조회 탭이 활성화되었거나 주소가 바뀌어 중단했습니다."
+  },
+  "aiLimit": {
+    "message": "5,000건을 초과했습니다. 기간을 줄여 주세요."
+  },
+  "aiIncomplete": {
+    "message": "전체 건수 또는 통화·금액을 검증할 수 없어 결과를 표시하지 않습니다."
+  },
+  "ai_ledger": {
+    "message": "총계정원장"
+  },
+  "ai_supplier": {
+    "message": "공급업체"
+  },
+  "ai_customer": {
+    "message": "고객"
+  },
+  "ai_all": {
+    "message": "전체 항목"
+  },
+  "ai_open": {
+    "message": "미결 (반제일 없음)"
+  },
+  "ai_cleared": {
+    "message": "반제 (반제일 있음)"
+  },
+  "ai_account": {
+    "message": "계정별"
+  },
+  "ai_month": {
+    "message": "월별"
+  },
+  "ai_none": {
+    "message": "전체"
+  },
+  "ai_partner": {
+    "message": "거래처별"
+  },
+  "ai_sum": {
+    "message": "금액 합계"
+  },
+  "ai_count": {
+    "message": "건"
+  },
+  "aiTab": {
+    "message": "AI 분석"
+  },
+  "aiExample1": {
+    "message": "2026년 원장 항목을 월별로 몇 건인지 알려줘"
+  },
+  "aiExample2": {
+    "message": "지난달 공급업체별 미결 금액 합계"
+  },
+  "aiExample3": {
+    "message": "올해 고객별 반제 건수"
   }
 }

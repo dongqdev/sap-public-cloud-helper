@@ -926,5 +926,137 @@
   },
   "recentApps": {
     "message": "最近使ったアプリ"
+  },
+  "aiTitle": {
+    "message": "AI 分析"
+  },
+  "aiCompany": {
+    "message": "Company code"
+  },
+  "aiQuestion": {
+    "message": "Question in Korean"
+  },
+  "aiPreview": {
+    "message": "Review filters"
+  },
+  "aiExamples": {
+    "message": "Examples"
+  },
+  "aiLocal": {
+    "message": "Questions stay on this device. SAP app defaults apply."
+  },
+  "aiEdit": {
+    "message": "編集"
+  },
+  "aiRun": {
+    "message": "Query SAP"
+  },
+  "aiReset": {
+    "message": "New question"
+  },
+  "aiRules": {
+    "message": "Korean rules · AI offline"
+  },
+  "aiNoSite": {
+    "message": "Open from Fiori."
+  },
+  "aiClarify": {
+    "message": "Specify a period, ledger, supplier or customer, and count or amount in Korean."
+  },
+  "aiThinking": {
+    "message": "Analyzing…"
+  },
+  "aiCorrected": {
+    "message": "Reviewed"
+  },
+  "aiModelError": {
+    "message": "Local AI failed."
+  },
+  "aiApp": {
+    "message": "App"
+  },
+  "aiPeriod": {
+    "message": "Posting date"
+  },
+  "aiStatusLabel": {
+    "message": "Status"
+  },
+  "aiGroup": {
+    "message": "Aggregate"
+  },
+  "aiChecked": {
+    "message": "Matched / retrieved"
+  },
+  "aiCodeError": {
+    "message": "Enter a four-character company code."
+  },
+  "aiWaiting": {
+    "message": "Reading SAP. Keep this popup open."
+  },
+  "aiLayout": {
+    "message": "Unsupported SAP view."
+  },
+  "aiFilter": {
+    "message": "Check company and filters."
+  },
+  "aiTimeout": {
+    "message": "Timeout. Check login and app access."
+  },
+  "aiVisible": {
+    "message": "Query tab opened or redirected. Stopped."
+  },
+  "aiLimit": {
+    "message": "Over 5,000 items. Shorten the period."
+  },
+  "aiIncomplete": {
+    "message": "Incomplete data, mixed currencies or total mismatch."
+  },
+  "ai_ledger": {
+    "message": "General ledger"
+  },
+  "ai_supplier": {
+    "message": "Supplier"
+  },
+  "ai_customer": {
+    "message": "Customer"
+  },
+  "ai_all": {
+    "message": "All items"
+  },
+  "ai_open": {
+    "message": "Open (no clearing date)"
+  },
+  "ai_cleared": {
+    "message": "Cleared (clearing date)"
+  },
+  "ai_account": {
+    "message": "Account"
+  },
+  "ai_month": {
+    "message": "Month"
+  },
+  "ai_none": {
+    "message": "All"
+  },
+  "ai_partner": {
+    "message": "Partner"
+  },
+  "ai_sum": {
+    "message": "Sum"
+  },
+  "ai_count": {
+    "message": "Count"
+  },
+  "aiTab": {
+    "message": "AI 分析"
+  },
+  "aiExample1": {
+    "message": "2026년 원장 항목을 월별로 몇 건인지 알려줘"
+  },
+  "aiExample2": {
+    "message": "지난달 공급업체별 미결 금액 합계"
+  },
+  "aiExample3": {
+    "message": "올해 고객별 반제 건수"
   }
 }

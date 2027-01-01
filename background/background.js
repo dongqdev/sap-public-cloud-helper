@@ -1,3 +1,4 @@
+importScripts('analysis.js');
 // 메시지 수신기 (Content script <-> Popup 간 통신)
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   if (request.action === 'OPEN_TAB') {

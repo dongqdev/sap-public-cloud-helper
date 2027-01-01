@@ -58,7 +58,7 @@ async function translatePage() {
     node.placeholder = t(node.dataset.i18nPlaceholder);
     node.setAttribute('aria-label', node.placeholder);
   }
-  document.getElementById('themeToggleBtn').dispatchEvent(new Event('translate'));
+  document.getElementById('themeToggleBtn')?.dispatchEvent(new Event('translate'));
   document.documentElement.dir = /^(ar|he|fa)(-|$)/.test(document.documentElement.lang)
     ? 'rtl'
     : 'ltr';

@@ -3,7 +3,7 @@
 document.addEventListener('DOMContentLoaded', async () => {
   await translatePage();
   // DOM Elements
-  const navTabs = document.querySelectorAll('.nav-tab');
+  const navTabs = document.querySelectorAll('.nav-tab, #aiTab');
   const tabContents = document.querySelectorAll('.tab-content');
 
   // Tenant Form Elements

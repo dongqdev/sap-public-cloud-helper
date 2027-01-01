@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="workspace.css" />
     <link rel="stylesheet" href="../shared/glass.css" />
     <link rel="stylesheet" href="../shared/dialog.css" />
+    <link rel="stylesheet" href="analysis.css" />
   </head>
 
   <body>
@@ -24,7 +25,15 @@
         </div>
       </div>
       <div class="header-actions">
-        <button id="themeToggleBtn" class="icon-btn theme-toggle" type="button"></button>
+        <button
+          type="button"
+          id="aiTab"
+          data-tab="tabAI"
+          aria-controls="tabAI"
+          data-i18n-title="aiTitle"
+        >
+          <span aria-hidden="true">✦</span> <span data-i18n="aiTab"></span>
+        </button>
         <button
           id="btnDeleteCookies"
           class="icon-btn"
@@ -66,6 +75,52 @@
 
     <!-- Main Content Area -->
     <main class="content-container">
+      <section id="tabAI" class="tab-content" aria-labelledby="aiTab">
+        <div class="ai-line">
+          <h2 data-i18n="aiTitle"></h2>
+          <span id="aiModel"></span>
+        </div>
+        <div class="ai-line ai-context">
+          <span id="aiSite"></span>
+          <label
+            ><span data-i18n="aiCompany"></span>
+            <input type="text" id="aiCode" maxlength="4" autocomplete="off" dir="ltr"
+          /></label>
+        </div>
+        <label class="ai-question"
+          ><span data-i18n="aiQuestion"></span>
+          <textarea
+            id="aiText"
+            lang="ko"
+            dir="ltr"
+            rows="2"
+            maxlength="300"
+            spellcheck="false"
+            data-i18n-placeholder="aiExample1"
+          ></textarea>
+        </label>
+        <div id="aiStatus" role="status"></div>
+        <div id="aiStart">
+          <button id="aiPreview" class="btn btn-primary" data-i18n="aiPreview"></button>
+          <h3 data-i18n="aiExamples"></h3>
+          <div id="aiExamples"></div>
+          <p class="ai-note" data-i18n="aiLocal"></p>
+        </div>
+        <div id="aiPlan" hidden>
+          <dl></dl>
+          <div class="ai-line">
+            <button class="btn btn-secondary" id="aiEdit" data-i18n="aiEdit"></button>
+            <button class="btn btn-primary" id="aiRun" data-i18n="aiRun"></button>
+          </div>
+        </div>
+        <div id="aiResult" hidden>
+          <div id="aiData"></div>
+          <div class="ai-line">
+            <button id="aiBack" class="btn btn-secondary" data-i18n="aiPreview"></button>
+            <button id="aiReset" class="btn btn-primary" data-i18n="aiReset"></button>
+          </div>
+        </div>
+      </section>
       <!-- Home -->
       <section id="tabHome" class="tab-content active">
         <div class="home-panel">
@@ -638,6 +693,7 @@
     <script src="library.js"></script>
     <script src="tools.js"></script>
     <script src="popup.js"></script>
+    <script type="module" src="analysis.js"></script>
     <script src="glass.js"></script>
   </body>
 </html>
