@@ -1,3 +1,4 @@
+import { clarify } from '../ai/clarify.js';
 import { connected } from './models.js';
 import { evidence, review } from '../ai/reviewer.js';
 import { translate, predict } from '../ai/inference.js';
@@ -138,7 +139,12 @@ function followUp(text, previous) {
   ].join(' ');
 }
 function preview(mode) {
-  const message = say(mode + ' · 조회 조건을 확인해 주세요.');
+  const message = say(
+    mode +
+      (company
+        ? ' · 조회 조건을 확인해 주세요.'
+        : ' · 어느 회사 코드를 조회할까요? 카드나 채팅에 4자리를 입력해 주세요.'),
+  );
   const card = node('form', null, 'query');
   const summary = [
     plan.appId,
@@ -199,16 +205,39 @@ function preview(mode) {
     }
   };
 }
+function askForDetails(step) {
+  pending = step;
+  $('Log')
+    .querySelectorAll('.query button,.query input')
+    .forEach((el) => (el.disabled = true));
+  const message = say(step.message);
+  const choices = node('div', null, 'choices');
+  for (const answer of step.choices) {
+    const b = node('button', answer);
+    b.onclick = () => ask(answer);
+    choices.append(b);
+  }
+  message.append(choices);
+  scrollEnd();
+}
 async function ask(text) {
   if (!text || busy || !origin) return;
   const current = epoch;
   $('Text').value = '';
+  $('Log')
+    .querySelectorAll('.choices button')
+    .forEach((b) => (b.disabled = true));
+  const previous = pending;
+  pending = null;
   say(text, 'user');
   lock(true, t('aiThinking'));
   try {
     if (isCompanyQuestion(text)) {
       const answer = await companyAnswer();
-      if (current === epoch) say(answer);
+      if (current === epoch) {
+        say(answer);
+        if (previous) askForDetails(previous);
+      }
       return;
     }
     if (/^(안녕|안녕하세요|도움말|뭘 할 수 있어)[?!. ]*$/.test(text)) {
@@ -217,27 +246,25 @@ async function ask(text) {
       );
       return;
     }
-    const fragment = text.replace(/[?!.]/g, '').trim();
-    const q =
-      pending && pending.accept.test(fragment)
-        ? pending.question + ' ' + fragment
-        : followUp(text, plan);
-    pending = null;
+    const code = text.match(/^(?:회사\s*코드\s*)?([a-zA-Z0-9]{4})$/);
+    const field = $('Log').querySelector('.query input:enabled');
+    if (!previous && code && field) {
+      field.value = code[1].toUpperCase();
+      const card = field.closest('form');
+      say('회사 코드를 반영했어요. 조건을 확인한 뒤 조회를 눌러 주세요.').append(card);
+      scrollEnd();
+      return;
+    }
     const ref = new Date().toLocaleDateString('sv-SE');
+    const resolved = previous?.resolve(text);
+    const q = resolved || (previous ? text : followUp(text, plan));
     const rule = evidence(q, ref);
     if (rule.kind !== 'candidate') {
-      const clarify = {
-        '기간 확인': [
-          /^(올해|작년|이번 달|지난 달|이번달|지난달|[0-9]{4}년( ?[0-9]{1,2}월)?)$/,
-          '언제 기록된 항목을 볼까요? “올해”, “지난달”, “2026년 3월”처럼 답해 주세요.',
-        ],
-        '업무 대상 확인': [/^(원장|고객|공급업체)$/, '원장, 고객, 공급업체 중 어느 항목을 볼까요?'],
-        '집계 방식 확인': [/^(건수|금액|금액 합계)$/, '건수와 금액 합계 중 무엇을 볼까요?'],
-      }[rule.reason];
-      if (clarify) {
-        pending = { question: q, accept: clarify[0] };
-        say(clarify[1]);
-      } else say(t('aiClarify') + ' 예를 들어 “올해 원장 건수”라고 질문해 주세요.');
+      if (previous && !resolved && text.length <= 5 && rule.reason === '인식되지 않은 조건') {
+        askForDetails(previous);
+        return;
+      }
+      askForDetails(clarify(q, rule.reason));
       return;
     }
     let values = rule.values;

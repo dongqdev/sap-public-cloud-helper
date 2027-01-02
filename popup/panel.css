@@ -242,3 +242,29 @@ footer > small {
 #aiStatus:not(:empty) {
   margin: 0 4px 8px;
 }
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+.choices button {
+  border: 1px solid var(--line-strong);
+  color: var(--color-primary);
+  background: var(--surface);
+  font-weight: 600;
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: 18px;
+}
+.choices button:enabled:hover {
+  background: var(--accent-soft);
+}
+.choices button:disabled {
+  color: var(--text-muted);
+  opacity: 0.8;
+}
+.choices button:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
