@@ -108,6 +108,12 @@ async function sync() {
   const id = ++revision;
   const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   if (id !== revision) return;
+  if (busy && source && tab && tab.id !== source.id) {
+    const reply = await chrome.runtime
+      .sendMessage({ action: 'FI_OWNS_TAB', source: source.id, tabId: tab.id })
+      .catch(() => null);
+    if (id !== revision || reply?.owned) return;
+  }
   const next = fioriOrigin(tab?.url);
   if (source?.id === tab?.id && origin === next) return;
   source = tab;
@@ -188,8 +194,18 @@ function preview(mode) {
         plan: { ...plan, company },
       });
       if (current !== epoch) return;
+      if (result?.closeFailed) say('임시 조회 탭을 닫지 못했습니다. 해당 탭을 직접 닫아 주세요.');
       if (result?.error) {
-        say(t(result.error));
+        if (result.error === 'aiNavigationMissing') {
+          say(
+            plan.appId +
+              ' · ' +
+              label(plan.app) +
+              ' 앱의 이동 대상을 확인할 수 없습니다. Fiori 앱 찾기에서 앱을 열 수 있는지 확인해 주세요. 앱이 보이지 않으면 관리자에게 역할과 앱 매핑 확인을 요청해 주세요.',
+          );
+        } else if (result.error === 'aiNavigationCheck') {
+          say('Fiori 탐색 정보를 읽지 못했습니다. 홈 화면이 모두 로드된 뒤 다시 시도해 주세요.');
+        } else say(t(result.error));
         run.disabled = code.disabled = false;
         return;
       }
