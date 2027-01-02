@@ -2,6 +2,7 @@ import { modelLanguages } from '../ai/inference.js';
 const models = [
   ['Gemini Nano', globalThis.LanguageModel, modelLanguages],
   ['한국어 → 영어', globalThis.Translator, { sourceLanguage: 'ko', targetLanguage: 'en' }],
+  ['영어 → 한국어', globalThis.Translator, { sourceLanguage: 'en', targetLanguage: 'ko' }],
 ];
 const badge = document.getElementById('aiModel');
 const list = document.getElementById('aiModels');
@@ -71,7 +72,7 @@ async function refresh() {
     };
     row.append(button);
   }
-  connected = count === 2;
+  connected = count === models.length;
   badge.textContent = connected
     ? 'Gemini Nano 연결됨'
     : list.querySelector('button')

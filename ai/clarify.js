@@ -99,6 +99,13 @@ export function clarify(question, reason) {
       );
     }
   }
+  if (reason === '인식되지 않은 조건') {
+    return {
+      message:
+        '현재 한국어 규칙 모드에서는 SAP 항목 조회만 지원해요. 자연어 대화를 사용하려면 연결 설정에서 Gemini Nano와 양방향 번역 모델을 준비해 주세요.',
+      choices: [],
+    };
+  }
   const examples = sources.map((s) => (period ? period + ' ' : '') + s + ' 건수');
   return prompt(
     '요청하신 조건을 모두 확인하지 못했어요. 아래 예시로 새 조회를 시작하거나 조건을 다시 적어 주세요.',

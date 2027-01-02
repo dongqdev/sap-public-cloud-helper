@@ -1,7 +1,8 @@
 import { clarify } from '../ai/clarify.js';
 import { connected } from './models.js';
-import { evidence, review } from '../ai/reviewer.js';
-import { translate, predict } from '../ai/inference.js';
+import { evidence } from '../ai/reviewer.js';
+import { converse } from '../ai/agent.js';
+const historyTurns = [];
 
 const $ = (id) => document.getElementById('ai' + id);
 const ids = { ledger: 'F2217', customer: 'F0711', supplier: 'F0712' };
@@ -96,6 +97,7 @@ function lock(value, status = '') {
 }
 function reset() {
   epoch++;
+  historyTurns.length = 0;
   pending = null;
   plan = null;
   company = '';
@@ -222,21 +224,21 @@ function preview(mode) {
   };
 }
 function askForDetails(step) {
-  pending = step;
+  pending = step.resolve ? step : null;
   $('Log')
     .querySelectorAll('.query button,.query input')
     .forEach((el) => (el.disabled = true));
   const message = say(step.message);
   const choices = node('div', null, 'choices');
-  for (const answer of step.choices) {
+  for (const [index, answer] of step.choices.entries()) {
     const b = node('button', answer);
-    b.onclick = () => ask(answer);
+    b.onclick = () => ask(answer, step.original?.[index]);
     choices.append(b);
   }
   message.append(choices);
   scrollEnd();
 }
-async function ask(text) {
+async function ask(text, selection) {
   if (!text || busy || !origin) return;
   const current = epoch;
   $('Text').value = '';
@@ -248,6 +250,47 @@ async function ask(text) {
   say(text, 'user');
   lock(true, t('aiThinking'));
   try {
+    const code = text.match(/^(?:회사\s*코드\s*)?((?=[a-zA-Z0-9]*[0-9])[a-zA-Z0-9]{4})$/);
+    const field = $('Log').querySelector('.query input:enabled');
+    if (!previous && code && field) {
+      field.value = code[1].toUpperCase();
+      const card = field.closest('form');
+      say('회사 코드를 반영했어요. 조건을 확인한 뒤 조회를 눌러 주세요.').append(card);
+      scrollEnd();
+      return;
+    }
+    const ref = new Date().toLocaleDateString('sv-SE');
+    if (connected) {
+      $('Status').textContent = 'Gemini Nano가 대화 문맥과 요청을 확인하고 있어요…';
+      const { turn, message, labels, record } = await converse(text, historyTurns, ref, selection);
+      if (current !== epoch) return;
+      historyTurns.push(record);
+      if (historyTurns.length > 5) historyTurns.shift();
+      if (turn.action === 'tenant') {
+        const alias = await companyAnswer();
+        if (current === epoch) say(alias);
+        return;
+      }
+      if (turn.action === 'live_unavailable') {
+        say('실시간 정보를 확인할 수 없어요. 현재 날씨나 뉴스는 외부 서비스에서 확인해 주세요.');
+        return;
+      }
+      if (turn.action === 'clarify') {
+        askForDetails({ message, choices: labels, original: turn.choices });
+        return;
+      }
+      if (turn.action !== 'preview') {
+        say(message);
+        return;
+      }
+      $('Log')
+        .querySelectorAll('.query button,.query input')
+        .forEach((el) => (el.disabled = true));
+      const { app, period, status, group, operation } = turn;
+      plan = { app, appId: ids[app], period, status, group, operation };
+      preview('Gemini Nano');
+      return;
+    }
     if (isCompanyQuestion(text)) {
       const answer = await companyAnswer();
       if (current === epoch) {
@@ -262,16 +305,6 @@ async function ask(text) {
       );
       return;
     }
-    const code = text.match(/^(?:회사\s*코드\s*)?([a-zA-Z0-9]{4})$/);
-    const field = $('Log').querySelector('.query input:enabled');
-    if (!previous && code && field) {
-      field.value = code[1].toUpperCase();
-      const card = field.closest('form');
-      say('회사 코드를 반영했어요. 조건을 확인한 뒤 조회를 눌러 주세요.').append(card);
-      scrollEnd();
-      return;
-    }
-    const ref = new Date().toLocaleDateString('sv-SE');
     const resolved = previous?.resolve(text);
     const q = resolved || (previous ? text : followUp(text, plan));
     const rule = evidence(q, ref);
@@ -283,19 +316,8 @@ async function ask(text) {
       askForDetails(clarify(q, rule.reason));
       return;
     }
-    let values = rule.values;
-    let mode = '한국어 규칙';
-    if (connected) {
-      try {
-        const [raw] = await predict(await translate([q]), ref);
-        const result = review(q, raw, ref);
-        if (result.kind !== 'preview') throw Error();
-        values = result.plan;
-        mode = 'Gemini Nano' + (result.changes.length ? ' · ' + t('aiCorrected') : '');
-      } catch {
-        mode = 'AI 응답 실패 · 한국어 규칙';
-      }
-    }
+    const values = rule.values;
+    const mode = '한국어 규칙';
     if (current !== epoch) return;
     $('Log')
       .querySelectorAll('.query button,.query input')
